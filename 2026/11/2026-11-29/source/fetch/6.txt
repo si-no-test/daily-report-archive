@@ -1,0 +1,6 @@
+FINAL_URL: https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation
+STATUS: fail
+CHARS: 58
+NOTE: 正文過短（<1500 字元），可能是殼頁/摘要頁
+---CONTENT---
+UK is ‘getting it wrong’ on DeFi regulation, says Coinbase

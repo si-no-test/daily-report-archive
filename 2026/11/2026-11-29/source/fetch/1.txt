@@ -1,0 +1,41 @@
+FINAL_URL: https://www.crowdfundinsider.com/2026/11/325518-revolut-cancels-payment-cards-for-some-users-after-external-payments-provider-reports-security-incident/
+STATUS: ok
+CHARS: 5246
+---CONTENT---
+Digital bank Revolut has begun cancelling the payment cards of certain customers as a protective step following a reported security problem at an outside payment processing company.
+The fintech firm, which operates across Europe and other markets, informed affected users that the issue involves a third-party provider used by merchants that accepted their cards for purchases.
+Because those cards had been used with merchants relying on the affected processor, some card details may have been exposed, according to the notices.
+Revolut has stressed that its own systems remain intact and that customer accounts and funds were not directly compromised by the external event.
+In messages sent to users, the company explained that it received notification of the security incident at the payment company serving merchants where the cards had been employed.
+It stated that, as a strict precautionary measure to safeguard accounts, it had blocked and cancelled the relevant cards.
+Users were advised that their Revolut accounts themselves continue to be fully secure.
+Customers whose cards were cancelled have been told they can create new virtual cards immediately through the Revolut mobile app.
+They may also request free delivery of replacement physical cards, avoiding the usual fee that can range from roughly 7 to 20 euros depending on delivery speed.
+Some users discovered the cancellation only when a payment attempt failed; others received push notifications or emails. In at least one case involving a French account, the card disappeared from a mobile wallet.
+Reports of the cancellations have appeared from users in multiple European countries, including Lithuania (where Revolut originally registered many accounts), France , Hungary, and Germany.
+Additional accounts from places such as Austria have also surfaced in online discussions.
+The exact scale of the card suspensions and the full list of affected markets have not been disclosed.
+Revolut has not named the specific payment company involved, and its support staff have indicated they cannot reveal that information for security and privacy reasons.
+On the social platform X , Revolut Support responded to at least one customer complaint by acknowledging the inconvenience of updating payment details across multiple services.
+The support account noted that protecting customer accounts and card security remains the top priority, and that cards may be proactively blocked when an external merchant compromise or security event is identified.
+Affected users were directed to send a direct message with their registered email for individual assistance.
+Some customers have expressed frustration over the limited advance communication.
+One user reported that three cards were blocked overnight after a single email that was easy to miss, forcing more than an hour of work to update payment methods for more than 20 services.
+The individual noted a lack of further proactive updates from the company and questioned the overall approach to customer communication, while still describing Revolut as a strong banking app overall.
+This episode arrives against a backdrop of other recent operational and regulatory matters for the company.
+In October 2026, Revolut experienced a widespread service outage linked to issues with a cloud provider’s infrastructure in the London region, which temporarily disrupted payments and app access for some users.
+Separately, in September 2026, the firm disclosed that a limited number of customers—reportedly around 680—had personal and financial information exposed after fraudulent information requests were submitted using a legitimate government agency email domain.
+Revolut has maintained that its core systems were not breached in that earlier matter either.
+For the current card cancellations, the company has framed the action as a standard protective response to an external risk rather than an indication of any intrusion into its own infrastructure.
+Users who believe their cards may have been affected are encouraged to check their app notifications and email, generate replacements if needed, and contact support directly if further clarification is required. The precise identity of the third-party payment company and the full scope of the incident remain undisclosed as of the latest reports.
+Sponsored Links by DQ Promote
+Reg A - Form 1-A Filings Beta
+Beta. Initial Form 1-A only. Target raise is the stated Amount to be Raised, totaled. Compared with the same dates one year earlier.
+YTD : Jan 1, 2026 - Nov 28, 2026 vs Jan 1, 2025 - Nov 28, 2025
+Number of Filings 142 Prior 136 +4.4%
+Target Raise, Total $3.56B Prior $3.72B -4.4%
+This YTD Year prior Change
+the leading digital news service covering the global Fintech Industry, including digital assets, crowdfunding, tokenization, and other innovations in capital markets. email us
+Source: DisclosureQuest . Initial Form 1-A only.
+Created by Crowded Media Group
+This display counts initial Form 1-A filings only. It does not represent subsequent filings, including Form 1-A/A amendments or Form 1-A POS post-qualification updates filed by the issuer. Amounts are the stated Amount to be Raised on the initial filing, not capital raised and not amounts revised in later filings.

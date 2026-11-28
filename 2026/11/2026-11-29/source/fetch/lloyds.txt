@@ -1,0 +1,40 @@
+FINAL_URL: https://www.crowdfundinsider.com/2026/11/325521-lloyds-bank-faces-another-app-disruption-on-payday-leaving-thousands-locked-out-of-accounts/
+STATUS: ok
+CHARS: 5433
+---CONTENT---
+On 27 November 2026, customers of Lloyds Bank encountered significant difficulties accessing their mobile banking application and online services during a particularly inconvenient window.
+The disruption coincided with the final Friday of the month—a day when many UK workers receive their salaries—and overlapped with Black Friday shopping activity.
+Reports of problems began rising on the outage -tracking platform Downdetector from around 9 to 10 a.m. UK time, with thousands of users flagging login failures, slow access, or complete inability to open the app.The issue was not limited to Lloyds.
+Customers of Bank of Scotland, another brand within the same Lloyds Banking Group, experienced comparable problems.
+Lloyds Banking Group supports roughly 28 million customers across its brands.
+Those affected described being unable to check balances, transfer money between accounts, or make payments .
+Some reported seeing in-app messages acknowledging that certain customers were having trouble logging into online banking and the app, along with an apology and a note that work was underway to restore normal service.
+Others encountered error notices referring to technical problems and suggestions to try logging out and back in, which did not resolve the issue for everyone.
+The disruption appeared intermittent rather than a complete system-wide shutdown.
+Some account holders could still access their services normally or with delays, while others remained locked out.
+Bank of Scotland posted a similar acknowledgment on its own service status page.
+A spokesperson for Lloyds Banking Group stated that the organisation was aware some customers were having difficulty accessing the app that morning, expressed regret for the inconvenience, and confirmed that teams were working to restore full functionality as quickly as possible.
+The problem was understood to stem from an internal technical issue rather than scheduled maintenance; the bank ’s public status page had indicated no planned work on the mobile app or online banking.Customer reactions on social media highlighted the practical impact.
+Individuals reported being unable to move funds to pay bills or buy essentials.
+One account holder described having no food at home and being unable to transfer money from a secondary Lloyds account in order to shop.
+Others asked the bank for an estimated time when they would regain the ability to make payments.
+The timing amplified frustration, as payday is when many people need reliable access to their wages for immediate expenses, and Black Friday sales add further pressure to complete transactions promptly.By mid-afternoon,
+Lloyds confirmed that services had been restored. A later statement from the bank said all services were back up and running, reiterated the apology for any inconvenience, and advised anyone still experiencing difficulties to wait a few minutes and try again.
+The resolution followed a period of elevated reports on Downdetector and parallel complaints for Bank of Scotland.This episode forms part of a broader pattern of technology disruptions for the group during 2026.
+Earlier in the year, Lloyds , Halifax, and Bank of Scotland customers faced outages in January, June, and August that prevented access to accounts and payments for periods ranging from roughly one to several hours.
+A separate March incident involved a software defect that allowed nearly 448,000 app users to view other customers’ transaction details, prompting compensation payments and scrutiny from parliamentary committees.
+The group has previously outlined efforts to strengthen login infrastructure and monitoring in response to such events.
+For customers still facing residual issues after the Friday resolution, the bank recommended allowing a short interval before retrying login, ensuring the app is updated, and confirming a stable internet connection.
+It also cautioned against responding to unexpected messages claiming to be from the bank in connection with the outage, as genuine institutions do not request full passwords or security details via unsolicited contacts.
+The episode underscores the dependence of everyday financial activity on digital channels and the disruption that even intermittent failures can cause when they align with high-demand periods such as payday. While the bank restored access within a matter of hours and issued public apologies, repeated technical problems have left some customers questioning the reliability of app-based banking .
+Sponsored Links by DQ Promote
+Reg A - Form 1-A Filings Beta
+Beta. Initial Form 1-A only. Target raise is the stated Amount to be Raised, totaled. Compared with the same dates one year earlier.
+YTD : Jan 1, 2026 - Nov 28, 2026 vs Jan 1, 2025 - Nov 28, 2025
+Number of Filings 142 Prior 136 +4.4%
+Target Raise, Total $3.56B Prior $3.72B -4.4%
+This YTD Year prior Change
+the leading digital news service covering the global Fintech Industry, including digital assets, crowdfunding, tokenization, and other innovations in capital markets. email us
+Source: DisclosureQuest . Initial Form 1-A only.
+Created by Crowded Media Group
+This display counts initial Form 1-A filings only. It does not represent subsequent filings, including Form 1-A/A amendments or Form 1-A POS post-qualification updates filed by the issuer. Amounts are the stated Amount to be Raised on the initial filing, not capital raised and not amounts revised in later filings.

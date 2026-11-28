@@ -1,0 +1,23 @@
+FINAL_URL: https://www.pymnts.com/cybersecurity/2026/hackers-hit-us-air-force-and-fifa-while-lloyds-and-uk-agency-report-outages/
+STATUS: ok
+CHARS: 3832
+---CONTENT---
+Hackers Hit US Air Force and FIFA While Lloyds and UK Agency Report Outages
+The recent wave of cyberattacks and outages continued Thursday (Nov. 26) and Friday (Nov. 27), with the latest targets including the United States Air Force and FIFA , according to multiple reports.
+Reuters reported Friday, citing unnamed sources, that U.S. Air Force personnel’s access to the organization’s cloud computing platform, Cloud One, was disrupted after the USAF discovered within the past month or so that hackers had breached the platform.
+Asked by Reuters about the claims, the Air Force said, per the report, that it “does not comment on the security posture, vulnerabilities or operational status of specific networks and systems. We continuously take prudent measures to protect Department (of the Air Force) information, systems and mission capabilities.”
+The Financial Times reported Thursday that FIFA is working with authorities after suffering a cyberattack in which hackers gained access to some of the organization’s personal and business information.
+FIFA said in the report that it condemned “in the strongest possible terms the unlawful acquisition and publication of information, particularly personal data.”
+Bloomberg reported Friday that Lloyd’s Banking Group said its app and online banking services were “back up and running” after experiencing issues earlier in the day. The bank did not detail what triggered the outage, saying only that it had seen technical issues, according to the report.
+The United Kingdom’s Department for Work and Pensions (DWP) said in a Friday press release that some of its online services may be temporarily unavailable because it has taken them offline as a precaution after identifying a cyber incident.
+The DWP said that regular benefit and pension payments will be paid as normal, that customers who need help can call their usual benefit help line and that customers who cannot update their circumstances will not be sanctioned.
+“We are working closely with the National Cyber Security Centre and Government Cyber Coordination Centre to investigate and to bring services back online as quickly as possible and to minimise any disruption,” the DWP said in the release.
+Crypto custody firm Zodia Custody said in a Thursday post on X that after detecting attempts to probe its platform on Monday (Nov. 23), the company temporarily took its B2B application programming interface offline, implemented additional security measures and restored the service. On Tuesday (Nov. 24), Zodia found that an unauthorized party had accessed limited client information, including publicly available organization details and, for some clients and employees, business contact name and email address, per the post.
+“We have contacted our clients and informed the relevant regulatory authorities,” Zodia Custody CEO Richard Clark said in the post. “Based on our investigation to date, there have been no unauthorised transactions.”
+Standard Chartered announced in an Oct. 21 press release that it signed definitive agreements to acquire Zodia Custody, subject to customary closing conditions.
+PYMNTS reported earlier this week that the Financial Crimes Enforcement Network (FinCEN) took some of its systems offline and was investigating a cybersecurity incident , that Allstate said it had restricted some access to its systems and that Microsoft declared a “Code Red” to prevent or respond more quickly to any future disruptions after experiencing one on Nov. 12-13.
+Small Businesses Put Big Personality Under the Tree
+TrueLayer and Papa Johns Pit Pay by Bank Against Cards in Agentic Commerce
+Kalshi Promotes Prediction Market as Hedging Solution for Small Businesses
+Hackers Hit US Air Force and FIFA While Lloyds and UK Agency Report Outages
+cyberattacks , FIFA , Hackers , News , PYMNTS News , What's Hot

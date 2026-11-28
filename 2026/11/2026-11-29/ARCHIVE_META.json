@@ -1,0 +1,203 @@
+{
+  "date": "2026-11-29",
+  "archived_at": "2026-11-28T23:14:57Z",
+  "source_repo": "si-no-test/financial-daily-report",
+  "source_commit": "b61bd1730d3a34e1d924a4b72e232acefd53c9f5",
+  "archive_repo": "si-no-test/daily-report-archive",
+  "mode": "PROD",
+  "test_mode": false,
+  "file_count": 38,
+  "total_bytes": 886371,
+  "files": [
+    {
+      "path": "data/2026-11-29-candidates.txt",
+      "bytes": 28058,
+      "sha256": "dba0425a72ee6071eb87b3c614c706b77edc12f5a2fb70a00233a24d2f9c9ac6"
+    },
+    {
+      "path": "data/2026-11-29-glossary.json",
+      "bytes": 2497,
+      "sha256": "652f42e1c605bc97e0ed7abf207a40537cfb70c015899abb0d5dfb6de69217d0"
+    },
+    {
+      "path": "data/2026-11-29-manifest.txt",
+      "bytes": 3460,
+      "sha256": "23e71e47c35aeea3a48d37cbf6445866113c9e09f7772d083468bb126d0ec176"
+    },
+    {
+      "path": "data/2026-11-29-orgs.json",
+      "bytes": 1467,
+      "sha256": "e47ea9198235fd061035810674e31cf25b5c7cbebf6dff724bc9c7374e3fe354"
+    },
+    {
+      "path": "data/2026-11-29-topic-cases.json",
+      "bytes": 2038,
+      "sha256": "d569a582913364d66c9b89898d55f24dd100082536815bf2a3344f31199099af"
+    },
+    {
+      "path": "data/2026-11-29-topic-decisions.json",
+      "bytes": 1744,
+      "sha256": "193d9de78f64f34352cab6e046212a2ede5412711a1e858df7eb0a506a073e50"
+    },
+    {
+      "path": "data/2026-11-29.json",
+      "bytes": 21488,
+      "sha256": "bdd430e7c9ba38392d42c2b2b710241445a205d5dafa8ad13b5cb6d93a224890"
+    },
+    {
+      "path": "data/collect_stdout.txt",
+      "bytes": 28288,
+      "sha256": "16d0b58a5787a9a73a00f771010ebf74ad2854f4b8a3f0a75a398712a559630b"
+    },
+    {
+      "path": "outbox/2026-11-29-archive.html",
+      "bytes": 101876,
+      "sha256": "9678e291910f62c23a047f8afe37cda49b649ea072eba9671b42ff4428e8b073"
+    },
+    {
+      "path": "outbox/2026-11-29-email.html",
+      "bytes": 11860,
+      "sha256": "779b1bd6344d00a515762999b1f4e201b670d6fbc04797254d9355fca30e2b8c"
+    },
+    {
+      "path": "published/2026-11-29.html",
+      "bytes": 555,
+      "sha256": "ab50c7a1fdf64d1b2c6206f56539d082c87dfbd27164d7b535fe63e998cff56a"
+    },
+    {
+      "path": "published/2026-11-29/ai.html",
+      "bytes": 38281,
+      "sha256": "2422e21afe3742b2609ea619bb16889a59c7504eca99a987ac91ae939afa1147"
+    },
+    {
+      "path": "published/2026-11-29/blockchain.html",
+      "bytes": 43053,
+      "sha256": "7b6f554a1669f76e387e8051c87eaf8637bc3ab1e0d2c1fb5a3f326e22eb4ae0"
+    },
+    {
+      "path": "published/2026-11-29/index.html",
+      "bytes": 23254,
+      "sha256": "cb39cf68fd148728504bd808700559eb50276685f6ac667eb71d35a1effbcb4b"
+    },
+    {
+      "path": "published/2026-11-29/innovation.html",
+      "bytes": 54382,
+      "sha256": "63215d105bddaff4b067f89e1abe1c1b2f15f915cd1f3774ef3ac17f806108f2"
+    },
+    {
+      "path": "published/glossary.html",
+      "bytes": 418135,
+      "sha256": "a1e8aa46db4656e596dc8b1f5356dbcc7327ddcb5049f0efa03037114e85fbba"
+    },
+    {
+      "path": "published/index.html",
+      "bytes": 792,
+      "sha256": "c4308155a48f623bc50100de76a051f72ca34fda1e3184bc6a9648d6376602d2"
+    },
+    {
+      "path": "published/latest.html",
+      "bytes": 555,
+      "sha256": "ab50c7a1fdf64d1b2c6206f56539d082c87dfbd27164d7b535fe63e998cff56a"
+    },
+    {
+      "path": "published/topics/asean3-cross-border-digital-payments-program.html",
+      "bytes": 1685,
+      "sha256": "51ff25d04b69ca1856d5fb79a05e9b67682907c127cafa963c43e6c7bf65e6d3"
+    },
+    {
+      "path": "published/topics/sakana-sawara-sovereign-foundation-model.html",
+      "bytes": 1562,
+      "sha256": "994f0aaca924258ce7b37227377ee81bbcf964050103a42f4c863ba4862c1588"
+    },
+    {
+      "path": "source/2026-11-29-report.txt",
+      "bytes": 38684,
+      "sha256": "564ecc9470e5bd1cd06730dc1966ba8c274e4df4d626e3b921e9e144d3cd0fec"
+    },
+    {
+      "path": "source/2026-11-29-summary.txt",
+      "bytes": 3355,
+      "sha256": "3b67f9f7d1762a07680a2700170a8fff637f59a9d4aaa7e77b3399e63d050848"
+    },
+    {
+      "path": "source/fetch/1.txt",
+      "bytes": 5454,
+      "sha256": "a67cb12da665c82c89b6830cf99d32c7cd468f771a6e0cb1818d579cf4b388ce"
+    },
+    {
+      "path": "source/fetch/2.txt",
+      "bytes": 2903,
+      "sha256": "faeca62a4b45eb0ae954c12b554af1edde6249d079a85271d9da051928dfc24d"
+    },
+    {
+      "path": "source/fetch/3.txt",
+      "bytes": 5268,
+      "sha256": "70b9c1403183ca1c7c1ed3edb88b83156e34cf95bea1b99eab006117205b923c"
+    },
+    {
+      "path": "source/fetch/4.txt",
+      "bytes": 6076,
+      "sha256": "42a797d3d4e7cc82add9720d00a5e2282d80f31d614e83fe67aa105589f618d1"
+    },
+    {
+      "path": "source/fetch/5.txt",
+      "bytes": 227,
+      "sha256": "d63f1a288d40360096a7edb27beb711b04009bc561cdfbfa45bd8b9854e35dcc"
+    },
+    {
+      "path": "source/fetch/5b.txt",
+      "bytes": 175,
+      "sha256": "b127cd4256b169b5222f89e9ee63e82a1d5ed2f0009d38dc0510080aee6872cc"
+    },
+    {
+      "path": "source/fetch/6.txt",
+      "bytes": 274,
+      "sha256": "9c468bd75a6dc956ea6514ad6df49ba6051188901dc3c0607fc493920efeb1cd"
+    },
+    {
+      "path": "source/fetch/6b.txt",
+      "bytes": 6222,
+      "sha256": "6b46fd4ce8d81006a66c17d93da9aae814c8d664aa26b81077c30d1c8ac427c5"
+    },
+    {
+      "path": "source/fetch/aishop.txt",
+      "bytes": 3357,
+      "sha256": "301c65632a212cf27ee16ad2524dd16b9a22411b3430ae2f35ecf9e2533c8f36"
+    },
+    {
+      "path": "source/fetch/auros.txt",
+      "bytes": 5017,
+      "sha256": "3b0447669c8c7311948ea5ccbe37acc235db42ce9df56c909404b848c242dcf2"
+    },
+    {
+      "path": "source/fetch/casten.txt",
+      "bytes": 6245,
+      "sha256": "4e099c8ff4ee5085e5ef84e07259192c5fe4eb2fc8ecc1744568fbc925ee7dd3"
+    },
+    {
+      "path": "source/fetch/latvia.txt",
+      "bytes": 224,
+      "sha256": "4e3ccb902c773396af1d820786b40cc5fb778e2ca4962a8c82f69faf62aebc66"
+    },
+    {
+      "path": "source/fetch/lloyds.txt",
+      "bytes": 5631,
+      "sha256": "e23418bce527f0e77778ed152f7cedf1acc48e55838da08ed49f8bfee5607d20"
+    },
+    {
+      "path": "source/fetch/nbx.txt",
+      "bytes": 6140,
+      "sha256": "dae3916eff47e1a6ad81b3ae6c1cbd4521f3a15899375f0f48cc277eae4a3979"
+    },
+    {
+      "path": "source/fetch/openai.txt",
+      "bytes": 2051,
+      "sha256": "ce31f99ead101966362877c8245e3f2e46428b800c8d337d493577e3a4d996d2"
+    },
+    {
+      "path": "source/fetch/pymntshack.txt",
+      "bytes": 4038,
+      "sha256": "493c748f1dcd1ae993afc19b15f3e970638df5d48bdf958484a394a75f36399b"
+    }
+  ]
+}

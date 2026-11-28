@@ -1,0 +1,37 @@
+FINAL_URL: https://www.crowdfundinsider.com/2026/11/325380-hong-kong-market-maker-auros-reportedly-beginning-wind-down-of-business-operations/
+STATUS: ok
+CHARS: 4828
+---CONTENT---
+A Hong Kong-based cryptocurrency trading and market-making firm known as Auros is reportedly in the process of winding down its operations, according to two people familiar with the situation. The company, Auros, has not responded to requests for comment to certain news media outlets, and neither the specific reasons for the decision nor the expected timeline for closure have been disclosed.
+Founded in 2019, Auros grew into a significant participant in digital asset markets.
+In July 2024, co-founder and chief investment officer Ben Roth stated in an interview that the firm estimated it accounted for roughly 4 percent of global cryptocurrency trading volume on exchanges.
+The company’s own website lists more than $1.3 trillion in year-to-date trading volume for 2025 along with a peak daily turnover of $18.2 billion; both figures are self-reported.
+Market makers such as Auros continuously post buy and sell orders on trading venues.
+This activity helps other participants execute transactions without causing sharp price movements.
+The firm’s exit could therefore leave thinner order books in the markets where it has provided liquidity, at least until competing firms expand their presence to replace the lost activity.
+Auros previously encountered major difficulties following the collapse of the FTX exchange in November 2022.
+Some of its assets remained trapped on the platform .
+The firm entered a court-supervised restructuring process in the British Virgin Islands that permitted it to keep trading while it negotiated with creditors.
+In March 2023 it raised $17 million in a funding round led by the trading firm Vivienne Court, with participation from the bitcoin miner Bit Digital and additional investors.
+The capital infusion, combined with agreements to restructure debts, allowed Auros to exit provisional liquidation later that same month.After recovering, the company broadened its activities beyond pure trading and market-making.
+In July 2024 it announced that a newly established investment arm planned to deploy more than $50 million of its own capital into early-stage cryptocurrency companies over a two-year period.
+Among the projects it backed were the blockchain data provider Pyth and the blockchain network Berachain .
+More recently, on September 29, 2026, Auros launched Aurora, an institutional trading portal intended to give professional clients access to liquidity across both centralized and decentralized cryptocurrency markets through a single interface.
+The portal was positioned as a way to simplify execution in increasingly fragmented digital asset markets, incorporating proprietary technology, same-day settlement options, and a 24/7 trading desk.
+The reported wind-down arrives only two months after that product launch and follows a period in which the firm had publicly highlighted substantial trading volumes and strategic expansion.
+Company materials have described a team of more than 150 people connected to more than 40 trading venues.
+No public statement from Auros has confirmed the closure reports, and the firm’s website continues to present ongoing operations and recent initiatives.
+The absence of an official explanation leaves open a range of possible contributing factors, including shifts in trading volumes, competitive pressures among liquidity providers, operating costs, or internal strategic changes.
+Market participants will be watching to see how quickly other firms adjust their activity in the venues where Auros has been active and whether the reported closure affects overall market depth for certain tokens.
+As of the latest available information, the precise status of the wind-down, any remaining client or counterparty obligations, and the disposition of the firm’s venture investments remain unclear. Further details are expected only if Auros or additional sources provide confirmation or clarification.
+Sponsored Links by DQ Promote
+Reg A - Form 1-A Filings Beta
+Beta. Initial Form 1-A only. Target raise is the stated Amount to be Raised, totaled. Compared with the same dates one year earlier.
+YTD : Jan 1, 2026 - Nov 28, 2026 vs Jan 1, 2025 - Nov 28, 2025
+Number of Filings 142 Prior 136 +4.4%
+Target Raise, Total $3.56B Prior $3.72B -4.4%
+This YTD Year prior Change
+the leading digital news service covering the global Fintech Industry, including digital assets, crowdfunding, tokenization, and other innovations in capital markets. email us
+Source: DisclosureQuest . Initial Form 1-A only.
+Created by Crowded Media Group
+This display counts initial Form 1-A filings only. It does not represent subsequent filings, including Form 1-A/A amendments or Form 1-A POS post-qualification updates filed by the issuer. Amounts are the stated Amount to be Raised on the initial filing, not capital raised and not amounts revised in later filings.

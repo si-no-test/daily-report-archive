@@ -1,0 +1,12 @@
+[
+ {"name": "Revolut", "url": "https://www.revolut.com", "intro": "總部位於英國的數位銀行與金融科技公司，提供跨境帳戶、支付卡與投資服務。"},
+ {"name": "新加坡金融管理局", "url": "https://www.mas.gov.sg", "intro": "新加坡的中央銀行與整合型金融監理機關。"},
+ {"name": "駿懋銀行", "url": "https://www.lloydsbank.com", "intro": "英國大型零售銀行，隸屬駿懋銀行集團（Lloyds Banking Group）。"},
+ {"name": "GoCardless", "url": "https://gocardless.com", "intro": "英國帳戶對帳戶支付與定期扣款服務業者。"},
+ {"name": "Anthropic", "url": "https://www.anthropic.com", "intro": "美國AI公司，開發Claude系列大型語言模型。"},
+ {"name": "Sakana AI", "url": "https://sakana.ai", "intro": "總部位於東京的AI新創公司，研發在地化語言模型與AI代理系統。"},
+ {"name": "OpenAI", "url": "https://openai.com", "intro": "美國AI公司，開發ChatGPT與GPT系列模型。"},
+ {"name": "威士", "url": "https://www.visa.com", "intro": "全球主要的卡組織與支付網路業者（Visa）。"},
+ {"name": "AMRO", "url": "https://amro-asia.org", "intro": "東協加三總體經濟研究辦公室，負責區域總體經濟監測與金融合作研究。"},
+ {"name": "World Liberty Financial", "url": "https://worldlibertyfinancial.com", "intro": "與川普家族相關的加密金融項目，發行治理代幣WLFI與美元穩定幣USD1。"}
+]

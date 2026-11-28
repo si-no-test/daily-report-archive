@@ -1,0 +1,40 @@
+FINAL_URL: https://www.crowdfundinsider.com/2026/11/325366-norwegian-digital-asset-platform-nbx-teams-up-with-visa-for-stablecoin-linked-payments-card/
+STATUS: ok
+CHARS: 5936
+---CONTENT---
+Global payments network Visa ( NYSE: V ), Norwegian digital asset platform NBX , technology provider Tieto Banktech and issuing partner IDT Finance jointly announced plans for a new Visa Flex Card.
+The product is intended to give eligible NBX customers a simpler means of spending the various forms of money they already hold, without needing separate cards or distinct payment experiences for each type of balance.
+At present, conventional currency and supported stablecoins typically reside in different accounts or wallets .
+The forthcoming card, scheduled for launch in 2027, will give holders the ability to select which eligible balance funds a given transaction.
+Selection can be made according to the user’s own preferences, so that everyday local-currency spending draws from one balance while a purchase denominated in US dollars draws from a matching dollar balance, all through the same physical or digital credential.
+The arrangement may also reduce the frequency of currency conversions.
+The capability rests on Visa Flexible Credential technology.
+This architecture allows a single Visa credential to be linked to multiple funding sources.
+Cardholders set their preferred funding rules in advance or adjust them for individual purchases; the network then routes the transaction accordingly while merchants continue to see a standard Visa acceptance flow.
+Over time the same credential is expected to accommodate additional funding options, including traditional credit, thereby further consolidating payment choices onto one card.
+Stig Aleksander Kjos-Mathisen , chief executive of NBX, noted that the company originated in digital assets and now seeks to make those assets practical for ordinary spending .
+In his view, Visa Flexible Credential will render both traditional currency and supported stablecoin balances more readily usable through a familiar payment instrument.
+Aslak Lid , vice-president and head of cards at Tieto Banktech, stated that embedding the Flex functionality into Tieto’s established, scalable card platform will supply NBX with contemporary digital-banking and stablecoin-related payment services.
+Mathieu Altwegg , head of product and solutions for Europe at Visa , observed that consumers increasingly hold money in multiple forms and currencies yet still expect usage to remain straightforward.
+He described Visa Flexible Credential as a means of delivering greater choice through one familiar credential and indicated that the collaboration with NBX demonstrates how stablecoins can progress from assets that are merely held to assets that are actively spent in daily life.
+For eligible cardholders the planned card is designed to deliver four principal capabilities: access to supported traditional-currency and stablecoin balances via a single Visa instrument; the ability to configure payment preferences across those balances; selection of the balance best suited to a particular purchase, including a matching-currency option where available; and, over time, the addition of further funding sources such as conventional credit without the need for a second card.
+The partnership combines Visa’s worldwide acceptance network, NBX’s experience in regulated digital assets, Tieto Banktech’s card -issuing and processing infrastructure, and IDT Finance’s licensed issuing and BIN-sponsorship services.
+Initial deployment is expected to offer debit functionality in Norway, Sweden, Denmark, Finland and Germany, with an expansion to Poland contemplated at a later stage.
+Subsequent phases will leverage the Flexible Credential framework to introduce additional funding options on the same credential, giving customers wider choice while preserving a single payment instrument.
+NBX operates as a digital asset platform regulated by Finanstilsynet, Norway’s financial supervisory authority.
+It holds both a MiCA crypto-asset service-provider licence and an electronic-money institution licence and is listed on Euronext Growth Oslo.
+Within the European Economic Area it issues USDM, a US-dollar-backed stablecoin on the Cardano blockchain; a separate entity issues the same instrument outside the EEA .
+Tieto Banktech supplies modular banking software and card services across Europe, while IDT Finance (the trading name of justcards ( Europe ) Limited) acts as a regulated issuer and principal member of Visa, enabling programme launches without each participant needing its own full banking licence.
+The announcement positions the NBX Visa Flex Card as a practical illustration of how existing payment network infrastructure can accommodate both conventional money and regulated digital balances within a single, familiar user experience.
+By allowing customers to designate funding sources according to currency or preference, the product aims to simplify everyday transactions while retaining the security and acceptance of the Visa network. Further details on eligibility, fees and precise product terms will be published closer to the 2027 launch.
+Sponsored Links by DQ Promote
+Reg A - Form 1-A Filings Beta
+Beta. Initial Form 1-A only. Target raise is the stated Amount to be Raised, totaled. Compared with the same dates one year earlier.
+YTD : Jan 1, 2026 - Nov 28, 2026 vs Jan 1, 2025 - Nov 28, 2025
+Number of Filings 142 Prior 136 +4.4%
+Target Raise, Total $3.56B Prior $3.72B -4.4%
+This YTD Year prior Change
+the leading digital news service covering the global Fintech Industry, including digital assets, crowdfunding, tokenization, and other innovations in capital markets. email us
+Source: DisclosureQuest . Initial Form 1-A only.
+Created by Crowded Media Group
+This display counts initial Form 1-A filings only. It does not represent subsequent filings, including Form 1-A/A amendments or Form 1-A POS post-qualification updates filed by the issuer. Amounts are the stated Amount to be Raised on the initial filing, not capital raised and not amounts revised in later filings.
