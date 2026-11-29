@@ -1,0 +1,16 @@
+[
+{"name":"摩根大通","url":"https://www.jpmorganchase.com","intro":"美國資產規模最大的銀行集團，業務涵蓋消費金融、投資銀行與私人銀行。"},
+{"name":"Isracard","url":"https://www.isracard.co.il","intro":"以色列主要信用卡發卡與收單公司之一，約有500萬名客戶。"},
+{"name":"One Zero","url":"https://www.onezerobank.com","intro":"以色列持有永久銀行執照的數位銀行，提供存款、放款與證券服務。"},
+{"name":"德意志交易所","url":"https://www.deutsche-boerse.com","intro":"德國交易所集團，經營交易、結算、託管與市場資料等資本市場基礎設施。"},
+{"name":"Allfunds","url":"https://allfunds.com","intro":"歐洲大型基金分銷與交易平台，服務銀行、保險與財富管理機構。"},
+{"name":"西班牙對外銀行","url":"https://www.bbva.com","intro":"西班牙大型跨國銀行集團，業務遍及歐洲與拉丁美洲，以數位轉型著稱。"},
+{"name":"Finastra","url":"https://www.finastra.com","intro":"金融業軟體供應商，提供核心銀行、貸款與支付等系統。"},
+{"name":"Kalshi","url":"https://kalshi.com","intro":"受美國商品期貨交易委員會監理的事件合約交易所，經營預測市場。"},
+{"name":"思愛普","url":"https://www.sap.com","intro":"德國企業軟體公司，歐洲市值最大的軟體商，主力產品為ERP系統。"},
+{"name":"Coinbase","url":"https://www.coinbase.com","intro":"美國上市的加密資產交易所與託管服務商。"},
+{"name":"OpenAI","url":"https://openai.com","intro":"美國人工智慧公司，開發GPT系列模型與ChatGPT。"},
+{"name":"幣安","url":"https://www.binance.com","intro":"全球交易量最大的加密貨幣交易所，近年擴展至股票與衍生性商品交易。"},
+{"name":"日本銀行","url":"https://www.boj.or.jp","intro":"日本的中央銀行，負責貨幣政策與支付結算體系。"},
+{"name":"Injective","url":"https://injective.com","intro":"專注金融應用的區塊鏈，提供鏈上訂單簿交易基礎設施。"}
+]

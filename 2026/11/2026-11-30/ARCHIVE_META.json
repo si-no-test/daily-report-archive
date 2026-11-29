@@ -1,0 +1,133 @@
+{
+  "date": "2026-11-30",
+  "archived_at": "2026-11-29T23:14:41Z",
+  "source_repo": "si-no-test/financial-daily-report",
+  "source_commit": "e509040aa9111fa6801e7cadd38ce13fa3794a68",
+  "archive_repo": "si-no-test/daily-report-archive",
+  "mode": "PROD",
+  "test_mode": false,
+  "file_count": 24,
+  "total_bytes": 841844,
+  "files": [
+    {
+      "path": "data/2026-11-30-candidates.txt",
+      "bytes": 54366,
+      "sha256": "029634196f9e365d78a6bc7d79d88d5c17e4ebec974e86c2100635f6ad6e25c3"
+    },
+    {
+      "path": "data/2026-11-30-glossary.json",
+      "bytes": 2454,
+      "sha256": "c7ba130b9b6d4a33c76da6ec218def639ce09955920778a10a3b1fdb1343a627"
+    },
+    {
+      "path": "data/2026-11-30-manifest.txt",
+      "bytes": 3460,
+      "sha256": "76613dddbfbdeda2ff602539f982cc184e1aac0c99b4231fd0acd359d9ac856a"
+    },
+    {
+      "path": "data/2026-11-30-orgs.json",
+      "bytes": 2081,
+      "sha256": "ace421c81daa6e19baeb428f63899d5972c6889e46d2aa6f279feab5cc41e8fc"
+    },
+    {
+      "path": "data/2026-11-30-topic-cases.json",
+      "bytes": 2031,
+      "sha256": "19e071e79153e1984143c4d34b14036f7abfd8d019ffb6791c73deb59325e44c"
+    },
+    {
+      "path": "data/2026-11-30-topic-decisions.json",
+      "bytes": 3241,
+      "sha256": "133ddeede57b8b8f573374083e6fb3b9a40c233626cdb19e81af0eb42ec1bd9a"
+    },
+    {
+      "path": "data/2026-11-30.json",
+      "bytes": 19958,
+      "sha256": "8597cf29b1c7d25db20601b08c44b4407ebe5688b5168dc2a82f2c0d78f00692"
+    },
+    {
+      "path": "outbox/2026-11-30-archive.html",
+      "bytes": 102730,
+      "sha256": "ffea95a5ecd69a14e35a6883fbede2d8d291737c32df121b5084499eac08318d"
+    },
+    {
+      "path": "outbox/2026-11-30-email.html",
+      "bytes": 11150,
+      "sha256": "1fa76c97c64b414e7552d351f86cfdaae08be073ad2e4be79d91944871522f80"
+    },
+    {
+      "path": "published/2026-11-30.html",
+      "bytes": 555,
+      "sha256": "2f380ea07f4d0e9a623fcfaececc1ac32dc0853767fb109ddb6a36e8cfd93e34"
+    },
+    {
+      "path": "published/2026-11-30/ai.html",
+      "bytes": 36629,
+      "sha256": "d303611f5376f379d51f7791b6d97a054ce06cd81439ee1014dff43ef032821a"
+    },
+    {
+      "path": "published/2026-11-30/blockchain.html",
+      "bytes": 48411,
+      "sha256": "9ac1d826f8abd4d807689bb1ae2ef030a5c87c781b44bfa5706cf421aa94655f"
+    },
+    {
+      "path": "published/2026-11-30/index.html",
+      "bytes": 24015,
+      "sha256": "429b483efaa82e4064f3fa4b48079f8f6f5efb72c1db1336dc8953e87e1dcdbf"
+    },
+    {
+      "path": "published/2026-11-30/innovation.html",
+      "bytes": 52575,
+      "sha256": "88d44c67589df4cfde4eeb21fa6b89af559b4d5c26da7e6a8d5045502a116754"
+    },
+    {
+      "path": "published/glossary.html",
+      "bytes": 421696,
+      "sha256": "a9e7115bdeff48d4abd0f9e7d9ec7d2bd6fbf6f9aa1175cf3f6d4e468f4cd132"
+    },
+    {
+      "path": "published/index.html",
+      "bytes": 792,
+      "sha256": "3a0c796073fb8fe37318bc76a69a1cf0b575a144a2fb8ddda770d4d6819cbe7e"
+    },
+    {
+      "path": "published/latest.html",
+      "bytes": 555,
+      "sha256": "2f380ea07f4d0e9a623fcfaececc1ac32dc0853767fb109ddb6a36e8cfd93e34"
+    },
+    {
+      "path": "published/topics/ai-cryptography-break-claims-review.html",
+      "bytes": 1442,
+      "sha256": "967ffe2f97a5d594a5c5167c7d546e69d8311e7b8593ba20c6ebee89a4c8833a"
+    },
+    {
+      "path": "published/topics/binance-tradfi-all-finance-expansion.html",
+      "bytes": 1484,
+      "sha256": "bf12f44e05fa2865d366f839cfc1680434d39e84bc3f956a7374a8329496cc1b"
+    },
+    {
+      "path": "published/topics/isracard-one-zero-acquisition.html",
+      "bytes": 1489,
+      "sha256": "f2c68130ecd091829f26bf5c1e9cbf313a851c7206db0fdeecbebea9d4c996ca"
+    },
+    {
+      "path": "published/topics/sap-ai-workforce-restructuring.html",
+      "bytes": 1510,
+      "sha256": "3be65865ea0c5afd848e057dc95aee5eec50e674f1592170754eda486b2de946"
+    },
+    {
+      "path": "published/topics/tokenized-deposits-vs-stablecoins-debate.html",
+      "bytes": 9424,
+      "sha256": "f42917da1ae240efc37fd5754fe658ba884b684a02a2aef987ad5851460ebc3c"
+    },
+    {
+      "path": "source/2026-11-30-report.txt",
+      "bytes": 37015,
+      "sha256": "3c25e1fdf25f69241487bf8c57bc1a0c1b6923ee9b0c10455fc596efb33db5e4"
+    },
+    {
+      "path": "source/2026-11-30-summary.txt",
+      "bytes": 2781,
+      "sha256": "989212e82168175c0dea1b3dd31fc2fa192a0bf94a50cf1072f2949187999639"
+    }
+  ]
+}

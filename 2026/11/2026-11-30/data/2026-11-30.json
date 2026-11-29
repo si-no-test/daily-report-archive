@@ -1,0 +1,312 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T07:14:07+08:00",
+  "counts": {
+    "ai": 3,
+    "blockchain": 4,
+    "innovation": 5
+  },
+  "search_log": {
+    "collect_feeds_rss_sources": 17,
+    "rss_failed": [
+      "Finextra",
+      "Fintech Futures",
+      "Fintech Nexus"
+    ],
+    "A_site_searches": 10,
+    "B_topic_queries": 5,
+    "C_rss_fallback_searches": 3,
+    "supplemental_regional_searches": 3,
+    "regional_searched": [
+      "台灣",
+      "韓國",
+      "新加坡"
+    ],
+    "bo_j_alt_source_search": 2,
+    "note": "週一審計窗自2026-11-27起；[A][B][C]搜尋結果皆無落在審計窗內之合格新條目"
+  },
+  "items": [
+    {
+      "theme": "innovation",
+      "title": "JPMorgan Building Private Club to Court Ultra-Rich Clients",
+      "display_title": "摩根大通（JPMorgan Chase）於11月27日經《華爾街日報》報導在紐約上東城打造代號Project Ruby的私人會所，鎖定可投資資產逾1,000萬美元客戶",
+      "source": "PYMNTS",
+      "source_tier": "T1",
+      "url": "https://www.pymnts.com/news/banking/2026/jpmorgan-building-private-club-to-court-ultra-rich-clients/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.pymnts.com/news/banking/2026/jpmorgan-building-private-club-to-court-ultra-rich-clients/",
+          "status": "ok",
+          "chars": 2846
+        }
+      ],
+      "date_evidence": "Sun, 29 Nov 2026 22:47:54 +0000",
+      "summary": "摩根大通據WSJ報導改建紐約上東城建物為私人會所，服務可投資資產逾1,000萬美元的私人銀行客戶。",
+      "core_fact": "據《華爾街日報》11月27日報導、PYMNTS轉述，摩根大通過去一年多持續改建紐約上東城一棟三層樓磚造建物，設置交誼廳與餐廳，未來將接待私人銀行中可投資資產至少1,000萬美元的客戶，內部代號為Project Ruby。摩根大通先前已承接倒閉的第一共和銀行（First Republic）財富管理據點，並把多家分行升級為設有圖書室與私人辦公室的品牌據點，會所是其高端服務布局的最新一步。",
+      "deep_facts": [
+        "內部代號Project Ruby，改建紐約上東城三層樓磚造建物已逾一年，設交誼廳與餐廳",
+        "門檻為私人銀行客戶可投資資產至少1,000萬美元",
+        "摩根大通承接第一共和銀行財富管理據點並將分行升級為設圖書室與私人辦公室的品牌據點",
+        "花旗年收入逾15萬美元客戶占比自2022年以來提高逾600個基點"
+      ]
+    },
+    {
+      "theme": "innovation",
+      "title": "Isracard in Talks to Acquire Israel's One Zero Digital Bank",
+      "display_title": "Isracard於11月29日經報導洽購以色列數位銀行One Zero全部股權，賣方開價11億至12億謝克爾",
+      "source": "Crowdfund Insider",
+      "source_tier": "T2",
+      "url": "https://www.crowdfundinsider.com/2026/11/325788-isracard-in-talks-to-acquire-israels-one-zero-digital-bank/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.crowdfundinsider.com/2026/11/325788-isracard-in-talks-to-acquire-israels-one-zero-digital-bank/",
+          "status": "ok",
+          "chars": 3862
+        }
+      ],
+      "date_evidence": "Sun, 29 Nov 2026 19:07:01 +0000",
+      "summary": "Isracard洽購以色列數位銀行One Zero全部股權，賣方開價11億至12億謝克爾。",
+      "core_fact": "以色列財經媒體Calcalist報導、Crowdfund Insider於11月29日轉述，Isracard正與數位銀行One Zero管理層洽談收購其全部股權，最快2027年納入經營。One Zero控股股東Amnon Shashua開價11億至12億謝克爾（約3.31億至3.61億美元），實際成交價可能明顯較低。One Zero持有永久銀行執照、約20萬名客戶，股東累計投入約14億謝克爾；2026年上半年營收約6,600萬謝克爾，淨損收斂27%至8,400萬謝克爾。",
+      "deep_facts": [
+        "One Zero 2026上半年營收約6,600萬謝克爾，淨損收斂27%至8,400萬謝克爾",
+        "客戶存款半年成長約20%至38億謝克爾，放款僅約5億謝克爾、資本約5,000萬謝克爾",
+        "Isracard約500萬名客戶，2025年8月由Delek集團取得控制權並改聘前工人銀行副總Itamar Furman為執行長",
+        "One Zero證券與資本市場業務占第二季營收約三成"
+      ]
+    },
+    {
+      "theme": "innovation",
+      "title": "Deutsche Börse Secures Unconditional EU Approval for Allfunds Acquisition",
+      "display_title": "德意志交易所（Deutsche Börse）於11月29日經報導取得歐盟執委會無條件核准收購基金平台Allfunds，第一階段審查即結案",
+      "source": "Crowdfund Insider",
+      "source_tier": "T2",
+      "url": "https://www.crowdfundinsider.com/2026/11/325523-deutsche-borse-secures-unconditional-eu-approval-for-allfunds-acquisition/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.crowdfundinsider.com/2026/11/325523-deutsche-borse-secures-unconditional-eu-approval-for-allfunds-acquisition/",
+          "status": "ok",
+          "chars": 6382
+        }
+      ],
+      "date_evidence": "Sun, 29 Nov 2026 19:03:25 +0000",
+      "summary": "德意志交易所收購Allfunds獲歐盟執委會第一階段無條件核准。",
+      "core_fact": "德意志交易所集團於11月29日經Crowdfund Insider報導，取得歐盟執委會依《歐盟併購規則》第一階段審查後的無條件併購許可，收購基金管理與分銷平台Allfunds。執委會於10月22日收到交易申報，依程序須在25個工作天內決定放行或啟動第二階段深入調查，最終認定交易在歐洲經濟區不會實質削弱競爭，奧地利、比利時、德國、盧森堡與西班牙等市場雖有水平重疊，但仍有多家可信競爭者。",
+      "deep_facts": []
+    },
+    {
+      "theme": "innovation",
+      "title": "BBVA Strengthens Global Operations with Finastra Universal Banking Cloud Platform",
+      "display_title": "西班牙對外銀行（BBVA）企業暨投資銀行部門於11月29日經報導宣布在13個海外據點導入Finastra雲端核心系統Essence",
+      "source": "Crowdfund Insider",
+      "source_tier": "T2",
+      "url": "https://www.crowdfundinsider.com/2026/11/325527-bbva-strengthens-global-operations-with-finastra-universal-banking-cloud-platform/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.crowdfundinsider.com/2026/11/325527-bbva-strengthens-global-operations-with-finastra-universal-banking-cloud-platform/",
+          "status": "ok",
+          "chars": 6761
+        }
+      ],
+      "date_evidence": "Sun, 29 Nov 2026 11:04:43 +0000",
+      "summary": "BBVA企業暨投資銀行部門在13個國際據點導入Finastra雲端核心平台Essence。",
+      "core_fact": "Crowdfund Insider於11月29日報導，西班牙對外銀行企業暨投資銀行部門啟動核心系統升級，將在13個國際據點部署Finastra Universal Banking開發的核心銀行平台Essence，取代目前支撐日常營運的中央系統。該平台以雲端技術與微服務架構為基礎，強調彈性與互通性，可較容易與既有技術環境整合；企業暨投資銀行工程主管Jaime Martín表示，這項投資是建立能隨業務一起演進的長期能力。",
+      "deep_facts": []
+    },
+    {
+      "theme": "innovation",
+      "title": "Prediction market court moves will take some time: State of Crypto",
+      "display_title": "Kalshi於11月29日經CoinDesk報導面臨兩州試圖將其預測市場排除在州境外，其中一州上週已在法院獲勝",
+      "source": "CoinDesk",
+      "source_tier": "T1",
+      "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+          "status": "fail",
+          "chars": 0
+        }
+      ],
+      "date_evidence": "Sun, 29 Nov 2026 22:22:44 +0000",
+      "summary": "兩州尋求禁止Kalshi在州境內營運，其中一州上週勝訴。",
+      "core_fact": "CoinDesk於11月29日的政策專欄指出，已有兩個州尋求禁止預測市場平台Kalshi在其州境內營運，其中一州在上週的法院程序中取得勝利，專欄判斷相關訴訟要走到明確結論仍需相當時間。Kalshi是受美國商品期貨交易委員會（CFTC）監理的事件合約交易所，近期也向中小企業推廣以預測市場對沖營運風險，州層級的法律挑戰正直接影響其業務版圖。",
+      "deep_facts": []
+    },
+    {
+      "theme": "ai",
+      "title": "German Software Firm SAP Considers 10,000 Job Cuts as It Shifts to AI",
+      "display_title": "思愛普（SAP）於11月29日經彭博報導考慮裁減至少1萬個職位，約占全球員工9%以重整AI時代組織",
+      "source": "Crowdfund Insider",
+      "source_tier": "T2",
+      "url": "https://www.crowdfundinsider.com/2026/11/325522-german-software-firm-sap-considers-10000-job-cuts-as-it-shifts-to-ai/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.crowdfundinsider.com/2026/11/325522-german-software-firm-sap-considers-10000-job-cuts-as-it-shifts-to-ai/",
+          "status": "ok",
+          "chars": 5958
+        }
+      ],
+      "date_evidence": "Sun, 29 Nov 2026 12:07:27 +0000",
+      "summary": "SAP據彭博報導考慮裁減至少1萬個職位以重整AI時代組織。",
+      "core_fact": "彭博於本週報導、Crowdfund Insider於11月29日轉述，總部位於德國瓦爾多夫的思愛普正考慮裁減至少1萬個職位，約占全球員工9%，目前員工約11.3萬人。各主要部門已被要求提報可縮減的人力，產品開發、工程與業務是重點檢視對象，最終人數仍可能因與員工代表協商而調整。思愛普回應時未評論具體數字，僅表示人工智慧正快速改變經營環境、尚未決定進一步措施。",
+      "deep_facts": [
+        "思愛普全球員工約11.3萬人，裁員規模約占9%",
+        "2024年重整原鎖定約8,000人後擴大到9,000至10,000人，成本約30億歐元",
+        "德國既有勞資協議的就業保障延續至2028年",
+        "產品開發、工程與業務部門為重點檢視對象，公司過去多於1月下旬年度財報時宣布重整"
+      ]
+    },
+    {
+      "theme": "ai",
+      "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+      "display_title": "Coinbase於11月28日聲明未發現AI突破危及客戶資產安全，同日21位頂尖密碼學家成立密碼破解揭露審查小組",
+      "source": "CoinDesk",
+      "source_tier": "T1",
+      "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+      "deep_dived": true,
+      "degraded": true,
+      "fetch_log": [
+        {
+          "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+          "status": "fail",
+          "chars": 0
+        },
+        {
+          "url": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622",
+          "status": "fail",
+          "chars": 0
+        }
+      ],
+      "date_evidence": "Sun, 29 Nov 2026 18:27:05 +0000",
+      "summary": "21人密碼學研究團體成立審查破解宣稱，Coinbase稱未見AI對加密資產的立即威脅。",
+      "core_fact": "Coinbase於11月28日（週六）發表聲明，表示未發現AI進展威脅其客戶資產安全的證據；同時一個由21位研究者組成的團體成立，成員來自史丹佛、麻省理工學院與約翰霍普金斯大學等，專責審查與揭露密碼學破解宣稱。Anthropic工程師Steve Weis協助對外說明該團體，但強調並非由Anthropic發起。挪威研究機構K33也指出，近期數學進展並未證明比特幣密碼學已被攻破。",
+      "deep_facts": []
+    },
+    {
+      "theme": "ai",
+      "title": "OpenAI修正GPT-6.2計費系統錯誤",
+      "display_title": "OpenAI於11月26日修正GPT-6.2計費錯誤，Astra與Sol兩款頂級模型用量配額消耗速度分別加快40%與25%",
+      "source": "iThome",
+      "source_tier": "T1",
+      "url": "https://www.ithome.com.tw/news/180853",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.ithome.com.tw/news/180853",
+          "status": "fail",
+          "chars": 505
+        }
+      ],
+      "date_evidence": "2026-11-27  03:11:04（低信心日期經人工覆核：發佈日2026-11-27落在審計窗內）",
+      "summary": "OpenAI修正GPT-6.2計費錯誤，Astra與Sol配額消耗分別加快40%與25%。",
+      "core_fact": "據iThome報導，OpenAI於11月26日（週四）通知用戶，先前GPT-6.2計費系統的錯誤已修正。錯誤導致多數用戶使用GPT-6.2 Astra與Sol時，實際扣除的用量配額低於應計額度；修正後，同樣的工作將消耗更多配額，與前一週相比，Astra用完配額的速度將加快40%，Sol則加快25%，等同部分用戶可用的實際工作量明顯下降。",
+      "deep_facts": []
+    },
+    {
+      "theme": "blockchain",
+      "title": "Binance Expands Footprint in Traditional Stock-Trading Space",
+      "display_title": "幣安（Binance）於11月29日宣布開放香港上市股票與ETF交易，朝「全方位金融」平台推進",
+      "source": "PYMNTS",
+      "source_tier": "T1",
+      "url": "https://www.pymnts.com/cryptocurrency/2026/binance-expands-footprint-in-traditional-stock-trading-space/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.pymnts.com/cryptocurrency/2026/binance-expands-footprint-in-traditional-stock-trading-space/",
+          "status": "ok",
+          "chars": 3052
+        }
+      ],
+      "date_evidence": "Sun, 29 Nov 2026 20:59:46 +0000",
+      "summary": "幣安宣布提供港股與ETF交易，擴張至傳統金融。",
+      "core_fact": "據彭博11月29日報導、PYMNTS轉述，幣安在曼谷舉行的大會上宣布將提供香港上市股票與指數股票型基金（ETF）交易，共同創辦人暨共同執行長何一表示，這是打造「全方位金融」平台計畫的第一個組成部分。幣安今年初先推出連結大宗商品與股票的永續期貨，之後陸續加入美國上市股票直接交易與代幣化股票，並自9月起開放股票選擇權。",
+      "deep_facts": [
+        "於曼谷大會由共同執行長何一宣布，稱為「全方位金融」平台第一個組成部分",
+        "幣安今年先後推出商品與股票永續期貨、美股直接交易與代幣化股票，並自9月開放股票選擇權",
+        "Coinbase自2月起提供股票與ETF交易（Everything Exchange）",
+        "PYMNTS Intelligence調查僅13%中型企業使用穩定幣、5%使用其他加密貨幣"
+      ]
+    },
+    {
+      "theme": "blockchain",
+      "title": "Bank of Japan official says stablecoins need reserve rules to preserve 'singleness of money'",
+      "display_title": "日本銀行（Bank of Japan）於11月27日由理事Kazushige Kamiyama表態穩定幣須有準備金規範以維護貨幣單一性",
+      "source": "The Block",
+      "source_tier": "T1",
+      "url": "https://www.theblock.co/news/regulation/2026-11-27-bank-of-japan-official-says-stablecoins-need-reserve-rules-to-preserve-singleness-of-money-447059",
+      "deep_dived": true,
+      "degraded": true,
+      "fetch_log": [
+        {
+          "url": "https://www.theblock.co/news/regulation/2026-11-27-bank-of-japan-official-says-stablecoins-need-reserve-rules-to-preserve-singleness-of-money-447059",
+          "status": "fail",
+          "chars": 0
+        },
+        {
+          "url": "https://beincrypto.com/bank-of-japan-stablecoins-reserve-rules/",
+          "status": "fail",
+          "chars": 0
+        }
+      ],
+      "date_evidence": "Fri, 27 Nov 2026 10:45:02 +0000",
+      "summary": "日本央行示警穩定幣與代幣化存款需要保障措施以免金融體系碎片化。",
+      "core_fact": "據The Block等媒體報導，日本央行理事Kazushige Kamiyama於11月27日在國際貨幣基金（IMF）東京研討會發表專題演講，示警穩定幣與代幣化存款需要適當的準備金規範與安排，並與央行貨幣建立設計良好的連結，以防止金融體系碎片化。他表示貨幣單一性不應被視為理所當然，並提出代幣化央行貨幣與連結既有基礎設施和新平台兩種路徑；報導也指出這屬政策立場說明，並非新的具約束力規則。",
+      "deep_facts": []
+    },
+    {
+      "theme": "blockchain",
+      "title": "Injective asks SEC to allow order books for tokenized stock trading",
+      "display_title": "Injective於11月27日致函美國證券交易委員會（SEC），要求開放以訂單簿系統進行代幣化股票交易",
+      "source": "CoinDesk",
+      "source_tier": "T1",
+      "url": "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading",
+          "status": "fail",
+          "chars": 0
+        }
+      ],
+      "date_evidence": "Fri, 27 Nov 2026 11:07:17 +0000",
+      "summary": "Injective指SEC規則偏好特定區塊鏈交易系統，要求開放訂單簿模式交易股票。",
+      "core_fact": "區塊鏈開發商Injective於11月27日向美國證券交易委員會表達意見，指出現行規則草案偏好特定一種區塊鏈交易系統，使建構在Injective上的平台被排除在外，要求證交會開放以訂單簿系統進行股票交易。代幣化股票近期擴張快速，美國監理機關的規則設計正面臨不同鏈上交易架構業者的游說與意見表達。",
+      "deep_facts": []
+    },
+    {
+      "theme": "blockchain",
+      "title": "GoFintech Drops Hong Kong Crypto Exchange Licence Plan",
+      "display_title": "GoFintech Quantum Innovation於11月29日經報導宣布放棄申請香港虛擬資產交易平台牌照，2.5億港元改投量子科技與算力租賃",
+      "source": "Crowdfund Insider",
+      "source_tier": "T2",
+      "url": "https://www.crowdfundinsider.com/2026/11/325770-gofintech-drops-hong-kong-crypto-exchange-licence-plan/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.crowdfundinsider.com/2026/11/325770-gofintech-drops-hong-kong-crypto-exchange-licence-plan/",
+          "status": "ok",
+          "chars": 3790
+        }
+      ],
+      "date_evidence": "Sun, 29 Nov 2026 22:30:34 +0000",
+      "summary": "GoFintech放棄申請香港VATP牌照，2.5億港元改投量子科技。",
+      "core_fact": "香港上市公司GoFintech Quantum Innovation於11月29日經Crowdfund Insider報導，向港交所申報放棄申請香港虛擬資產交易平台牌照，原本預留的2.5億港元改投量子科技：1.266億港元設立量子應用研發中心，1.234億港元建置包含GPU伺服器在內的算力基礎設施與算力租賃業務。公司表示從未向證監會提交申請，也未產生直接申請費用。",
+      "deep_facts": []
+    }
+  ]
+}
