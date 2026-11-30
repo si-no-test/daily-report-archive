@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-01",
+  "archived_at": "2026-11-30T23:15:36Z",
+  "source_repo": "si-no-test/financial-daily-report",
+  "source_commit": "3143b5f84233a5321050df9ef49d3a090477fb7b",
+  "archive_repo": "si-no-test/daily-report-archive",
+  "mode": "PROD",
+  "test_mode": false,
+  "file_count": 22,
+  "total_bytes": 861367,
+  "files": [
+    {
+      "path": "data/2026-12-01-candidates.txt",
+      "bytes": 58368,
+      "sha256": "75545436c2c19263601c7d64e740bd39bef263d7066f4883e269155ec84ed0dc"
+    },
+    {
+      "path": "data/2026-12-01-glossary.json",
+      "bytes": 2413,
+      "sha256": "5fde36484d4d452422205c04bbe5547820cfeb0e6e3281774cb10fdd0806940b"
+    },
+    {
+      "path": "data/2026-12-01-manifest.txt",
+      "bytes": 3460,
+      "sha256": "a221d099d2dcf2cd14ee9e3fc34c5b0261186938d27f6544ba0868ad9fa201e9"
+    },
+    {
+      "path": "data/2026-12-01-orgs.json",
+      "bytes": 1279,
+      "sha256": "8f21502e86140289e03a53479a2793b6059ade1ebc8d92b35e4b269ffa164313"
+    },
+    {
+      "path": "data/2026-12-01-topic-cases.json",
+      "bytes": 2066,
+      "sha256": "d23e6c0630cdb1f238c349b4412be391e6f1b67577732d14802fce9e597f3900"
+    },
+    {
+      "path": "data/2026-12-01-topic-decisions.json",
+      "bytes": 2442,
+      "sha256": "7d02dd8514c3506076b689699f2a036f17d751f7212aa8b1b6cbab4b06e3e076"
+    },
+    {
+      "path": "data/2026-12-01.json",
+      "bytes": 22468,
+      "sha256": "2e2115c69174e61af0f957784cb652d001e4c10b2883f2adc1ad77ae52b77699"
+    },
+    {
+      "path": "outbox/2026-12-01-archive.html",
+      "bytes": 107806,
+      "sha256": "adbf2682829f709cf5e4e8830c519ccee196edeeb6ebf4b6801f8de93a3afd91"
+    },
+    {
+      "path": "outbox/2026-12-01-email.html",
+      "bytes": 11761,
+      "sha256": "e975a7da13e9d6637f39e2726925cd414839b27eaa9a25aadecf2318af390f93"
+    },
+    {
+      "path": "published/2026-12-01.html",
+      "bytes": 555,
+      "sha256": "281190c4d117f89bb38611d41edce731a82f4d33839d1013625ffc0b0d185877"
+    },
+    {
+      "path": "published/2026-12-01/ai.html",
+      "bytes": 39194,
+      "sha256": "45923e77bc093b99e704d90a9dd4272915821bdd5acf6464a46859f61eee0cf5"
+    },
+    {
+      "path": "published/2026-12-01/blockchain.html",
+      "bytes": 48438,
+      "sha256": "222740a78218c9e3a6b8ec69a8f4a61e52ae9e771b0c924b906e2621c0c5dcd4"
+    },
+    {
+      "path": "published/2026-12-01/index.html",
+      "bytes": 24478,
+      "sha256": "0640e6a0f8dd30523c17abbc577ae5aab512b7bd2f6d614ac9ead335ab8e5ec0"
+    },
+    {
+      "path": "published/2026-12-01/innovation.html",
+      "bytes": 58308,
+      "sha256": "acdb4e4b9d1d0afad7e7434b5aec0c87c475798e7dcf4d68f797e300f782c939"
+    },
+    {
+      "path": "published/glossary.html",
+      "bytes": 425947,
+      "sha256": "1f570580acd47d8d5ee00f8b1b9253f03e5e47dc6c6a83da18b599e73fa9c72f"
+    },
+    {
+      "path": "published/index.html",
+      "bytes": 792,
+      "sha256": "23838601dfb15f27f37c3fed9bf978d17c66a7a0884e20494769d6236ffc6be1"
+    },
+    {
+      "path": "published/latest.html",
+      "bytes": 555,
+      "sha256": "281190c4d117f89bb38611d41edce731a82f4d33839d1013625ffc0b0d185877"
+    },
+    {
+      "path": "published/topics/ai-frontier-pacing-safety-coordination.html",
+      "bytes": 3407,
+      "sha256": "10aa10796d3606f414dbcfcffd75a9568dd2c607e1a199d775effa117724f28b"
+    },
+    {
+      "path": "published/topics/massachusetts-crypto-atm-ban.html",
+      "bytes": 1600,
+      "sha256": "ed11bcd68cf602620c6f4d5a4a3f3f9bd59f3dee8315760ed25d7c03744e7f5d"
+    },
+    {
+      "path": "published/topics/sec-crypto-exemptions-congress-pushback.html",
+      "bytes": 1719,
+      "sha256": "a66fc41e2ae80878d77c176ee6fef9da9d369f6f5ddf18a0d232c7a887caed3b"
+    },
+    {
+      "path": "source/2026-12-01-report.txt",
+      "bytes": 41196,
+      "sha256": "57af03370ecb1c93069a62e6f543f8708a5defecc02e01b837269f92964d5593"
+    },
+    {
+      "path": "source/2026-12-01-summary.txt",
+      "bytes": 3115,
+      "sha256": "1446f745b9a43a85de740faf6ea7ab40d36ac0931b6dfb194fb86dc813d146c4"
+    }
+  ]
+}

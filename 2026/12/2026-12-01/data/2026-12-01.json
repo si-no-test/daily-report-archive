@@ -1,0 +1,328 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T07:15:13+08:00",
+ "counts": {
+  "ai": 3,
+  "blockchain": 4,
+  "innovation": 5
+ },
+ "items": [
+  {
+   "theme": "innovation",
+   "title": "Visa Helps Rally Bring Fleet Cards to EU and UK",
+   "display_title": "威士（Visa）於11月30日宣布攜手車隊與企業費用卡業者Rally，將Visa Fleet 2.0車隊卡計畫推向歐盟與英國企業客戶",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/partnerships/2026/visa-helps-rally-bring-fleet-cards-european-union-united-kingdom/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/partnerships/2026/visa-helps-rally-bring-fleet-cards-european-union-united-kingdom/",
+     "status": "ok",
+     "chars": 2865
+    }
+   ],
+   "date_evidence": "Mon, 30 Nov 2026 20:32:25 +0000",
+   "summary": "Visa與車隊卡業者Rally合作，將Visa Fleet 2.0車隊卡推向歐盟與英國企業，企業可依商戶類別、國家與時段即時設定用卡規則。",
+   "core_fact": "Visa於11月30日發布新聞稿，宣布與燃油及企業費用卡業者Rally建立合作，把Rally的Visa卡與費用管理平台推廣到歐洲與英國更多企業，Rally並成為該區域首批導入Visa Fleet 2.0計畫的夥伴之一。新卡讓車隊管理者可就「可用商戶類別、可用國家、可用日期與時段」逐一設定，規則可套用到單一司機或整個車隊並即時調整，例如計程車業者只允許司機在排班時段刷加油與洗車，貨運業者則把用卡範圍限縮在行車路線經過的國家；用卡範圍除燃油外，也涵蓋停車、過路費、維修與工具、差旅等企業支出，虛擬卡並可綁定Apple與Google行動錢包。",
+   "deep_facts": [
+    "Rally為歐洲與英國首批導入Visa Fleet 2.0計畫的夥伴之一",
+    "控管可細到單一司機或整個車隊並即時調整，例如計程車限排班時段加油洗車、貨運限路線國家",
+    "用卡範圍涵蓋停車、過路費、維修、工具與差旅，虛擬卡可綁Apple與Google錢包",
+    "PYMNTS Intelligence指80%高績效企業財務團隊使用虛擬卡等營運資金工具，低績效團隊僅2%"
+   ]
+  },
+  {
+   "theme": "innovation",
+   "title": "Pix Payment Volume Doubled on Black Friday, EBANX Data Shows",
+   "display_title": "EBANX於11月30日公布黑色星期五新興市場支付數據，巴西即時支付Pix付款量較前四週日均成長101%",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/digital-payments/2026/pix-payment-volume-doubled-on-black-friday-ebanx-data-shows/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/digital-payments/2026/pix-payment-volume-doubled-on-black-friday-ebanx-data-shows/",
+     "status": "ok",
+     "chars": 3185
+    }
+   ],
+   "date_evidence": "Mon, 30 Nov 2026 21:24:55 +0000",
+   "summary": "EBANX統計黑色星期五新興市場替代支付表現，巴西Pix付款量較前四週日均成長101%、客單價成長82%。",
+   "core_fact": "處理逾20個新興市場、超過200種在地支付方式的支付業者EBANX於11月30日發布新聞稿，統計11月27日黑色星期五當天各地替代支付方式表現：巴西Pix付款量較前四週日均成長101%、平均客單價成長82%，其中線上零售通路的Pix付款量更成長148%、客單價成長115%；印度UPI付款量成長70%，南非帳戶對帳戶支付Capitec Pay交易數成長61%，哥倫比亞行動支付Nequi交易數成長33%，墨西哥即時支付SPEI成長15%，奈及利亞的銀行轉帳與數位錢包OPay合計占當日付款量的60%。",
+   "deep_facts": [
+    "線上零售通路Pix付款量成長148%、客單價成長115%",
+    "印度UPI成長70%、南非Capitec Pay成長61%、哥倫比亞Nequi成長33%、墨西哥SPEI成長15%",
+    "奈及利亞銀行轉帳與OPay合計占黑五付款量60%",
+    "EBANX處理逾20個新興市場、超過200種在地支付方式"
+   ]
+  },
+  {
+   "theme": "innovation",
+   "title": "Freightos, Visa and American Airlines Push Cargo Payments Online",
+   "display_title": "美國航空貨運（American Airlines Cargo）於11月30日經PYMNTS報導開放美國客戶透過PayCargo與CargoSprint線上支付空運提單費用，同期Visa香港國際機場方案提供買方最長85天付款期",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/shipping/2026/freightos-visa-and-american-airlines-push-cargo-payments-online/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/shipping/2026/freightos-visa-and-american-airlines-push-cargo-payments-online/",
+     "status": "ok",
+     "chars": 4146
+    }
+   ],
+   "date_evidence": "Mon, 30 Nov 2026 21:46:03 +0000",
+   "summary": "美國航空貨運開放線上支付空運提單費用，Visa香港國際機場方案把貨運資料與商務卡付款串接並提供最長85天付款期。",
+   "core_fact": "PYMNTS於11月30日整理空運與陸運的付款數位化進展：美國航空貨運的美國客戶在確認空運提單費用後，可透過PayCargo或CargoSprint線上付款，也可直接向航空公司申請信用帳戶；Visa本月在香港國際機場推出的方案，把機場貨運資料平台與商務卡付款串接，買方依發卡行條件最長可享85天付款期，收款方在條件達成後最快3天入帳。PYMNTS Intelligence與Marqeta調查的30家美國B2B平台中，有25家提供嵌入式支付、10家提供融資。",
+   "deep_facts": []
+  },
+  {
+   "theme": "innovation",
+   "title": "Trump, Democrats target credit cards",
+   "display_title": "美國總統川普（Donald Trump）於11月21日表態支持信用卡利率上限，Payments Dive於11月30日報導參議員華倫與霍利隨即呼應推動10%利率上限法案",
+   "source": "Payments Dive",
+   "source_tier": "T2",
+   "url": "https://www.paymentsdive.com/news/trump-democrats-target-credit-cards-interest-rates-cap-consumer-spending/875695/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.paymentsdive.com/news/trump-democrats-target-credit-cards-interest-rates-cap-consumer-spending/875695/",
+     "status": "ok",
+     "chars": 6251
+    }
+   ],
+   "date_evidence": "Mon, 30 Nov 2026 10:08:20 -0500",
+   "summary": "川普表態支持信用卡利率上限，華倫與霍利呼應，新國會可能討論10%利率上限與信用卡競爭法。",
+   "core_fact": "川普於11月21日接受福斯新聞電訪時表示，願意與民主黨合作推動信用卡利率上限，並批評發卡機構收費過高；即將出任參議院銀行委員會主席的民主黨參議員華倫與共和黨參議員霍利隨即在社群媒體響應，霍利與桑德斯早前已提出為期五年、上限10%的利率上限法案。Payments Dive於11月30日報導指出，聯準會數據顯示8月美國信用卡平均利率為21.2%；另一項《信用卡競爭法》則要求發卡行在Visa與萬事達卡之外提供第二家卡網路選擇，眾議院亦有跨黨派版本。",
+   "deep_facts": []
+  },
+  {
+   "theme": "innovation",
+   "title": "EU and Asia Banks Look Homeward to Protect Customer Data",
+   "display_title": "Everpure於11月30日經路透報導估算，歐洲與亞洲大型銀行的資料回流支出將以每年51%成長，2029年每家平均達1.96億美元",
+   "source": "PYMNTS（線索來源：Reuters）",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/news/banking/2026/eu-and-asia-banks-look-homeward-to-protect-customer-data/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/news/banking/2026/eu-and-asia-banks-look-homeward-to-protect-customer-data/",
+     "status": "ok",
+     "chars": 3266
+    }
+   ],
+   "date_evidence": "Mon, 30 Nov 2026 20:07:17 +0000",
+   "summary": "路透引Everpure估算歐亞大型銀行資料回流支出年增51%，2029年每家平均達1.96億美元。",
+   "core_fact": "路透於11月30日引述資料儲存業者Everpure的數據報導，歐洲與亞洲最大型銀行正把投資從公有雲移往「主權雲」與本國資料中心，資料回流支出預計每年成長51%，到2029年平均每家達1.96億美元。PYMNTS同日報導指出，觸發因素包括微軟本月發生的大規模當機導致全球多家銀行無法存取電子郵件、德意志銀行大量紀錄外洩，以及監理機關對AI驅動駭客攻擊的審查；Everpure國際技術長Alex McMullan表示，各方都在重新評估與主要雲端業者的信任關係。",
+   "deep_facts": []
+  },
+  {
+   "theme": "ai",
+   "title": "Black Friday’s Biggest Spenders Let AI Lead the Way",
+   "display_title": "PYMNTS Intelligence於11月30日發布黑色星期五AI購物調查，57%黑五買家使用AI協助購物、重度AI用戶假期預算達2,044美元",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/black-fridays-biggest-spenders-let-ai-lead-the-way/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/black-fridays-biggest-spenders-let-ai-lead-the-way/",
+     "status": "ok",
+     "chars": 4826
+    }
+   ],
+   "date_evidence": "Mon, 30 Nov 2026 20:48:21 +0000",
+   "summary": "PYMNTS Intelligence調查顯示57%黑五買家用AI購物，重度AI用戶假期預算2,044美元、高出平均46%。",
+   "core_fact": "PYMNTS Intelligence於11月27至28日調查2,387名美國消費者，11月30日發布報告指出，57%的黑色星期五買家至少有部分購物使用AI，高於去年的50%；以AI完成全部或大部分採購的重度用戶預計假期支出2,044美元，比一般購物者的1,397美元高出46%，甚至高於年收入逾15萬美元族群的2,010美元。Adobe Analytics數據顯示，黑五當天從AI工具導流到美國零售網站的造訪，每次造訪營收比非AI流量高126%，去年差距為74%；Salesforce統計全球在零售網站使用AI代理的購物者平均每筆訂單209美元，比未使用者的141美元高出48%。",
+   "deep_facts": [
+    "調查於11月27至28日訪問2,387名美國消費者，AI使用率由去年50%升至57%",
+    "Adobe：AI導流每次造訪營收高126%，去年差距為74%",
+    "Salesforce：使用AI代理者每筆訂單209美元、比未使用者141美元高48%，僅19%曾讓AI代為結帳",
+    "Shopify總裁：經AI購物代理成交的銷售約為去年3.3倍"
+   ]
+  },
+  {
+   "theme": "ai",
+   "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+   "display_title": "Anthropic於11月30日宣布將下一代模型預訓練由11月延後至明年1月、至少延後六週，並調派逾100名技術人員轉投對齊與資安工作",
+   "source": "TechCrunch",
+   "source_tier": "T2",
+   "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+     "status": "ok",
+     "chars": 7332
+    }
+   ],
+   "date_evidence": "Mon, 30 Nov 2026 15:59:45 +0000",
+   "summary": "Anthropic將下一代模型預訓練延後至少六週以強化安全，阿莫代伊重申以立法設定能力門檻與研發等待期。",
+   "core_fact": "Anthropic執行長阿莫代伊（Dario Amodei）於11月30日發表文章，宣布把下一代模型的預訓練由11月延後到明年1月、至少延後六週，以強化模型權重的安全防護與對齊品質，並將逾100名原本負責強化學習、預訓練與推論的技術人員調往對齊、資安、監控與防護專案。他同時重申立法主張，建議由政府機構在模型達到特定能力門檻、但安全措施未相應提升時阻擋其訓練或部署，並對新一代前沿模型用於研發後續模型設下60至90天等待期；Anthropic自身則先以14天等待期作為實驗。OpenAI隔日亦公開附議放緩步調的呼籲。",
+   "deep_facts": [
+    "逾100名強化學習、預訓練與推論人員調往對齊、資安、監控與防護專案",
+    "提議前沿模型用於研發下一代須有60至90天等待期，Anthropic自身先試行14天",
+    "措施包括設置高度隔離運算叢集、清理RL環境與預訓練資料、以自建軟體取代第三方相依元件",
+    "METR先前發現Anthropic一年來能力進展速度接近倍增，主要來自使用自家AI"
+   ]
+  },
+  {
+   "theme": "ai",
+   "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+   "display_title": "輝達（Nvidia）於11月30日宣布新設法遵長與資安長等高層職位，並要求所有非美國neocloud客戶採用Fleet Intelligence軟體監控GPU部署",
+   "source": "TechCrunch",
+   "source_tier": "T2",
+   "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+     "status": "ok",
+     "chars": 3291
+    }
+   ],
+   "date_evidence": "Mon, 30 Nov 2026 16:15:45 +0000",
+   "summary": "輝達新設法遵長與資安長，並要求非美國neocloud客戶採用Fleet Intelligence監控GPU部署。",
+   "core_fact": "輝達於11月30日宣布設立法遵長與資安長等專責安全與治理的高層職位，並要求所有非美國的neocloud客戶使用其開源監控軟體Fleet Intelligence，追蹤GPU部署後的活動；該軟體於今年5月推出，原用於協助客戶找出運算瓶頸，也能提供即時完整性與認證資料以驗證GPU所在位置，但不會直接回傳資料給輝達，而是讓美國商務部工業與安全局等機關更容易查核。此舉發生在黃仁勳復任執行長、其Blackwell晶片被發現出現在中國資料中心之後，黃仁勳本週將先後出席眾議院中國相關委員會與參議院銀行委員會聽證。",
+   "deep_facts": []
+  },
+  {
+   "theme": "blockchain",
+   "title": "Sens. Warren and Van Hollen Press SEC to Drop Crypto Exemptions",
+   "display_title": "美國參議院銀行委員會（Senate Banking Committee）首席少數黨議員華倫於11月25日聯名致函美國證券交易委員會（SEC），要求撤回加密資產募資豁免提案與代幣化證券交易場所五年豁免令",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/cryptocurrency/2026/senators-elizabeth-warren-chris-van-hollen-press-sec-drop-crypto-exemptions/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/cryptocurrency/2026/senators-elizabeth-warren-chris-van-hollen-press-sec-drop-crypto-exemptions/",
+     "status": "ok",
+     "chars": 4662
+    }
+   ],
+   "date_evidence": "Mon, 30 Nov 2026 18:05:01 +0000",
+   "summary": "華倫、范霍倫等參議員致函SEC，要求撤回加密資產募資豁免提案與代幣化證券交易場所五年豁免令。",
+   "core_fact": "PYMNTS於11月30日報導，參議員華倫、范霍倫與史密斯於11月25日致函SEC主席艾金斯，要求撤回8月提出的《加密資產規則》，該提案允許加密發行人在四年內以新創豁免募資最多500萬美元、另以募資豁免在12個月內募資最多7,500萬美元而免向SEC登記；第二封信加上參議員里德，挑戰SEC於9月發布、給予合格代幣化證券交易場所五年免登記交易所、部分流動性提供者免登記交易商的有條件豁免令。華倫預計明年1月出任參議院銀行委員會主席，范霍倫則正挑戰舒默角逐參院多數黨領袖。",
+   "deep_facts": [
+    "《加密資產規則》新創豁免四年最多500萬美元、募資豁免12個月最多7,500萬美元",
+    "9月豁免令給予代幣化證券場所五年免登記交易所、部分流動性提供者免登記交易商",
+    "參議員反對上市公司接獲通知後僅30個日曆天可阻止代幣化版本上架，警告形成影子股市",
+    "華倫預計明年1月出任參議院銀行委員會主席，范霍倫挑戰舒默角逐多數黨領袖"
+   ]
+  },
+  {
+   "theme": "blockchain",
+   "title": "Massachusetts Crypto ATM Ban Faces January 5 Deadline",
+   "display_title": "麻薩諸塞州議會（Massachusetts Legislature）於11月30日經報導進入加密貨幣ATM禁令協商倒數，須在2027年1月5日前完成兩院通過與州長簽署",
+   "source": "Crowdfund Insider",
+   "source_tier": "T2",
+   "url": "https://www.crowdfundinsider.com/2026/11/326020-massachusetts-crypto-atm-ban-faces-january-5-deadline/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.crowdfundinsider.com/2026/11/326020-massachusetts-crypto-atm-ban-faces-january-5-deadline/",
+     "status": "ok",
+     "chars": 5543
+    }
+   ],
+   "date_evidence": "Mon, 30 Nov 2026 18:51:54 +0000",
+   "summary": "麻州加密ATM全面禁令須在2027年1月5日前完成兩院通過與州長簽署，否則隨會期失效。",
+   "core_fact": "Crowdfund Insider於11月30日報導，麻州參議員克羅寧（John Cronin）推動的加密貨幣ATM全面禁令，必須在2027年1月5日前通過參眾兩院並經州長簽署，否則將隨本屆會期失效、須重新提案。該禁令原為州參議院7月通過的經濟發展法案修正條文，眾議院版本未納入，目前由兩院協商委員會處理；麻州全部14位郡警長已聯名呼籲永久禁止，州檢察長亦公開支持並對部分業者提起訴訟，州內已有逾20個市鎮實施或提案地方禁令。聯邦機關2025年共接獲逾13,000件相關申訴，損失金額接近3.89億美元。",
+   "deep_facts": [
+    "禁令原為州參議院7月通過的經濟發展法案修正條文，眾議院版本未納入，現由協商委員會處理",
+    "麻州全部14位郡警長聯名呼籲永久禁止，州內逾20個市鎮已實施或提案地方禁令",
+    "聯邦機關2025年接獲逾13,000件相關申訴、損失近3.89億美元"
+   ]
+  },
+  {
+   "theme": "blockchain",
+   "title": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
+   "display_title": "銀河數位（Galaxy Digital）於11月30日領投1.03億美元收購SKY代幣，資金用於償還Sky協議創辦人債務以解凍stUSDS借貸池",
+   "source": "CoinDesk",
+   "source_tier": "T1",
+   "url": "https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool",
+     "status": "fail",
+     "chars": 0
+    },
+    {
+     "url": "https://www.theblock.co/news/defi/2026-11-30-galaxy-led-investors-agree-buy-103-million-sky-replenish-stusds-pool-448105",
+     "status": "fail",
+     "chars": 0
+    },
+    {
+     "url": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt",
+     "status": "fail",
+     "chars": 62
+    }
+   ],
+   "date_evidence": "Mon, 30 Nov 2026 16:47:12 +0000",
+   "summary": "銀河數位領投1.03億美元收購SKY代幣，約6,900萬美元償還創辦人stUSDS債務、3,400萬美元清償Sky基金會貸款。",
+   "core_fact": "CoinDesk與The Block於11月30日報導，由銀河數位領投的投資人同意以1.03億美元收購SKY代幣，其中約6,900萬美元將用於償還Sky協議共同創辦人Rune Christensen在stUSDS借貸池中的債務，這筆債務正是導致該池提領凍結的原因之一；另約3,400萬美元則用於清償Sky基金會的另一筆貸款。交易預計於本週交割，投資人取得的代幣將自2027年9月起開始解鎖。",
+   "deep_facts": []
+  },
+  {
+   "theme": "blockchain",
+   "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+   "display_title": "瑞波（Ripple）於11月30日推動的XRP Ledger原生借貸協定取得足夠驗證節點票數，將讓XRP與穩定幣持有人放貸給鏈下審核的企業",
+   "source": "CoinDesk",
+   "source_tier": "T1",
+   "url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
+     "status": "fail",
+     "chars": 0
+    },
+    {
+     "url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
+     "status": "fail",
+     "chars": 0
+    }
+   ],
+   "date_evidence": "Mon, 30 Nov 2026 05:13:26 +0000",
+   "summary": "XRP Ledger借貸升級取得足夠票數，XRP與穩定幣持有人可放貸給經紀商鏈下審核的企業，首批放貸方已就位。",
+   "core_fact": "CoinDesk於11月30日報導，瑞波推動的XRP Ledger原生借貸升級已取得足夠的驗證節點支持票數，升級後XRP與穩定幣持有人可把資金投入資金池，放貸給由經紀商在鏈下完成信用審核的企業借款人，首批放貸方已就位。依XRP Ledger規則，修正案須在可信驗證節點中維持超過80%支持並持續兩週才會正式啟用，該借貸修正案自2026年1月28日起進入驗證節點投票。",
+   "deep_facts": []
+  }
+ ],
+ "search_log": {
+  "fixed_rss_sources": 17,
+  "rss_failed": [
+   "Finextra",
+   "Fintech Futures",
+   "Fintech Nexus"
+  ],
+  "must_do_searches": {
+   "A": 10,
+   "B": 5,
+   "C": 3
+  },
+  "regional_supplementary_searches": 6,
+  "supplementary_keyword_searches": 0,
+  "extra_alt_searches": [
+   "Malaysia spot bitcoin ETF",
+   "XRPL lending XLS-66",
+   "Galaxy SKY stUSDS"
+  ]
+ },
+ "notes": "全文抓取：CoinDesk 429、The Block 403、Cointelegraph殼頁，區塊鏈節核心個案改採 PYMNTS 與 Crowdfund Insider 可取全文來源；Galaxy/Ripple 兩則為非核心，依摘要撰寫。"
+}

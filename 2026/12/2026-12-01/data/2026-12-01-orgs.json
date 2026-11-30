@@ -1,0 +1,10 @@
+[
+ {"name":"威士","url":"https://www.visa.com","intro":"全球最大的支付卡組織之一，經營連結發卡行、收單機構與商戶的卡片清算網路。"},
+ {"name":"EBANX","url":"https://www.ebanx.com","intro":"巴西支付業者，協助全球商戶在拉美、亞洲與非洲等新興市場以在地支付方式收款。"},
+ {"name":"Anthropic","url":"https://www.anthropic.com","intro":"美國AI公司，開發Claude系列大型語言模型，主打AI安全研究。"},
+ {"name":"輝達","url":"https://www.nvidia.com","intro":"全球主要AI晶片（GPU）供應商，AI運算基礎設施核心廠商。"},
+ {"name":"銀河數位","url":"https://www.galaxy.com","intro":"美國數位資產金融服務公司，業務涵蓋交易、借貸、資產管理與投資銀行。"},
+ {"name":"瑞波","url":"https://ripple.com","intro":"美國區塊鏈支付公司，推動XRP Ledger與跨境支付、穩定幣等企業解決方案。"},
+ {"name":"Payments Dive","url":"https://www.paymentsdive.com","intro":"美國支付產業新聞媒體，報導卡片、即時支付與支付監理動態。"},
+ {"name":"PYMNTS Intelligence","url":"https://www.pymnts.com","intro":"美國支付與商務媒體PYMNTS旗下研究部門，定期發布消費與支付調查報告。"}
+]

@@ -1,0 +1,8 @@
+[
+ {"action":"skip"},
+ {"action":"skip"},
+ {"action":"skip"},
+ {"action":"match","topic_id":"ai-frontier-pacing-safety-coordination","headline":"Anthropic延後下一代模型預訓練六週並調派逾百人轉投安全","one_line_update":"Anthropic執行長阿莫代伊11月30日宣布把下一代模型預訓練延後至明年1月、至少六週，調派逾100名技術人員轉投對齊與資安，並提議對前沿模型用於研發下一代設60至90天等待期，OpenAI隔日公開附議放緩步調。","source_title":"Anthropic delays its next AI model as Amodei calls for laws to slow the frontier","source_url":"https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"},
+ {"action":"create","topic_id":"sec-crypto-exemptions-congress-pushback","title":"SEC加密募資與代幣化證券豁免遭國會民主黨挑戰進程","theme":"blockchain","keywords":["SEC","Regulation Crypto Assets","代幣化證券","豁免","華倫","Warren","Clarity Act"],"headline":"華倫等參議員要求SEC撤回加密募資豁免與代幣化證券五年豁免令","one_line_update":"參議員華倫、范霍倫等人11月25日致函SEC主席艾金斯，要求撤回8月《加密資產規則》提案（四年500萬美元新創豁免、12個月7,500萬美元募資豁免）與9月代幣化證券交易場所五年免登記豁免令，預示民主黨1月接掌國會後的監理反撲。","source_title":"Sens. Warren and Van Hollen Press SEC to Drop Crypto Exemptions","source_url":"https://www.pymnts.com/cryptocurrency/2026/senators-elizabeth-warren-chris-van-hollen-press-sec-drop-crypto-exemptions/"},
+ {"action":"create","topic_id":"massachusetts-crypto-atm-ban","title":"麻薩諸塞州加密貨幣ATM全面禁令立法進程","theme":"blockchain","keywords":["加密ATM","crypto ATM","麻州","Massachusetts","詐騙","Cronin"],"headline":"麻州加密ATM禁令進入兩院協商倒數，須於2027年1月5日前完成立法","one_line_update":"麻州參議院7月通過的加密ATM全面禁令因眾議院版本未納入而進入協商委員會，須在2027年1月5日前完成兩院通過與州長簽署，否則隨會期失效；全州14位郡警長與州檢察長均表態支持。","source_title":"Massachusetts Crypto ATM Ban Faces January 5 Deadline","source_url":"https://www.crowdfundinsider.com/2026/11/326020-massachusetts-crypto-atm-ban-faces-january-5-deadline/"}
+]
