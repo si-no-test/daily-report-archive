@@ -1,0 +1,288 @@
+{
+ "date": "2026-12-02",
+ "generated_at": "2026-12-01T23:14:20.891432+00:00",
+ "counts": {
+  "ai": 4,
+  "blockchain": 4,
+  "innovation": 5
+ },
+ "items": [
+  {
+   "theme": "innovation",
+   "title": "UK Wants More Financial Data From Visa and Mastercard",
+   "display_title": "英國支付系統監理局（Payment Systems Regulator）於12月1日確認新規，首度要求威士（Visa）與萬事達卡（Mastercard）申報英國卡業務財務報表，首份報表須於2027年12月1日前提交",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/legal/bank-regulation/2026/uk-wants-more-financial-data-from-visa-and-mastercard/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/legal/bank-regulation/2026/uk-wants-more-financial-data-from-visa-and-mastercard/",
+     "status": "ok",
+     "chars": 2791
+    }
+   ],
+   "date_evidence": "Tue, 01 Dec 2026 22:38:34 +0000",
+   "summary": "PSR於12月1日確認新規，首度要求Visa與萬事達卡申報英國卡業務財務報表。",
+   "core_fact": "英國支付系統監理局（PSR）於2026年12月1日確認新規，首度要求威士與萬事達卡就其英國卡業務彙編並提交詳細財務報表，首份報表須於2027年12月1日前提交，涵蓋2024至2026三個年度，之後每年申報一次。PSR董事總經理David Geale表示，這將首次讓監理機關掌握兩家公司在英國的獲利表現，以判斷獲利來源與長期趨勢，並據此決定監理重點。",
+   "deep_facts": [
+    "首份報表須於2027年12月1日前提交，涵蓋2024至2026三個年度，之後每年申報",
+    "PSR先前調查認定兩家卡組織在商家收單服務上未面臨有效競爭且短中期難改變",
+    "今年稍早法院裁定PSR有權對跨境交換費設上限，駁回威士與Revolut於2025年的訴訟"
+   ]
+  },
+  {
+   "theme": "innovation",
+   "title": "Federal Reserve Board Finalizes Rule on FedNow Service Allowing Intermediaries",
+   "display_title": "美國聯邦準備理事會（Federal Reserve Board）於12月1日完成FedNow中介機構規則定案，允許銀行與信用合作社經代理機構轉帳，規則於刊登聯邦公報30天後生效",
+   "source": "Crowdfund Insider",
+   "source_tier": "T2",
+   "url": "https://www.crowdfundinsider.com/2026/12/326605-federal-reserve-board-finalizes-rule-on-fednow-service-allowing-intermediaries/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.crowdfundinsider.com/2026/12/326605-federal-reserve-board-finalizes-rule-on-fednow-service-allowing-intermediaries/",
+     "status": "ok",
+     "chars": 1684
+    }
+   ],
+   "date_evidence": "2026-12-02（RSS pubDate）",
+   "summary": "聯準會定案FedNow中介機構規則，允許銀行與信用合作社經中介機構轉帳。",
+   "core_fact": "美國聯邦準備理事會於2026年12月1日定案FedNow即時支付服務的中介機構規則，允許美國銀行與信用合作社透過中介機構經FedNow轉移資金。過去一筆FedNow轉帳僅能由付款與收款兩家機構直接完成，新規允許代理銀行或信用合作社參與轉帳流程；金融科技業者仍須與合作銀行搭配才能參與。新規將於刊登聯邦公報30天後生效。",
+   "deep_facts": [
+    "過去FedNow轉帳僅限付款與收款兩家機構直接完成，新規允許代理銀行或信合社參與",
+    "金融科技業者仍須與合作銀行搭配才能參與",
+    "新規於刊登聯邦公報30天後生效"
+   ]
+  },
+  {
+   "theme": "innovation",
+   "title": "EverBank-WaFd deal gets OCC nod",
+   "display_title": "美國貨幣監理署（OCC）於12月1日核准EverBank與WaFd合併案，距收件僅47天，為今年第三大銀行合併",
+   "source": "Banking Dive",
+   "source_tier": "T2",
+   "url": "https://www.bankingdive.com/news/everbank-wafd-deal-occ-approval/876010/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "2026-12-02（RSS pubDate）",
+   "summary": "OCC在收件47天後核准EverBank與WaFd合併，為今年第三大銀行合併。",
+   "core_fact": "據Banking Dive於2026年12月1日報導，美國貨幣監理署（OCC）核准EverBank與WaFd的合併案，從收到申請到核准僅歷時47天；這是今年規模第三大的銀行合併案。報導指出，此案延續川普政府時期監理機關加快核准銀行併購的趨勢，與過往動輒一年以上的審查期形成鮮明對比，市場預期後續區域銀行整併案將接連送審。",
+   "deep_facts": []
+  },
+  {
+   "theme": "innovation",
+   "title": "Washington state credit union to buy Arizona bank",
+   "display_title": "Peak信用合作社（Peak Credit Union）於12月1日宣布收購亞利桑那州Southwest Heritage Bank，為2026年第12起信用合作社併購銀行案",
+   "source": "Banking Dive",
+   "source_tier": "T2",
+   "url": "https://www.bankingdive.com/news/washington-state-credit-union-to-buy-arizona-bank/876013/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "2026-12-02（RSS pubDate）",
+   "summary": "Peak信用合作社收購Southwest Heritage Bank，為2026年第12起信合社併購銀行案。",
+   "core_fact": "據Banking Dive於2026年12月1日報導，華盛頓州的Peak信用合作社宣布收購亞利桑那州的Southwest Heritage Bank。這是2026年第12起由信用合作社宣布的銀行併購案，也是9月下旬以來的第6起，顯示此類交易在下半年明顯加速。此案亦為跨州併購，Peak信用合作社將藉此把業務延伸到亞利桑那州市場。",
+   "deep_facts": []
+  },
+  {
+   "theme": "innovation",
+   "title": "Walmart Stops Accepting Apple Pay",
+   "display_title": "沃爾瑪（Walmart）於12月1日經Finovate報導停止受理Apple Pay，距其2026年8月上線Apple Pay僅約四個月",
+   "source": "Finovate",
+   "source_tier": "T2",
+   "url": "https://finovate.com/walmart-stops-accepting-apple-pay/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "2026-12-02（RSS pubDate）",
+   "summary": "沃爾瑪於2026年8月上線Apple Pay後突然停止受理。",
+   "core_fact": "據Finovate於2026年12月1日報導，沃爾瑪在2026年8月終於上線Apple Pay之後，近期卻突然停止受理以Apple Pay付款，等於在約四個月內就退出與這套非接觸式支付系統的合作。沃爾瑪過去長期拒絕Apple Pay，並力推自有支付方案，此次上線又撤回的反覆動作，顯示大型零售商與第三方錢包之間的合作條件仍未談定。",
+   "deep_facts": []
+  },
+  {
+   "theme": "ai",
+   "title": "日本京都銀行用GAI快速整理客戶KYC面談紀錄，預計超過2400名行員採用",
+   "display_title": "京都銀行（The Bank of Kyoto）於12月1日宣布自12月3日起分批啟用生成式AI面談紀錄應用Meeting Note，預估2027年2月使用人數達2,400人",
+   "source": "iThome",
+   "source_tier": "T1",
+   "url": "https://www.ithome.com.tw/news/180921",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.ithome.com.tw/news/180921",
+     "status": "fail",
+     "chars": 775
+    },
+    {
+     "url": "https://www.dir.co.jp/release/2026/2026032501.html",
+     "status": "ok",
+     "chars": 1796
+    }
+   ],
+   "date_evidence": "2026-12-01  02:12:20（低信心日期，經人工覆核落在審計窗內）",
+   "summary": "京都銀行12月3日起啟用生成式AI面談紀錄工具Meeting Note，2027年2月使用人數預估2400人。",
+   "core_fact": "日本京都銀行宣布自2026年12月3日起正式啟用以生成式AI打造的客戶面談應用Meeting Note，內建由大和總研提供的語音辨識與摘要助手Daiwa Speech Assistant（DSA），可將行員拜訪客戶的對話整理成合規所需的KYC紀錄。11月少數分行先行實測，業務人員文書作業時間減少超過5成；首波預計導入10至20家分行，2027年2月使用人數預估達2,400人。",
+   "deep_facts": [
+    "11月少數分行實測，業務人員文書作業時間減少超過5成",
+    "DSA內建需求訪談、客戶提案、銷售合規確認與內部會議四種紀錄範本，可區分每位發言者",
+    "DSA依總錄音時間計價、不限使用人數",
+    "大和證券集團與京都金融集團於2026年3月25日簽署AI數位轉型合作協議，DSA為第一項成果"
+   ]
+  },
+  {
+   "theme": "ai",
+   "title": "Anthropic揭露後量子密碼學潛在弱點，專家籲加速標準多元化",
+   "display_title": "Anthropic於11月30日發表4篇以未發布Claude模型完成的格基密碼學研究，揭露後量子標準ML-KEM與ML-DSA的潛在理論弱點",
+   "source": "iThome",
+   "source_tier": "T1",
+   "url": "https://www.ithome.com.tw/news/180936",
+   "deep_dived": true,
+   "degraded": true,
+   "fetch_log": [
+    {
+     "url": "https://www.ithome.com.tw/news/180936",
+     "status": "fail",
+     "chars": 1103
+    },
+    {
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218",
+     "status": "fail",
+     "chars": 0
+    }
+   ],
+   "date_evidence": "2026-12-01  08:12:22（低信心日期，經人工覆核落在審計窗內）",
+   "summary": "Anthropic公布4篇格基密碼研究，揭露ML-KEM及ML-DSA潛在理論弱點。",
+   "core_fact": "據iThome於12月1日報導，Anthropic於11月30日公布4篇利用尚未發布的Claude模型取得的格基密碼學研究成果，其中一篇揭露兩項主流後量子密碼標準ML-KEM與ML-DSA的潛在理論弱點。Anthropic表示研究結果目前對既有安全系統沒有實際影響；加密貨幣交易所Coinbase亦於12月1日發文指出，研究並未揭露危及比特幣與以太坊所用演算法的威脅。",
+   "deep_facts": []
+  },
+  {
+   "theme": "ai",
+   "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise exhaust",
+   "display_title": "亞馬遜（Amazon）於12月1日發布旗下首款自研開放權重AI模型Ergo，主打企業可自行部署、避免把提示詞與資料交給專有模型業者",
+   "source": "TechCrunch",
+   "source_tier": "T2",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "2026-12-02（RSS pubDate）",
+   "summary": "AWS發布首款自研開放權重模型Ergo，主打企業資料不外流。",
+   "core_fact": "據TechCrunch於2026年12月1日報導，亞馬遜雲端服務（AWS）發布首款內部自研的開放權重AI模型Ergo，定位為美國製（而非中國製）的開放模型，目的在保護企業避免把提示詞與資料交給專有模型業者。Crowdfund Insider同日報導指出，Ergo為代理推理模型，鎖定軟體開發與工作流程等「真實工作」場景，是亞馬遜在AI模型市場的第一款開放權重產品。",
+   "deep_facts": []
+  },
+  {
+   "theme": "ai",
+   "title": "OpenAI Raises 2026 Cash Burn Projection by 80% to $45 Billion",
+   "display_title": "OpenAI於12月1日經The Information報導將2026年現金消耗預估上調約80%至450億美元，2027年預計再燒400億美元",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-raises-2026-cash-burn-projection-80percent-45-billion-dollars/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "Tue, 01 Dec 2026 22:58:01 +0000",
+   "summary": "OpenAI預估2026年現金消耗450億美元、較先前預估高約80%。",
+   "core_fact": "據PYMNTS引述The Information於2026年12月1日報導，OpenAI預估2026年現金消耗達450億美元，比今年稍早的預估高出約80%，並預計2027年再消耗400億美元。CoinDesk同日報導，OpenAI正以1.25兆美元估值尋求至多200億美元新資金，但在下修估值後仍難以完成募資，原定的首次公開發行計畫也延至2027年上半年。",
+   "deep_facts": []
+  },
+  {
+   "theme": "blockchain",
+   "title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
+   "display_title": "美國聯準會監理副主席鮑曼（Michelle Bowman）於12月1日在眾議院金融服務委員會作證，說明理事會已發布兩項GENIUS法案穩定幣監理提案，法案將於2027年1月18日生效",
+   "source": "Cointelegraph",
+   "source_tier": "T2",
+   "url": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date",
+     "status": "fail",
+     "chars": 68
+    },
+    {
+     "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm",
+     "status": "ok",
+     "chars": 11757
+    }
+   ],
+   "date_evidence": "2026-12-02（RSS pubDate）",
+   "summary": "鮑曼示警聯準會穩定幣規則可能趕不上GENIUS法案1月18日生效日。",
+   "core_fact": "美國聯準會監理副主席鮑曼於2026年12月1日出席眾議院金融服務委員會聽證，說明理事會近期已發布兩項GENIUS法案提案，為受理事會監管的穩定幣發行者建立完整監理框架與量身打造的申請程序，並期待各界提供意見。Cointelegraph同日報導，鮑曼示警聯準會的穩定幣規則可能趕不上GENIUS法案2027年1月18日的生效日，另有三家聯邦監理機關則表示進度如期。",
+   "deep_facts": [
+    "理事會已發布兩項GENIUS法案提案，為受理事會監管的穩定幣發行者建立監理框架與量身打造的申請程序",
+    "理事會於9月30日定案壓力測試改革，並把18個月檢查週期資產門檻由30億美元提高至60億美元",
+    "預計很快定案巴塞爾協定三與全球系統性重要銀行附加資本框架"
+   ]
+  },
+  {
+   "theme": "blockchain",
+   "title": "Uphold acquires Germany’s DLT Finance to expand tokenized securities in Europe",
+   "display_title": "Uphold於12月1日完成收購德國DLT Finance，取得9張MiFID牌照與MiCA授權，以在歐洲提供代幣化證券服務",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/business/2026-12-01-uphold-acquires-dlt-finance-tokenized-securities-europe-448261",
+   "deep_dived": true,
+   "degraded": true,
+   "fetch_log": [
+    {
+     "url": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe",
+     "status": "fail",
+     "chars": 0
+    },
+    {
+     "url": "https://www.theblock.co/news/business/2026-12-01-uphold-acquires-dlt-finance-tokenized-securities-europe-448261",
+     "status": "fail",
+     "chars": 0
+    }
+   ],
+   "date_evidence": "Tue, 01 Dec 2026 15:44:02 +0000",
+   "summary": "Uphold完成收購DLT Finance，取得9張MiFID牌照與MiCA授權。",
+   "core_fact": "據The Block與CoinDesk於2026年12月1日報導，數位資產平台Uphold完成收購德國DLT Finance，藉此取得9張歐盟金融工具市場指令（MiFID）牌照與加密資產市場規章（MiCA）授權，可在歐洲提供代幣化證券服務。此次收購擴大Uphold服務銀行、券商與金融科技業者的歐洲業務，協助這些機構向客戶提供代幣化證券與其他數位資產。",
+   "deep_facts": []
+  },
+  {
+   "theme": "blockchain",
+   "title": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
+   "display_title": "俄羅斯儲蓄銀行（Sberbank）於12月1日推出支援比特幣、以太幣與USDT的加密錢包，俄國同日起限制不友好國家投資人購買加密資產6個月",
+   "source": "Cointelegraph",
+   "source_tier": "T2",
+   "url": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "2026-12-01（RSS pubDate）",
+   "summary": "Sberbank推出支援BTC、ETH與USDT的加密錢包。",
+   "core_fact": "據Cointelegraph於2026年12月1日報導，俄羅斯最大銀行Sberbank推出支援比特幣、以太幣與USDT三種資產的加密錢包，配合俄國為零售投資人建立受監管加密市場。CoinDesk同日報導，俄國自12月1日起允許受監管的加密資產交易，同時禁止來自「不友好國家」的投資人購買加密資產，為期6個月，在俄工作的外國人則列為例外。",
+   "deep_facts": []
+  },
+  {
+   "theme": "blockchain",
+   "title": "ECB digital euro initiative draws interest from 130 institutions",
+   "display_title": "歐洲央行（ECB）於12月1日由執行委員Piero Cipollone說明數位歐元計畫已吸引130家機構表達參與意願，並提出AI協助火車誤點理賠等應用",
+   "source": "Cointelegraph",
+   "source_tier": "T2",
+   "url": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "2026-12-01（RSS pubDate）",
+   "summary": "數位歐元計畫吸引130家機構表達參與意願。",
+   "core_fact": "據Cointelegraph於2026年12月1日報導，歐洲央行執行委員Piero Cipollone說明數位歐元相關計畫已吸引130家銀行與金融科技機構表達參與意願，並概述數位歐元的潛在應用，包括由AI協助處理乘客因火車誤點而申請的補償理賠。這顯示歐洲央行正從制度設計轉向與民間機構共同開發實際使用場景。",
+   "deep_facts": []
+  }
+ ],
+ "notes": {
+  "required_searches": "[A]10 [B]5 [C]3 皆執行一次，均無審計窗內合格條目",
+  "region_supplementary_searches": "台灣、香港、日本、韓國、新加坡、中國各補搜1次，均無審計窗內結果",
+  "failed_feeds": [
+   "Finextra",
+   "Fintech Futures",
+   "Fintech Nexus"
+  ]
+ }
+}

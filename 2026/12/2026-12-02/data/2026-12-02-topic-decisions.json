@@ -1,0 +1,8 @@
+[
+ {"action":"skip"},
+ {"action":"skip"},
+ {"action":"skip"},
+ {"action":"match","topic_id":"ai-cryptography-break-claims-review","headline":"Anthropic發表4篇格基密碼論文，點出ML-KEM與ML-DSA理論弱點","one_line_update":"11月30日Anthropic公布以未發布Claude模型完成的4篇格基密碼研究，揭露兩項後量子標準潛在理論弱點，官方與Coinbase均稱目前無實際威脅。","source_title":"Anthropic揭露後量子密碼學潛在弱點，專家籲加速標準多元化","source_url":"https://www.ithome.com.tw/news/180936"},
+ {"action":"match","topic_id":"us-genius-act-stablecoin-rules","headline":"聯準會鮑曼眾院作證：兩項GENIUS穩定幣提案已發布，規則恐趕不上生效日","one_line_update":"12月1日鮑曼向眾議院說明理事會已發布兩項GENIUS法案提案並建立發行者申請程序，媒體報導其示警聯準會規則可能趕不上2027年1月18日生效日。","source_title":"Testimony by Vice Chair for Supervision Michelle W. Bowman","source_url":"https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm"},
+ {"action":"skip"}
+]

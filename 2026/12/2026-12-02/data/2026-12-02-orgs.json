@@ -1,0 +1,11 @@
+[
+ {"name":"英國支付系統監理局","url":"https://www.psr.org.uk","intro":"英國負責監理支付系統與卡組織競爭的主管機關。"},
+ {"name":"京都銀行","url":"https://www.kyotobank.co.jp","intro":"總部位於日本京都的地方銀行，隸屬京都金融集團。"},
+ {"name":"大和總研","url":"https://www.dir.co.jp","intro":"大和證券集團旗下研究與系統服務公司，負責集團數位與AI解決方案。"},
+ {"name":"Uphold","url":"https://uphold.com","intro":"提供多種數位資產與法幣兌換、交易服務的數位資產平台。"},
+ {"name":"俄羅斯儲蓄銀行","url":"https://www.sberbank.com","intro":"俄羅斯規模最大的國營商業銀行。"},
+ {"name":"WisdomTree","url":"https://www.wisdomtree.com","intro":"以ETF與數位資產基金產品聞名的美國資產管理公司。"},
+ {"name":"美國貨幣監理署","url":"https://www.occ.gov","intro":"負責核發與監理美國全國性銀行執照的聯邦監理機關。"},
+ {"name":"沃爾瑪","url":"https://www.walmart.com","intro":"美國最大的零售通路集團。"},
+ {"name":"亞馬遜","url":"https://www.amazon.com","intro":"全球電商與雲端服務（AWS）龍頭企業。"}
+]

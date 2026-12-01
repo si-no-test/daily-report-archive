@@ -1,0 +1,32 @@
+[
+ {
+  "title": "- **英國支付系統監理局（Payment Systems Regulator）**於12月1日確認新規，首度要求威士（Visa）與萬事達卡（Mastercard）申報英國卡業務財務報表，首份報表須於2027年12月1日前提交",
+  "summary": "PSR於12月1日首度要求Visa與萬事達卡申報英國卡業務財務報表，首份報表2027年12月1日前提交。",
+  "theme": "innovation"
+ },
+ {
+  "title": "- **美國聯邦準備理事會（Federal Reserve Board）**於12月1日完成FedNow中介機構規則定案，允許銀行與信用合作社經代理機構轉帳，規則於刊登聯邦公報30天後生效",
+  "summary": "聯準會定案FedNow中介機構規則，允許銀行與信合社經代理機構轉帳。",
+  "theme": "innovation"
+ },
+ {
+  "title": "- **京都銀行（The Bank of Kyoto）**於12月1日宣布自12月3日起分批啟用生成式AI面談紀錄應用Meeting Note，預估2027年2月使用人數達2,400人",
+  "summary": "京都銀行12月3日起啟用大和總研生成式AI面談紀錄工具，2027年2月使用人數預估2400人。",
+  "theme": "ai"
+ },
+ {
+  "title": "- **Anthropic**於11月30日發表4篇以未發布Claude模型完成的格基密碼學研究，揭露後量子標準ML-KEM與ML-DSA的潛在理論弱點",
+  "summary": "Anthropic發表4篇以未發布Claude模型完成的格基密碼研究，揭露ML-KEM與ML-DSA潛在理論弱點。",
+  "theme": "ai"
+ },
+ {
+  "title": "- **美國聯準會監理副主席鮑曼（Michelle Bowman）**於12月1日在眾議院金融服務委員會作證，說明理事會已發布兩項GENIUS法案穩定幣監理提案，法案將於2027年1月18日生效",
+  "summary": "鮑曼在眾議院作證說明兩項GENIUS法案穩定幣提案，規則可能趕不上2027年1月18日生效日。",
+  "theme": "blockchain"
+ },
+ {
+  "title": "- **Uphold**於12月1日完成收購德國DLT Finance，取得9張MiFID牌照與MiCA授權，以在歐洲提供代幣化證券服務",
+  "summary": "Uphold收購DLT Finance取得9張MiFID牌照與MiCA授權拓展歐洲代幣化證券。",
+  "theme": "blockchain"
+ }
+]

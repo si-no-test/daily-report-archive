@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-02",
+  "archived_at": "2026-12-01T23:14:44Z",
+  "source_repo": "si-no-test/financial-daily-report",
+  "source_commit": "ec1d9e403d393ba0260b8caeb0e37f29d472f38b",
+  "archive_repo": "si-no-test/daily-report-archive",
+  "mode": "PROD",
+  "test_mode": false,
+  "file_count": 21,
+  "total_bytes": 853653,
+  "files": [
+    {
+      "path": "data/2026-12-02-candidates.txt",
+      "bytes": 62565,
+      "sha256": "43d08df8454c79a518b9cde5e29bb93fe877ec04aed61a826a5055f0829a7096"
+    },
+    {
+      "path": "data/2026-12-02-glossary.json",
+      "bytes": 2401,
+      "sha256": "95e985aef622926351a53df308f9c3b3dbe7b80349c72b7458c4c26474af57f7"
+    },
+    {
+      "path": "data/2026-12-02-manifest.txt",
+      "bytes": 3460,
+      "sha256": "556c1d4bce3f167837488634393663d893ea212a238c9d45715f43d2cecf5228"
+    },
+    {
+      "path": "data/2026-12-02-orgs.json",
+      "bytes": 1216,
+      "sha256": "bfcb3a358345db5fcc8bf1a1b8c34c8c639d88e9d3a9754a5558c65008a6a125"
+    },
+    {
+      "path": "data/2026-12-02-topic-cases.json",
+      "bytes": 2112,
+      "sha256": "9d4de467500e4f7255381de369669a6a78ab9ea76f7b14d59a19707dad479d31"
+    },
+    {
+      "path": "data/2026-12-02-topic-decisions.json",
+      "bytes": 1134,
+      "sha256": "34525e9862d3670117a3b05bd20b6fa6c516b7127996dab2ea9847f171c19eea"
+    },
+    {
+      "path": "data/2026-12-02.json",
+      "bytes": 18149,
+      "sha256": "68c17ca20372e23f4e56ba2a34c8c6ac4324d0728a233d80de7f1a9078437f04"
+    },
+    {
+      "path": "outbox/2026-12-02-archive.html",
+      "bytes": 104176,
+      "sha256": "37332f371c606d7d0ddfabe85ff395d524521156b37259b089908b03e0c9647c"
+    },
+    {
+      "path": "outbox/2026-12-02-email.html",
+      "bytes": 10927,
+      "sha256": "f07d627aca50c63ed3f93c4ee3ab4be5e7ddce2063f14b6574f9f041cb71ca83"
+    },
+    {
+      "path": "published/2026-12-02.html",
+      "bytes": 555,
+      "sha256": "35eefbb9bd27c9dda8d8e254dfb2e38654f2748ec2b435052068e1831db8f9e6"
+    },
+    {
+      "path": "published/2026-12-02/ai.html",
+      "bytes": 44047,
+      "sha256": "7c8bca930ab15cbc3fc2775664ac1a29e2df00952803ec0b1c57dfc802719115"
+    },
+    {
+      "path": "published/2026-12-02/blockchain.html",
+      "bytes": 45908,
+      "sha256": "903203f5a978f9258af69f9ffd646c331b66506bedd70404c42423789665d961"
+    },
+    {
+      "path": "published/2026-12-02/index.html",
+      "bytes": 24880,
+      "sha256": "34177cbd704d01f2434cf09f7cb664ee9d0736ebf739c37d4616a0002c431d5e"
+    },
+    {
+      "path": "published/2026-12-02/innovation.html",
+      "bytes": 51708,
+      "sha256": "8af75a8ca80e53b914364ec5a0b5c91744fba5a75e62359bcfbf6b7431c5ec6b"
+    },
+    {
+      "path": "published/glossary.html",
+      "bytes": 429313,
+      "sha256": "e30c04116436ecf9028c10e4d952240ff4100de951413a319b538a4f604854ca"
+    },
+    {
+      "path": "published/index.html",
+      "bytes": 792,
+      "sha256": "b52077024b6eb3afb25f8fd4ea81a2b2bf4df1253ed119788693299f2556622f"
+    },
+    {
+      "path": "published/latest.html",
+      "bytes": 555,
+      "sha256": "35eefbb9bd27c9dda8d8e254dfb2e38654f2748ec2b435052068e1831db8f9e6"
+    },
+    {
+      "path": "published/topics/ai-cryptography-break-claims-review.html",
+      "bytes": 2235,
+      "sha256": "cfa3f52dbfb31017fb546a743f594173f8220217bcd62f90423e2b84f1426af7"
+    },
+    {
+      "path": "published/topics/us-genius-act-stablecoin-rules.html",
+      "bytes": 9258,
+      "sha256": "7c8ae7cf2df36c4ac812dd10e57da2236279c17f4b532f6c3a3de8c0691d57cb"
+    },
+    {
+      "path": "source/2026-12-02-report.txt",
+      "bytes": 35699,
+      "sha256": "c8104fd8127b17f31f74ceb695f72972107aac33af0c44edf4512c37a3b3a90e"
+    },
+    {
+      "path": "source/2026-12-02-summary.txt",
+      "bytes": 2563,
+      "sha256": "c41a0e87dc9b3e5ac66c11793074147d56d11dac664a63065db91d2cef52c72d"
+    }
+  ]
+}
