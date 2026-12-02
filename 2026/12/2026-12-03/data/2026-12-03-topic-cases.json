@@ -1,0 +1,32 @@
+[
+ {
+  "title": "- **美國貨幣監理署（OCC）**於12月2日發布第1199號解釋函，確認國家銀行可對投資金融科技公司的創投基金進行非控制性投資",
+  "summary": "OCC發布第1199號解釋函，確認國家銀行可非控制性投資金融科技創投基金。",
+  "theme": "innovation"
+ },
+ {
+  "title": "- **跨河銀行（Cross River Bank）**於11月27日獲美國聯邦存款保險公司終止2023年同意令，解除新增金融科技合作與新信貸產品須事前核准的限制",
+  "summary": "FDIC終止對跨河銀行2023年同意令，解除新增金融科技合作與新信貸產品事前核准限制。",
+  "theme": "innovation"
+ },
+ {
+  "title": "- **亞馬遜雲端服務（AWS）**於12月1日宣布與Anthropic合作，首度讓企業在自有資料中心透過AI Factories與Bedrock部署Claude模型",
+  "summary": "AWS與Anthropic宣布Claude可經AI Factories與Bedrock部署於企業自有資料中心。",
+  "theme": "ai"
+ },
+ {
+  "title": "- **LoanPro**宣布展示AI代理在同一對話中協助逾期借款人選定紓困方案並完成還款，PYMNTS調查顯示45%次級信用消費者遇突發支出後延遲繳款",
+  "summary": "LoanPro等業者以AI代理處理逾期借款人紓困協商與還款安排。",
+  "theme": "ai"
+ },
+ {
+  "title": "- **美國聯邦存款保險公司（FDIC）**主席希爾（Travis Hill）於12月1日在眾議院作證，呼籲修正GENIUS法案以避免動用規模1,635億美元的存款保險基金處理倒閉穩定幣發行機構",
+  "summary": "FDIC主席希爾呼籲修正GENIUS法案，避免存款保險基金支應倒閉穩定幣發行機構清理成本。",
+  "theme": "blockchain"
+ },
+ {
+  "title": "- **Alpaca**於12月2日取得美國金融業監管局（FINRA）核准託管與清算數位資產證券，其代幣化股票背後持有的股票逾40億美元",
+  "summary": "Alpaca獲FINRA核准託管與清算數位資產證券，代幣化股票可經券商與金融科技公司分銷。",
+  "theme": "blockchain"
+ }
+]

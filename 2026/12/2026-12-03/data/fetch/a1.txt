@@ -1,0 +1,32 @@
+FINAL_URL: https://www.crowdfundinsider.com/2026/12/326915-occ-clarifies-bank-authority-to-invest-in-venture-capital-funds/
+STATUS: ok
+CHARS: 5150
+---CONTENT---
+This post was originally published on OCC.gov
+WASHINGTON—The Office of the Comptroller of the Currency (OCC) today confirmed national banks’ authority to invest in certain venture capital funds.
+The OCC published Interpretive Letter 1199 discussing the circumstances in which a national bank may make a non-controlling investment in a venture capital fund, such as one that invests in financial technology companies. The OCC’s clarification of national banks’ authority to make investments is part of the OCC’s ongoing work to ensure the federal banking system continues to evolve and support economic growth.
+“Today’s interpretive letter facilitates broad funding to support the development of technologies and innovative products that will enable national banks to better serve their customers and support the U.S. financial system,” said Comptroller of the Currency Jonathan V. Gould. “It is important that national banks continue to fulfill their vital role in supporting the nation’s economic growth through their lending and investment activities.”
+In addition to the OCC’s non-controlling investment regulation, a national bank must ensure that there are no other legal impediments to the investment.
+Sponsored Links by DQ Promote
+Private Securities Insight Updated 4:18 PM ET
+Weekly Private Securities Filings Digest: Nov. 23-27, 2026
+Magnetar and ValueAct updates top Reg D totals in a holiday week as Elemental AI Argon-3 files an $835M fund, PowerLink amends a $75M Reg A and Bequest…
+Read the weekly digest → All weekly digests
+Share: X LinkedIn Facebook WhatsApp SMS
+Morning filings digest for Wednesday, Dec. 2, 2026, covering filings accepted by SEC EDGAR on Tuesday, Dec. 1, and overnight through 6:50 AM ET today.
+Reg D: 250 new Form D notices and 88 Form D/A amendments.
+Reg CF: 4 new Form C offerings, three on Wefunder from Siren Biotechnology, Inc. , Greenlite Holdings, Inc. and Lightning Pictures LLC and one on ALAO Invest from Dance Club Nation LLC , plus 2 Form C/A amendments and 1 Form C-W withdrawal.
+Reg A: no new or amended offering statements. 2 offering withdrawals (Form 1-A-W), 3 current reports on Form 1-U and 2 final offering circulars (Rule 253(g)(2)).
+C-AR: 1 new Reg CF annual report, from TB Fund4 LLC ( Honeycomb ).
+Dominari Master SPV QP LLC, Series III Anthropic reported $411.1 million sold to 220 investors in a new Reg D 506(b) notice, the second-largest new notice of the day by amount sold.
+World Omni Financial Corp reported $1.66 billion of debt sold to 243 investors in a Reg D 506(c) update, up from no sales a year earlier.
+Sixth Street Real Estate Opportunities (A), L.P. and Sixth Street Real Estate Opportunities (B-2), L.P. reported a combined $980 million sold, with Link Capital Partners listed.
+Siren Biotechnology, Inc. opened a Wefunder SAFE raise of up to $2 million, and Greenlite Holdings, Inc. opened a Wefunder raise of up to $5 million at a $36.07 million pre-money valuation.
+Stratton & Ivy Inc. amended its Wefunder offering to raise its maximum to $1.235 million, and CERLOS(R) Factory I, LLC amended its DealMaker offering of up to $5 million.
+Share: X LinkedIn Facebook WhatsApp SMS
+Dominari Anthropic SPV reports $411M sold to 220 investors in Reg D 506(b) notice
+Form D (new notice) | Reg D 506(b), 3(c)(7) fund | Filed Dec 1, 2026 (accepted 1:49 PM ET) | Dominari Master SPV QP LLC, Series III Anthropic | $411,052,276 sold of $500,000,000 offered, 220 investors | $45,000 minimum | first sale Nov 16, 2026 | New York | manager Dominari Manager LLC, investment manager Dominari IM LLC | no sales commissions listed Reg D 506(b)
+Dominari Master SPV QP LLC, Series III Anthropic , a special purpose vehicle series managed by Dominari Manager LLC with Dominari IM LLC as investment manager, filed a Reg D 506(b) notice on Tuesday, Dec. 1, reporting $411.1 million sold to 220 investors out of a $500 million offering, with the first sale on Nov. 16, 2026. The minimum investment is $45,000, about $88.9 million remains available, and no sales commissions or finder's fees are listed. Executives named include Kyle Wool and Eric Newman.
+View on DisclosureQuest →
+Outline: (1) Dominari Master SPV QP LLC, Series III Anthropic files a new Reg D 506(b) notice: $411.1M sold of $500M, 220 investors, $45K minimum, first sale Nov. 16; (2) structure: a 3(c)(7) pooled vehicle run by Dominari Manager LLC and Dominari IM LLC , no sales commissions listed; (3) scale: Dominari IM LLC 's Sept. 16, 2026 Form ADV brochure reported about $272.5M in discretionary AUM, so this single series is larger than the adviser's entire reported book at that date; (4) why it matters: single-name SPVs remain one of the main ways wealthy investors get exposure to leading AI developers. Filing: Form D .
+Market context: AI shares extended their rebound Tuesday before futures pointed lower for tech early Wednesday. Markets backdrop: stocks rose Tuesday for a third straight session, led by AI and chip shares, while the 10-year Treasury yield climbed back above 5% and oil jumped nearly 5%; early Wednesday, Nasdaq 100 futures were down nearly 1% as Nvidia slipped, while Dow futures edged higher.

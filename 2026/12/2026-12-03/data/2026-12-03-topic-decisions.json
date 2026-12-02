@@ -1,0 +1,8 @@
+[
+ {"action":"skip"},
+ {"action":"skip"},
+ {"action":"skip"},
+ {"action":"skip"},
+ {"action":"match","topic_id":"us-genius-act-stablecoin-rules","headline":"FDIC主席希爾於12月1日眾議院聽證呼籲修正GENIUS法案，避免存款保險基金支應倒閉穩定幣發行機構清理成本","one_line_update":"FDIC主席希爾於12月1日在眾議院金融服務委員會呼籲對GENIUS法案進行技術性修正，避免動用第三季餘額1,635億美元的存款保險基金處理倒閉穩定幣發行機構。","source_title":"FDIC chair says insurance fund should not cover uninsured stablecoin-issuing bank failures","source_url":"https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003"},
+ {"action":"match","topic_id":"tokenized-equities-market-growth","headline":"Alpaca於12月2日獲FINRA核准託管與清算數位資產證券","one_line_update":"Alpaca於12月2日取得FINRA核准託管與清算數位資產證券，其代幣化股票背後持股逾40億美元，可望把代幣化股票帶給數百家券商與金融科技公司。","source_title":"Alpaca wins FINRA approval to custody and clear tokenized stocks","source_url":"https://www.theblock.co/news/regulation/2026-12-02-alpaca-finra-approval-custody-clear-tokenized-stocks-449510"}
+]

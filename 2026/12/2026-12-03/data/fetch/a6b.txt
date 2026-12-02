@@ -1,0 +1,33 @@
+FINAL_URL: https://www.bankingdive.com/news/united-fidelity-bank-failure-occ-gould-fdic-hill/876128/
+STATUS: ok
+CHARS: 6144
+---CONTENT---
+OCC’s Gould, FDIC’s Hill weigh in on United Fidelity failure
+During Capitol Hill testimony Tuesday, the agency heads pointed to the bank’s “very poor” asset quality and declining capital ratios.
+Leading up to the failure of United Fidelity Bank , the Office of the Comptroller of the Currency worked with other federal regulators to see the bank through to Nov. 27, when it could be closed, Comptroller Jonathan Gould said Tuesday.
+The Evansville, Indiana-based bank, whose balance sheet ballooned with high concentration in multifamily lending, was “failing to be able to meet obligations in due course,” Gould said during prudential regulator testimony before the House Financial Services Committee .
+“That involved us swooping in, together with the help of the Federal Home Loan Bank of St. Louis and the Federal Reserve Bank of St. Louis, to provide extraordinary, kind of discount window, lender of last resort financing to get it to a Friday, where we could close it” and appoint the Federal Deposit Insurance Corp. receiver,” he told lawmakers.
+United Fidelity Bank, which had about $5.9 billion in assets, was the seventh bank to fail this year, and the biggest bank failure since the April 2024 closure of Philadelphia-based Republic First .
+First Citizens Bank, based in Raleigh, North Carolina, agreed Friday to acquire substantially all of the failed bank’s deposits and assets. The FDIC put the estimated cost to the Deposit Insurance Fund at $1.83 billion.
+“When we were called in to start the resolution process, it was pretty obvious that the loss to the DIF was going to be significant,” FDIC Chair Travis Hill said Tuesday before the House committee.
+“That was primarily because the quality of the assets were just very poor,” partly because United Fidelity “had a very unique business model, where the the vast majority of its assets were to related interests of the parent,” Hill told lawmakers.
+United Fidelity, a thrift bank that became a national bank with the 2010 passage of the Dodd-Frank Act, had a unique structure linked to a real estate developer business. Pedcor Financial Bancorp was one of United Fidelity’s holding companies, while United Fidelity owned Pedcor Homes Corp.
+The bank was largely focused on financing affordable housing projects, and multifamily loans made up about 90% of the bank’s loan book as of this year.
+“In this particular case, we were dealing with a bank that could not meet its obligations on a daily basis,” Gould said. “On the supervision side, this was an entity that we've been monitoring for some time.”
+The lender grew rapidly between 2020 and 2024, and the bank and its holding companies had each been hit with regulatory enforcement actions , in 2023 and 2024.
+Regulators flagged a number of unsafe or unsound practices, including those related to the bank’s capital planning, model risk management and concentration risk management, contingency funding planning, data management, internal controls, and senior management and board oversight.
+From the second quarter to the third quarter, United Fidelity’s common equity tier 1 capital ratio plummeted, from 11% to 4.7%. Its nonperforming loans ratio spiked, to about 71% in the third quarter, compared to 0.5% in the second quarter. About 99% of nonaccrual loans were concentrated in multifamily commercial real estate.
+In September, the OCC issued a prompt corrective action , deeming the bank “critically undercapitalized.”
+“Over the last six months or so, we were particularly focused on its declining capital ratios,” Gould said Tuesday.
+“The cost of their funding was increasingly eclipsing what they were earning on their loans,” Gould told lawmakers. “That was not a good long-term situation. So we had been watching this bank carefully for months and months.”
+Reps. French Hill, R-AR, who chairs the committee, and Marlin Stutzman, R-IN, sought to understand more about the bank’s decline and noted the “substantial” hit to the DIF.
+Gould indicated the bank’s business model was “extremely narrowly focused,” but that alone wasn’t what led to its failure.
+“The fact that a bank's business model is extremely concentrated is certainly a risk factor. But I would hesitate to say that a narrowly focused bank cannot survive,” Gould said. “A business model that is concentrated can work, as long as those risks are understood properly and managed properly. That was not the case here.”
+Rep. Bill Foster, D-IL, wondered whether having better information earlier in the process would have led to a smaller hit to the DIF.
+He encouraged regulators to have their staff look at a discussion draft of the Real-Time Regulatory Study Act , introduced last month, intended to modernize the financial supervisory infrastructure. Foster envisions the creation of a dashboard with capital and liquidity data that would be available to banks and regulators in times of stress.
+In the event of a bank failure, a snapshot of that data would be available to bidders. Foster asked regulators to offer an analysis of such an approach.
+“I personally think it's very feasible. It's frankly the software we should have had 20 years ago when Lehman Brothers failed,” Foster said. “This technology exists. It's used at high-frequency trading firms. The big banks, the [global systemically important banks] typically have it. They have internal, real-time dashboards of capital, liquidity, to which I may add pledgeable assets, which are crucial when you're looking at resolving banks or trying to save one that's under stress.”
+In the third quarter, the FDIC took a provision for the possible failure of the bank, boosting the reserve ratio to 1.5%, Hill said.
+“That already factored in a portion of the $1.8 billion loss. The remaining portion will be factored into the fourth quarter,” he said.
+In recent quarters, the DIF has been earning about $3 billion per quarter, Hill said; in the third quarter, the DIF balance reached $163.5 billion.
+During his appearance, Hill also urged legislators to consider technical amendments to the Genius Act that would prevent the DIF from being tapped to fund the resolution of a failed stablecoin issuer.

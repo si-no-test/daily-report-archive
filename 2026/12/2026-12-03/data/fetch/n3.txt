@@ -1,0 +1,21 @@
+FINAL_URL: https://www.pymnts.com/news/investment-tracker/2026/narrative-raises-30-million-for-risk-and-compliance-platform/
+STATUS: ok
+CHARS: 2997
+---CONTENT---
+Narrative Raises $30 Million for Risk and Compliance Platform
+Compliance and risk startup Narrative has emerged from stealth with $30 million in funding.
+“Built on AI that evolves with an organization, Narrative gives regulated businesses one shared system for risk and compliance,” the company said in a news release announcing its launch Wednesday (Dec. 2).
+“Custom-trained agents do the repeatable work; experts step in for exceptions, approvals, and decisions that need judgment; and every outcome stays connected to the evidence and reasoning behind it.”
+As the work is finished, Narrative holds onto what was decided and why, so that “institutional knowledge compounds instead of disappearing into individual reviews, inboxes, or memories,” the release added.
+The company says its launch is happening at a pivotal moment in the compliance space, as risk and compliance teams are being called onto to oversee record numbers of products, partners, customer interactions and regulatory requirements.
+At the same time, artificial intelligence (AI) is increasing the volume and pace of activity across regulated businesses, leaving the teams charged with managing that risk unable to scale at the same speed. Adding to the threat are rogue AI agents , threatening banks and other “highly regulated institutions” at a time when many compliance teams are already spread too thin, Narrative added.
+“The gap between the amount of activity regulated businesses need to oversee and the resources available to oversee it keeps expanding,” said Jeff Silver , co-founder and chief operating officer of Narrative.
+“The problem isn’t that institutions lack policies or expertise. It’s that their best judgment is difficult to apply consistently across a growing business. AI gives us an opportunity to change that: capture what the experts know, connect it to the work, and give those teams dramatically more leverage without taking them out of the decision.”
+Narrative notes that its clients include banks and FinTechs such as Rain , Happen Bank and Lead . In the case of the latter company, Narrative says it “supports risk and compliance work across a partner banking business by bringing the context behind its risk decisions into a shared platform that can support work across the institution.”
+PYMNTS explored the role AI can play in improving compliance earlier this year in an interview with Christopher Phillips , director of financial crime industry engagement at Flagright.
+“The AI doesn’t get bored . It doesn’t get fatigued. It doesn’t forget to include that link for the one search it did,” he said, adding that the result can be “a robust output that is easy to audit.”
+Apple Code Points to Upcoming Honda Support for Wallet Car Keys
+Ripple’s Lending Platform Halted Following Last Minute Checks
+Narrative Raises $30 Million for Risk and Compliance Platform
+Macy’s Sales Tick Up 1% Amid More Consumer Caution
+Banks , compliance , FinTech , funding , News , PYMNTS News , startups , What's Hot

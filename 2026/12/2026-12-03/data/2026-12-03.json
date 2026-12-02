@@ -1,0 +1,289 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T07:13:45+08:00",
+ "counts": {
+  "ai": 3,
+  "blockchain": 3,
+  "innovation": 5
+ },
+ "items": [
+  {
+   "theme": "innovation",
+   "title": "OCC Clarifies Bank Authority to Invest in Venture Capital Funds",
+   "source": "Crowdfund Insider（轉載OCC新聞稿）",
+   "source_tier": "T1",
+   "url": "https://www.crowdfundinsider.com/2026/12/326915-occ-clarifies-bank-authority-to-invest-in-venture-capital-funds/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.crowdfundinsider.com/2026/12/326915-occ-clarifies-bank-authority-to-invest-in-venture-capital-funds/",
+     "status": "ok",
+     "chars": 5150
+    }
+   ],
+   "date_evidence": "Wed, 02 Dec 2026 21:00:00 +0000",
+   "summary": "OCC發布第1199號解釋函，確認國家銀行可對投資金融科技公司的創投基金進行非控制性投資。",
+   "deep_facts": [
+    "解釋函編號為Interpretive Letter 1199，限於非控制性投資",
+    "銀行除符合非控制性投資規定外，仍須自行確認無其他法律障礙",
+    "審計長Gould表示此舉為創新科技與產品提供廣泛資金"
+   ],
+   "display_title": "美國貨幣監理署（OCC）於12月2日發布第1199號解釋函，確認國家銀行可對投資金融科技公司的創投基金進行非控制性投資",
+   "core_fact": "美國貨幣監理署（OCC）於12月2日發布第1199號解釋函，說明國家銀行在何種情況下可對創投基金取得非控制性權益，並明列投資金融科技公司的基金屬於可行範圍。審計長古爾德（Jonathan V. Gould）表示此舉可為發展創新科技與產品提供廣泛資金，讓國家銀行更能服務客戶；OCC同時提醒，銀行除須符合既有非控制性投資規定，仍須自行確認不存在其他法律障礙。"
+  },
+  {
+   "theme": "innovation",
+   "title": "FDIC terminates Cross River consent order",
+   "source": "Banking Dive",
+   "source_tier": "T2",
+   "url": "https://www.bankingdive.com/news/cross-river-fdic-terminates-2023-order-fintech-partners/876181/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.bankingdive.com/news/cross-river-fdic-terminates-2023-order-fintech-partners/876181/",
+     "status": "ok",
+     "chars": 2570
+    }
+   ],
+   "date_evidence": "Wed, 02 Dec 2026 13:48:44 -0500",
+   "summary": "FDIC終止2023年對Cross River的同意令，該令曾限制新增金融科技合作與新信貸產品。",
+   "deep_facts": [
+    "同意令發布於矽谷銀行倒閉前兩天，起因為兩年前的消費者合規檢查",
+    "命令要求提交自身與第三方信貸產品清單，並由獨立第三方進行公平放貸資源研究",
+    "FDIC終止通知於週五刊出且未附說明"
+   ],
+   "display_title": "跨河銀行（Cross River Bank）於11月27日獲美國聯邦存款保險公司終止2023年同意令，解除新增金融科技合作與新信貸產品須事前核准的限制",
+   "core_fact": "Banking Dive於12月2日報導，美國聯邦存款保險公司（FDIC）已終止2023年3月對總部位於新澤西州李堡的跨河銀行發布的同意令，終止通知於11月27日刊出且未附說明。該同意令發布於矽谷銀行倒閉前兩天，起因是2021年的消費者合規檢查，認定其內控、資訊系統與授信審查不足；命令期間該行新增第三方合作或推出新信貸產品，均須事先取得FDIC核准。"
+  },
+  {
+   "theme": "innovation",
+   "title": "Flex steps into travel with Selfbook deal",
+   "source": "Banking Dive",
+   "source_tier": "T2",
+   "url": "https://www.bankingdive.com/news/flex-steps-into-travel-with-selfbook-deal/876184/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.bankingdive.com/news/flex-steps-into-travel-with-selfbook-deal/876184/",
+     "status": "ok",
+     "chars": 4063
+    }
+   ],
+   "date_evidence": "Wed, 02 Dec 2026 14:06:51 -0500",
+   "summary": "私人銀行型金融科技Flex收購Selfbook並推出Flex Beyond，主打高資產企業主旅遊禮賓服務。",
+   "deep_facts": [],
+   "display_title": "Flex於12月1日宣布收購飯店支付平台Selfbook並同步推出高端旅遊服務Flex Beyond，以AI代理搭配真人禮賓搶攻高資產企業主",
+   "core_fact": "總部位於邁阿密、服務高資產企業主的私人銀行型金融科技公司Flex於12月1日宣布收購飯店支付平台Selfbook，交易金額未揭露，並同步推出Flex Beyond。會員可取得私人飛機保證價格，以及全球前2,000家奢華飯店的房源，並透過WhatsApp或iMessage聯繫由AI代理與前五星級飯店禮賓組成的混合團隊。這是Flex繼2023年收購Ghost Financial、去年收購Maza Financial後的第三起併購。"
+  },
+  {
+   "theme": "innovation",
+   "title": "Pocketnest Teams Up with Nymbus to Embed Financial Wellness into Digital Banking",
+   "source": "Finovate",
+   "source_tier": "T2",
+   "url": "https://finovate.com/pocketnest-teams-up-with-nymbus-to-embed-financial-wellness-into-digital-banking/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://finovate.com/pocketnest-teams-up-with-nymbus-to-embed-financial-wellness-into-digital-banking/",
+     "status": "ok",
+     "chars": 4406
+    }
+   ],
+   "date_evidence": "Wed, 02 Dec 2026 19:13:40 +0000",
+   "summary": "Pocketnest與Nymbus合作，將AI理財健康工具嵌入信用合作社數位銀行。",
+   "deep_facts": [],
+   "display_title": "Pocketnest於12月2日宣布與數位銀行平台Nymbus合作，將AI理財健康工具嵌入信用合作社網銀，先導案日均註冊數成長逾8倍",
+   "core_fact": "總部位於底特律、成立於2017年的白牌AI理財健康平台Pocketnest於12月2日經Finovate報導，與成立於2015年的佛州雲端銀行技術商Nymbus合作，把個人化理財指引嵌入信用合作社的數位銀行介面。先導案AlumniFi整合後，Pocketnest日均註冊數成長逾8倍，會員的支票與儲蓄帳戶採用率及儲蓄餘額也同步增加；Pocketnest於2025年由MSU聯邦信用合作社旗下Reseda Group收購。"
+  },
+  {
+   "theme": "innovation",
+   "title": "Narrative Raises $30 Million for Risk and Compliance Platform",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/news/investment-tracker/2026/narrative-raises-30-million-for-risk-and-compliance-platform/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/news/investment-tracker/2026/narrative-raises-30-million-for-risk-and-compliance-platform/",
+     "status": "ok",
+     "chars": 2997
+    }
+   ],
+   "date_evidence": "Wed, 02 Dec 2026 19:24:36 +0000",
+   "summary": "法遵新創Narrative結束隱身並募得3,000萬美元，以AI代理處理風險與法遵作業。",
+   "deep_facts": [],
+   "display_title": "Narrative於12月2日宣布結束隱身模式並完成3,000萬美元募資，以客製AI代理承接受監理機構的風險與法遵作業",
+   "core_fact": "風險與法遵新創Narrative於12月2日宣布結束隱身模式，並完成3,000萬美元募資。其平台以客製訓練的AI代理處理可重複的法遵工作，例外案件、核准與需要判斷的決策交由專家處理，所有結果都連結到背後的證據與理由；客戶包括Rain、Happen Bank與Lead，其中Narrative為Lead的夥伴銀行業務整合風險決策脈絡。共同創辦人暨營運長Silver表示，受監理機構需監督的業務量與可用資源差距正持續擴大。"
+  },
+  {
+   "theme": "ai",
+   "title": "AWS is making Anthropic Claude available on-premises for the first time",
+   "source": "TechCrunch",
+   "source_tier": "T2",
+   "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+     "status": "ok",
+     "chars": 3146
+    }
+   ],
+   "date_evidence": "Wed, 02 Dec 2026 14:00:00 +0000",
+   "summary": "AWS讓企業首度可在自有資料中心經AI Factories與Bedrock使用Claude。",
+   "deep_facts": [
+    "Nitro v7隔離提示、輸出與上傳檔，AWS與Anthropic皆無法存取",
+    "同步推出Claude Managed Agents for Amazon Bedrock",
+    "客戶提供電力與機房空間，AWS管理其餘設備，可搭Trainium或Nvidia GPU"
+   ],
+   "display_title": "亞馬遜雲端服務（AWS）於12月1日宣布與Anthropic合作，首度讓企業在自有資料中心透過AI Factories與Bedrock部署Claude模型",
+   "core_fact": "亞馬遜雲端服務（AWS）與Anthropic於12月1日在AWS re:Invent大會宣布，企業客戶首度能在自有資料中心執行Claude，服務透過全代管的AI Factories與Bedrock提供，並同步推出可在客戶自有AWS基礎設施上執行代理的Claude Managed Agents for Amazon Bedrock。AI Factories由客戶提供電力與機房空間、AWS負責其餘軟硬體與維運，可搭配自研Trainium晶片或輝達GPU；系統採用新版Nitro v7硬體，隔離提示、輸出與上傳檔案。"
+  },
+  {
+   "theme": "ai",
+   "title": "What Happens When a Borrower Tells AI 'Still Too Much'?",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/loans/2026/what-happens-when-a-borrower-tells-ai-still-too-much/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/loans/2026/what-happens-when-a-borrower-tells-ai-still-too-much/",
+     "status": "ok",
+     "chars": 4188
+    }
+   ],
+   "date_evidence": "Wed, 02 Dec 2026 21:33:45 +0000",
+   "summary": "AI開始處理貸款紓困協商流程，LoanPro展示AI代理協助逾期借款人選擇紓困方案。",
+   "deep_facts": [
+    "信用分數低於620者45%在突發支出後延遲繳款，720分以上僅7%",
+    "42%次級信用消費者仍難恢復，超級優質客群僅13%",
+    "49%補足現金缺口者表示下一期薪水或帳單更難應付",
+    "Synthflow於11月25日說明其語音代理在到期日前後聯繫借款人"
+   ],
+   "display_title": "LoanPro宣布展示AI代理在同一對話中協助逾期借款人選定紓困方案並完成還款，PYMNTS調查顯示45%次級信用消費者遇突發支出後延遲繳款",
+   "core_fact": "PYMNTS於12月2日報導，貸款系統業者LoanPro宣布展示AI代理在同一段對話中協助逾期借款人選擇困難紓困方案並完成一筆還款，資格與金額由貸款機構政策決定、交易由借款人確認；Synthflow也在11月25日說明其語音代理會在到期日前後聯繫借款人並標記困難個案。PYMNTS Intelligence調查顯示，遭遇400美元以上突發支出者中，自報信用分數低於620的消費者有45%延遲繳款，720分以上者僅7%。"
+  },
+  {
+   "theme": "ai",
+   "title": "Finalytics.ai Brings Real-Time Personalization to AmeriCU Credit Union",
+   "source": "Finovate",
+   "source_tier": "T2",
+   "url": "https://finovate.com/finalytics-ai-brings-real-time-personalization-to-americu-credit-union/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://finovate.com/finalytics-ai-brings-real-time-personalization-to-americu-credit-union/",
+     "status": "ok",
+     "chars": 3709
+    }
+   ],
+   "date_evidence": "Wed, 02 Dec 2026 21:32:22 +0000",
+   "summary": "AmeriCU信用合作社採用Finalytics.ai的AI即時個人化平台。",
+   "deep_facts": [],
+   "display_title": "Finalytics.ai於12月2日宣布獲紐約資產約30億美元的AmeriCU信用合作社採用，以AI即時個人化決策引擎改造數位通路",
+   "core_fact": "專為信用合作社與社區銀行打造AI個人化與決策平台的Finalytics.ai於12月2日宣布，獲紐約大型信用合作社AmeriCU採用，為會員與潛在會員在瀏覽當下提供量身打造的指引、優惠與下一步行動。創辦人暨執行長McLaughlin指出，AmeriCU是以了解會員起家、資產規模達30億美元的信用合作社；Finalytics以信用合作社服務組織形式營運，已在20家信用合作社上線，其中10家資產逾40億美元，並有38個上線整合。"
+  },
+  {
+   "theme": "blockchain",
+   "title": "FDIC chair says insurance fund should not cover uninsured stablecoin-issuing bank failures",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003",
+     "status": "fail",
+     "chars": 0
+    },
+    {
+     "url": "https://www.bankingdive.com/news/united-fidelity-bank-failure-occ-gould-fdic-hill/876128/",
+     "status": "ok",
+     "chars": 6144
+    }
+   ],
+   "date_evidence": "Wed, 02 Dec 2026 10:37:26 +0000",
+   "summary": "FDIC主席希爾呼籲修正GENIUS法案，釐清倒閉穩定幣發行銀行的處理方式，存款保險基金不應承擔。",
+   "deep_facts": [
+    "存款保險基金第三季餘額1,635億美元，近期每季收益約30億美元",
+    "United Fidelity Bank倒閉估計造成存款保險基金18.3億美元損失",
+    "FDIC第三季提列準備使準備金率升至1.5%"
+   ],
+   "display_title": "美國聯邦存款保險公司（FDIC）主席希爾（Travis Hill）於12月1日在眾議院作證，呼籲修正GENIUS法案以避免動用規模1,635億美元的存款保險基金處理倒閉穩定幣發行機構",
+   "core_fact": "美國聯邦存款保險公司（FDIC）主席希爾於12月1日在眾議院金融服務委員會的審慎監理機關聽證會上，呼籲國會對GENIUS法案進行技術性修正，避免存款保險基金被用來支應倒閉穩定幣發行機構的清理成本。同場聽證聚焦資產約59億美元的United Fidelity Bank倒閉案，FDIC估計該案對存款保險基金造成18.3億美元損失；希爾指出基金第三季餘額達1,635億美元，近幾季每季約有30億美元收益。"
+  },
+  {
+   "theme": "blockchain",
+   "title": "Alpaca wins FINRA approval to custody and clear tokenized stocks",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/regulation/2026-12-02-alpaca-finra-approval-custody-clear-tokenized-stocks-449510",
+   "deep_dived": true,
+   "degraded": true,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/regulation/2026-12-02-alpaca-finra-approval-custody-clear-tokenized-stocks-449510",
+     "status": "fail",
+     "chars": 0
+    },
+    {
+     "url": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs",
+     "status": "fail",
+     "chars": 0
+    }
+   ],
+   "date_evidence": "Wed, 02 Dec 2026 16:50:18 +0000",
+   "summary": "Alpaca獲FINRA核准託管與清算數位資產證券，持有逾40億美元股票支撐代幣化股票。",
+   "deep_facts": [],
+   "display_title": "Alpaca於12月2日取得美國金融業監管局（FINRA）核准託管與清算數位資產證券，其代幣化股票背後持有的股票逾40億美元",
+   "core_fact": "券商基礎設施業者Alpaca於12月2日經CoinDesk與The Block報導，取得美國金融業監管局（FINRA）核准，可託管並清算數位資產證券，同時為券商合作夥伴持有代幣化股票及其對應的實體股票。報導指出Alpaca目前持有逾40億美元股票作為代幣化股票的背後資產，取得核准後可直接處理數位證券，有機會把代幣化股票帶給數百家券商與金融科技公司。"
+  },
+  {
+   "theme": "blockchain",
+   "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
+   "source": "CoinDesk",
+   "source_tier": "T1",
+   "url": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
+     "status": "fail",
+     "chars": 0
+    }
+   ],
+   "date_evidence": "Wed, 02 Dec 2026 15:52:58 +0000",
+   "summary": "EBA資料顯示三分之二MiCA持牌穩定幣閒置，USDC主導歐盟受監理穩定幣市場，歐元幣合計約1%。",
+   "deep_facts": [],
+   "display_title": "歐洲銀行管理局（EBA）於12月2日發布報告指出，約三分之二的MiCA持牌穩定幣處於閒置，美元穩定幣占歐盟受監理穩定幣市值逾95%",
+   "core_fact": "CoinDesk於12月2日報導，歐洲銀行管理局（EBA）資料顯示，依MiCA取得授權的穩定幣約有三分之二處於閒置狀態，市場由美元穩定幣主導，其中Circle發行的USDC居主要地位，占歐盟受監理穩定幣總市值逾95%，所有歐元計價穩定幣合計僅約1%。此前EBA已於11月示警去中心化金融門檻降低可能波及MiCA穩定幣，顯示監理機關正持續追蹤歐盟穩定幣市場的結構風險。"
+  }
+ ],
+ "search_log": {
+  "fixed_rss_sources": 17,
+  "mandatory_searches": {
+   "A": 10,
+   "B": 5,
+   "C": 3
+  },
+  "regional_supplement": 5,
+  "fdic_alt_lookup": 2,
+  "rss_failed": [
+   "Finextra",
+   "Fintech Futures",
+   "Fintech Nexus"
+  ],
+  "note": "A/B/C 搜尋皆執行，無審計窗內合格條目；台灣/香港/新加坡/中國/日本監管補搜各1次無結果"
+ }
+}

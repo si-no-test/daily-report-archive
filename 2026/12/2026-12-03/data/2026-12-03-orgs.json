@@ -1,0 +1,11 @@
+[
+ {"name":"美國貨幣監理署","url":"https://www.occ.gov","intro":"美國財政部轄下的聯邦銀行監理機關，負責核發與監理國家銀行執照。"},
+ {"name":"美國聯邦存款保險公司","url":"https://www.fdic.gov","intro":"美國聯邦存款保險機構，負責存款保險、銀行監理與倒閉銀行清理。"},
+ {"name":"跨河銀行","url":"https://www.crossriver.com","intro":"總部位於美國新澤西州的銀行，以替金融科技公司提供發卡、放款與支付服務聞名。"},
+ {"name":"亞馬遜雲端服務","url":"https://aws.amazon.com","intro":"亞馬遜旗下雲端運算服務商，提供運算、儲存與AI模型代管等服務。"},
+ {"name":"Anthropic","url":"https://www.anthropic.com","intro":"美國AI公司，開發Claude系列大型語言模型。"},
+ {"name":"Alpaca","url":"https://alpaca.markets","intro":"美國券商基礎設施業者，以應用程式介面提供股票與加密資產交易及保管服務。"},
+ {"name":"歐洲銀行管理局","url":"https://www.eba.europa.eu","intro":"歐盟銀行業監理機關，負責制定銀行監理技術標準並參與MiCA穩定幣監理。"},
+ {"name":"Nymbus","url":"https://nymbus.com","intro":"美國雲端銀行核心與數位銀行技術供應商，服務銀行與信用合作社。"},
+ {"name":"LoanPro","url":"https://www.loanpro.io","intro":"美國貸款管理與信貸平台軟體供應商。"}
+]

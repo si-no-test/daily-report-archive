@@ -1,0 +1,18 @@
+FINAL_URL: https://www.bankingdive.com/news/cross-river-fdic-terminates-2023-order-fintech-partners/876181/
+STATUS: ok
+CHARS: 2570
+---CONTENT---
+FDIC terminates Cross River consent order
+The 2023 enforcement action barred the frequent fintech partner from entering into new partnerships or offering new credit products without the agency’s approval.
+The Federal Deposit Insurance Corp. has ended a 2023 consent order it issued against Cross River Bank.
+The regulator offered no details in its termination notice , published Friday.
+The order, issued two days before the unrelated failure of Silicon Valley Bank, barred Cross River , a frequent fintech partner, from entering into any new partnerships with third parties or offering new credit products without the FDIC’s approval.
+Cross River failed to “establish and maintain internal controls, information systems, and prudent credit underwriting practices,” the FDIC said in March 2023, citing a consumer compliance report of examination two years earlier.
+A Cross River spokesperson told Banking Dive the Fort Lee, New Jersey-based lender “welcome[s] the FDIC’s decision.”
+“We have made significant investments in our compliance team, technology and processes, including working with our partners to build stronger data collection that is timely and accurate,” the spokesperson said.
+The order placed no limitations on the existing fintech partnerships Cross River held at the time, or the credit products it offered with partners, a bank spokesperson told Banking Dive in May 2023.
+“Regulatory scrutiny on banks in general is increasing and the events with [Silicon Valley Bank] will only expand those efforts with a specific focus on banks that support fintech,” Cross River CEO Gilles Gade said in a statement at the time. “Cross River is the largest of these banking institutions and as such, we have regulatory examiners reviewing some elements of our business on a continuous basis. We view our compliance capability as a strategic advantage and are proud to lead our industry in maintaining the highest levels of compliance, transparency, and responsibility.”
+The 2023 order flagged “unsafe and unsound” practices related to fair lending laws and regulations, the FDIC said.
+As part of the order, Cross River agreed to bolster its oversight and monitoring of internal controls, information systems, credit underwriting practices and internal audit systems related to consumer protection laws.
+The FDIC ordered the bank to submit a list of its credit products, as well as the credit products offered by the third parties it works with.
+The regulator also ordered the bank to submit a fair lending resources study, conducted by an independent third party .

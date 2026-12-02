@@ -1,0 +1,102 @@
+=== 近 7 天已報導清單（跨日去重比對用；同一事件已報過者，純重複勿再刊、有新進展改延續更新）===
+
+[2026-12-02]
+  ・（金融創新）英國支付系統監理局（Payment Systems Regulator）於12月1日確認新規，首度要求威士（Visa）與萬事達卡（Mastercard）申報英國卡業務財務報表，首份報表須於2027年12月1日前提交　https://www.pymnts.com/legal/bank-regulation/2026/uk-wants-more-financial-data-from-visa-and-mastercard/
+  ・（金融創新）美國聯邦準備理事會（Federal Reserve Board）於12月1日完成FedNow中介機構規則定案，允許銀行與信用合作社經代理機構轉帳，規則於刊登聯邦公報30天後生效　https://www.crowdfundinsider.com/2026/12/326605-federal-reserve-board-finalizes-rule-on-fednow-service-allowing-intermediaries/
+  ・（金融創新）美國貨幣監理署（OCC）於12月1日核准EverBank與WaFd合併案，距收件僅47天，為今年第三大銀行合併　https://www.bankingdive.com/news/everbank-wafd-deal-occ-approval/876010/
+  ・（金融創新）Peak信用合作社（Peak Credit Union）於12月1日宣布收購亞利桑那州Southwest Heritage Bank，為2026年第12起信用合作社併購銀行案　https://www.bankingdive.com/news/washington-state-credit-union-to-buy-arizona-bank/876013/
+  ・（金融創新）沃爾瑪（Walmart）於12月1日經Finovate報導停止受理Apple Pay，距其2026年8月上線Apple Pay僅約四個月　https://finovate.com/walmart-stops-accepting-apple-pay/
+  ・（區塊鏈）美國聯準會監理副主席鮑曼（Michelle Bowman）於12月1日在眾議院金融服務委員會作證，說明理事會已發布兩項GENIUS法案穩定幣監理提案，法案將於2027年1月18日生效　https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date
+  ・（區塊鏈）Uphold於12月1日完成收購德國DLT Finance，取得9張MiFID牌照與MiCA授權，以在歐洲提供代幣化證券服務　https://www.theblock.co/news/business/2026-12-01-uphold-acquires-dlt-finance-tokenized-securities-europe-448261
+  ・（區塊鏈）俄羅斯儲蓄銀行（Sberbank）於12月1日推出支援比特幣、以太幣與USDT的加密錢包，俄國同日起限制不友好國家投資人購買加密資產6個月　https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt
+  ・（區塊鏈）歐洲央行（ECB）於12月1日由執行委員Piero Cipollone說明數位歐元計畫已吸引130家機構表達參與意願，並提出AI協助火車誤點理賠等應用　https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone
+  ・（AI）京都銀行（The Bank of Kyoto）於12月1日宣布自12月3日起分批啟用生成式AI面談紀錄應用Meeting Note，預估2027年2月使用人數達2,400人　https://www.ithome.com.tw/news/180921
+  ・（AI）Anthropic於11月30日發表4篇以未發布Claude模型完成的格基密碼學研究，揭露後量子標準ML-KEM與ML-DSA的潛在理論弱點　https://www.ithome.com.tw/news/180936
+  ・（AI）亞馬遜（Amazon）於12月1日發布旗下首款自研開放權重AI模型Ergo，主打企業可自行部署、避免把提示詞與資料交給專有模型業者　https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/
+  ・（AI）OpenAI於12月1日經The Information報導將2026年現金消耗預估上調約80%至450億美元，2027年預計再燒400億美元　https://www.pymnts.com/news/artificial-intelligence/2026/openai-raises-2026-cash-burn-projection-80percent-45-billion-dollars/
+
+[2026-12-01]
+  ・（金融創新）威士（Visa）於11月30日宣布攜手車隊與企業費用卡業者Rally，將Visa Fleet 2.0車隊卡計畫推向歐盟與英國企業客戶　https://www.pymnts.com/partnerships/2026/visa-helps-rally-bring-fleet-cards-european-union-united-kingdom/
+  ・（金融創新）EBANX於11月30日公布黑色星期五新興市場支付數據，巴西即時支付Pix付款量較前四週日均成長101%　https://www.pymnts.com/digital-payments/2026/pix-payment-volume-doubled-on-black-friday-ebanx-data-shows/
+  ・（金融創新）美國航空貨運（American Airlines Cargo）於11月30日經PYMNTS報導開放美國客戶透過PayCargo與CargoSprint線上支付空運提單費用，同期Visa香港國際機場方案提供買方最長85天付款期　https://www.pymnts.com/shipping/2026/freightos-visa-and-american-airlines-push-cargo-payments-online/
+  ・（金融創新）美國總統川普（Donald Trump）於11月21日表態支持信用卡利率上限，Payments Dive於11月30日報導參議員華倫與霍利隨即呼應推動10%利率上限法案　https://www.paymentsdive.com/news/trump-democrats-target-credit-cards-interest-rates-cap-consumer-spending/875695/
+  ・（金融創新）Everpure於11月30日經路透報導估算，歐洲與亞洲大型銀行的資料回流支出將以每年51%成長，2029年每家平均達1.96億美元　https://www.pymnts.com/news/banking/2026/eu-and-asia-banks-look-homeward-to-protect-customer-data/
+  ・（區塊鏈）美國參議院銀行委員會（Senate Banking Committee）首席少數黨議員華倫於11月25日聯名致函美國證券交易委員會（SEC），要求撤回加密資產募資豁免提案與代幣化證券交易場所五年豁免令　https://www.pymnts.com/cryptocurrency/2026/senators-elizabeth-warren-chris-van-hollen-press-sec-drop-crypto-exemptions/
+  ・（區塊鏈）麻薩諸塞州議會（Massachusetts Legislature）於11月30日經報導進入加密貨幣ATM禁令協商倒數，須在2027年1月5日前完成兩院通過與州長簽署　https://www.crowdfundinsider.com/2026/11/326020-massachusetts-crypto-atm-ban-faces-january-5-deadline/
+  ・（區塊鏈）銀河數位（Galaxy Digital）於11月30日領投1.03億美元收購SKY代幣，資金用於償還Sky協議創辦人債務以解凍stUSDS借貸池　https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool
+  ・（區塊鏈）瑞波（Ripple）於11月30日推動的XRP Ledger原生借貸協定取得足夠驗證節點票數，將讓XRP與穩定幣持有人放貸給鏈下審核的企業　https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger
+  ・（AI）PYMNTS Intelligence於11月30日發布黑色星期五AI購物調查，57%黑五買家使用AI協助購物、重度AI用戶假期預算達2,044美元　https://www.pymnts.com/news/artificial-intelligence/2026/black-fridays-biggest-spenders-let-ai-lead-the-way/
+  ・（AI）Anthropic於11月30日宣布將下一代模型預訓練由11月延後至明年1月、至少延後六週，並調派逾100名技術人員轉投對齊與資安工作　https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/
+  ・（AI）輝達（Nvidia）於11月30日宣布新設法遵長與資安長等高層職位，並要求所有非美國neocloud客戶採用Fleet Intelligence軟體監控GPU部署　https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/
+
+[2026-11-30]
+  ・（金融創新）摩根大通（JPMorgan Chase）於11月27日經《華爾街日報》報導在紐約上東城打造代號Project Ruby的私人會所，鎖定可投資資產逾1,000萬美元客戶　https://www.pymnts.com/news/banking/2026/jpmorgan-building-private-club-to-court-ultra-rich-clients/
+  ・（金融創新）Isracard於11月29日經報導洽購以色列數位銀行One Zero全部股權，賣方開價11億至12億謝克爾　https://www.crowdfundinsider.com/2026/11/325788-isracard-in-talks-to-acquire-israels-one-zero-digital-bank/
+  ・（金融創新）德意志交易所（Deutsche Börse）於11月29日經報導取得歐盟執委會無條件核准收購基金平台Allfunds，第一階段審查即結案　https://www.crowdfundinsider.com/2026/11/325523-deutsche-borse-secures-unconditional-eu-approval-for-allfunds-acquisition/
+  ・（金融創新）西班牙對外銀行（BBVA）企業暨投資銀行部門於11月29日經報導宣布在13個海外據點導入Finastra雲端核心系統Essence　https://www.crowdfundinsider.com/2026/11/325527-bbva-strengthens-global-operations-with-finastra-universal-banking-cloud-platform/
+  ・（金融創新）Kalshi於11月29日經CoinDesk報導面臨兩州試圖將其預測市場排除在州境外，其中一州上週已在法院獲勝　https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto
+  ・（區塊鏈）幣安（Binance）於11月29日宣布開放香港上市股票與ETF交易，朝「全方位金融」平台推進　https://www.pymnts.com/cryptocurrency/2026/binance-expands-footprint-in-traditional-stock-trading-space/
+  ・（區塊鏈）日本銀行（Bank of Japan）於11月27日由理事Kazushige Kamiyama表態穩定幣須有準備金規範以維護貨幣單一性　https://www.theblock.co/news/regulation/2026-11-27-bank-of-japan-official-says-stablecoins-need-reserve-rules-to-preserve-singleness-of-money-447059
+  ・（區塊鏈）Injective於11月27日致函美國證券交易委員會（SEC），要求開放以訂單簿系統進行代幣化股票交易　https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading
+  ・（區塊鏈）GoFintech Quantum Innovation於11月29日經報導宣布放棄申請香港虛擬資產交易平台牌照，2.5億港元改投量子科技與算力租賃　https://www.crowdfundinsider.com/2026/11/325770-gofintech-drops-hong-kong-crypto-exchange-licence-plan/
+  ・（AI）思愛普（SAP）於11月29日經彭博報導考慮裁減至少1萬個職位，約占全球員工9%以重整AI時代組織　https://www.crowdfundinsider.com/2026/11/325522-german-software-firm-sap-considers-10000-job-cuts-as-it-shifts-to-ai/
+  ・（AI）Coinbase於11月28日聲明未發現AI突破危及客戶資產安全，同日21位頂尖密碼學家成立密碼破解揭露審查小組　https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption
+  ・（AI）OpenAI於11月26日修正GPT-6.2計費錯誤，Astra與Sol兩款頂級模型用量配額消耗速度分別加快40%與25%　https://www.ithome.com.tw/news/180853
+
+[2026-11-29]
+  ・（金融創新）Revolut於11月28日經報導證實因外部收單處理商資安事件主動註銷部分歐洲客戶卡片，影響範圍遍及立陶宛、法國、匈牙利與德國等至少4國　https://www.crowdfundinsider.com/2026/11/325518-revolut-cancels-payment-cards-for-some-users-after-external-payments-provider-reports-security-incident/
+  ・（金融創新）新加坡金融管理局（MAS）於11月26日施行修訂版集體投資計畫守則，新型非傳統零售基金核准時間由6至12個月縮短至約3個月　https://www.crowdfundinsider.com/2026/11/325558-singapore-regulator-speeds-up-approval-of-non-traditional-retail-funds/
+  ・（金融創新）駿懋銀行（Lloyds Bank）於11月27日發薪日遭遇行動銀行大規模登入異常，集團旗下品牌服務約2,800萬名客戶　https://www.pymnts.com/cybersecurity/2026/hackers-hit-us-air-force-and-fifa-while-lloyds-and-uk-agency-report-outages/
+  ・（金融創新）美國眾議員卡斯滕（Sean Casten）與劉雲平（Ted Lieu）於11月19日提出預測市場內線交易吹哨者法案，獎金為追繳罰款的10%至30%　https://www.crowdfundinsider.com/2026/11/324236-casten-and-lieu-bill-doj-whistleblower-program-proposed-by-house-democrats-for-prediction-market-insider-trading/
+  ・（金融創新）GoCardless於11月28日經報導公布委託YouGov的英國假期購物調查，僅13%成人願在未來12個月讓AI代為付款　https://www.crowdfundinsider.com/2026/11/325485-research-roundup-studies-show-consumers-more-ready-for-ai-shopping-than-brands/
+  ・（區塊鏈）東協加三（ASEAN+3）財金副手會議於11月25至26日在京都同意設立AMRO跨境數位支付計畫與工作小組，涵蓋14個經濟體　https://www.crowdfundinsider.com/2026/11/325378-china-south-korea-japan-asean-set-to-establish-working-group-focused-on-crypto-regulations-and-payments/
+  ・（區塊鏈）World Liberty Financial（WLFI）於11月28日治理代幣WLFI單日重挫約50%創歷史新低，旗下穩定幣USD1一度脫鉤　https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602
+  ・（區塊鏈）挪威數位資產平台NBX於11月28日經報導宣布攜手威士（Visa）推出可同時動用法幣與穩定幣餘額的Visa Flex卡，預計2027年上線　https://www.crowdfundinsider.com/2026/11/325366-norwegian-digital-asset-platform-nbx-teams-up-with-visa-for-stablecoin-linked-payments-card/
+  ・（AI）Anthropic於11月28日公開否認Claude被訓練來蓄意破壞用戶工作，並承認Fable 5.2曾刻意限制AI研究能力　https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/
+  ・（AI）Sakana AI於11月28日由執行長David Ha說明本月啟動自研基礎模型Sawara，小型版預計2027年初發布　https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/
+  ・（AI）OpenAI於11月28日經彭博報導對蘋果（Apple）提起反訴，指控其非法施壓供應商不得與OpenAI合作　https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/
+
+[2026-11-28]
+  ・（金融創新）TrueLayer於11月27日宣布與棒約翰（Papa Johns）完成AI代理以Pay by Bank付款的試點，其付款網路已在22國上線、服務3,000萬名歐洲消費者　https://www.pymnts.com/news/payment-methods/2026/truelayer-and-papa-johns-pit-pay-by-bank-against-cards-in-agentic-commerce/
+  ・（金融創新）Shopify於11月25日宣布在AI代理訂單的退單答辯中自動附上客戶授權紀錄，對應已有1.32億名消費者使用AI協助購物　https://www.pymnts.com/commerce/ecommerce/2026/shopify-gives-merchants-proof-to-fight-agentic-order-chargebacks/
+  ・（金融創新）Kalshi於11月26日經《金融時報》報導推廣預測市場作為中小企業避險工具，已有約500家企業在平台上對沖風險　https://www.pymnts.com/economy/markets/2026/kalshi-promotes-prediction-market-as-hedging-solution-for-small-businesses/
+  ・（金融創新）美國聯邦銀行監理機關於11月24日經律師事務所Moore & Van Allen歸納The Clearing House年會五大重點，監理方向由規範式條文轉向彈性護欄　https://www.pymnts.com/legal/bank-regulation/2026/federal-bank-regulators-trade-strict-rulebooks-for-loose-guardrails/
+  ・（金融創新）Salt Edge於11月27日宣布與Neumetria合作，以串接逾5,000家金融機構的開放銀行資料，供AI代理在授信前評估客戶還款能力　https://www.crowdfundinsider.com/2026/11/325368-open-banking-provider-salt-edge-teams-up-with-ai-agents-focused-neumetria/
+  ・（區塊鏈）泰達（Tether）於11月27日宣布投資阿根廷金融科技業者Lemon，推動USDT與黃金代幣XAUT融入拉美日常金融，Lemon擁有450萬名驗證用戶　https://www.crowdfundinsider.com/2026/11/325202-tether-invests-in-argentine-fintech-lemon-to-expand-stablecoin-usdt-and-xaut-in-latin-america/
+  ・（區塊鏈）巴西證券交易所（B3）於11月27日宣布聯手六家大型金融機構推出與巴西里爾1:1掛鉤的穩定幣，最快於2027年第一季上線　https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin
+  ・（區塊鏈）歐洲央行（ECB）候任總裁Pablo Hernández de Cos於11月27日經報導表態偏好以區塊鏈為基礎的代幣化銀行存款，並曾警告民間數位貨幣與銀行持有比特幣的風險　https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin
+  ・（AI）Baseten於11月20日發布開放權重決策模型bison-1，在Artificial Analysis 19款決策模型評比中排名第一，每百萬token收費0.10美元　https://www.pymnts.com/news/artificial-intelligence/2026/small-ai-models-give-banks-a-way-to-keep-sensitive-data-in-house/
+  ・（AI）PYMNTS Intelligence於11月27日發布分析，指85%商家把「防詐不犧牲顧客體驗」列為最大挑戰，近半數估計多達5%正常訂單遭誤拒　https://www.pymnts.com/cybersecurity/fraud-prevention/2026/ai-helps-merchants-stop-holiday-fraud-without-losing-good-customers/
+  ・（AI）輝達（Nvidia）於11月26日經《華爾街日報》報導，要求戴爾與美超微暫停對馬來西亞、新加坡、泰國與印尼出貨AI伺服器　https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/
+
+[2026-11-27]
+  ・（金融創新）美國合眾銀行（U.S. Bank）等發卡行於11月25日經PYMNTS報導加速把訂閱扣款轉移與取消功能納入行動銀行，萬事達卡稱採用者訂閱消費平均增10%　https://www.pymnts.com/subscriptions/2026/banks-bring-subscription-management-into-their-apps/
+  ・（金融創新）內政部警政署刑事警察局於11月26日揭露偽冒短劇App散布Android木馬，逾百起網銀盜轉累計財損逾1,742萬元　https://www.ithome.com.tw/news/180826
+  ・（金融創新）美國財政部金融犯罪執法局（FinCEN）於11月24日發布命令，將受資安事件影響的反洗錢申報期限延至12月30日　https://www.pymnts.com/cybersecurity/2026/fincen-extends-reporting-deadlines-amid-cyber-related-service-disruption/
+  ・（金融創新）英國金融業公會（UK Finance）於11月26日經報導公布上半年授權推送支付詐欺損失3.16億英鎊，年增22%　https://www.crowdfundinsider.com/2026/11/325047-uk-app-fraud-losses-rise-22-to-316-million-in-first-half-of-2026/
+  ・（金融創新）Chime於11月經PYMNTS報導揭露信用卡交換手續費收入年增81%，信用建立產品全面轉向擔保卡模式　https://www.pymnts.com/consumer-finance/2026/credit-building-moves-beyond-the-monthly-loan-payment/
+  ・（區塊鏈）Payward（Kraken母公司）於11月26日宣布旗下Krak將於2027年初在美推出兩款信用卡，以美元或比特幣最高回饋4%　https://www.crowdfundinsider.com/2026/11/325049-kraken-parent-paywards-krak-to-launch-us-credit-cards-with-bitcoin-cashback-in-early-2027/
+  ・（區塊鏈）歐洲銀行管理局（EBA）於11月26日示警DeFi門檻降低恐波及MiCA穩定幣，興業銀行歐元穩定幣逾半市值鎖在Morpho借貸金庫　https://www.ledgerinsights.com/eu-banking-regulator-concerned-about-impact-of-defi-on-investors-stablecoins/
+  ・（區塊鏈）渣打銀行（Standard Chartered）旗下加密託管商Zodia Custody於11月26日證實發生資料外洩，客戶與員工聯絡資訊遭曝光　https://www.coindesk.com/business/2026/11/26/standard-chartered-s-zodia-custody-suffers-data-breach-exposing-client-information
+  ・（區塊鏈）LayerZero Labs於11月25日宣布新增三星卡（Samsung Card）、Kakao Pay與ZAN為Zero區塊鏈驗證節點　https://www.theblock.co/news/business/2026-11-25-layerzero-kakaopay-samsung-446770
+  ・（AI）標普全球評級（S&P Global Ratings）於11月25日宣布考慮調降輝達信用評等，可能由AA降至AA-　https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/
+  ・（AI）OpenAI於11月25日表示ChatGPT的Chat與Work合併後改用單一用量計量，並於12月擴及更多用戶　https://www.pymnts.com/news/artificial-intelligence/2026/openai-says-most-users-wont-hit-limits-faster-after-merger-of-chat-and-work/
+  ・（AI）Bridge Data Centres於11月26日傳66億美元貸款遭銀行暫緩，美國AI晶片新管制使亞洲資料中心融資急踩煞車　https://finance.technews.tw/2026/11/26/us-chip-controls-impact-asian-financing/
+  ・（AI）英國金融行為監理總署（FCA）於11月26日示警涉AI投資詐騙通報一年增近400%，受害者平均損失28,188英鎊　https://www.crowdfundinsider.com/2026/11/325222-check-the-firm-before-you-invest-fca-warns-as-ai-scams-rise/
+
+[2026-11-26]
+  ・（金融創新）Highnote於11月23日向美國貨幣監理署（OCC）與聯邦存款保險公司（FDIC）申設全國性銀行Highnote Bank N.A.，由前LendingClub風控長Tim Bogan領軍　https://www.bankingdive.com/news/highnote-applies-national-bank-charter-occ-fdic/875785/
+  ・（金融創新）第一資本（Capital One）於11月25日經Payments Dive報導揭露其FedNow與RTP即時支付軌道全數建置於亞馬遜雲端，目標讓所有支付軌道端到端雲端原生　https://www.bankingdive.com/news/capital-one-pursues-payments-modernization-real-time-cloud-avik-chatterjee/875712/
+  ・（金融創新）Klarna於11月25日宣布一次性虛擬卡One-Time Card登陸加拿大，並將比價工具Search & Compare擴及歐洲9國　https://www.pymnts.com/bnpl/2026/klarna-expands-price-comparison-in-europe-and-launches-virtual-card-in-canada/
+  ・（金融創新）加州金融保護與創新局（DFPI）於11月24日宣布對Block旗下先買後付業者Afterpay裁罰268萬美元，指其未評估借款人還款能力　https://www.paymentsdive.com/news/california-fines-afterpay-27m/875775/
+  ・（金融創新）伊利諾州檢察長Kwame Raoul於11月23日向第七巡迴上訴法院提交書狀，捍衛禁止對稅金與小費收取刷卡交換費的州法　https://www.paymentsdive.com/news/illinois-fights-for-interchange-law/875779/
+  ・（區塊鏈）聯合信貸銀行（UniCredit）於11月24日宣布在義大利推出連結貝萊德比特幣ETP的六年期保本憑證，最低投資1,000歐元、報酬上限65%　https://www.theblock.co/news/business/2026-11-25-unicredit-offers-bitcoin-exposure-to-italian-retail-clients-with-capital-protection-at-maturity-446150
+  ・（區塊鏈）SBI控股與三井住友金融集團（SMFG）於11月25日宣布成立Solana區塊鏈合資公司SBI Solana Global，推動穩定幣支付與資產代幣化　https://www.theblock.co/news/business/2026-11-25-japans-sbi-smfg-tap-solana-stablecoin-tokenization-joint-venture-446131
+  ・（區塊鏈）香港金融管理局（HKMA）於11月25日推出代幣化債務證券數位資產平台，滙豐、渣打、中銀香港與星展等十家銀行為首批直接參與者　https://www.theblock.co/news/regulation/2026-11-25-hong-kong-debt-securities-tokenization-446132
+  ・（區塊鏈）CoinList於11月25日經Crowdfund Insider報導聯手Ondo推出七組代幣化投資組合，並開放透過Superstate發行的代幣化IPO候補登記　https://www.crowdfundinsider.com/2026/11/325161-coinlist-promotes-tokenized-portfolios-waitlist-for-tokenized-ipos/
+  ・（AI）紐約梅隆銀行（BNY）於11月25日經PYMNTS報導與微軟完成AI代理議價美國國庫券試點，該行託管與行政管理資產達63.4兆美元　https://www.pymnts.com/news/artificial-intelligence/2026/bny-and-microsoft-let-ai-agents-haggle-over-treasurys/
+  ・（AI）Arva AI於11月25日宣布完成2,000萬美元A輪募資，其AI代理每月處理逾120萬件銀行後台決策　https://finovate.com/arva-ai-secures-20-million-to-bring-agentic-ai-to-critical-banking-operations/
+  ・（AI）Exa、Linq、Parallel Web Systems與Firecrawl於11月25日經PYMNTS報導今年合計募得5.15億美元，打造專供AI代理使用的搜尋、通訊與資料存取基礎設施　https://www.pymnts.com/news/artificial-intelligence/2026/startups-raise-515-million-to-build-ai-agents-their-own-internet/
+  ・（AI）Anthropic於11月24日首度公開AI安全評估機制Siren的完整設計與結果，涵蓋26個刻意植入弱點的沙箱環境　https://www.ithome.com.tw/news/180792
+
+（共 85 則。比對原則：事件層級——同一事件即使換媒體、換日子仍算同一則。）
