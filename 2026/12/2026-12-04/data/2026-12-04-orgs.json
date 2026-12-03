@@ -1,0 +1,14 @@
+[
+ {"name":"Insurify","url":"https://insurify.com","intro":"美國線上保險比價平台，提供車險、住宅險等多家保險公司即時報價。"},
+ {"name":"The Zebra","url":"https://www.thezebra.com","intro":"美國保險比價市集，協助消費者比較車險與住宅險報價。"},
+ {"name":"Lemonade","url":"https://www.lemonade.com","intro":"以AI與數位流程經營的美國上市保險科技公司。"},
+ {"name":"mBank","url":"https://www.mbank.pl","intro":"2000年以純網路銀行起家的波蘭大型零售銀行，客戶遍及波蘭、捷克與斯洛伐克。"},
+ {"name":"USAA","url":"https://www.usaa.com","intro":"服務美國軍人、退伍軍人及其家屬的金融與保險集團。"},
+ {"name":"Perplexity","url":"https://www.perplexity.ai","intro":"美國AI搜尋與問答服務公司。"},
+ {"name":"KeyBank","url":"https://www.key.com","intro":"總部位於俄亥俄州克里夫蘭的美國大型區域銀行。"},
+ {"name":"美國商品期貨交易委員會（CFTC）","url":"https://www.cftc.gov","intro":"美國期貨、選擇權與交換等衍生性商品市場的聯邦主管機關。"},
+ {"name":"美國國家安全局（NSA）","url":"https://www.nsa.gov","intro":"美國負責訊號情報與國家資訊安全的聯邦機構。"},
+ {"name":"美國證券交易委員會（SEC）","url":"https://www.sec.gov","intro":"美國證券市場的聯邦主管機關。"},
+ {"name":"國際金融公司（IFC）","url":"https://www.ifc.org","intro":"世界銀行集團旗下專責投資民間部門的開發性金融機構。"},
+ {"name":"Euroclear","url":"https://www.euroclear.com","intro":"總部位於比利時的國際中央證券保管與結算機構。"}
+]

@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T07:14:01+08:00",
+ "counts": {
+  "ai": 3,
+  "blockchain": 3,
+  "innovation": 5
+ },
+ "items": [
+  {
+   "theme": "innovation",
+   "title": "Insurers Let AI Agents Shop for Coverage on Their Own Terms",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/insurers-let-ai-agents-shop-for-coverage-on-their-own-terms/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/insurers-let-ai-agents-shop-for-coverage-on-their-own-terms/",
+     "status": "ok",
+     "chars": 4979
+    }
+   ],
+   "date_evidence": "Thu, 03 Dec 2026 19:04:30 +0000",
+   "summary": "Insurify、The Zebra等保險比價平台向個人AI代理開放比價與投保，Buddy與Lemonade亦準備支援代理投保；49%有興趣的消費者願讓AI助理處理購買。",
+   "deep_facts": [
+    "The Zebra於11月10日以MCP開放定價引擎給第三方AI代理，代理比價時拿不到個資，直到消費者決定購買，且不觸發廣告與保險公司版位",
+    "Insurify曾於9月23日封鎖Meta的Muse，10月28日開放時要求代理須把報價與自負額、保額上限、投保資格綁定並表明身分、取得同意",
+    "Insurify經ChatGPT導流流量半年增151%、營收增212%；自述經AI對話得知Insurify的新客比例由2025上半年0.15%升至2026上半年5.7%",
+    "Lemonade第三季末客戶352萬人、年化有效保費15.5億美元，執行長稱系統已全面支援MCP"
+   ],
+   "display_title": "Insurify於10月28日起向個人AI代理開放逾120家保險公司即時報價，經ChatGPT導流的營收半年成長212%",
+   "core_fact": "PYMNTS於12月3日彙整美國保險科技業者開放AI代理投保的進展。Insurify於10月28日向個人AI代理開放其逾120家合作保險公司的即時報價，並要求代理必須把每筆報價與自負額、保額上限及投保資格綁在一起呈現、表明代理身分並取得消費者同意；在此之前，Insurify曾於9月23日封鎖Meta的Muse代理，理由是自動化抓取可能把報價剝成「裸價格清單」。比價平台The Zebra則於11月10日開放其定價引擎給第三方AI代理，代理在其安全環境內比價時拿不到任何個資，直到消費者決定購買。Insurify表示，經ChatGPT導流的流量在其2月上線後六個月內成長151%，營收成長212%。"
+  },
+  {
+   "theme": "innovation",
+   "title": "CFTC Proposes New Customer Protections as Retail Investors Flood Prediction Markets",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/economy/markets/2026/cftc-proposes-new-customer-protections-as-retail-investors-flood-prediction-markets/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
+     "status": "fail",
+     "chars": 0
+    },
+    {
+     "url": "https://www.pymnts.com/economy/markets/2026/cftc-proposes-new-customer-protections-as-retail-investors-flood-prediction-markets/",
+     "status": "ok",
+     "chars": 2984
+    }
+   ],
+   "date_evidence": "Thu, 03 Dec 2026 21:19:04 +0000",
+   "summary": "CFTC就預測市場與其他商品衍生品市場散戶參與增加，發布規則提案徵詢公眾意見。",
+   "deep_facts": [
+    "提案三類措施：指定合約市場與結算機構的行銷規範、獎勵方案標準、結算機構保護結算會員財產",
+    "提案刊登聯邦公報後開放60天意見",
+    "CFTC主席Selig指「迷你」等小面額合約帶動散戶參與增加",
+    "CFTC於10月已向白宮送出把事件合約納入交換定義並排除賭場式博弈商品的兩項規則"
+   ],
+   "display_title": "美國商品期貨交易委員會（CFTC）於12月3日發布預測市場散戶保護規則提案，公開徵詢意見60天",
+   "core_fact": "美國商品期貨交易委員會（CFTC）於12月3日發布新聞稿與規則制定提案預告（NPRM），針對預測市場及其他商品衍生品市場的散戶參與，提出三類保護措施：指定合約市場與衍生品結算機構的行銷規範、指定合約市場、結算機構與交換執行設施所提供獎勵方案的標準，以及要求結算機構保護其結算會員財產的措施。提案於刊登聯邦公報後開放60天公眾意見。CFTC主席Michael Selig指出，「迷你」合約等小面額商品問世後，散戶參與顯著增加，規範須在保護散戶與避免過度法遵成本之間取得平衡。"
+  },
+  {
+   "theme": "innovation",
+   "title": "mBank Pilots Mobile App Featuring Financial Compass and AI-Powered Assistant",
+   "source": "Finovate",
+   "source_tier": "T2",
+   "url": "https://finovate.com/mbank-pilots-mobile-app-featuring-financial-compass-and-ai-powered-assistant/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://finovate.com/mbank-pilots-mobile-app-featuring-financial-compass-and-ai-powered-assistant/",
+     "status": "ok",
+     "chars": 3482
+    }
+   ],
+   "date_evidence": "Thu, 03 Dec 2026 20:38:10 +0000",
+   "summary": "mBank向10萬名客戶試行含財務羅盤與AI助理mAssistant的新App。",
+   "deep_facts": [],
+   "display_title": "mBank於12月2日啟動新版行動App試點，開放10萬名客戶試用財務羅盤與AI助理mAssistant",
+   "core_fact": "波蘭零售銀行mBank於12月2日正式啟動新版行動App試點，開放10萬名客戶使用。新App主打兩大重點：一是「財務羅盤」，從資料與資金安全、財務緩衝、家庭保障、理性消費、負責任借貸與投資未來等面向評估用戶財務健康；二是AI助理mAssistant，讓客戶以自然語言直接說出需求，不必在多個畫面間切換。mBank委託SW Research的調查顯示，十個波蘭人中有九個知道自己帳戶有多少錢，但不到一半對財務狀況感到安心。mBank在波蘭、捷克與斯洛伐克擁有逾600萬名客戶。"
+  },
+  {
+   "theme": "innovation",
+   "title": "USAA pursues physical expansion",
+   "source": "Banking Dive",
+   "source_tier": "T2",
+   "url": "https://www.bankingdive.com/news/usaa-bank-pursues-physical-expansion-branches-military-bases/876270/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.bankingdive.com/news/usaa-bank-pursues-physical-expansion-branches-military-bases/876270/",
+     "status": "ok",
+     "chars": 4713
+    }
+   ],
+   "date_evidence": "Thu, 03 Dec 2026 10:10:44 -0500",
+   "summary": "USAA計畫每年在軍事基地開設4至5家分行。",
+   "deep_facts": [],
+   "display_title": "美國聯合服務汽車協會銀行（USAA Bank）宣布自2027年起每年在軍事基地新設4至5家分行，鎖定約1,430萬名會員的面對面需求",
+   "core_fact": "Banking Dive於12月3日報導，USAA Bank金融中心助理副總裁Patrick Barry表示，USAA計畫自2027年起每年在軍事基地內開設4至5處據點，且「在可預見的未來」持續進行。這些「體驗中心」面積約1,000平方英尺、每處約配置5名員工。USAA服務現役軍人、退伍軍人及其家屬，會員約1,430萬名，銀行資產約1,039億美元；USAA目前僅有4處據點，2016年曾宣布自2017年起關閉17處分行以專注數位與ATM服務。"
+  },
+  {
+   "theme": "innovation",
+   "title": "How PayPal is wooing merchants",
+   "source": "Payments Dive",
+   "source_tier": "T2",
+   "url": "https://www.paymentsdive.com/news/how-paypal-is-wooing-merchants/876278/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.paymentsdive.com/news/how-paypal-is-wooing-merchants/876278/",
+     "status": "ok",
+     "chars": 4506
+    }
+   ],
+   "date_evidence": "Thu, 03 Dec 2026 10:18:00 -0500",
+   "summary": "PayPal財務長兼營運長說明其改造商家合作方式。",
+   "deep_facts": [],
+   "display_title": "貝寶（PayPal）於12月2日說明今年已改造50家頂級商家結帳體驗，2027年年中起擴及歐洲前25大商家",
+   "core_fact": "PayPal即將離任的財務長兼營運長Jamie Miller於12月2日在瑞銀全球科技與AI大會上表示，PayPal今年聚焦改造50家頂級商家客戶的結帳體驗，相關工作將持續到明年年中，並計畫於2027年起把同樣的改善擴及歐洲前25大商家。改善重點包括降低消費者登入PayPal的摩擦（含生物辨識登入）、優化PayPal在線上與實體結帳頁的呈現方式，並搭配先買後付融資、共同行銷回饋與部分獨家條件。PayPal今年在新任執行長Enrique Lores領導下裁減2,000名員工並重組為三大事業體。"
+  },
+  {
+   "theme": "ai",
+   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+   "source": "TechCrunch",
+   "source_tier": "T2",
+   "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+     "status": "ok",
+     "chars": 2111
+    }
+   ],
+   "date_evidence": "Wed, 02 Dec 2026 19:29:16 +0000",
+   "summary": "Perplexity遭以開源框架Cairn執行的自主AI攻擊，企圖竊取雲端憑證。",
+   "deep_facts": [
+    "攻擊者先花數天蒐集憑證，再大量發送提權嘗試，目標是劫持Perplexity的Amazon Bedrock帳號",
+    "Perplexity找到一台對外暴露的指揮控制伺服器，因而掌握完整攻擊全貌",
+    "至少另有兩家未具名公司（Company A、B）遭類似攻擊，目標皆為可存取前沿模型的帳號"
+   ],
+   "display_title": "Perplexity於12月2日公布遭自主AI代理攻擊的事後檢討報告，攻擊者以開源框架Cairn企圖竊取Amazon Bedrock存取權",
+   "core_fact": "AI搜尋公司Perplexity於12月2日發布詳細事後檢討報告，說明11月第一週遭受一波由AI驅動、持續不斷的網路攻擊。攻擊者先花數天悄悄蒐集憑證，接著大量發送提權嘗試，目標是劫持Perplexity的Amazon Bedrock帳號以使用頂尖AI模型；攻擊使用名為Cairn的開源攻擊框架，與近期造成多起事件的Artex框架類似。依iThome報導，攻擊流量於11月2日達到高峰，短短13分鐘發出約4.8萬次請求。Perplexity找到一台對外暴露的指揮控制伺服器，因而掌握完整攻擊全貌，並指出至少另有兩家未具名公司遭到同類攻擊，最終成功擋下。"
+  },
+  {
+   "theme": "ai",
+   "title": "行政院推打詐綱領3.0，擬擴大AI應用於165受理、事證蒐整及跨案分析",
+   "source": "iThome",
+   "source_tier": "T1",
+   "url": "https://www.ithome.com.tw/news/180996",
+   "deep_dived": true,
+   "degraded": true,
+   "fetch_log": [
+    {
+     "url": "https://www.ithome.com.tw/news/180996",
+     "status": "fail",
+     "chars": 1432
+    },
+    {
+     "url": "https://udn.com/news/story/6656/9881239",
+     "status": "fail",
+     "chars": 733
+    }
+   ],
+   "date_evidence": "2026-12-03  02:12:26",
+   "summary": "行政院院會通過打詐綱領3.0，擴大AI應用並訂詐欺案件數降15%、財損降30%目標。",
+   "deep_facts": [],
+   "display_title": "行政院於12月3日院會通過打詐綱領3.0，擴大AI應用於165受理與跨案分析，目標詐欺案件數至少降15%",
+   "core_fact": "行政院於12月3日院會通過「新世代打擊詐欺策略行動綱領3.0」，宣示擴大AI在打詐工作上的應用，涵蓋165受理、事證蒐整與跨案分析，利用AI輔助偵查以減輕第一線執法人員負擔；另一方面以AI對抗AI，結合公私協力從源頭阻斷詐騙訊息並降低個資外洩風險。新版綱領以2.0為比較基準，訂下詐欺案件數至少下降15%、財損金額至少下降30%的量化總指標。"
+  },
+  {
+   "theme": "ai",
+   "title": "From Experimentation to Execution: KeyBank's Approach to Scaling AI",
+   "source": "Finovate",
+   "source_tier": "T2",
+   "url": "https://finovate.com/from-experimentation-to-execution-keybanks-approach-to-scaling-ai/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://finovate.com/from-experimentation-to-execution-keybanks-approach-to-scaling-ai/",
+     "status": "ok",
+     "chars": 2762
+    }
+   ],
+   "date_evidence": "Thu, 03 Dec 2026 19:09:33 +0000",
+   "summary": "KeyBank分享AI從試驗走向規模化執行的做法。",
+   "deep_facts": [],
+   "display_title": "KeyBank於12月3日經Finovate分享從AI試驗走向規模化的做法，以大型語言模型改造客服中心並延續逾300項自動化流程成果",
+   "core_fact": "Finovate於12月3日發布FinovateFall 2026紐約場的訪談，前KeyBank業務科技主管Michael Reynolds說明該行如何把AI從試驗推向規模化執行：以大型語言模型現代化客服中心作業、加速後台流程，並為客戶提供更快且更準確的回應。Reynolds曾領導KeyBank服務數位化團隊，自2019年起交付逾300項自動化流程，已於2026年11月轉任富國銀行數位產品經理總監。KeyBank約有950家分行遍及15州，母公司KeyCorp截至2026年9月30日資產為1,930億美元。"
+  },
+  {
+   "theme": "blockchain",
+   "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
+   "source": "CoinDesk",
+   "source_tier": "T1",
+   "url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
+   "deep_dived": true,
+   "degraded": true,
+   "fetch_log": [
+    {
+     "url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
+     "status": "fail",
+     "chars": 0
+    },
+    {
+     "url": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography",
+     "status": "fail",
+     "chars": 78
+    }
+   ],
+   "date_evidence": "Thu, 03 Dec 2026 10:27:34 +0000",
+   "summary": "美國政府呼籲加速遷移抗量子加密，比特幣跌至約5.2萬美元。",
+   "deep_facts": [],
+   "display_title": "美國國家安全局（NSA）等聯邦機構呼籲加速遷移抗量子加密，比特幣於12月3日一度重挫至約5.2萬美元、創28個月新低",
+   "core_fact": "美國政府於12月3日前後呼籲加速遷移至抗量子加密，CoinDesk報導指出NSA與Cloudflare的警示加劇了外界對加密資產底層密碼學的疑慮，比特幣當日由午夜起下跌9.8%至約53,100美元，一度跌至約52,000美元、為2024年8月以來最低；The Block指出比特幣重挫15%、市場清算金額逾20億美元。Cointelegraph報導有8家科技公司支持加速推出美國密碼學標準，因聯邦機構表示AI的發現已影響部分使用中的系統。Bitcoin Core開發者隨後承諾於2027年1月底前提出抗量子修補提案。"
+  },
+  {
+   "theme": "blockchain",
+   "title": "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
+   "deep_dived": true,
+   "degraded": true,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
+     "status": "fail",
+     "chars": 0
+    },
+    {
+     "url": "https://www.crowdfundinsider.com/2026/12/327030-remarks-at-the-investor-advisory-committee-meeting/",
+     "status": "fail",
+     "chars": 4238
+    }
+   ],
+   "date_evidence": "Thu, 03 Dec 2026 17:50:49 +0000",
+   "summary": "SEC主席艾金斯表示將推進更廣泛的代幣化證券規則制定。",
+   "deep_facts": [],
+   "display_title": "美國證券交易委員會（SEC）主席艾金斯（Paul Atkins）於12月3日表態將在未來數月推動更廣泛的代幣化證券規則制定",
+   "core_fact": "The Block於12月3日報導，美國證券交易委員會（SEC）主席艾金斯（Paul Atkins）表示，該會正準備在未來數月推進更廣泛的代幣化證券規則制定。同日，造市商Wintermute宣布加入Alpaca的交易基礎設施網路，以全年無休（24/7）方式鑄造與贖回代幣化美股，顯示代幣化股票的發行與流動性供給正在擴大，監理規則的明確化成為市場下一步發展的關鍵。"
+  },
+  {
+   "theme": "blockchain",
+   "title": "Turkey's Yapi Kredi issues $100m digital green bond on Euroclear's D-FMI",
+   "source": "Ledger Insights",
+   "source_tier": "T2",
+   "url": "https://www.ledgerinsights.com/turkeys-yapi-kredi-issues-100m-digital-green-bond-on-euroclears-d-fmi/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.ledgerinsights.com/turkeys-yapi-kredi-issues-100m-digital-green-bond-on-euroclears-d-fmi/",
+     "status": "fail",
+     "chars": 1432
+    }
+   ],
+   "date_evidence": "Thu, 03 Dec 2026 19:14:46 +0000",
+   "summary": "Yapi Kredi發行1億美元數位綠色債券，由IFC認購，五年期SOFR+2.52%。",
+   "deep_facts": [],
+   "display_title": "土耳其Yapi Kredi銀行（Yapi Kredi）於上週在Euroclear的D-FMI平台發行1億美元數位綠色債券，由國際金融公司（IFC）認購",
+   "core_fact": "Ledger Insights於12月3日報導，土耳其Yapi Kredi銀行上週發行1億美元數位綠色債券，由世界銀行集團旗下國際金融公司（IFC）認購。這檔五年期數位原生債券以SOFR加2.52%計價，透過Euroclear的分散式帳本基礎設施D-FMI發行，花旗擔任配售代理及發行與付款代理，並採當日交割。Yapi Kredi表示這是土耳其首檔數位綠色債券；此前同一平台的兩檔土耳其數位債券分別由Türkiye İş Bankası與Akbank發行，各為1億美元，亦皆由IFC認購。"
+  }
+ ],
+ "notes": {
+  "searches": "[A]10條、[B]5條、[C]3條各執行一次，均無審計窗內合格新條目；第三節各地監管補搜6條（台灣、香港、日本、歐洲、新加坡、中國）無合格結果",
+  "sec_alt_fetch": "Crowdfund Insider 替代頁腳本判 ok 但正文為SEC申報摘要、非本事件內文，依1-b定義改記 fail",
+  "dedup_skipped": "FedNow cross-border（Payments Dive 12-03）與12-02已報導之FedNow中介機構規則為同一事件，未選入；Alpaca/Wintermute 僅於SEC案一句帶過"
+ }
+}

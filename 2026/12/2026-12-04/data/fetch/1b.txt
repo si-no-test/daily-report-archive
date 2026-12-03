@@ -1,0 +1,20 @@
+FINAL_URL: https://www.pymnts.com/economy/markets/2026/cftc-proposes-new-customer-protections-as-retail-investors-flood-prediction-markets/
+STATUS: ok
+CHARS: 2984
+---CONTENT---
+CFTC Proposes New Customer Protections as Retail Investors Flood Prediction Markets
+The Commodity Futures Trading Commission (CFTC) is seeking public comment on a rule that would provide better protections for retail customers participating in prediction markets and other commodity derivates markets, the regulator said in a press release and a notice of proposed rulemaking (NPRM) issued Thursday (Dec. 3).
+These amendments to its existing rules were prompted by the growth of retail participation in markets regulated by the CFTC, according to the release.
+The proposed customer protection measures include marketing regulations for designated contract markets and derivatives clearing organizations; standards for incentive programs offered by designated contract markets, derivatives clearing organizations and swap execution facilities; and measures to ensure derivatives clearing organizations protect their clearing members’ property, per the release.
+The CFTC will accept comments on the NPRM for 60 days after its publication in the Federal Register.
+“We’ve seen increased retail participation in the commodity derivatives markets with the advent of ‘minis’ and other lower-denominated contracts,” CFTC Chairman Michael S. Selig said in the release. “The CFTC must ensure that its regulations account for this increasing retail participation through rules that adequately protect such participants and the markets without imposing unnecessary or excessive compliance costs on registrants.”
+It was reported in October that the CFTC was moving to write its claim of authority over prediction markets directly into federal regulations.
+The regulator sent the White House two proposed rules that would reshape the regulatory definition of a “swap” around event contracts by explicitly including event contracts within the definition of swaps and by excluding “casino-style gambling products” from that definition.
+The CFTC said in March that it aimed to clear the path for a prediction market boom by seeking public comment on whether it should amend or issue new regulations governing event contracts traded on prediction markets and by reminding designated contract markets of their obligations under current regulations.
+Selig said at the time in a press release that the CFTC aimed to “promote responsible innovation in our derivatives markets.”
+“This begins the process of new rulemaking grounded in a rational and coherent interpretation of the Commodity Exchange Act, while reassuring the American people that the CFTC will exercise its exclusive jurisdiction over prediction markets,” Selig said.
+Cognition Reaches $78 Billion Valuation in Third Funding Round This Year
+Checkers & Rally’s AI Cuts Crew Handoffs in Half
+CFTC Proposes New Customer Protections as Retail Investors Flood Prediction Markets
+Meta Rethinks Shelved Hardware Devices Thanks to Muse
+Commodity Futures Trading Commission , consumer protection , News , prediction markets , PYMNTS News , What's Hot

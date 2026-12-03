@@ -1,0 +1,6 @@
+FINAL_URL: https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography
+STATUS: fail
+CHARS: 78
+NOTE: 正文過短（<1500 字元），可能是殼頁/摘要頁
+---CONTENT---
+NSA urges immediate shift to quantum-resistant security after AI breakthroughs

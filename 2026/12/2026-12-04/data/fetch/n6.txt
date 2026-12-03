@@ -1,0 +1,11 @@
+FINAL_URL: https://www.ledgerinsights.com/turkeys-yapi-kredi-issues-100m-digital-green-bond-on-euroclears-d-fmi/
+STATUS: fail
+CHARS: 1432
+NOTE: 正文過短（<1500 字元），可能是殼頁/摘要頁
+---CONTENT---
+Last week Yapi Kredi issued a $100 million digital green bond that was bought by the World Bank’s International Finance Corporation (IFC). The five year digitally native note was issued at SOFR +2.52% via Euroclear’s D-FMI distributed ledger infrastructure. Citi acted as placement agent as well as issuing and paying agent for the digitally native note (DNN), with same day settlement.
+“The transaction demonstrates how digital bond technology can enhance the efficiency, transparency and accessibility of capital markets, while creating a scalable pathway for innovative thematic financing in Türkiye,” Yapi Kredi said in a statement.
+The bank said this was Turkey’s first digital green bond. Two earlier Turkish digital bonds used the same D-FMI platform. Both were bought by the IFC and both had a thematic purpose. In mid 2025 Türkiye İş Bankası launched a $100 million digital bond to finance small and medium enterprises and farmers affected by the 2023 Turkish earthquake. Later in the year Akbank issued another $100 million digital bond to fund female-owned SMEs and mortgages for women.
+Want the full story? Pro subscribers get complete articles, exclusive industry analysis, and early access to legislative updates that keep you ahead of the competition. Join the professionals who are choosing deeper insights over surface level news.
+Image Copyright: JHVEPhoto, Deposit Photos
+Facebook X Reddit Email LinkedIn WhatsApp
