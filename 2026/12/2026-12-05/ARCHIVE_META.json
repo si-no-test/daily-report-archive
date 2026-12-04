@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-05",
+  "archived_at": "2026-12-04T23:15:28Z",
+  "source_repo": "si-no-test/financial-daily-report",
+  "source_commit": "07f4dec35a65b9a5600e62da2194307ee606b468",
+  "archive_repo": "si-no-test/daily-report-archive",
+  "mode": "PROD",
+  "test_mode": false,
+  "file_count": 36,
+  "total_bytes": 927224,
+  "files": [
+    {
+      "path": "data/2026-12-05-candidates.txt",
+      "bytes": 55405,
+      "sha256": "147c29752299e76feff57843e524b41d57f71dcbd469d0fdadf257d397fb47ae"
+    },
+    {
+      "path": "data/2026-12-05-glossary.json",
+      "bytes": 2357,
+      "sha256": "d9a1d52ac19cecdc798db4360bed4686734f3eb7a329116ce727946e3d143b52"
+    },
+    {
+      "path": "data/2026-12-05-manifest.txt",
+      "bytes": 3460,
+      "sha256": "91d7006d90cb3bdad2076822f8785604f70a76c37299b649c7940b18fa37c2b6"
+    },
+    {
+      "path": "data/2026-12-05-orgs.json",
+      "bytes": 1942,
+      "sha256": "64bed578960b53f35b1c2f064bd01802af72c3217c1eb1be7a7e684369f0d69d"
+    },
+    {
+      "path": "data/2026-12-05-topic-cases.json",
+      "bytes": 1976,
+      "sha256": "d8b139b480632df02fe8a5116eca7aa1c2d787a6bf07aab81ca4e309f910ad4d"
+    },
+    {
+      "path": "data/2026-12-05-topic-decisions.json",
+      "bytes": 1421,
+      "sha256": "1acf5962349b461b32fac6f14f3c149182954bc0ce37f57b8fca7db20074cb17"
+    },
+    {
+      "path": "data/2026-12-05.json",
+      "bytes": 18490,
+      "sha256": "8493df848736bd5627085aba9cd9bcdcbedc50b1ace6dd100fca6526270bb5ce"
+    },
+    {
+      "path": "data/collect_stdout.txt",
+      "bytes": 55635,
+      "sha256": "3fce589652d05a31ae27af8386a425b7decc02ad96f6177bcd0e30f6f9edc0f3"
+    },
+    {
+      "path": "data/fetch/c1.txt",
+      "bytes": 3056,
+      "sha256": "6f62077f0db8c9aa9912d71a5d35239f99bf138be30785f3989d0cff7cbcd6fa"
+    },
+    {
+      "path": "data/fetch/c2.txt",
+      "bytes": 3074,
+      "sha256": "a55daeada7b8b6fc7d3696f8720ca710ecb682095b1cfa13703755bf45981bf3"
+    },
+    {
+      "path": "data/fetch/c3.txt",
+      "bytes": 199,
+      "sha256": "0b1547291461c3df73d729a5ef046fc0e1cb9d4b9071eeb7af7ccff20a2b78f4"
+    },
+    {
+      "path": "data/fetch/c3b.txt",
+      "bytes": 211,
+      "sha256": "048d867613e188ed93da7ef072f1f88805fd9a4781f2637046f804ae58ab7384"
+    },
+    {
+      "path": "data/fetch/c4.txt",
+      "bytes": 5029,
+      "sha256": "f50046f9edcd386437c06b4202d2015a5a02ece3a6dee1beb9a0f09ebaba3e01"
+    },
+    {
+      "path": "data/fetch/c5.txt",
+      "bytes": 4131,
+      "sha256": "45dcc48a3db170eaf8df73302cc9e2ee22f196725ed0574857919621b56a64a1"
+    },
+    {
+      "path": "data/fetch/c6.txt",
+      "bytes": 197,
+      "sha256": "22e6eb98bf5c183c7595590178a54a3df805c40e6e7355b77012235607459928"
+    },
+    {
+      "path": "data/fetch/c6b.txt",
+      "bytes": 201,
+      "sha256": "dfb75cda2f53cca2883755a3574f7fac173b4c02a1bc3e8f956c468f3aa012d1"
+    },
+    {
+      "path": "data/fetch/n1.txt",
+      "bytes": 153,
+      "sha256": "eb8e2bfadbb54a3acee55c4a0ed645e8cd4bc86aecd6f5e18bea028bb7ba456e"
+    },
+    {
+      "path": "data/fetch/n2.txt",
+      "bytes": 146,
+      "sha256": "9caa0cc47fc39ecaa76ff155fa2d3ca83c533a0d8b97a3c61a6663e7dd28d7a9"
+    },
+    {
+      "path": "data/fetch/n3.txt",
+      "bytes": 175,
+      "sha256": "eeda7694d4b786e8b823e9237cc312cf35e06d5f9b62c69bedebaec8ebc039c8"
+    },
+    {
+      "path": "data/fetch/n4.txt",
+      "bytes": 4927,
+      "sha256": "344658fc2bef41ad5511b5339d4fa05b5aa289e994c7aae0250fa4ce86debb37"
+    },
+    {
+      "path": "data/fetch/n5.txt",
+      "bytes": 5155,
+      "sha256": "6eb162974b5f53c3451f5585c323bd23db4f67028d26657db0612b47023ab105"
+    },
+    {
+      "path": "data/fetch/n6.txt",
+      "bytes": 5364,
+      "sha256": "324d16a6fbf427514b3185ad38f4c07b785ef0da595bf32ed0e0e20a0c3b4206"
+    },
+    {
+      "path": "outbox/2026-12-05-archive.html",
+      "bytes": 98663,
+      "sha256": "05474d317df99345c85ca034865b36e5031e3b58c6ab529c08b65dbf9825d793"
+    },
+    {
+      "path": "outbox/2026-12-05-email.html",
+      "bytes": 11301,
+      "sha256": "1a52fcc67820150905ce05901f5602459f56d14e030f7d9e1b267134465c49c7"
+    },
+    {
+      "path": "published/2026-12-05.html",
+      "bytes": 555,
+      "sha256": "4e6e2d11124391b9d40dffcecce0b8535beb785467921c98549b7f119a4f99c9"
+    },
+    {
+      "path": "published/2026-12-05/ai.html",
+      "bytes": 37503,
+      "sha256": "720e189a839879bbf00f51c6ee7fdcffcb6bc80db1100b4008ad32a25cf7ce1a"
+    },
+    {
+      "path": "published/2026-12-05/blockchain.html",
+      "bytes": 41388,
+      "sha256": "8782e65911f7b68a5475cc16c78d526db726b80590ef3ba63c573f30fe5ebc47"
+    },
+    {
+      "path": "published/2026-12-05/index.html",
+      "bytes": 23453,
+      "sha256": "b81ba0dff2c2546c2549f870b144276c04bab1792ccee00e1336a2011da47a9b"
+    },
+    {
+      "path": "published/2026-12-05/innovation.html",
+      "bytes": 56662,
+      "sha256": "834ee931b939a9f1e4367ca01068db2d93fe615cb7a10d2b75fe9dde4f5c250e"
+    },
+    {
+      "path": "published/glossary.html",
+      "bytes": 441610,
+      "sha256": "3c1c275f21112cae91a6732dd2e06669676ba4f2a77357f4dd500d1693ae9100"
+    },
+    {
+      "path": "published/index.html",
+      "bytes": 792,
+      "sha256": "2f934d9652d8e333efc418cce37c14ec6be7c9619e429dcc6d0587fed7669dab"
+    },
+    {
+      "path": "published/latest.html",
+      "bytes": 555,
+      "sha256": "4e6e2d11124391b9d40dffcecce0b8535beb785467921c98549b7f119a4f99c9"
+    },
+    {
+      "path": "published/topics/cftc-event-contracts-swap-rulemaking.html",
+      "bytes": 3359,
+      "sha256": "1ae2e4d069c304a990c0efdd7a4f6236ce654cdc788d93a2c22fedcb0522cd1e"
+    },
+    {
+      "path": "published/topics/uk-financial-pqc-migration.html",
+      "bytes": 1566,
+      "sha256": "a17c1e186b15752934d979a14121729fbc9fdadf07458854a1c7a4ea585f01d1"
+    },
+    {
+      "path": "source/2026-12-05-report.txt",
+      "bytes": 34317,
+      "sha256": "6722bfaeccca348a907bce0508cadb048abf3ed21787deaefef637d851b9f304"
+    },
+    {
+      "path": "source/2026-12-05-summary.txt",
+      "bytes": 2796,
+      "sha256": "e20abc619651422b3c8edb7520692c53fa55e5ada44943db8234df09763cbc80"
+    }
+  ]
+}

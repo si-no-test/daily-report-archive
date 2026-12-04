@@ -1,0 +1,11 @@
+[
+ {"action":"create","topic_id":"uk-financial-pqc-migration","title":"英國金融業後量子密碼遷移監理推進","theme":"innovation","keywords":["英格蘭銀行","後量子密碼","系統韌性委員會","PQC","Bank of England"],
+  "headline":"英格蘭銀行於12月2日首屆系統韌性委員會要求銀行盡快遷移後量子密碼",
+  "one_line_update":"英格蘭銀行12月2日召集銀行與金融市場基礎設施業者執行長，要求盡快改用後量子密碼，新設的系統韌性委員會以對抗AI驅動網攻為宗旨。",
+  "source_title":"Bank of England Presses Lenders to Adopt Post-Quantum Cryptography Fast","source_url":"https://www.pymnts.com/cybersecurity/2026/bank-of-england-presses-lenders-adopt-post-quantum-cryptography-fast/"},
+ {"action":"match","topic_id":"cftc-event-contracts-swap-rulemaking",
+  "headline":"CFTC於12月4日發布事件合約公共利益審查最終規則",
+  "one_line_update":"CFTC 12月4日定案事件合約公共利益審查框架並廢止州政府援引的舊規，Kalshi稱州政府禁令主要論據已被移除，加州則於12月2日對Kalshi提告。",
+  "source_title":"Kalshi Says CFTC Rule Upends State Bans on Sports Event Contracts","source_url":"https://www.pymnts.com/economy/markets/2026/kalshi-says-cftc-rule-upends-state-bans-on-sports-event-contracts/"},
+ {"action":"skip"},{"action":"skip"},{"action":"skip"},{"action":"skip"}
+]

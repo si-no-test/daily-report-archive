@@ -1,0 +1,15 @@
+[
+ {"name":"英格蘭銀行","url":"https://www.bankofengland.co.uk","intro":"英國中央銀行，負責貨幣政策、金融穩定與銀行審慎監理。"},
+ {"name":"Kalshi","url":"https://kalshi.com","intro":"受美國商品期貨交易委員會監管的預測市場平台，提供事件合約交易。"},
+ {"name":"美國運通","url":"https://www.americanexpress.com","intro":"美國大型發卡機構與卡組織，同時經營發卡、收單與支付網路。"},
+ {"name":"道明銀行集團","url":"https://www.td.com","intro":"加拿大大型銀行集團，在美國東岸經營零售銀行網絡。"},
+ {"name":"臺灣證券交易所","url":"https://www.twse.com.tw","intro":"臺灣集中交易市場的經營機構，負責上市公司掛牌與相關自律規範。"},
+ {"name":"OpenAI","url":"https://openai.com","intro":"美國AI研究與產品公司，開發GPT系列模型與ChatGPT。"},
+ {"name":"DoorDash","url":"https://www.doordash.com","intro":"美國大型外送與在地商務平台，營運遍及北美與澳紐等市場。"},
+ {"name":"Okta","url":"https://www.okta.com","intro":"美國身分識別與存取管理資安公司，提供企業單一登入與身分驗證服務。"},
+ {"name":"Stripe","url":"https://stripe.com","intro":"全球支付基礎設施公司，提供線上收款、發卡、帳務與穩定幣等金融服務工具。"},
+ {"name":"渣打銀行","url":"https://www.sc.com","intro":"總部位於英國的國際銀行集團，業務重心在亞洲、非洲與中東。"},
+ {"name":"Thunes","url":"https://www.thunes.com","intro":"總部位於新加坡的跨境支付基礎設施業者，經營直連全球的收付款網路。"},
+ {"name":"Klarna","url":"https://www.klarna.com","intro":"瑞典先買後付與支付業者，提供分期付款與購物服務。"},
+ {"name":"Affirm","url":"https://www.affirm.com","intro":"美國先買後付業者，與電商合作提供結帳分期貸款。"}
+]

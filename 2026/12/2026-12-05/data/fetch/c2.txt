@@ -1,0 +1,18 @@
+FINAL_URL: https://www.pymnts.com/economy/markets/2026/kalshi-says-cftc-rule-upends-state-bans-on-sports-event-contracts/
+STATUS: ok
+CHARS: 2878
+---CONTENT---
+Kalshi Says CFTC Rule Upends State Bans on Sports Event Contracts
+A final rule concerning event contracts that was issued Friday (Dec. 4) by the Commodity Futures Trading Commission (CFTC) is a “game-changer” for the legal battle around prediction markets, Yaakov Roth , general counsel at Kalshi , said in the first of a series of posts on X.
+The CFTC said in a Friday press release that the final rule establishes a structured framework for evaluating whether event contracts involve activities such as terrorism, assassination, war, gaming or unlawful conduct, and, if so, whether the contract is contrary to the public interest and therefore ineligible to be listed for trading or accepted for clearing on or through a CFTC-registered entity.
+CFTC Chairman Michael S. Selig said in the release that the rule is part of the regulator’s mission to protect the integrity of commodity derivatives markets while supporting responsible innovation.
+“Today’s final rule gives the Commission a durable, transparent framework for identifying the event contracts Congress directed us to scrutinize,” Selig said. “It also explains how the Commission will evaluate a given event contract to determine whether it is consistent with the public interest: the factors we will consider, the process we will follow and the timeline we must meet.”
+In his series of posts on X, Roth said that Congress gave the CFTC the power to decide whether event contracts that involve gaming, such as the Super Bowl and other sporting events, should be listed on federal derivatives exchanges. The CFTC’s new rule provides a regime that governs those decisions, Roth said.
+The rule also rescinds a regulation that provided the basis for court rulings that allowed Nevada to prohibit sports-event contracts and allowed Maryland to regulate sports-event contracts, Roth said.
+“One thing is clear — the new regulations sweep one of the States’ main arguments off the table. It will now be much harder, if not impossible, for any court to explain why this dispute does not begin and end with the Special Rule for ‘gaming’ contracts,” Roth said.
+California became the latest state to launch a legal battle with Kalshi when it filed a lawsuit Wednesday (Dec. 2) asking a court to end Kalshi’s operations in the state and to impose remedies. When announcing the lawsuit, the California State Department of Justice said that Kalshi’s prediction market platform is an illegal sports gambling platform and that the company’s event contracts are bets.
+DoorDash, Perplexity and Okta Sound the Alarm on AI Hackers
+Kalshi Says CFTC Rule Upends State Bans on Sports Event Contracts
+Home Depot Expands AI Planning Tool to Lock In Pro Loyalty
+Instacart Tests Ads in AI Shopping Assistant Clementine
+Commodity Futures Trading Commission , gambling , Kalshi , News , prediction markets , PYMNTS News , regulations , What's Hot

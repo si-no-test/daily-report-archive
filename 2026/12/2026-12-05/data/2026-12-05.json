@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T07:14:30+08:00",
+  "counts": {
+    "ai": 3,
+    "blockchain": 3,
+    "innovation": 5
+  },
+  "items": [
+    {
+      "theme": "innovation",
+      "title": "Bank of England Presses Lenders to Adopt Post-Quantum Cryptography Fast",
+      "display_title": "英格蘭銀行（Bank of England）於12月2日在首屆系統韌性委員會要求銀行與金融市場基礎設施業者盡快遷移至後量子密碼",
+      "source": "PYMNTS",
+      "source_tier": "T1",
+      "url": "https://www.pymnts.com/cybersecurity/2026/bank-of-england-presses-lenders-adopt-post-quantum-cryptography-fast/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.pymnts.com/cybersecurity/2026/bank-of-england-presses-lenders-adopt-post-quantum-cryptography-fast/",
+          "status": "ok",
+          "chars": 2881
+        }
+      ],
+      "date_evidence": "Fri, 04 Dec 2026 (PYMNTS feed 2026-12-05)",
+      "summary": "英格蘭銀行於12月2日首屆系統韌性委員會要求銀行與金融市場基礎設施業者盡快遷移後量子密碼。同週FSB、NSA、FINMA亦對AI與量子威脅示警。",
+      "core_fact": "據路透12月4日引述消息人士報導，英格蘭銀行於12月2日召開首屆「系統韌性委員會」（Systemic Resilience Council），向各銀行與金融市場基礎設施業者執行長表示必須盡快改用後量子密碼；該委員會的設立宗旨就是對抗AI驅動的網路威脅。同一週內，金融穩定委員會副秘書長Martin Moloney於12月3日坦言資安與量子威脅的發展速度可能已超越監理工具，美國國家安全局也於12月2日要求國安系統立即轉換後量子密碼，瑞士金融市場監管局同日在2026年風險監測報告中示警AI加速網攻。",
+      "deep_facts": [
+        "英格蘭銀行是在新設的「系統韌性委員會」首屆會議上、直接對銀行與金融市場基礎設施業者執行長傳達此要求，該委員會以對抗AI驅動網路威脅為宗旨",
+        "FSB副秘書長Martin Moloney於12月3日表示資安與量子威脅的發展可能已超越監理機關的工具能力",
+        "OpenAI、Anthropic、Cloudflare與Google於12月2日晚間在社群媒體同步呼籲企業盡快導入後量子密碼；FINMA 2026年風險監測報告同日示警AI加速網攻"
+      ]
+    },
+    {
+      "theme": "innovation",
+      "title": "Kalshi Says CFTC Rule Upends State Bans on Sports Event Contracts",
+      "display_title": "美國商品期貨交易委員會（CFTC）於12月4日發布事件合約公共利益審查最終規則，Kalshi稱此舉將瓦解州政府禁令的主要論據",
+      "source": "PYMNTS",
+      "source_tier": "T1",
+      "url": "https://www.pymnts.com/economy/markets/2026/kalshi-says-cftc-rule-upends-state-bans-on-sports-event-contracts/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.pymnts.com/economy/markets/2026/kalshi-says-cftc-rule-upends-state-bans-on-sports-event-contracts/",
+          "status": "ok",
+          "chars": 2878
+        }
+      ],
+      "date_evidence": "Fri, 04 Dec 2026 (PYMNTS feed 2026-12-05)",
+      "summary": "CFTC於12月4日發布事件合約公共利益審查最終規則。Kalshi法務長稱新規廢止了州政府禁令所依據的法規。",
+      "core_fact": "CFTC於12月4日發布最終規則，建立結構化框架判斷事件合約是否涉及恐怖主義、暗殺、戰爭、博弈或違法行為，若涉及則再評估是否違反公共利益，違反者不得在CFTC註冊實體上市或結算；主席Michael S. Selig表示規則明訂審查因素、程序與時限。Kalshi法務長Yaakov Roth在X上稱此規則是「改變局面」之舉，因為新規同時廢止了先前讓內華達州得以禁止、馬里蘭州得以監管體育事件合約的法規依據；加州則於12月2日才剛對Kalshi提告，要求法院終止其在加州營運。",
+      "deep_facts": [
+        "新規同時廢止了先前讓內華達州得以禁止、馬里蘭州得以監管體育事件合約的法規依據（Kalshi法務長Yaakov Roth）",
+        "CFTC主席Michael S. Selig表示規則明訂審查因素、程序與必須遵守的時限",
+        "加州於12月2日對Kalshi提告，要求法院終止其在加州營運"
+      ]
+    },
+    {
+      "theme": "innovation",
+      "title": "BNPL use surges for holiday retail",
+      "display_title": "奧多比分析（Adobe Analytics）於12月4日經Payments Dive揭露感恩節至網購星期一先買後付線上消費達32.6億美元",
+      "source": "Payments Dive",
+      "source_tier": "T2",
+      "url": "https://www.paymentsdive.com/news/bnpl-use-surges-for-holiday-retail/876380/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [],
+      "date_evidence": "Fri, 04 Dec 2026 07:27:09 -0500",
+      "summary": "感恩節至網購星期一美國線上先買後付消費32.6億美元、年增約6%，網購星期一創11億美元紀錄。",
+      "core_fact": "Adobe Analytics數據顯示，11月26日感恩節至11月30日網購星期一的五天內，美國線上先買後付消費達32.6億美元，較去年同期的30.8億美元成長約6%，其中網購星期一單日創下11億美元紀錄；Adobe並預估11月1日至12月31日線上先買後付消費將達213億美元。業者端，Klarna在11月1日至27日的商品交易總額成長32%，Affirm平均訂單金額約300美元，Sezzle平均訂單129美元且加油與生鮮雜貨成長最快。",
+      "deep_facts": []
+    },
+    {
+      "theme": "innovation",
+      "title": "Amex touts transit payments",
+      "display_title": "美國運通（American Express）於12月4日公布持卡人以感應支付搭乘大眾運輸的占比達77%，已在全球逾800家交通營運機構受理",
+      "source": "Payments Dive",
+      "source_tier": "T2",
+      "url": "https://www.paymentsdive.com/news/amex-touts-transit-payments/876430/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [],
+      "date_evidence": "Fri, 04 Dec 2026 10:43:47 -0500",
+      "summary": "美國運通去年全球交通交易77%以感應支付完成，卡片在逾800家交通機構受理。",
+      "core_fact": "美國運通公布，去年全球交通運輸交易中有77%以感應支付完成，較2024年成長20%；使用感應支付搭乘交通工具的持卡人，在其他在地商家的消費比未使用者多出約9%至11%。亞特蘭大捷運MARTA今年導入感應支付後，美國運通卡的交通支付筆數成長三倍，其中76%透過數位錢包或感應完成；美國運通今年也在加拿大、中國、義大利、日本、西班牙與英國推出感應支付，卡片已在紐約、巴黎、倫敦、東京與北京等逾800家交通機構受理。",
+      "deep_facts": []
+    },
+    {
+      "theme": "innovation",
+      "title": "TD shifts into growth mode",
+      "display_title": "道明銀行集團（TD Bank Group）於12月3日財報會議宣布美國已選定逾40個新分行地點，並延攬Google雲端主管出任首位AI長",
+      "source": "Banking Dive",
+      "source_tier": "T2",
+      "url": "https://www.bankingdive.com/news/td-us-branch-expansion-ai-chief-europe-executive-aml-chun/876432/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [],
+      "date_evidence": "2026-12-05 (Banking Dive feed)",
+      "summary": "道明銀行美國選定逾40個新分行點、延攬Jason Cowles任AI長，美國業務季獲利年增46%。",
+      "core_fact": "道明銀行執行長Raymond Chun於12月3日財報會議表示，美國分行開設計畫進展順利，已選定逾40個地點，並重申8月提出的2028年美國展店目標；美國業務本季獲利7.57億美元、年增46%，美國區執行長Leo Salom表示一年多來新增70名理財顧問與50名高資產客戶專屬理專。道明同時宣布延攬曾任Google雲端北美AI轉型主管的Jason Cowles擔任首位AI長，自1月4日起主導全行AI策略，成本節省目標也上調至2029財年40億加幣。",
+      "deep_facts": []
+    },
+    {
+      "theme": "ai",
+      "title": "上市櫃公司資安管控指引大幅修訂，新增代理AI安全管控要求，微分段、零信任及EDR也納入",
+      "display_title": "臺灣證券交易所於11月11日公布新版上市上櫃公司資通安全管控指引，條文由41條增至44條並首度專章規範代理AI",
+      "source": "iThome",
+      "source_tier": "T1",
+      "url": "https://www.ithome.com.tw/news/181043",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.ithome.com.tw/news/181043",
+          "status": "ok",
+          "chars": 1762
+        }
+      ],
+      "date_evidence": "2026-12-04  06:12:08（低信心日期，人工覆核：iThome 文章頁面日期 2026-12-04，落在審計窗內）",
+      "summary": "證交所新版上市上櫃公司資通安全管控指引新增3條、修正10條，增設AI風險管理專章並規範代理AI。",
+      "core_fact": "證交所與櫃買中心於11月11日公布新版《上市上櫃公司資通安全管控指引》，這是繼2021年12月首次發布、2024年9月首次修訂後的第二次修訂，共新增3條、修正10條，整部指引由41條增至44條；iThome於12月4日完整解析修正條文對照表。新增條文中有2條涉及AI風險管理，並增設第九章「人工智慧（AI）風險管理」，以第38條與第39條依應用情境與風險程度提出不同要求；另一新增條文第16條要求企業鑑別第三方軟體、函式庫等元件，並建議以契約規範供應商主動通報漏洞。",
+      "deep_facts": [
+        "新增3條中有2條涉及AI風險管理，增設第九章「人工智慧（AI）風險管理」，以第38、39條依情境與風險程度分級要求",
+        "代理AI須限制使用目的、可存取資料、工具、目的地與執行權限，涉及不可逆操作應設人工核准或安全護欄",
+        "第19條增列EDR、第22條改為評估MFA等零信任架構、第9條增列離線或不可變更備份，第16條要求鑑別第三方軟體元件並以契約要求供應商通報漏洞"
+      ]
+    },
+    {
+      "theme": "ai",
+      "title": "OpenAI revenue said to fall short of target, sparking global AI selloff",
+      "display_title": "OpenAI於12月4日經報導11月營收較內部目標低約20%，引發全球AI類股拋售並波及加密資產市場",
+      "source": "CoinDesk",
+      "source_tier": "T1",
+      "url": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
+      "deep_dived": true,
+      "degraded": true,
+      "fetch_log": [
+        {
+          "url": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
+          "status": "fail",
+          "chars": 0
+        },
+        {
+          "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
+          "status": "fail",
+          "chars": 0
+        }
+      ],
+      "date_evidence": "Fri, 04 Dec 2026 10:27:10 +0000",
+      "summary": "OpenAI 11月營收較內部目標低約20%，引發全球AI類股拋售。",
+      "core_fact": "CoinDesk於12月4日報導，OpenAI的11月營收比內部目標低約20%，再度引發市場質疑AI業者的營收能否支撐整個產業在晶片與資料中心上的支出，並觸發全球AI類股拋售。市場連鎖反應明顯，比特幣同日自世界協調時間午夜起下跌4.3%至約50,400美元，邁向連續第九週下跌，後續更一度跌破49,000美元；此前OpenAI已被報導將2026年現金消耗預估上調約80%至450億美元（延續12月2日報導）。",
+      "deep_facts": []
+    },
+    {
+      "theme": "ai",
+      "title": "DoorDash, Perplexity and Okta Sound the Alarm on AI Hackers",
+      "display_title": "DoorDash於12月4日揭露遭AI自動化工具入侵，外洩美國、加拿大、澳洲與紐西蘭客戶的姓名、電子郵件與地址",
+      "source": "PYMNTS",
+      "source_tier": "T1",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/doordash-perplexity-okta-sound-alarm-ai-hackers/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [],
+      "date_evidence": "Fri, 04 Dec 2026 (PYMNTS feed 2026-12-05)",
+      "summary": "DoorDash揭露遭AI自動化工具入侵外洩四國客戶資料，為三天內第三起AI驅動攻擊揭露。",
+      "core_fact": "PYMNTS於12月4日報導，未經授權者以自動化AI工具取得DoorDash客戶的姓名、電子郵件、電話與送貨地址，彭博指出受影響客戶遍及美國、加拿大、澳洲與紐西蘭，密碼、支付卡資料與完整銀行帳號則未外洩；這是三天內第三家揭露AI驅動攻擊的企業。Okta於12月1日披露，AI代理利用開源工具Artex在42分鐘內竊取一家娛樂公司57,000筆客戶紀錄、28,000組明文密碼與137,000筆訂單；Perplexity則在11月2日的最大一波掃描中於13分鐘內擋下約48,000次探測請求。",
+      "deep_facts": []
+    },
+    {
+      "theme": "blockchain",
+      "title": "Stripe Brings Stablecoin Spending to Everyday Commerce",
+      "display_title": "Stripe推出託管式穩定幣卡片發行方案，讓逾30個市場的用戶直接以穩定幣餘額消費，業者可保留100%交換費收入",
+      "source": "Finovate",
+      "source_tier": "T2",
+      "url": "https://finovate.com/stripe-brings-stablecoin-spending-to-everyday-commerce/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://finovate.com/stripe-brings-stablecoin-spending-to-everyday-commerce/",
+          "status": "ok",
+          "chars": 3991
+        }
+      ],
+      "date_evidence": "Fri, 04 Dec 2026 (Finovate feed 2026-12-04)",
+      "summary": "Stripe推出託管式穩定幣卡片發行方案，用戶可在逾30個市場消費，業者保留100%交換費。",
+      "core_fact": "Finovate於12月4日報導，Stripe推出託管式穩定幣卡片發行方案，讓金融科技與各類平台在數週內推出連結用戶穩定幣餘額的品牌虛擬卡，Stripe負責底層支付基礎設施與營運責任；用戶可在逾30個市場消費，並支援Apple Pay與Google Pay，業者可取得合格交易100%的交換費收入。方案建立在已發卡逾4億張的Stripe Issuing之上，並提供Stripe Radar防詐與卡片爭議客服，首批客戶包括數位銀行Artisan Cash與自由工作者平台Contra。",
+      "deep_facts": [
+        "方案建立在已發卡逾4億張的Stripe Issuing之上，並提供Stripe Radar防詐與卡片爭議客服",
+        "首批客戶包括數位銀行Artisan Cash與自由工作者平台Contra",
+        "Stripe 2025年處理總額1.9兆美元、服務逾500萬家企業，10月已宣布2026年底前將穩定幣發卡擴及100國"
+      ]
+    },
+    {
+      "theme": "blockchain",
+      "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
+      "display_title": "渣打銀行（Standard Chartered）於12月4日以AI與量子運算風險為由，將2027至2030年比特幣目標價調降一半",
+      "source": "The Block",
+      "source_tier": "T1",
+      "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
+      "deep_dived": true,
+      "degraded": true,
+      "fetch_log": [
+        {
+          "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
+          "status": "fail",
+          "chars": 0
+        },
+        {
+          "url": "https://www.theblock.co/amp/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
+          "status": "fail",
+          "chars": 0
+        }
+      ],
+      "date_evidence": "Fri, 04 Dec 2026 18:22:11 +0000",
+      "summary": "渣打以AI與量子運算風險為由將2027至2030年比特幣目標價調降一半。",
+      "core_fact": "The Block於12月4日報導，渣打銀行以AI與量子運算的進展為由，將2027年至2030年的比特幣價格預測全面調降一半。同一時間比特幣跌破49,000美元、創2024年2月以來新低，市場清算金額約達10億美元；比特幣現貨ETF單日淨流出7.16億美元，被形容為「史上最大投降日」，CoinDesk另指約690萬枚比特幣因公鑰已曝露而面臨量子威脅。",
+      "deep_facts": []
+    },
+    {
+      "theme": "blockchain",
+      "title": "Thunes to Acquire Januar to Expand Stablecoin Capabilities",
+      "display_title": "Thunes於12月4日宣布收購丹麥MiCA持牌加密基礎設施業者Januar，Januar服務逾150家客戶且交易量年增120%",
+      "source": "Finovate",
+      "source_tier": "T2",
+      "url": "https://finovate.com/thunes-to-acquire-januar-to-expand-stablecoin-capabilities/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [],
+      "date_evidence": "Fri, 04 Dec 2026 20:57:06 +0000",
+      "summary": "Thunes收購丹麥MiCA持牌加密基礎設施業者Januar，強化穩定幣與SEPA能力。",
+      "core_fact": "總部位於新加坡的跨境支付基礎設施業者Thunes於12月4日宣布收購丹麥加密基礎設施業者Januar，金額未揭露，交易尚待監理核准。Januar成立於2021年，服務逾150家客戶、處理數十億美元的穩定幣與法幣交易，交易量年增120%，並同時持有丹麥金融監理局依歐盟MiCA核發的加密資產服務授權與支付機構執照；Thunes的網路支援逾90種貨幣、可付款至逾140國，並提供逾220種收款方式。",
+      "deep_facts": []
+    }
+  ],
+  "search_log": {
+    "rss_feeds": 17,
+    "rss_failed": [
+      "Finextra",
+      "Fintech Futures",
+      "Fintech Nexus",
+      "Crowdfund Insider"
+    ],
+    "required_searches": {
+      "A": 10,
+      "B": 5,
+      "C": 4
+    },
+    "regional_supplementary_searches": 7,
+    "note": "[A][B][C] 共19條搜尋皆已執行，無審計窗內可採用新條目；各地監管補搜7條（台灣、香港、歐洲、日本、韓國、新加坡、中國）皆無審計窗內結果"
+  }
+}

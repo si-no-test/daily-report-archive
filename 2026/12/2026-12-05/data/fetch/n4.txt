@@ -1,0 +1,32 @@
+FINAL_URL: https://www.pymnts.com/news/artificial-intelligence/2026/sweetgreen-lets-ai-take-the-order-but-keeps-the-checkout/
+STATUS: ok
+CHARS: 4697
+---CONTENT---
+Sweetgreen Lets AI Take the Order but Keeps the Checkout
+Sweetgreen customers can tell ChatGPT or Claude what they want for lunch, then build the order in the chat.
+Checkout stays in the Sweetgreen app, and the launch runs on the same microservices as the app, Sweetgreen CTO Wouleta Ayele said.
+Among consumers, 35% are comfortable giving agents saved payment credentials, and among merchants, 15% have product data an agent can read, PYMNTS Intelligence found.
+Lunch used to start with a menu. For some Sweetgreen customers, it now starts with a goal.
+Salad chain Sweetgreen launched ordering through OpenAI ’s ChatGPT and Anthropic ’s Claude on Nov. 18. Customers tell an AI assistant what they need, such as “a dairy-free menu” or “a high-fiber menu,” Wouleta Ayele , Sweetgreen’s chief technology officer, told PYMNTS.
+Customers are moving “from searching to delegating,” Ayele said. Some skip the menu and describe what they want.
+The assistant can recommend meals based on nutrition goals, dietary needs and taste, and the customer builds the order in the chat, Sweetgreen said in the release. The option covers pickup and delivery orders placed through Sweetgreen’s own channels at all restaurants. Customers finish in the Sweetgreen app or website, where their saved payments, credits and rewards apply.
+Checkout stays with Sweetgreen by design, Ayele said, because the company is focused on keeping the customer experience seamless. Sweetgreen’s customizable menu suits those requests, and AI and agents are “a natural fit” for the company with the technology ready, she added.
+The AI takes the order. Sweetgreen keeps the checkout.
+Sweetgreen Builds on Its Existing Microservices Technology
+Digital channels made up 66.1% of Sweetgreen’s revenue in the third quarter, up from 61.8% a year earlier, according to the company’s earnings release .
+Sweetgreen moved from a single application to a microservices architecture years ago. Restaurant search, the menu and payment each run as their own service. The result is “so well set for agents to call,” Ayele said.
+Sweetgreen reused those services for agentic ordering. “We are actually leveraging the same ordering systems that our app and our web uses,” Ayele said. That choice enables the company move fast and keep its data consistent.
+Sweetgreen also made its menu machine-readable for assistants. It lists ingredients, nutrition, allergens, pricing and real-time availability at each restaurant, the release said. “AI and agents are as good as the information you serve,” Ayele said.
+Research by PYMNTS Intelligence supports that, according to “ The Enterprise AI Readiness Gap: What Company Data Reveals About the Real Barrier to Scale. ” Among executives at companies with $1 billion or more in annual revenue, 63% cited data quality as a barrier to AI integration. Meanwhile, 85% said their data is fragmented or only moderately integrated.
+56% of Consumers Let AI Agents Search and Compare
+Among consumers, 56% let AI agents search and compare products, PYMNTS Intelligence and Visa Acceptance Solutions found in “ Global Digital Shopping Index: The Agentic Commerce Deep Dive. ” A little over a third of them, or 35%, are comfortable giving agents saved payment credentials. The survey covered 5,241 consumers and 1,185 merchants in the U.S., Brazil and the United Arab Emirates.
+Among those merchants, 15% have structured product data an agent can read. The report also found that 48% of online shoppers used AI to research their latest purchase and 23% of merchants can clearly identify both AI-driven traffic and the purchases that follow.
+Sweetgreen has not yet shared any commercial results from agentic ordering. The early read is “very, very encouraging,” Ayele told PYMNTS. She mentioned that focus is on two things in AI projects—customer experience and business outcome—and the aim is “not doing AI for the sake of AI.”
+Sweetgreen wants to be “accessible wherever our customers are” with an experience that feels personal to each one, co-founder and CEO Jonathan Neman said in the November release .
+After agentic ordering, the next step is to build on personalization and further integrations on the same architecture, Ayele said.
+For all PYMNTS AI and digital transformation coverage, subscribe to the daily At The Prompt and Digital Transformation Newsletters .
+Logistics and Retail Firms Shed Jobs as US Hiring Unexpectedly Turns Negative
+Sweetgreen Lets AI Take the Order but Keeps the Checkout
+False Claims Take a Bigger Share of Fraud Dollars
+DoorDash Says AI-Powered Hackers Accessed User Contact Information
+agentic commerce , AI , digital transformation , food and beverages , News , PYMNTS News , Restaurants

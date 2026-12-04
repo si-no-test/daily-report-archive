@@ -1,0 +1,31 @@
+FINAL_URL: https://www.pymnts.com/news/artificial-intelligence/2026/doordash-perplexity-okta-sound-alarm-ai-hackers/
+STATUS: ok
+CHARS: 5183
+---CONTENT---
+DoorDash, Perplexity and Okta Sound the Alarm on AI Hackers
+DoorDash disclosed an AI-driven breach exposing customer names, email addresses, phone numbers and delivery addresses across four countries.
+Perplexity blocked 48,000 probing requests in 13 minutes, while Okta documented the theft of 57,000 customer records in 42 minutes.
+PYMNTS Intelligence found that 21% of U.S. consumers had been scam victims in the past five years, and 17% of these victims switched financial providers as a result.
+Unauthorized users employed automated artificial intelligence tools to access the names, email addresses, phone numbers and delivery addresses of DoorDash customers, PYMNTS reported Friday (Dec. 4). The company did not say how many customers were affected , but Bloomberg reported they spanned the United States, Canada, Australia and New Zealand.
+It was the third company in three days to disclose AI-driven attacks. An AI agent fired about 48,000 probing requests at Perplexity in 13 minutes during its largest sweep for a way in Nov. 2, according to a Wednesday (Dec. 2) company blog post. The day before, AI agents took 57,000 customer records from an entertainment company in 42 minutes, identity security company Okta said in a Monday (Dec. 1) blog post.
+AI Agents Needed 42 Minutes to Take 57,000 Records
+Attackers are using free, open-source tools, including Artex and Cairn, that let AI models run break-in attempts on their own, the Okta blog post said. The company learned the details by examining servers the attackers ran.
+In the entertainment company case, agents using Artex planted a hidden backdoor program on a company server. They used it to get login details for an account with full control of the database. They then ran commands on the database and took 57,000 customer records, 28,000 passwords stored in plain text and 137,000 orders, according to the post.
+In another attack, agents found an administrator password in an information technology company’s public code repository and then took a working payments key, the owner’s bank details and customer records over 9.5 hours, the post said.
+DoorDash, which discovered its hack in November, gave fewer details about its own case, as it did not describe the tools used. Passwords, payment card details and full bank account numbers were not accessed, PYMNTS reported.
+Perplexity Blocked 48,000 Requests With Baseline Controls
+Perplexity faced one of the tools, Cairn, and stopped it. The attacker wanted cloud credentials that would open advanced AI models on Amazon Bedrock , according to the company’s blog post. The agent guessed at about 28,000 web addresses and switched between disposable accounts and proxy servers.
+Perplexity’s security checks blocked every probe. The company found no sign the attacker reached internal systems or customer data, the post said. Controls that Perplexity already had in place stopped the attack.
+The same attacker broke into two other companies that Perplexity did not name, per the post. At the first, it found a live login token in deleted code history and took administrative control of one customer’s workspace. At the second, it logged into an exposed management interface on a demo system and left a program running that collected local passwords and cloud access credentials. Perplexity alerted both companies while the attacks were underway.
+Attackers have turned to Cairn before. In October, security firm NorForge examined publicly exposed control panels for AI break-in tools and found more than 20 Cairn panels likely tied to malicious activity, PYMNTS reported Oct. 19.
+Breach Costs Rise as Probing Gets Cheaper
+Perplexity said in its blog post that tools like Cairn make probing cheap. Okta said in its blog post that the AI agents search a company’s weak points faster and more thoroughly than a human operator. Defenders may have little time to respond once scouting turns into access.
+The cost of missing these weak points keeps climbing. The global average data breach cost reached a record $4.99 million, up 12% year over year, with higher detection, escalation and lost business costs driving the rise, IBM ’s “ Cost of a Data Breach Report 2026 ” found. AI-driven attacks rose 56% and added about $1 million to the average malicious breach, according to a July 26 company press release.
+DoorDash’s notice warned affected users to watch for phishing, PYMNTS reported.
+Scams carry a cost for companies that hold customer relationships. The PYMNTS Intelligence report “ Fraud’s Loyalty Tax: How Scams Cost Banks Their Customers ” found in September that 21% of U.S. consumers said they had been scam victims in the past five years, and 17% of these victims said they had switched financial providers because of it.
+For all PYMNTS AI coverage, subscribe to At The Prompt .
+Bank of England Presses Lenders to Adopt Post-Quantum Cryptography Fast
+Card Switchers Want Bigger Limits Almost as Much as Bonuses
+DoorDash, Perplexity and Okta Sound the Alarm on AI Hackers
+Kalshi Says CFTC Rule Upends State Bans on Sports Event Contracts
+artificial intelligence , Cybersecurity , DoorDash , fraud , Hackers , News , Perplexity , PYMNTS News , scams , Security
