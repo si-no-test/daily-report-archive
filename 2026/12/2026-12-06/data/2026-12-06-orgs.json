@@ -1,0 +1,52 @@
+[
+ {
+  "name": "Mercado Pago",
+  "url": "https://www.mercadopago.com",
+  "intro": "拉丁美洲電商龍頭美卡多自由旗下的支付與金融科技平台。"
+ },
+ {
+  "name": "Revolut",
+  "url": "https://www.revolut.com",
+  "intro": "總部位於英國的數位銀行，提供多幣別帳戶、換匯與投資服務。"
+ },
+ {
+  "name": "滙豐（HSBC）",
+  "url": "https://www.hsbc.com",
+  "intro": "總部位於倫敦的全球大型銀行集團，在亞洲與英國零售市場規模龐大。"
+ },
+ {
+  "name": "ThetaRay",
+  "url": "https://www.thetaray.com",
+  "intro": "以AI偵測跨境交易異常的金融犯罪防制科技公司。"
+ },
+ {
+  "name": "Docusign",
+  "url": "https://www.docusign.com",
+  "intro": "全球主要電子簽章與智慧合約管理平台業者。"
+ },
+ {
+  "name": "輝達（Nvidia）",
+  "url": "https://www.nvidia.com",
+  "intro": "全球主要AI晶片（GPU）供應商，AI運算基礎設施核心廠商。"
+ },
+ {
+  "name": "國際清算銀行（BIS）",
+  "url": "https://www.bis.org",
+  "intro": "總部位於瑞士巴塞爾、由各國央行組成的國際金融組織，被稱為央行的銀行。"
+ },
+ {
+  "name": "OKX",
+  "url": "https://www.okx.com",
+  "intro": "全球主要加密資產交易所之一。"
+ },
+ {
+  "name": "美國貨幣監理署（OCC）",
+  "url": "https://www.occ.gov",
+  "intro": "美國財政部轄下負責核發與監理全國性銀行執照的機關。"
+ },
+ {
+  "name": "Tether",
+  "url": "https://tether.to",
+  "intro": "全球市值最大穩定幣USDT的發行商。"
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "action": "skip"
+ },
+ {
+  "action": "skip"
+ },
+ {
+  "action": "match",
+  "topic_id": "revolut-global-banking-license-expansion",
+  "headline": "Revolut獲以色列央行核准設立新銀行",
+  "one_line_update": "12月4日Finovate報導Revolut取得以色列中央銀行核准在當地設立新銀行，全球在地銀行執照版圖再添一國。",
+  "source_title": "Finovate Global Argentina: Fighting Fraud, Raising Capital, and Entering New Markets",
+  "source_url": "https://finovate.com/finovate-global-argentina-fighting-fraud-raising-capital-and-entering-new-markets/"
+ },
+ {
+  "action": "match",
+  "topic_id": "ai-cryptography-break-claims-review",
+  "headline": "滙豐凍結非必要系統變更全力補強資安，OpenAI與Anthropic稱密碼弱點非立即威脅",
+  "one_line_update": "12月初滙豐要求全體科技人員暫停非必要變更、強化資安韌性至年底；12月5日OpenAI與Anthropic發表聯合聲明，稱新發現的密碼弱點不構成立即威脅、美國後量子標準未受影響。",
+  "source_title": "HSBC Shifts Entire Tech Workforce to Cyber Resilience Amid Rising AI Attack Concerns",
+  "source_url": "https://www.crowdfundinsider.com/2026/12/327342-hsbc-shifts-entire-tech-workforce-to-cyber-resilience-amid-rising-ai-attack-concerns/"
+ },
+ {
+  "action": "skip"
+ },
+ {
+  "action": "skip"
+ },
+ {
+  "action": "match",
+  "topic_id": "payward-kraken-full-bank-license",
+  "headline": "Payward獲OCC有條件核准設立全國性信託銀行",
+  "one_line_update": "12月4日Kraken母公司Payward取得美國貨幣監理署有條件核准設立全國性信託銀行，將提供聯邦監理下的加密資產託管，銀行政策研究所曾於6月表態反對。",
+  "source_title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+  "source_url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777"
+ },
+ {
+  "action": "match",
+  "topic_id": "fednow-cross-border-payments-rollout",
+  "headline": "FedNow跨境交易功能確定1月4日上線",
+  "one_line_update": "12月4日聯準會金融服務部門宣布FedNow跨境交易功能將於1月4日對參與機構開放，配合中介機構規則生效，支援國際薪資、企業付款與時效性跨境撥款。",
+  "source_title": "FedNow’s Instant Cross-Border Payment Capabilities to Launch Jan. 4",
+  "source_url": "https://www.pymnts.com/news/cross-border-payments/2026/fednows-instant-cross-border-payment-capabilities-to-launch-jan-4/"
+ }
+]

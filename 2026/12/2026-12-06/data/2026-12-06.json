@@ -1,0 +1,354 @@
+{
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T07:15:48+08:00",
+ "counts": {
+  "ai": 4,
+  "blockchain": 5,
+  "innovation": 5
+ },
+ "items": [
+  {
+   "theme": "innovation",
+   "title": "Finovate Global Argentina: Fighting Fraud, Raising Capital, and Entering New Markets",
+   "display_title": "Mercado Pago於本週取得阿根廷央行核准設立純數位銀行，預計9至12個月內以自有品牌開業",
+   "source": "Finovate",
+   "source_tier": "T2",
+   "url": "https://finovate.com/finovate-global-argentina-fighting-fraud-raising-capital-and-entering-new-markets/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://finovate.com/finovate-global-argentina-fighting-fraud-raising-capital-and-entering-new-markets/",
+     "status": "ok",
+     "chars": 8907
+    }
+   ],
+   "date_evidence": "Fri, 04 Dec 2026 20:57:06 +0000",
+   "summary": "Mercado Pago獲阿根廷央行核准設立純數位銀行，預計9至12個月內開業並可處理薪資與退休金入帳。",
+   "core_fact": "美卡多自由（Mercado Libre）旗下金融科技部門Mercado Pago於本週獲阿根廷中央銀行核准，在當地設立純數位銀行。該案於2025年5月正式送件、2026年10月取得技術性核准，負責阿根廷業務的Juan Martín De la Serna表示將在9至12個月內以Mercado Pago品牌開始營運，屆時可直接處理退休金與薪資入帳；母公司市值約750億美元，同時也在墨西哥申請銀行執照。",
+   "deep_facts": [
+    "2025年5月正式送件、2026年10月取得技術性核准",
+    "負責阿根廷業務的Juan Martín De la Serna表示9至12個月內以Mercado Pago品牌開業，可處理退休金與薪資入帳",
+    "母公司Mercado Libre同步在墨西哥申請銀行執照，市值約750億美元"
+   ]
+  },
+  {
+   "theme": "innovation",
+   "title": "Card Switchers Want Bigger Limits Almost as Much as Bonuses",
+   "display_title": "PYMNTS Intelligence與Elan信用卡（Elan Credit Card）於12月4日發布調查，24%換卡持卡人表示提高信用額度即可留住他們",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/consumer-insights/2026/card-switchers-want-bigger-limits-almost-as-much-as-bonuses/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/consumer-insights/2026/card-switchers-want-bigger-limits-almost-as-much-as-bonuses/",
+     "status": "ok",
+     "chars": 3840
+    }
+   ],
+   "date_evidence": "Fri, 04 Dec 2026 21:56:51 +0000",
+   "summary": "PYMNTS與Elan調查顯示換卡者中24%表示提高額度即可留住，比例接近留客紅利。",
+   "core_fact": "PYMNTS Intelligence與Elan信用卡於12月4日發布〈The Switching Trigger〉報告，在884位曾更換主要信用卡的受訪者中，24%表示原發卡行若提高額度就會留下，比例與留客紅利（25%）、回饋率追平或提高（23%）幾乎相同；同時有46%在換卡前完全沒有與原發卡行聯繫，58%是把消費轉到自己早已持有的另一張卡。",
+   "deep_facts": [
+    "884位換卡受訪者中25%選留客紅利、23%選回饋率，與24%選提高額度幾乎相當",
+    "46%換卡前未與原發卡行聯繫，58%改用自己已持有的卡",
+    "美國Regulation Z要求發卡行調升額度前評估持卡人還款能力"
+   ]
+  },
+  {
+   "theme": "innovation",
+   "title": "Comptroller Statement on FFIEC Final Recommendation to Make Changes to the Uniform Financial Institutions Rating System",
+   "display_title": "美國貨幣監理署（OCC）於12月4日表態將依FFIEC最終建議提案修訂CAMELS銀行評等制度",
+   "source": "Crowdfund Insider（轉載OCC.gov）",
+   "source_tier": "T1",
+   "url": "https://www.crowdfundinsider.com/2026/12/327310-comptroller-statement-on-ffiec-final-recommendation-to-make-changes-to-the-uniform-financial-institutions-rating-system/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.crowdfundinsider.com/2026/12/327310-comptroller-statement-on-ffiec-final-recommendation-to-make-changes-to-the-uniform-financial-institutions-rating-system/",
+     "status": "ok",
+     "chars": 4432
+    }
+   ],
+   "date_evidence": "Fri, 04 Dec 2026 20:30:00 +0000",
+   "summary": "OCC署長Gould表態將依FFIEC建議提出CAMELS評等修訂提案。",
+   "core_fact": "美國貨幣監理署署長Jonathan V. Gould於12月4日發表聲明，肯定聯邦金融機構檢查委員會（FFIEC）完成統一金融機構評等制度（俗稱CAMELS）的修訂建議，並表示OCC將審酌該建議、近期提出修訂提案；在OCC完成自身程序前，檢查人員仍沿用既有CAMELS評等，持續執行以風險為基礎的監理。",
+   "deep_facts": []
+  },
+  {
+   "theme": "innovation",
+   "title": "Trade groups to drop Fed stress-test lawsuit",
+   "display_title": "美國銀行政策研究所（Bank Policy Institute）與美國銀行家協會（American Bankers Association）等業者團體於12月4日宣布撤回對聯準會壓力測試的訴訟",
+   "source": "Banking Dive",
+   "source_tier": "T2",
+   "url": "https://www.bankingdive.com/news/fed-stress-test-lawsuit-dismiss-trade-groups-bpi-aba/876451/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.bankingdive.com/news/fed-stress-test-lawsuit-dismiss-trade-groups-bpi-aba/876451/",
+     "status": "fail",
+     "chars": 0
+    }
+   ],
+   "date_evidence": "Fri, 04 Dec 2026 12:25:50 -0500",
+   "summary": "美國銀行業團體以聯準會壓力測試流程透明化為由撤回訴訟。",
+   "core_fact": "美國銀行業者團體於12月4日宣布將撤回對聯準會壓力測試程序提起的訴訟。業者團體在聲明中表示，聯準會已在壓力測試流程中導入更高透明度與公開徵詢意見機制，有助於提升測試結果的準確性，並讓受測銀行能進行更周延的資本規劃，因此決定不再透過司法途徑爭議。",
+   "deep_facts": []
+  },
+  {
+   "theme": "innovation",
+   "title": "Finovate Global Argentina: Fighting Fraud, Raising Capital, and Entering New Markets",
+   "display_title": "Revolut於12月4日經Finovate報導獲以色列中央銀行核准在當地設立新銀行",
+   "source": "Finovate",
+   "source_tier": "T2",
+   "url": "https://finovate.com/finovate-global-argentina-fighting-fraud-raising-capital-and-entering-new-markets/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://finovate.com/finovate-global-argentina-fighting-fraud-raising-capital-and-entering-new-markets/",
+     "status": "ok",
+     "chars": 8907
+    }
+   ],
+   "date_evidence": "Fri, 04 Dec 2026 20:57:06 +0000",
+   "summary": "Revolut獲以色列中央銀行核准在當地設立新銀行。",
+   "core_fact": "英國數位銀行Revolut於12月4日經Finovate全球金融科技週報報導，已取得以色列中央銀行核准，可在以色列設立一家新銀行。同期間以色列市場另有發卡機構Isracard洽購數位銀行One Zero的整併動向，顯示以色列零售銀行市場在2026年第四季同時出現外資數位銀行進入與在地整併兩股力量。",
+   "deep_facts": []
+  },
+  {
+   "theme": "ai",
+   "title": "HSBC Shifts Entire Tech Workforce to Cyber Resilience Amid Rising AI Attack Concerns",
+   "display_title": "滙豐（HSBC）於12月初要求全體科技人員暫停非必要系統變更，全力強化資安韌性至2026年底",
+   "source": "Crowdfund Insider",
+   "source_tier": "T2",
+   "url": "https://www.crowdfundinsider.com/2026/12/327342-hsbc-shifts-entire-tech-workforce-to-cyber-resilience-amid-rising-ai-attack-concerns/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.crowdfundinsider.com/2026/12/327342-hsbc-shifts-entire-tech-workforce-to-cyber-resilience-amid-rising-ai-attack-concerns/",
+     "status": "ok",
+     "chars": 8860
+    }
+   ],
+   "date_evidence": "Sat, 05 Dec 2026 14:12:23 +0000",
+   "summary": "滙豐要求全體科技人員暫停非必要系統變更、全力強化資安韌性至2026年底，因應AI驅動攻擊。",
+   "core_fact": "滙豐集團資訊長Stuart Riley於本週發出內部備忘錄，要求全體科技人員在2026年剩餘期間暫停所有非必要的系統變更與專案，將技術資源全數投入強化網路韌性。備忘錄強調此安排經集團營運委員會同意、並非因特定資安事件觸發，而是因應日益頻繁的AI驅動攻擊；消息曝光時滙豐倫敦股價約1,285便士、市值逾2,210億英鎊，核心服務與強制性安全修補仍照常進行。",
+   "deep_facts": [
+    "內部備忘錄由集團資訊長Stuart Riley發出，經營運委員會同意且非因特定資安事件觸發",
+    "凍結非必要變更持續至2026年底，核心服務與強制性安全修補照常進行",
+    "據報歐洲央行正準備指引，要求歐元區大型銀行加速導入更強加密並回報進度"
+   ]
+  },
+  {
+   "theme": "ai",
+   "title": "Finovate Global Argentina: Fighting Fraud, Raising Capital, and Entering New Markets",
+   "display_title": "阿根廷國家銀行（Banco de la Nación Argentina）於12月4日經報導宣布導入ThetaRay的AI原生反洗錢系統與代理式調查員Ray",
+   "source": "Finovate",
+   "source_tier": "T2",
+   "url": "https://finovate.com/finovate-global-argentina-fighting-fraud-raising-capital-and-entering-new-markets/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://finovate.com/finovate-global-argentina-fighting-fraud-raising-capital-and-entering-new-markets/",
+     "status": "ok",
+     "chars": 8907
+    }
+   ],
+   "date_evidence": "Fri, 04 Dec 2026 20:57:06 +0000",
+   "summary": "阿根廷國家銀行與ThetaRay、Novared合作汰換反洗錢系統，導入AI原生偵測與代理式調查員。",
+   "core_fact": "阿根廷最大的商業銀行暨公股銀行阿根廷國家銀行宣布與金融犯罪防制業者ThetaRay合作，由拉美資安整合商Novared負責全國營運與國際支付網路的在地導入，汰換其反洗錢、打擊資恐與反武擴融資系統。此案經聯合國開發計畫署專案下的國際公開招標決標，為多年期計畫；ThetaRay成立於2013年，客戶包括Santander、Payoneer與Mashreq Bank。",
+   "deep_facts": [
+    "經聯合國開發計畫署專案下的國際公開招標決標，為多年期計畫",
+    "由拉美資安整合商Novared負責全國營運與國際支付網路的在地導入",
+    "代理式AI調查員Ray可在數秒內把警示轉成可供稽核的案件檔案"
+   ]
+  },
+  {
+   "theme": "ai",
+   "title": "Docusign’s AI Reads Signed Contracts to Find Missed Savings",
+   "display_title": "Docusign於12月3日公布第三季成果，AI合約引擎Iris月活躍帳戶在7月至10月間成長逾10倍",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/docusigns-ai-reads-signed-contracts-to-find-missed-savings/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/docusigns-ai-reads-signed-contracts-to-find-missed-savings/",
+     "status": "ok",
+     "chars": 3740
+    }
+   ],
+   "date_evidence": "Sat, 05 Dec 2026 00:14:14 +0000",
+   "summary": "Docusign合約AI引擎Iris月活躍帳戶7至10月成長逾10倍。",
+   "core_fact": "電子簽章業者Docusign於12月3日公布第三季成果，其智慧合約管理平台的AI引擎Iris月活躍帳戶在7月至10月間成長逾10倍，該平台占年度經常性收入比重由7月31日的15.1%升至10月31日的17.4%，公司預期第四季末將達19%至20%；Iris可從每份合約擷取逾50個資料點，Docusign並於11月3日宣布收購AI採購情報業者Suplari。",
+   "deep_facts": []
+  },
+  {
+   "theme": "ai",
+   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "display_title": "輝達（Nvidia）於12月4日向美國證管會申報延遲提交季報，坦承內部控制存在重大缺失",
+   "source": "TechCrunch",
+   "source_tier": "T2",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "Sat, 05 Dec 2026 01:29:08 +0000",
+   "summary": "輝達延遲提交季報並坦承內部控制重大缺失，指向高層基調問題。",
+   "core_fact": "輝達於12月4日通知美國證券交易委員會無法如期提交季度財報，申報文件指出公司在財務報導內部控制上存在重大缺失，並以「高層基調」（tone at the top）問題說明原因，等同點名自家管理階層；此時執行長黃仁勳正面對國會調查，12月3日首度出席參議院銀行委員會公開聽證，眾議院情報委員會另要求其於12月9日前再度作證。",
+   "deep_facts": []
+  },
+  {
+   "theme": "blockchain",
+   "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+   "display_title": "國際清算銀行（BIS）於12月3日發布研究指出，35億美元穩定幣淨流入可在10天內使美國三個月期國庫券殖利率下降近4個基點",
+   "source": "CoinDesk",
+   "source_tier": "T1",
+   "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+     "status": "fail",
+     "chars": 0
+    },
+    {
+     "url": "https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar.pdf",
+     "status": "ok",
+     "chars": 27298
+    }
+   ],
+   "date_evidence": "Sat, 05 Dec 2026 13:00:00 +0000",
+   "summary": "BIS研究指穩定幣流入壓低美國國庫券殖利率並推升美元，持有者多在美國境外。",
+   "core_fact": "國際清算銀行於12月3日發布第141號BIS Bulletin〈Foreign demand for stablecoins and the US dollar〉，由Rashad Ahmed與Iñaki Aldasoro撰寫。研究彙整各方估計，美元穩定幣有三分之二至四分之三由美國境外持有，且主要集中在新興與開發中經濟體；實證發現35億美元的淨發行流入，可在10天內使三個月期美國國庫券殖利率暫時下降近4個基點，並使美元升值約0.3%，但效果會在數週內消退。",
+   "deep_facts": [
+    "35億美元淨流入約為五日流量兩個標準差，可在10天內使三個月期國庫券殖利率下降近4個基點",
+    "三分之二至四分之三美元穩定幣由美國境外持有，主要在新興與開發中經濟體",
+    "法幣型美元穩定幣市值由2021年初不到300億美元增至2025年底約2,700億美元",
+    "效果類似外資流入，與美國貨幣政策造成的殖利率與美元同向變動不同"
+   ]
+  },
+  {
+   "theme": "blockchain",
+   "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+   "display_title": "Payward（Kraken母公司）於12月4日取得美國貨幣監理署（OCC）有條件核准設立全國性信託銀行",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+   "deep_dived": true,
+   "degraded": true,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+     "status": "fail",
+     "chars": 0
+    },
+    {
+     "url": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
+     "status": "fail",
+     "chars": 0
+    }
+   ],
+   "date_evidence": "Sat, 05 Dec 2026 16:46:36 +0000",
+   "summary": "Payward獲OCC有條件核准設立全國性信託銀行，銀行政策研究所曾於6月反對。",
+   "core_fact": "加密交易所Kraken母公司Payward於12月4日取得美國貨幣監理署的有條件核准，可設立全國性信託銀行，計畫向機構與個人客戶提供受聯邦監理的加密資產託管服務。代表大型銀行的銀行政策研究所曾在6月提交意見書反對Payward的申請，此次核准仍附帶條件，須完成後續要求才能正式開業。",
+   "deep_facts": []
+  },
+  {
+   "theme": "blockchain",
+   "title": "OKX Proposes Trust Bank for Digital Assets, Fiat Currency Holdings",
+   "display_title": "OKX於12月1日向美國貨幣監理署（OCC）申請設立OKX Trust Bank全國性信託銀行",
+   "source": "Crowdfund Insider",
+   "source_tier": "T2",
+   "url": "https://www.crowdfundinsider.com/2026/12/327405-okx-proposes-trust-bank-for-digital-assets-fiat-currency-holdings/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.crowdfundinsider.com/2026/12/327405-okx-proposes-trust-bank-for-digital-assets-fiat-currency-holdings/",
+     "status": "ok",
+     "chars": 5386
+    }
+   ],
+   "date_evidence": "Sat, 05 Dec 2026 16:36:20 +0000",
+   "summary": "OKX於12月1日向OCC申請設立OKX Trust Bank。",
+   "core_fact": "加密交易所OKX於12月1日向美國貨幣監理署遞件，申請設立OKX Trust Bank, N.A.，總部設於紐約、控股公司為位於加州聖荷西的OKC USA Holding。擬任執行長為OKX Inc.總裁暨執行長Roshan Robert，前美國商品期貨交易委員會委員Brian Quintenz擔任籌備人並為擬任獨立董事長；申請同時包含聯邦存款保險的跨機關申請，公告後有30天公開意見期。",
+   "deep_facts": []
+  },
+  {
+   "theme": "blockchain",
+   "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+   "display_title": "川普媒體科技集團（Trump Media）於12月4日因比特幣重挫被追繳保證金，向Blockchain.com匯入2,500萬美元",
+   "source": "CoinDesk",
+   "source_tier": "T1",
+   "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "Fri, 04 Dec 2026 23:51:40 +0000",
+   "summary": "川普媒體以比特幣擔保的2億美元借款遭追繳2,500萬美元保證金。",
+   "core_fact": "據路透報導，川普媒體科技集團本週稍早向Blockchain.com以比特幣為擔保借入2億美元，但比特幣隨後重挫，12月4日晚間觸發2,500萬美元的保證金追繳，公司已匯款補足；該公司共透過兩筆貸款借入4.5億美元，用於償還流通在外的可轉換公司債。比特幣同日跌破4.6萬美元、創近三年新低。",
+   "deep_facts": []
+  },
+  {
+   "theme": "blockchain",
+   "title": "Finovate Global Argentina: Fighting Fraud, Raising Capital, and Entering New Markets",
+   "display_title": "Lemon於12月4日經報導獲泰達（Tether）1,450萬美元投資，將用戶美元餘額整併為USDT",
+   "source": "Finovate",
+   "source_tier": "T2",
+   "url": "https://finovate.com/finovate-global-argentina-fighting-fraud-raising-capital-and-entering-new-markets/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://finovate.com/finovate-global-argentina-fighting-fraud-raising-capital-and-entering-new-markets/",
+     "status": "ok",
+     "chars": 8907
+    }
+   ],
+   "date_evidence": "Fri, 04 Dec 2026 20:57:06 +0000",
+   "summary": "Lemon獲Tether投資1,450萬美元並將美元餘額整併為USDT。",
+   "core_fact": "阿根廷金融科技業者Lemon獲穩定幣發行商泰達投資1,450萬美元，其中500萬美元為股權、950萬美元為共同開發產品與基礎設施的激勵款。依協議，Lemon將把用戶的美元餘額整併為USDT，並移除USDC獨立餘額；Lemon在拉美擁有逾400萬用戶、130萬月活躍用戶，並計畫擴大放款、評估申請銀行執照與支援AI助理支付。",
+   "deep_facts": []
+  }
+ ],
+ "continuation_updates": [
+  {
+   "topic_id": "fednow-cross-border-payments-rollout",
+   "url": "https://www.pymnts.com/news/cross-border-payments/2026/fednows-instant-cross-border-payment-capabilities-to-launch-jan-4/",
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/news/cross-border-payments/2026/fednows-instant-cross-border-payment-capabilities-to-launch-jan-4/",
+     "status": "ok",
+     "chars": 2885
+    }
+   ],
+   "note": "延續12月2日FedNow中介機構規則報導，以一句話延續更新呈現"
+  }
+ ],
+ "search_log": {
+  "rss_feeds": 17,
+  "rss_failed": [
+   "Finextra",
+   "Fintech Futures",
+   "Fintech Nexus"
+  ],
+  "required_searches": {
+   "A": 10,
+   "B": 5,
+   "C": 3
+  },
+  "supplementary_regional_searches": 7,
+  "supplementary_section_searches": 0,
+  "notes": "[A][B][C]共18條必做搜尋皆執行，均無審計窗內可採用新條目；地區補搜7條（台灣、香港、歐洲、日本、韓國、新加坡、中國）均無審計窗內結果。BIS Bulletin PDF由fetch_article.py判為ok但內容為PDF二進位，改以pdftotext抽出正文，chars記實際抽出字數。"
+ }
+}

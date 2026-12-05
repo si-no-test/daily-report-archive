@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-06",
+  "archived_at": "2026-12-05T23:16:10Z",
+  "source_repo": "si-no-test/financial-daily-report",
+  "source_commit": "c8d74f8abdc57f5b81a76f21a8184575f383373c",
+  "archive_repo": "si-no-test/daily-report-archive",
+  "mode": "PROD",
+  "test_mode": false,
+  "file_count": 23,
+  "total_bytes": 881967,
+  "files": [
+    {
+      "path": "data/2026-12-06-candidates.txt",
+      "bytes": 44751,
+      "sha256": "1f1a7901c75c3ba34ba3a35528387f92b38e424bbc1f794384dc0c46af478c16"
+    },
+    {
+      "path": "data/2026-12-06-glossary.json",
+      "bytes": 2150,
+      "sha256": "2ce3a5cc2270734040dd1ecd41c6d64173035888402c7bea23c0b86e860bb97d"
+    },
+    {
+      "path": "data/2026-12-06-manifest.txt",
+      "bytes": 3460,
+      "sha256": "b3acc27a247ae3c9975732c50a5a2aad1b2739bb3682fff8ec31f1320ab1c331"
+    },
+    {
+      "path": "data/2026-12-06-orgs.json",
+      "bytes": 1552,
+      "sha256": "ab70f288faf62466ab49e2853f70ef9abf85eff86d93d766b13d09ee77079a89"
+    },
+    {
+      "path": "data/2026-12-06-topic-cases.json",
+      "bytes": 2159,
+      "sha256": "366207bc27ddbf8d390c098f730d60cd76409f2ba7c839ddcf9d8d2938f829a3"
+    },
+    {
+      "path": "data/2026-12-06-topic-decisions.json",
+      "bytes": 2572,
+      "sha256": "c619bc90016e08cc0ed7906896f10d70157078466259df95f80a5f2c6c25e65e"
+    },
+    {
+      "path": "data/2026-12-06.json",
+      "bytes": 21347,
+      "sha256": "2edae2243305dabe28c9b6779edeacc18f0c0aa9ba7cc2f5cdc7936ba2046263"
+    },
+    {
+      "path": "outbox/2026-12-06-archive.html",
+      "bytes": 109930,
+      "sha256": "cf1eda517d1aab500d29e935c3b093b4471177f452328d48227265e0118446bb"
+    },
+    {
+      "path": "outbox/2026-12-06-email.html",
+      "bytes": 11687,
+      "sha256": "a1f3f3984fb808cb8feae9d4325be432a334fe404a51a0b7209114221f32bed0"
+    },
+    {
+      "path": "published/2026-12-06.html",
+      "bytes": 555,
+      "sha256": "39585db3cba34732dc6976a7ec623058782db89061ef5afa3a72179584189a52"
+    },
+    {
+      "path": "published/2026-12-06/ai.html",
+      "bytes": 44297,
+      "sha256": "4339f83136430c9533b0488159db844945ead3989110a422e06bbeb650ebb963"
+    },
+    {
+      "path": "published/2026-12-06/blockchain.html",
+      "bytes": 57361,
+      "sha256": "073ce44b62406a5b285ff431f8eac68dc850fd74029392bcdf306cf1ea5fd08c"
+    },
+    {
+      "path": "published/2026-12-06/index.html",
+      "bytes": 26019,
+      "sha256": "55c0685d31cbef0d70258dd1e1e1fb52baabf369d2c3cecf559bcbe03650179b"
+    },
+    {
+      "path": "published/2026-12-06/innovation.html",
+      "bytes": 51410,
+      "sha256": "cefa44000f025157ff7d27b26aedc0e2619fa7c4fccb6dbf4efeda49b40d545a"
+    },
+    {
+      "path": "published/glossary.html",
+      "bytes": 445726,
+      "sha256": "6d5520b149b8d2647353c81f499aaac47d2c3c842eb2877db1f427f62210311f"
+    },
+    {
+      "path": "published/index.html",
+      "bytes": 792,
+      "sha256": "f17fa299bac40b2c85f2a636687145c8b2b77240c2080c64e5d78431851cfa5e"
+    },
+    {
+      "path": "published/latest.html",
+      "bytes": 555,
+      "sha256": "39585db3cba34732dc6976a7ec623058782db89061ef5afa3a72179584189a52"
+    },
+    {
+      "path": "published/topics/ai-cryptography-break-claims-review.html",
+      "bytes": 4142,
+      "sha256": "709cd0a64de3da3c5676bb43e0be76bb81f028ba0d8071f41a5936067ccf022e"
+    },
+    {
+      "path": "published/topics/fednow-cross-border-payments-rollout.html",
+      "bytes": 2348,
+      "sha256": "f8fadf25544ff5d941d28030601df64ac9873ca94fbbd63e2e11b0b18076616f"
+    },
+    {
+      "path": "published/topics/payward-kraken-full-bank-license.html",
+      "bytes": 3236,
+      "sha256": "4d17054d83d66ce5871523cac8d4a9dadf79131e750bde6b3da00c7b5e5f1906"
+    },
+    {
+      "path": "published/topics/revolut-global-banking-license-expansion.html",
+      "bytes": 4944,
+      "sha256": "c4b01031f1d851155d8753ec251652b5b6444173cc27b0c00ecf4f26b3ad4a00"
+    },
+    {
+      "path": "source/2026-12-06-report.txt",
+      "bytes": 37933,
+      "sha256": "543a09d8ff311caa33d8880f03af47aa4b4fcdc3e7100d6bc0c455f9755eacaf"
+    },
+    {
+      "path": "source/2026-12-06-summary.txt",
+      "bytes": 3041,
+      "sha256": "7aefb344dd62af4572c229f10be23a63cec4e2112213157e35879d5599af27a1"
+    }
+  ]
+}

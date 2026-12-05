@@ -1,0 +1,42 @@
+[
+ {
+  "title": "- **Mercado Pago**於本週取得阿根廷央行核准設立純數位銀行，預計9至12個月內以自有品牌開業",
+  "summary": "Mercado Pago獲阿根廷央行核准設立純數位銀行，預計9至12個月內開業。",
+  "theme": "innovation"
+ },
+ {
+  "title": "- **PYMNTS Intelligence與Elan信用卡（Elan Credit Card）**於12月4日發布調查，24%換卡持卡人表示提高信用額度即可留住他們",
+  "summary": "PYMNTS與Elan調查884位換卡者，24%表示提高額度即可留住。",
+  "theme": "innovation"
+ },
+ {
+  "title": "- **Revolut**於12月4日經Finovate報導獲以色列中央銀行核准在當地設立新銀行",
+  "summary": "Revolut獲以色列央行核准設立新銀行。",
+  "theme": "innovation"
+ },
+ {
+  "title": "- **滙豐（HSBC）**於12月初要求全體科技人員暫停非必要系統變更，全力強化資安韌性至2026年底",
+  "summary": "滙豐要求全體科技人員暫停非必要變更、強化資安韌性至年底，因應AI攻擊與加密弱點疑慮。",
+  "theme": "ai"
+ },
+ {
+  "title": "- **阿根廷國家銀行（Banco de la Nación Argentina）**於12月4日經報導宣布導入ThetaRay的AI原生反洗錢系統與代理式調查員Ray",
+  "summary": "阿根廷國家銀行導入ThetaRay AI反洗錢系統與代理式調查員Ray。",
+  "theme": "ai"
+ },
+ {
+  "title": "- **國際清算銀行（BIS）**於12月3日發布研究指出，35億美元穩定幣淨流入可在10天內使美國三個月期國庫券殖利率下降近4個基點",
+  "summary": "BIS研究指穩定幣流入壓低美債短率並推升美元。",
+  "theme": "blockchain"
+ },
+ {
+  "title": "- **Payward（Kraken母公司）**於12月4日取得美國貨幣監理署（OCC）有條件核准設立全國性信託銀行",
+  "summary": "Payward取得OCC有條件核准設立全國性信託銀行。",
+  "theme": "blockchain"
+ },
+ {
+  "title": "- **美國聯準會金融服務部門（Federal Reserve Financial Services）**於12月4日公布FedNow跨境交易功能將於1月4日上線",
+  "summary": "FedNow跨境交易功能1月4日對參與機構開放。",
+  "theme": "innovation"
+ }
+]
