@@ -1,0 +1,52 @@
+[
+ {
+  "name": "歐洲中央銀行",
+  "url": "https://www.ecb.europa.eu",
+  "intro": "歐元區的中央銀行，負責歐元貨幣政策並主導數位歐元計畫。"
+ },
+ {
+  "name": "歐洲支付委員會",
+  "url": "https://www.europeanpaymentscouncil.eu",
+  "intro": "代表歐洲支付服務業者的非營利組織，制定SEPA轉帳與收款人驗證等支付標準。"
+ },
+ {
+  "name": "麥肯錫",
+  "url": "https://www.mckinsey.com",
+  "intro": "全球管理顧問公司，每年發布全球銀行業年度報告。"
+ },
+ {
+  "name": "美國合眾銀行",
+  "url": "https://www.usbank.com",
+  "intro": "總部位於明尼亞波利斯的美國大型商業銀行。"
+ },
+ {
+  "name": "紐約州金融服務署",
+  "url": "https://www.dfs.ny.gov",
+  "intro": "紐約州的金融監理機關，監管州內銀行、保險與虛擬貨幣業者。"
+ },
+ {
+  "name": "OpenAI",
+  "url": "https://openai.com",
+  "intro": "開發ChatGPT與GPT系列模型的美國AI公司。"
+ },
+ {
+  "name": "Anthropic",
+  "url": "https://www.anthropic.com",
+  "intro": "開發Claude系列模型的美國AI公司。"
+ },
+ {
+  "name": "OpenPayd",
+  "url": "https://www.openpayd.com",
+  "intro": "提供帳戶、外匯與法幣及數位資產進出通道的金融基礎設施公司。"
+ },
+ {
+  "name": "Hyperliquid",
+  "url": "https://hyperliquid.xyz",
+  "intro": "以鏈上永續合約交易起家的Layer 1區塊鏈網路。"
+ },
+ {
+  "name": "富達投資",
+  "url": "https://www.fidelity.com",
+  "intro": "美國大型資產管理與券商集團，提供多檔加密資產ETF。"
+ }
+]

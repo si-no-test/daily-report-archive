@@ -1,0 +1,32 @@
+[
+ {
+  "title": "- **歐洲中央銀行（ECB）**於12月3日與歐洲支付委員會簽署合作備忘錄，數位歐元將沿用QR碼支付與收款人驗證兩項既有標準",
+  "summary": "歐洲央行12月3日與EPC簽備忘錄，數位歐元沿用QR碼與收款人驗證標準，2027下半年36家業者試點、2029年目標首發。",
+  "theme": "innovation"
+ },
+ {
+  "title": "- **麥肯錫（McKinsey）**全球銀行年度報告經Tearsheet於12月4日解讀，全球銀行2025年淨利創1.3兆美元新高、股東權益報酬率升至13%",
+  "summary": "麥肯錫報告指全球銀行2025年淨利1.3兆美元、ROE 13%，成長轉向資本效率。",
+  "theme": "innovation"
+ },
+ {
+  "title": "- **紐約州金融服務署（NYDFS）**於12月3日發布代理式AI資訊徵詢，就四大面向調查銀行與金融科技業者如何監督可代客執行多步驟任務的AI代理",
+  "summary": "NYDFS 12月3日就代理式AI發布資訊徵詢，涵蓋用途、資料、授權控制、資安四面向。",
+  "theme": "ai"
+ },
+ {
+  "title": "- **美國聯邦官員**於12月5日經報導指稱中國關聯駭客以代理式AI工具Artex入侵中情局與聯邦調查局系統，最快不到3小時即取得特權存取",
+  "summary": "美方指中國關聯駭客以AI代理框架Artex入侵CIA與FBI，FBI通報指金融業亦為目標。",
+  "theme": "ai"
+ },
+ {
+  "title": "- **Triple-A**於12月3日宣布與OpenPayd合作，將穩定幣跨境結算接上英國Faster Payments與歐洲SEPA即時支付網路",
+  "summary": "Triple-A與OpenPayd合作，穩定幣跨境結算接上Faster Payments與SEPA即時轉帳。",
+  "theme": "blockchain"
+ },
+ {
+  "title": "- **Hyperliquid**於12月初宣布將後量子密碼升級列為首要開發重點，預計2027年第一季發布正式技術提案",
+  "summary": "Hyperliquid將後量子密碼升級列首要任務，2027年Q1發布技術提案。",
+  "theme": "blockchain"
+ }
+]

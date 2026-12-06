@@ -1,0 +1,348 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T07:14:52+08:00",
+ "counts": {
+  "ai": 3,
+  "blockchain": 4,
+  "innovation": 5
+ },
+ "items": [
+  {
+   "theme": "innovation",
+   "title": "ECB and European Payments Council Sign MoU to Reuse QR Code and Payee Verification Standards for Digital Euro",
+   "display_title": "歐洲中央銀行（ECB）於12月3日與歐洲支付委員會簽署合作備忘錄，數位歐元將沿用QR碼支付與收款人驗證兩項既有標準",
+   "source": "Crowdfund Insider",
+   "source_tier": "T2",
+   "url": "https://www.crowdfundinsider.com/2026/12/327366-ecb-and-european-payments-council-sign-mou-to-reuse-qr-code-and-payee-verification-standards-for-digital-euro/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.crowdfundinsider.com/2026/12/327366-ecb-and-european-payments-council-sign-mou-to-reuse-qr-code-and-payee-verification-standards-for-digital-euro/",
+     "status": "ok",
+     "chars": 8454
+    }
+   ],
+   "date_evidence": "Sun, 06 Dec 2026",
+   "summary": "歐洲央行與EPC簽署備忘錄，數位歐元沿用QR碼支付與收款人驗證標準。",
+   "core_fact": "歐洲中央銀行於2026年12月3日與代表歐洲支付服務業者的非營利組織歐洲支付委員會（European Payments Council，EPC）簽署合作備忘錄，允許數位歐元重複使用EPC既有的兩項標準：一是QR碼支付標準，讓消費者在實體櫃檯、線上購物或行動裝置上掃碼即可發起數位歐元交易；二是收款人驗證（Verification of Payee，VoP），在付款執行前比對收款人姓名與數位歐元帳號持有人是否一致。歐洲央行同時評估把SEPA「請求付款」（Request to Pay）標準納入。這是繼2026年4月與另外三個歐洲標準組織簽約、沿用感應支付與商家系統介接標準之後的延伸。依規劃，由36家支付服務業者參與、為期12個月的試點將於2027年下半年啟動，若各項條件成熟，首次發行目標為2029年。",
+   "deep_facts": [
+    "2026年4月歐洲央行已與另外三個標準組織簽約沿用感應支付等開放標準，本次EPC備忘錄為延伸",
+    "36家支付服務業者參與、為期12個月的試點預定2027年下半年啟動，使用不具法償地位的beta版",
+    "若條件成熟，數位歐元首次發行目標為2029年",
+    "歐洲央行另評估納入SEPA Request to Pay標準"
+   ]
+  },
+  {
+   "theme": "innovation",
+   "title": "Why financial services companies are looking inward for their next growth opportunity",
+   "display_title": "麥肯錫（McKinsey）全球銀行年度報告經Tearsheet於12月4日解讀，全球銀行2025年淨利創1.3兆美元新高、股東權益報酬率升至13%",
+   "source": "Tearsheet",
+   "source_tier": "T2",
+   "url": "https://tearsheet.co/opinion/why-financial-services-companies-are-looking-inward-for-their-next-growth-opportunity/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://tearsheet.co/opinion/why-financial-services-companies-are-looking-inward-for-their-next-growth-opportunity/",
+     "status": "ok",
+     "chars": 5646
+    }
+   ],
+   "date_evidence": "December 04, 2026",
+   "summary": "Tearsheet引用麥肯錫全球銀行年度報告，指銀行成長轉向資本效率與既有客戶深耕。",
+   "core_fact": "金融科技媒體Tearsheet執行編輯Sara Khairi於2026年12月4日發表專欄，引用麥肯錫2026年11月發布的全球銀行年度報告指出，全球銀行業2025年淨利達1.3兆美元、年增7%，創歷史新高；股東權益報酬率（ROE）達13%，十年前僅10%。報告拆解2015至2025年ROE提升的來源：營收成長與成本效率合計貢獻2個百分點，風險管理改善與資本運用效率另貢獻1.8個百分點，而較高的資本要求則抵銷1.2個百分點。專欄據此主張銀行、金融科技與支付業者的成長策略正從「擴張規模」轉向「提高既有資本、客戶與基礎設施的產出」。",
+   "deep_facts": [
+    "全球銀行2025年淨利1.3兆美元、年增7%，ROE 13%（十年前10%）",
+    "2015至2025年ROE提升：營收成長與成本效率貢獻2個百分點、風險管理與資本運用貢獻1.8個百分點、較高資本要求抵銷1.2個百分點"
+   ]
+  },
+  {
+   "theme": "innovation",
+   "title": "Warren wants OCC, FDIC, Fed to answer for Indiana bank failure",
+   "display_title": "美國參議員華倫（Elizabeth Warren）於12月3日致函貨幣監理署、聯邦存款保險公司與聯準會三大監理機關，追問United Fidelity Bank倒閉是否與監理人力縮減有關",
+   "source": "Banking Dive",
+   "source_tier": "T2",
+   "url": "https://www.bankingdive.com/news/warren-questions-occ-fed-fdic-bank-failure-united-fidelity-treasury-oig/876303/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "Thu, 03 Dec 2026 12:17:13 -0500",
+   "summary": "華倫致函三大監理機關追問監理人力縮減與差異化監理是否助長United Fidelity Bank倒閉。",
+   "core_fact": "根據Banking Dive於2026年12月3日報導，美國參議院銀行委員會首席少數黨議員華倫致函貨幣監理署（OCC）、聯邦存款保險公司（FDIC）與聯準會三家監理機關，要求說明監理人力縮減與「差異化監理」政策是否助長印第安納州United Fidelity Bank的倒閉，並要求財政部監察長辦公室對該起倒閉進行檢討。FinTech Futures同週的每週新聞回顧亦指出，United Fidelity Bank已遭貨幣監理署勒令停業，成為近期美國又一起銀行倒閉案。",
+   "deep_facts": []
+  },
+  {
+   "theme": "innovation",
+   "title": "U.S. Bank names new chief information and tech officer",
+   "display_title": "美國合眾銀行（U.S. Bank）於12月4日宣布延攬在威訊（Verizon）任職31年的Shankar Arumugavelu出任資訊暨科技長，將於本月下旬到任",
+   "source": "Banking Dive",
+   "source_tier": "T2",
+   "url": "https://www.bankingdive.com/news/us-bank-chief-information-tech-officer-arumugavelu-verizon/876431/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "Fri, 04 Dec 2026 11:02:45 -0500",
+   "summary": "美國合眾銀行延攬威訊老將Shankar Arumugavelu出任資訊暨科技長。",
+   "core_fact": "據Banking Dive於2026年12月4日報導，總部位於明尼亞波利斯的美國合眾銀行宣布延攬在美國電信業者威訊（Verizon）任職31年的Shankar Arumugavelu，出任該行資訊長暨科技長，預計於2026年12月下旬到任。同一週，Banking Dive亦報導花旗集團一次晉升277名董事總經理，以及道明銀行延攬雲端主管出任AI長等人事動向，顯示美國大型銀行在年底密集調整科技與業務領導團隊。",
+   "deep_facts": []
+  },
+  {
+   "theme": "innovation",
+   "title": "越級挑戰是常態，金融新創 Bayesline 憑「對事嚴格、對人溫和」心法在 AI 時代突圍",
+   "display_title": "Bayesline於12月7日經TechNews報導完成400萬美元融資，以約六人團隊開發投資組合分析軟體",
+   "source": "TechNews",
+   "source_tier": "T2",
+   "url": "https://technews.tw/2026/12/07/innovation-leadership-ai-era/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "2026-12-07",
+   "summary": "紐約金融科技新創Bayesline完成400萬美元融資，以約六人團隊開發投資組合分析軟體。",
+   "core_fact": "據科技新報（TechNews）於2026年12月7日報導，總部位於紐約、主打投資組合分析軟體的金融科技新創Bayesline，在獲得創業加速器Y Combinator支持後，近期再完成400萬美元融資。公司團隊僅約六人，由Sebastian Janisch與Misha van Beek共同創辦，管理原則為「對事嚴格、對人溫和」，鼓勵資淺工程師直接挑戰主管程式碼；兩位創辦人遇到分歧時約討論20分鐘，若仍無共識便交由較熟悉該領域者拍板。",
+   "deep_facts": []
+  },
+  {
+   "theme": "ai",
+   "title": "NYDFS Requests Information on Agentic AI Oversight in Banks, Fintechs and Consumer Financial Services",
+   "display_title": "紐約州金融服務署（NYDFS）於12月3日發布代理式AI資訊徵詢，就四大面向調查銀行與金融科技業者如何監督可代客執行多步驟任務的AI代理",
+   "source": "Crowdfund Insider",
+   "source_tier": "T2",
+   "url": "https://www.crowdfundinsider.com/2026/12/327364-nydfs-requests-information-on-agentic-ai-oversight-in-banks-fintechs-and-consumer-financial-services/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.crowdfundinsider.com/2026/12/327364-nydfs-requests-information-on-agentic-ai-oversight-in-banks-fintechs-and-consumer-financial-services/",
+     "status": "ok",
+     "chars": 8109
+    }
+   ],
+   "date_evidence": "Sun, 06 Dec 2026",
+   "summary": "NYDFS就代理式AI發布資訊徵詢，調查金融機構對AI代理的部署與監督。",
+   "core_fact": "紐約州金融服務署代理署長Kaitlin Asrow於2026年12月3日發布資訊徵詢（Request for Information），針對能接收消費者指令、在少量或無人工介入下自行完成多步驟任務的代理式AI，向銀行、金融科技公司與AI開發商蒐集資訊。徵詢涵蓋四大類：一是現有與預期用途、效益與風險；二是代理存取哪些資料、如何用於訓練與運作、消費者保有多少控制權；三是代理被授權執行哪些動作，以及機構如何驗證代理已獲適當授權、如何區分代理發起與真人發起的交易；四是提示詞注入等AI代理特有的資安弱點。署方強調此舉並非新法規，而是作為評估是否需要新增監理期待的事實蒐集。",
+   "deep_facts": [
+    "徵詢分四大類：用途效益風險、資料實務、授權動作與控制、AI代理特有資安弱點如提示詞注入",
+    "署方要求說明如何驗證代理已獲授權並區分代理與真人發起的交易",
+    "署方點出reward hacking與傳統價格揭露、贊助標示對代理可能失效等風險",
+    "此舉非新法規，而是評估是否新增監理期待的事實蒐集"
+   ]
+  },
+  {
+   "theme": "ai",
+   "title": "US Officials Link Recent CIA and FBI Hacks to Chinese Operatives Using AI",
+   "display_title": "美國聯邦官員於12月5日經報導指稱中國關聯駭客以代理式AI工具Artex入侵中情局與聯邦調查局系統，最快不到3小時即取得特權存取",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/cybersecurity/2026/us-officials-link-recent-cia-and-fbi-hacks-to-chinese-operatives-using-ai/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/cybersecurity/2026/us-officials-link-recent-cia-and-fbi-hacks-to-chinese-operatives-using-ai/",
+     "status": "ok",
+     "chars": 2899
+    }
+   ],
+   "date_evidence": "2026-12-05",
+   "summary": "美方指中國關聯駭客以AI工具Artex入侵CIA與FBI系統。",
+   "core_fact": "PYMNTS於2026年12月5日引述Seeking Alpha轉述《紐約時報》報導指出，美國官員認為中情局（CIA）與聯邦調查局（FBI）近期遭駭事件，最可能由中國關聯駭客使用名為Artex的先進AI駭客工具所為，中國否認指控。聯邦調查局早在11月13日發布Artex警示通報，指出這是開源、由大型語言模型驅動的代理式平台，攻擊者自2026年8月起即開始使用，目標涵蓋金融服務、政府、科技、國防、半導體、能源、醫療等十餘個產業；部分入侵從鎖定目標到取得特權存取不到3小時。",
+   "deep_facts": [
+    "FBI於11月13日發布Artex通報，稱其為開源、LLM驅動的代理式攻擊平台",
+    "攻擊者自8月起使用Artex，目標涵蓋金融服務、政府、半導體等十餘產業",
+    "部分入侵從鎖定目標到取得特權存取不到3小時",
+    "微軟威脅情報觀察國家級與牟利駭客均以Artex搜尋外洩密碼與金鑰"
+   ]
+  },
+  {
+   "theme": "ai",
+   "title": "OpenAI Wants Workers Focused on Revenue Growth Ahead of IPO",
+   "display_title": "OpenAI總裁布羅克曼（Greg Brockman）於12月4日經彭博披露內部備忘錄，要求員工在明年IPO前改以營收取代週活躍用戶作為首要經營指標",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/open-ai-wants-workers-focused-on-revenue-growth-ahead-of-ipo/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "2026-12-07",
+   "summary": "OpenAI內部備忘錄要求IPO前以營收取代用戶數為首要指標。",
+   "core_fact": "PYMNTS引述彭博於2026年12月4日報導，OpenAI總裁布羅克曼在內部備忘錄中表示，公司將在預計明年的首次公開發行前，不再以使用者數作為關鍵指標，改為聚焦「時間折現營收」，要求員工在啟動專案前先評估營收影響，並直言「最重要的經營指標將是營收」。此前一天《華爾街日報》報導，OpenAI年化營收在11月底持平於約500億美元，9月推出GPT-6時營收一度躍升，但GPT-6.2推出後市場反應較為平淡。",
+   "deep_facts": []
+  },
+  {
+   "theme": "blockchain",
+   "title": "OpenPayd, Triple-A Partnership Links Stablecoin Cross-Border Payments to UK Faster Payments and European SEPA Rails",
+   "display_title": "Triple-A於12月3日宣布與OpenPayd合作，將穩定幣跨境結算接上英國Faster Payments與歐洲SEPA即時支付網路",
+   "source": "Crowdfund Insider",
+   "source_tier": "T2",
+   "url": "https://www.crowdfundinsider.com/2026/12/327159-openpayd-triple-a-partnership-links-stablecoin-cross-border-payments-to-uk-faster-payments-and-european-sepa-rails/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.crowdfundinsider.com/2026/12/327159-openpayd-triple-a-partnership-links-stablecoin-cross-border-payments-to-uk-faster-payments-and-european-sepa-rails/",
+     "status": "ok",
+     "chars": 8947
+    }
+   ],
+   "date_evidence": "Sun, 06 Dec 2026",
+   "summary": "Triple-A與OpenPayd合作，以穩定幣跨境結算接上英國與歐洲即時支付網路。",
+   "core_fact": "服務逾1,000家企業客戶的穩定幣支付業者Triple-A，於2026年12月3日在倫敦宣布與數位金融基礎設施公司OpenPayd建立商業合作。Triple-A將可代企業客戶以當地貨幣收款、透過穩定幣跨境移轉價值，再以英鎊或歐元完成對收款人的結算；OpenPayd則以單一API提供英國Faster Payments、歐洲SEPA與SEPA即時轉帳的連線及外匯功能。OpenPayd成立於2018年，年處理量逾3,600億美元、服務超過1,200家企業；Triple-A持有美國FinCEN登記、多州匯款執照、新加坡金管局執照，以及法國支付機構與加密資產服務商執照並可通行歐盟與歐洲經濟區。",
+   "deep_facts": [
+    "OpenPayd成立於2018年，年處理量逾3,600億美元、服務超過1,200家企業",
+    "Triple-A持有FinCEN登記、多州匯款執照、新加坡金管局執照及法國支付機構與CASP執照",
+    "OpenPayd以單一API提供Faster Payments、SEPA與SEPA Instant連線及外匯功能",
+    "Triple-A商務長Kailash Madan稱穩定幣正成為國際企業付款的結算層"
+   ]
+  },
+  {
+   "theme": "blockchain",
+   "title": "Hyperliquid Prioritizes Quantum Resistant Cryptography Upgrade with 2027 Technical Roadmap",
+   "display_title": "Hyperliquid於12月初宣布將後量子密碼升級列為首要開發重點，預計2027年第一季發布正式技術提案",
+   "source": "Crowdfund Insider",
+   "source_tier": "T2",
+   "url": "https://www.crowdfundinsider.com/2026/12/327368-hyperliquid-prioritizes-quantum-resistant-cryptography-upgrade-with-2027-technical-roadmap/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.crowdfundinsider.com/2026/12/327368-hyperliquid-prioritizes-quantum-resistant-cryptography-upgrade-with-2027-technical-roadmap/",
+     "status": "ok",
+     "chars": 8765
+    }
+   ],
+   "date_evidence": "2026-12-07",
+   "summary": "Hyperliquid將後量子密碼升級列首要任務，2027年Q1發布技術提案。",
+   "core_fact": "據Crowdfund Insider於2026年12月7日報導，Layer 1公鏈Hyperliquid宣布將遷移至後量子密碼列為最優先開發項目，計畫於2027年第一季發布正式技術提案，之後先在測試網部署，再推進至主網。Hyperliquid說明，目前使用者操作與驗證節點均依賴同一套secp256k1 ECDSA數位簽章，共識協定HyperBFT不使用BLS簽章或簽章聚合，也不依賴零知識證明，因此遷移範圍相對單純；其使用者簽章與以太坊虛擬機（EVM）生態相同，將配合以太坊最終採用的後量子標準升級，以維持既有錢包與開發工具相容。同期幣安亦宣布後量子升級計畫，包括冷錢包遷移與至少1,000萬美元的區塊鏈安全投入。",
+   "deep_facts": [
+    "使用者與驗證節點皆依賴同一套secp256k1 ECDSA簽章，HyperBFT不使用BLS簽章聚合或零知識證明",
+    "將配合以太坊與EVM生態最終採用的後量子標準以維持錢包相容",
+    "流程為技術提案、測試網、主網三階段，提案之外未給確切日期"
+   ]
+  },
+  {
+   "theme": "blockchain",
+   "title": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
+   "display_title": "美國民主黨議員於12月4日敦促貨幣監理署考慮撤銷加密業者World Liberty Financial的銀行執照，加密資產市場同週重挫",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "Fri, 04 Dec 2026 20:37:43 +0000",
+   "summary": "民主黨議員敦促OCC考慮撤銷World Liberty Financial銀行執照。",
+   "core_fact": "The Block於2026年12月4日報導，美國國會民主黨議員在加密市場動盪後，敦促川普政府的最高銀行監理機關貨幣監理署（OCC），考慮撤銷加密業者World Liberty Financial的銀行執照。同一時期比特幣價格一路下跌，CoinDesk於12月5日報導比特幣跌破42,000美元，使槓桿交易者與以比特幣擔保的借款人曝險擴大，Maple Finance亦指業界正廣泛發出追繳保證金通知。",
+   "deep_facts": []
+  },
+  {
+   "theme": "blockchain",
+   "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
+   "display_title": "富達投資（Fidelity）於12月4日向美國證券交易委員會申請NEAR與Hyperliquid兩檔加密貨幣ETF",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "Fri, 04 Dec 2026 21:46:45 +0000",
+   "summary": "富達向SEC申請NEAR與Hyperliquid兩檔ETF。",
+   "core_fact": "The Block於2026年12月4日報導，美國資產管理巨頭富達投資向美國證券交易委員會（SEC）遞件申請兩檔新的指數股票型基金（ETF），一檔追蹤NEAR、另一檔追蹤Hyperliquid代幣。申請時點正值比特幣自12月初持續下跌、同週跌破42,000美元，業界大規模追繳保證金，顯示傳統資產管理商並未因短期市場波動而暫停擴充加密商品線。",
+   "deep_facts": []
+  }
+ ],
+ "audit_notes": {
+  "window": "週一放寬：SINCE=2026-12-04",
+  "searches_A": 10,
+  "searches_B": 5,
+  "searches_C": 3,
+  "supplement_innovation": 4,
+  "supplement_regions": 6,
+  "failed_feeds": [
+   "Finextra",
+   "Fintech Futures",
+   "Fintech Nexus"
+  ],
+  "continuations": [
+   "FedNow跨境功能1月4日上線（延續12-02報導，於歐洲央行案以一句話帶出）",
+   "OpenAI與Anthropic聯合聲明（延續12-06議題脈絡，於Hyperliquid案以一句話帶出）"
+  ],
+  "other_fetch_attempts": [
+   {
+    "url": "https://www.pymnts.com/news/cross-border-payments/2026/fednows-instant-cross-border-payment-capabilities-to-launch-jan-4/",
+    "status": "ok",
+    "chars": 2885
+   },
+   {
+    "url": "https://www.bankingdive.com/news/warren-questions-occ-fed-fdic-bank-failure-united-fidelity-treasury-oig/876303/",
+    "status": "fail",
+    "chars": 0
+   },
+   {
+    "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security",
+    "status": "fail",
+    "chars": 64
+   },
+   {
+    "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
+    "status": "fail",
+    "chars": 0
+   },
+   {
+    "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+    "status": "fail",
+    "chars": 0
+   },
+   {
+    "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+    "status": "fail",
+    "chars": 0
+   },
+   {
+    "url": "https://technews.tw/2026/12/07/innovation-leadership-ai-era/",
+    "status": "fail",
+    "chars": 1227
+   },
+   {
+    "url": "https://www.coindesk.com/tech/2026/12/06/bitcoin-rebounds-as-openai-anthropic-downplay-encryption-threat",
+    "status": "fail",
+    "chars": 0
+   },
+   {
+    "url": "https://ctee.com.tw/news/20261204700088-430301",
+    "status": "fail",
+    "chars": 0
+   },
+   {
+    "url": "https://www.pymnts.com/cybersecurity/2026/ai-giants-pledge-faster-shift-to-new-encryption-standards/",
+    "status": "ok",
+    "chars": 3271
+   },
+   {
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "status": "ok",
+    "chars": 4543
+   },
+   {
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/open-ai-wants-workers-focused-on-revenue-growth-ahead-of-ipo/",
+    "status": "ok",
+    "chars": 3242
+   },
+   {
+    "url": "https://www.pymnts.com/news/retail/2026/retailers-turn-christmas-countdowns-into-holiday-spending/",
+    "status": "ok",
+    "chars": 4476
+   },
+   {
+    "url": "https://www.pymnts.com/cryptocurrency/2026/analysts-dismiss-crypto-meltdown-threat-to-us-treasury-bills/",
+    "status": "ok",
+    "chars": 2657
+   },
+   {
+    "url": "https://www.crowdfundinsider.com/2026/12/327435-us-stocks-lose-nearly-1-trillion-as-nvidia-amd-and-broadcom-plunge-on-openai-revenue-concerns/",
+    "status": "ok",
+    "chars": 6814
+   }
+  ]
+ }
+}
