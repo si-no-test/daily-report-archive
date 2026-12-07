@@ -1,0 +1,9 @@
+[
+ {"action":"skip"},
+ {"action":"skip"},
+ {"action":"skip"},
+ {"action":"create","topic_id":"ai-agent-interoperable-context-standard","title":"AI代理「可互通情境」資料可攜標準制定進程","theme":"ai","keywords":["可互通情境","Interoperable Context","AI代理","MCP","資料可攜"],"headline":"輝達（Nvidia）於12月7日與OpenAI、微軟及Notion聯名成立「可互通情境」工作小組，推動AI代理資料可攜標準","one_line_update":"輝達、OpenAI、微軟與Notion發表聯名信成立可互通情境工作小組，承諾擴大支援MCP、AGENTS.md等標準，讓知識庫、技能與文件可跨AI代理攜帶，並邀產業夥伴加入。","source_title":"Tech Giants Team Up to Make AI Data Portable","source_url":"https://www.pymnts.com/news/artificial-intelligence/2026/tech-giants-team-up-to-make-ai-data-portable/"},
+ {"action":"match","topic_id":"us-genius-act-stablecoin-rules","headline":"美國國家信用合作社管理局（NCUA）於12月7日經報導將GENIUS法案穩定幣最終規則送交白宮資訊暨法規事務辦公室審查","one_line_update":"NCUA完成GENIUS法案施行規則並送OIRA審查，信用合作社只能透過持牌子公司發行支付型穩定幣，投資額受資本1%上限約束；貨幣監理署規則已於10月定案，聯準會與FDIC仍落後。","source_title":"Final GENIUS Act Stablecoin Rule Submitted by NCUA to White House OIRA Review for Credit Union Access","source_url":"https://www.crowdfundinsider.com/2026/12/327637-final-genius-act-stablecoin-rule-submitted-by-ncua-to-white-house-oira-review-for-credit-union-access/"},
+ {"action":"skip"},
+ {"action":"skip"}
+]

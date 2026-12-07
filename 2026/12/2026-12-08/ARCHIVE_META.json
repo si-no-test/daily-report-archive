@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-08",
+  "archived_at": "2026-12-07T23:15:05Z",
+  "source_repo": "si-no-test/financial-daily-report",
+  "source_commit": "9ede7d45c773c574b490ab54f506069624821503",
+  "archive_repo": "si-no-test/daily-report-archive",
+  "mode": "PROD",
+  "test_mode": false,
+  "file_count": 22,
+  "total_bytes": 903587,
+  "files": [
+    {
+      "path": "data/2026-12-08-candidates.txt",
+      "bytes": 50609,
+      "sha256": "446cb330379b590ef55037213f5a61d89d440c7ccff083d3a40cfabcdac3b612"
+    },
+    {
+      "path": "data/2026-12-08-glossary.json",
+      "bytes": 2194,
+      "sha256": "b2d72f17cf7043bde63b98511663596714d846aed59d74ad74beae45adfe45e5"
+    },
+    {
+      "path": "data/2026-12-08-manifest.txt",
+      "bytes": 3460,
+      "sha256": "628e13da66850cd017a529390a70ba6d4b94440f305df9a9deab818b2e472e0d"
+    },
+    {
+      "path": "data/2026-12-08-orgs.json",
+      "bytes": 2117,
+      "sha256": "02215281512d2276a02f805f935b9a42b68d95dfd36f5744653da4518c87c4d4"
+    },
+    {
+      "path": "data/2026-12-08-topic-cases.json",
+      "bytes": 2261,
+      "sha256": "ad6f4f5d9cd09abf1dc0bf538241e216f846e6cd194e357d8d5cd5a748813780"
+    },
+    {
+      "path": "data/2026-12-08-topic-decisions.json",
+      "bytes": 1671,
+      "sha256": "9a77cc076c3dfb43bf695261df98eae30ff67822e7ceb4308f4673076aa8bd16"
+    },
+    {
+      "path": "data/2026-12-08.json",
+      "bytes": 20525,
+      "sha256": "6dc15b2f06938ffeb216cd6fe74aaff6c816024e596304942b0046a2482a38af"
+    },
+    {
+      "path": "data/recent.txt",
+      "bytes": 23706,
+      "sha256": "91c778ef9c46ee49606dc156a9e22e045da89b6839c1b05f92be28380f417168"
+    },
+    {
+      "path": "outbox/2026-12-08-archive.html",
+      "bytes": 104270,
+      "sha256": "b7d49888f3f8446c8779724a4f5f35814219591e9e6882f8edec0f5935293d21"
+    },
+    {
+      "path": "outbox/2026-12-08-email.html",
+      "bytes": 11592,
+      "sha256": "9e1caf057f317e33498760d8d7b1f661e6bc862fa7dc6fdecd14c10d62ba6316"
+    },
+    {
+      "path": "published/2026-12-08.html",
+      "bytes": 555,
+      "sha256": "cfebf93be0d60c8e7f172b7039f4022d950eed67bfa38f811544007d090fdd69"
+    },
+    {
+      "path": "published/2026-12-08/ai.html",
+      "bytes": 37657,
+      "sha256": "07d86fcb748f2a4f76eb57ed8283e3de2419f322886afc370deedcc15a7fd5d7"
+    },
+    {
+      "path": "published/2026-12-08/blockchain.html",
+      "bytes": 51991,
+      "sha256": "a487d2775266d429a020ac5f24905915d536ce7d17c39c9a0f4479cbd497a224"
+    },
+    {
+      "path": "published/2026-12-08/index.html",
+      "bytes": 25476,
+      "sha256": "f76573177cb02ec76450fd5592baed93b34b95e92292ddcd881da31bc99c0b15"
+    },
+    {
+      "path": "published/2026-12-08/innovation.html",
+      "bytes": 55943,
+      "sha256": "4bbae6ef698b2487612b0929a60725273492d5cedd4c05e630eacbabe5dc81a5"
+    },
+    {
+      "path": "published/glossary.html",
+      "bytes": 453925,
+      "sha256": "ded35b7f34fa27aeb8664352500564b8bd22d7c616631614cc0c9aa57e113bd0"
+    },
+    {
+      "path": "published/index.html",
+      "bytes": 792,
+      "sha256": "0c30a793c4a14202e0a3615993e50456a0594620253befe2ecb4ebff660bcf0a"
+    },
+    {
+      "path": "published/latest.html",
+      "bytes": 555,
+      "sha256": "cfebf93be0d60c8e7f172b7039f4022d950eed67bfa38f811544007d090fdd69"
+    },
+    {
+      "path": "published/topics/ai-agent-interoperable-context-standard.html",
+      "bytes": 1623,
+      "sha256": "5906001927716bfa3391ef86d91bfd899cbe46efa5c96d39f319f6778b2cc1a0"
+    },
+    {
+      "path": "published/topics/us-genius-act-stablecoin-rules.html",
+      "bytes": 11321,
+      "sha256": "96b60ebd941a261389733df52772dbf8b2449d165d9c8110c4c450bfb99e4d2e"
+    },
+    {
+      "path": "source/2026-12-08-report.txt",
+      "bytes": 38398,
+      "sha256": "7464e6491c44b53f52ce7da3728ab3bf449e052d2981af52e3fa3d28eeb5479d"
+    },
+    {
+      "path": "source/2026-12-08-summary.txt",
+      "bytes": 2946,
+      "sha256": "b321b78c293bdd28a58ec7d4f816033a6e9642a47f5edf1eaffe4a10f1b2567a"
+    }
+  ]
+}

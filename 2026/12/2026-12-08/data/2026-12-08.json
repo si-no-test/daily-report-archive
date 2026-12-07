@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T07:14:26+08:00",
+  "counts": {
+    "ai": 3,
+    "blockchain": 4,
+    "innovation": 5
+  },
+  "items": [
+    {
+      "theme": "innovation",
+      "title": "Bank of America targets treasury teams’ time crunch",
+      "display_title": "美國銀行（Bank of America）於12月2日宣布為企業金融平台CashPro新增三項自助帳戶管理功能，簽署人維護需求年增38%",
+      "source": "Banking Dive",
+      "source_tier": "T2",
+      "url": "https://www.bankingdive.com/news/bank-of-america-cashpro-digital-business-banking-treasury-teams/876571/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.bankingdive.com/news/bank-of-america-cashpro-digital-business-banking-treasury-teams/876571/",
+          "status": "fail",
+          "chars": 0
+        },
+        {
+          "url": "https://www.pymnts.com/news/banking/2026/bank-of-america-adds-self-service-account-management-features-to-cashpro/",
+          "status": "ok",
+          "chars": 3168
+        }
+      ],
+      "date_evidence": "Mon, 07 Dec 2026 11:31:20 -0500",
+      "summary": "美國銀行為CashPro新增簽署人管理、帳戶層級與數位存款開戶三項自助功能，簡化企業財務團隊的帳戶行政作業。",
+      "deep_facts": [
+        "簽署人維護申請截至2026年9月年增38%",
+        "授權使用者可申請API把簽署人資料串進財資管理與ERP系統",
+        "CashPro客戶合計管理數十萬個帳戶，CashPro Forecasting在2025年協助逾3,000家企業節省逾25萬小時"
+      ],
+      "core_fact": "美國銀行於12月2日宣布在企業與機構數位銀行平台CashPro新增三項自助功能：簽署人管理讓授權使用者可檢視、搜尋、匯出簽署人與授權層級並直接送出維護申請，還可申請API把簽署人資料串進財資管理與ERP系統；帳戶層級功能可即時產出法人實體、帳戶與現行財資服務之間的關係圖；數位存款開戶則提供引導式流程。銀行指出截至9月簽署人維護申請年增38%，CashPro客戶合計管理數十萬個帳戶，Banking Dive於12月7日跟進報導此次更新。"
+    },
+    {
+      "theme": "innovation",
+      "title": "iProov Secures £45 Million GOV.UK One Login Contract",
+      "display_title": "iProov於12月7日取得英國政府GOV.UK One Login身分驗證合約，金額上看4,500萬英鎊",
+      "source": "Finovate",
+      "source_tier": "T2",
+      "url": "https://finovate.com/iproov-secures-45-million-gov-uk-one-login-contract/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://finovate.com/iproov-secures-45-million-gov-uk-one-login-contract/",
+          "status": "ok",
+          "chars": 3849
+        }
+      ],
+      "date_evidence": "Mon, 07 Dec 2026 22:39:42 +0000",
+      "summary": "iProov取得上看4,500萬英鎊的GOV.UK One Login身分驗證合約，與Signicat合作提供證件與自拍比對。",
+      "deep_facts": [
+        "合約為三年期、可再延長第四年，由Signicat以NFC晶片讀取證件",
+        "One Login已有逾2,300萬人使用、串接逾250項政府服務，預計2027年底成為中央政府服務唯一入口",
+        "英格蘭與威爾斯2026上半年成人詐騙案增11%至450萬件，身分詐騙占59%"
+      ],
+      "core_fact": "英國政府數位服務局（GDS）於12月7日前後將GOV.UK One Login身分驗證合約授予倫敦生物辨識業者iProov，三年期合約上看4,500萬英鎊、可再延長一年。iProov將與次承包商Signicat合作，由Signicat以NFC晶片讀取證件，iProov比對使用者自拍與證件照片並確認本人在場。One Login目前已有逾2,300萬人使用、串接逾250項政府服務，預計2027年底成為進入中央政府服務的唯一管道；英格蘭與威爾斯2026年上半年成人詐騙案增加11%至450萬件，其中59%為身分詐騙。"
+    },
+    {
+      "theme": "innovation",
+      "title": "Mastercard clutches Cap One cards",
+      "display_title": "萬事達卡（Mastercard）於12月7日經報導力保第一資本（Capital One）信用卡業務，第一資本自有Discover網路後持續將卡片移轉",
+      "source": "Payments Dive",
+      "source_tier": "T2",
+      "url": "https://www.paymentsdive.com/news/mastercard-clutches-cap-one-cards/876576/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.paymentsdive.com/news/mastercard-clutches-cap-one-cards/876576/",
+          "status": "fail",
+          "chars": 0
+        }
+      ],
+      "date_evidence": "Mon, 07 Dec 2026 11:49:31 -0500",
+      "summary": "萬事達卡希望保住第一資本卡片業務，但第一資本擁有Discover網路後選項變多。",
+      "deep_facts": [],
+      "core_fact": "Payments Dive於12月7日報導，萬事達卡希望盡可能保住第一資本的信用卡業務，但第一資本在併購Discover後已握有自有卡網路，選項變多。根據第一資本官網與公開報導，其簽帳金融卡與提款卡正從萬事達卡移轉至Discover網路、預計2026年完成，今年3月起也開始以Discover網路發行新的信用卡；不過Spark等商務卡與部分高端旅遊卡仍留在萬事達卡或威士網路，既有信用卡暫不強制轉換。"
+    },
+    {
+      "theme": "innovation",
+      "title": "Synapse victims seek $9.95M from partner banks",
+      "display_title": "Evolve銀行（Evolve Bank & Trust）於12月7日經報導將出資995萬美元，與Synapse倒閉案受害者達成擬議和解",
+      "source": "Banking Dive",
+      "source_tier": "T2",
+      "url": "https://www.bankingdive.com/news/synapse-victims-seek-995m-from-partner-banks/876578/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [],
+      "date_evidence": "Mon, 07 Dec 2026 12:15:42 -0500",
+      "summary": "Synapse受害者向合作銀行求償995萬美元的擬議和解由Evolve銀行及其母公司出資，被告未反對。",
+      "deep_facts": [],
+      "core_fact": "Banking Dive於12月7日報導，Synapse倒閉案受害者向合作銀行求償995萬美元的擬議和解方案，將由Evolve銀行（Evolve Bank & Trust）及其母公司出資，被告方未表示反對。Synapse為銀行即服務（BaaS）中介業者，2024年倒閉後導致大量金融科技App用戶資金無法動用；美國消費者金融保護局已於2025年9月取得對Synapse的最終判決，並於11月28日自民事罰款基金撥出約4,625萬美元用於補償終端用戶。"
+    },
+    {
+      "theme": "innovation",
+      "title": "Unbanked households dip to 4.1%, FDIC finds",
+      "display_title": "美國聯邦存款保險公司（FDIC）於12月7日公布全美銀行服務調查，無銀行帳戶家戶比率降至4.1%",
+      "source": "Banking Dive",
+      "source_tier": "T2",
+      "url": "https://www.bankingdive.com/news/fdic-survey-unbanked-fintech-credit-checking-savings-accounts-cash/876580/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [],
+      "date_evidence": "Mon, 07 Dec 2026 12:14:54 -0500",
+      "summary": "FDIC兩年一度調查顯示無帳戶家戶降至4.1%，金融科技App與儲值卡使用增加。",
+      "deep_facts": [],
+      "core_fact": "FDIC於12月7日發布兩年一度的全國家戶銀行服務調查（涵蓋2025年），美國有95.9%家戶持有銀行帳戶、4.1%為無帳戶家戶，約合560萬戶，較2023年調查的4.2%略降，遠低於2011年8.2%的高點。調查也指出，逾六成家戶至少使用一種傳統銀行帳戶以外的替代工具，包括通用型儲值卡與Cash App、Chime、PayPal、Venmo等非銀行金融科技App；使用替代信貸的比例由2023年的5.8%升至6.8%。"
+    },
+    {
+      "theme": "ai",
+      "title": "Glia Says Reusable Authentication Will Speed Banking AI Adoption",
+      "display_title": "Glia於12月7日推出可重複使用的驗證流程Authenticated Workflows，其銀行AI平台已服務700家金融機構",
+      "source": "PYMNTS",
+      "source_tier": "T1",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/glia-says-reusable-authentication-will-speed-banking-ai-adoption/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/glia-says-reusable-authentication-will-speed-banking-ai-adoption/",
+          "status": "ok",
+          "chars": 2794
+        }
+      ],
+      "date_evidence": "Mon, 07 Dec 2026 20:03:10 +0000",
+      "summary": "Glia讓銀行一次定義驗證要求並跨多個AI工作流程重複使用。",
+      "deep_facts": [
+        "信用卡服務已核准的驗證程序可沿用到旅遊通知與補發卡片等代理流程",
+        "可設定驗證步驟、重試上限、備援程序與沿用條件",
+        "Glia年度經常性收入突破1億美元，第三季AI產品銷售年增93%，平台服務700家機構"
+      ],
+      "core_fact": "銀行AI平台業者Glia於12月7日發布新功能Authenticated Workflows，讓銀行與信用合作社只需定義一次身分驗證要求，就能重複套用到多個AI工作流程。例如為信用卡服務核定的驗證程序，可直接沿用到出國旅遊通知與補發卡片等代理式流程；機構可依自身政策設定必要驗證步驟、重試上限、備援程序，以及何種情況下可沿用已完成的驗證。Glia平台目前服務700家金融機構、每日處理數千萬次代理式互動，11月宣布年度經常性收入突破1億美元，第三季AI產品銷售年增93%。"
+    },
+    {
+      "theme": "ai",
+      "title": "Tech Giants Team Up to Make AI Data Portable",
+      "display_title": "輝達（Nvidia）於12月7日與OpenAI、微軟及Notion聯名成立「可互通情境」工作小組，推動AI代理資料可攜標準",
+      "source": "PYMNTS",
+      "source_tier": "T1",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/tech-giants-team-up-to-make-ai-data-portable/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/tech-giants-team-up-to-make-ai-data-portable/",
+          "status": "ok",
+          "chars": 2968
+        }
+      ],
+      "date_evidence": "Mon, 07 Dec 2026 21:31:35 +0000",
+      "summary": "輝達、OpenAI、微軟與Notion合作制定讓客戶跨AI代理共享資訊的標準。",
+      "deep_facts": [
+        "可互通範圍含知識庫、外掛、技能、指令與文件，對話紀錄與記憶等內部狀態不需互通",
+        "四家公司承諾擴大支援MCP、AGENTS.md、Agent Skills與Agent Plugins等標準",
+        "工作小組開放產業夥伴加入，無標準之處將共同開發"
+      ],
+      "core_fact": "輝達、OpenAI、微軟與Notion於12月7日發表聯名信，宣布成立「可互通情境」（Interoperable Context）工作小組，並邀請產業夥伴加入，制定讓客戶在不同AI代理之間共享資訊的標準。可互通的範圍包括知識庫、外掛、技能、指令與文件；對話紀錄、記憶、個人化設定等內部狀態，以及各家專有模型與系統資訊則不在必須互通之列。四家公司承諾擴大支援MCP、AGENTS.md、Agent Skills與Agent Plugins等既有標準，沒有標準之處將共同開發。"
+    },
+    {
+      "theme": "ai",
+      "title": "MCP參考伺服器修補32項漏洞，AI代理人操作惡意Git儲存庫恐執行未授權程式",
+      "display_title": "模型情境協定（MCP）參考伺服器開發團隊於12月7日經報導發布2.7.0版，一次修補32項安全漏洞",
+      "source": "iThome",
+      "source_tier": "T1",
+      "url": "https://www.ithome.com.tw/news/181084",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.ithome.com.tw/news/181084",
+          "status": "fail",
+          "chars": 827
+        }
+      ],
+      "date_evidence": "2026-12-07  10:12:59（低信心日期，已人工覆核：URL 編號與當日資安日報相鄰，摘要內容與12月7日報導一致）",
+      "summary": "MCP參考伺服器2.7.0版修補32項漏洞，Git伺服器占20項並含全部5項重大漏洞。",
+      "deep_facts": [],
+      "core_fact": "iThome於12月7日報導，模型情境協定（Model Context Protocol，MCP）參考伺服器開發團隊發布2.7.0版，修補32項安全漏洞，其中5項為重大、11項為高風險。Git伺服器就占了20項漏洞，並涵蓋全部5項重大漏洞；攻擊者可能利用遭竄改的Git儲存庫組態，在AI代理執行一般Git操作時，讓伺服器執行未經授權的程式。MCP是讓AI代理連接外部工具與資料的通用協定，也是本節前一則可互通情境倡議所援引的標準之一。"
+    },
+    {
+      "theme": "blockchain",
+      "title": "Final GENIUS Act Stablecoin Rule Submitted by NCUA to White House OIRA Review for Credit Union Access",
+      "display_title": "美國國家信用合作社管理局（NCUA）於12月7日經報導將GENIUS法案穩定幣最終規則送交白宮資訊暨法規事務辦公室審查",
+      "source": "Crowdfund Insider",
+      "source_tier": "T2",
+      "url": "https://www.crowdfundinsider.com/2026/12/327637-final-genius-act-stablecoin-rule-submitted-by-ncua-to-white-house-oira-review-for-credit-union-access/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.crowdfundinsider.com/2026/12/327637-final-genius-act-stablecoin-rule-submitted-by-ncua-to-white-house-oira-review-for-credit-union-access/",
+          "status": "ok",
+          "chars": 7780
+        }
+      ],
+      "date_evidence": "Mon, 07 Dec 2026 17:44:54 +0000",
+      "summary": "NCUA完成GENIUS法案施行規則並送OIRA審查，信用合作社須經持牌子公司發行支付型穩定幣。",
+      "deep_facts": [
+        "信用合作社投資發行子公司併入服務機構投資上限，一般為資本與盈餘的1%",
+        "最終規則整合2026年2月與5月兩次提案，涵蓋準備資產、按月揭露與贖回政策",
+        "GENIUS法案最遲2027年1月18日施行，貨幣監理署已於10月公布最終規則"
+      ],
+      "core_fact": "Crowdfund Insider於12月7日報導，NCUA已完成GENIUS法案施行規則，並送交白宮資訊暨法規事務辦公室（OIRA）審查，這是規則生效公布前的最後一道行政程序。規則禁止信用合作社直接發行穩定幣，只能投資取得NCUA執照的支付型穩定幣發行子公司，投資額併入聯邦信用合作社法對服務機構投資的上限，一般為實收資本與盈餘的1%。最終規則整合了2026年2月與5月兩次提案，GENIUS法案最遲須於2027年1月18日施行，貨幣監理署已於10月公布對應最終規則。"
+    },
+    {
+      "theme": "blockchain",
+      "title": "Lloyds launches blockchain wallet for tokenized deposits and money market funds",
+      "display_title": "駿懋銀行（Lloyds）於12月7日推出企業數位資產錢包，可將存款轉為代幣化存款並交易代幣化貨幣市場基金",
+      "source": "The Block",
+      "source_tier": "T1",
+      "url": "https://www.theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872",
+      "deep_dived": true,
+      "degraded": true,
+      "fetch_log": [
+        {
+          "url": "https://www.theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872",
+          "status": "fail",
+          "chars": 0
+        },
+        {
+          "url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-launch-private-digital-asset-wallet.html",
+          "status": "fail",
+          "chars": 248
+        }
+      ],
+      "date_evidence": "Mon, 07 Dec 2026 10:21:59 +0000",
+      "summary": "駿懋銀行為企業客戶推出區塊鏈錢包，可使用代幣化存款並交易代幣化貨幣市場基金。",
+      "deep_facts": [],
+      "core_fact": "駿懋銀行（Lloyds）於12月7日為部分企業與機構客戶推出數位資產錢包，客戶可把在駿懋銀行的存款轉為建在公有區塊鏈上的代幣化存款，再透過連結的交易平台買賣代幣化貨幣市場基金。駿懋銀行表示，這是英國銀行首度在公有區塊鏈上提供私有錢包，採用具隱私功能的公有鏈，可連結更廣的數位資產生態系，又不公開客戶持倉與交易。此次上線距駿懋銀行列入英國金融行為監理總署（FCA）加密資產登記名冊僅三天。"
+    },
+    {
+      "theme": "blockchain",
+      "title": "DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027",
+      "display_title": "美國存管信託結算公司（DTCC）於12月7日宣布與Broadridge合作，預計2027年上半年為代幣化股票導入鏈上代理投票",
+      "source": "The Block",
+      "source_tier": "T1",
+      "url": "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118",
+      "deep_dived": true,
+      "degraded": true,
+      "fetch_log": [
+        {
+          "url": "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118",
+          "status": "fail",
+          "chars": 0
+        },
+        {
+          "url": "https://www.coindesk.com/business/2026/12/07/dtcc-s-tokenized-stocks-are-getting-shareholder-voting-with-broadridge-s-help",
+          "status": "fail",
+          "chars": 0
+        }
+      ],
+      "date_evidence": "Mon, 07 Dec 2026 16:46:42 +0000",
+      "summary": "DTCC與Broadridge將為代幣化股票導入鏈上代理投票，目標2027年。",
+      "deep_facts": [],
+      "core_fact": "DTCC與Broadridge於12月7日宣布，計畫為DTCC代幣化服務（DTS）發行的代幣化股票導入鏈上股東代理投票，目標2027年上半年上線，時程仍須經監理審查與核准。Broadridge以代理投票智慧合約連結代幣化股份、股東會議程、投票規則與可驗證結果，並已在DTCC Launchpad環境完成整合測試；投資人仍可透過Broadridge既有的ProxyVote與ProxyEdge平台投票，不論持有傳統股或代幣化股，計票方式一致。"
+    },
+    {
+      "theme": "blockchain",
+      "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
+      "display_title": "洲際交易所（ICE）於12月7日經報導宣布接受USDC作為加密貨幣期貨保證金，新規12月21日生效",
+      "source": "Cointelegraph",
+      "source_tier": "T2",
+      "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures",
+          "status": "fail",
+          "chars": 64
+        }
+      ],
+      "date_evidence": "Mon, 07 Dec 2026 16:52:29 +0000",
+      "summary": "ICE將接受USDC作為加密期貨保證金，12月21日生效，可望在非銀行營業時間即時追繳保證金。",
+      "deep_facts": [],
+      "core_fact": "Cointelegraph於12月7日報導，紐約證券交易所母公司洲際交易所（ICE）將允許以Circle發行的美元穩定幣USDC作為加密貨幣期貨的保證金，規則修訂將於12月21日生效。這項調整可望讓保證金追繳在傳統銀行營業時間以外接近即時完成，包括夜間，未來也可能擴及週末。ICE旗下期貨交易所今年2月起已推出以CoinDesk指數計價的比特幣、以太幣等加密期貨，現金結算並由ICE Clear U.S.清算。"
+    }
+  ],
+  "search_log": {
+    "rss_sources": 17,
+    "rss_failed": [
+      "CoinDesk",
+      "Finextra",
+      "Fintech Futures",
+      "Fintech Nexus"
+    ],
+    "required_searches": {
+      "A": 10,
+      "B": 5,
+      "C": 4
+    },
+    "supplementary_searches": 0,
+    "regional_searches": 6,
+    "note": "[A][B][C] 共19條必做搜尋皆已執行，搜尋引擎未回傳審計窗內（2026-12-07~08）合格條目；各地監管動態補搜6地區各1次（台灣、香港、日本、韓國、新加坡、中國）皆無審計窗內結果。"
+  }
+}

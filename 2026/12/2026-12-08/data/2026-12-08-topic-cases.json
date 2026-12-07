@@ -1,0 +1,9 @@
+[
+ {"title":"- **美國銀行（Bank of America）**於12月2日宣布為企業金融平台CashPro新增三項自助帳戶管理功能，簽署人維護需求年增38%","summary":"美國銀行為CashPro新增簽署人管理、帳戶層級檢視與存款開戶三項自助功能，鎖定企業財務團隊的帳戶行政作業。","theme":"innovation"},
+ {"title":"- **iProov**於12月7日取得英國政府GOV.UK One Login身分驗證合約，金額上看4,500萬英鎊","summary":"英國政府數位服務局將三年期One Login身分驗證合約授予生物辨識業者iProov，與Signicat合作以自拍比對證件照防範深偽。","theme":"innovation"},
+ {"title":"- **Glia**於12月7日推出可重複使用的驗證流程Authenticated Workflows，其銀行AI平台已服務700家金融機構","summary":"Glia讓銀行與信用合作社一次定義身分驗證規則，再重複套用於多個代理式AI工作流程。","theme":"ai"},
+ {"title":"- **輝達（Nvidia）**於12月7日與OpenAI、微軟及Notion聯名成立「可互通情境」工作小組，推動AI代理資料可攜標準","summary":"四家公司發表聯名信，承諾擴大支援MCP、AGENTS.md等標準，讓知識庫、技能與文件可跨AI代理攜帶。","theme":"ai"},
+ {"title":"- **美國國家信用合作社管理局（NCUA）**於12月7日經報導將GENIUS法案穩定幣最終規則送交白宮資訊暨法規事務辦公室審查","summary":"NCUA完成GENIUS法案施行規則，信用合作社只能透過持牌子公司發行支付型穩定幣，投資上限受1%資本限制。","theme":"blockchain"},
+ {"title":"- **駿懋銀行（Lloyds）**於12月7日推出企業數位資產錢包，可將存款轉為代幣化存款並交易代幣化貨幣市場基金","summary":"駿懋銀行為部分企業與機構客戶推出建在具隱私功能公有鏈上的錢包，可用代幣化存款買賣代幣化貨幣市場基金。","theme":"blockchain"},
+ {"title":"- **美國存管信託結算公司（DTCC）**於12月7日宣布與Broadridge合作，預計2027年上半年為代幣化股票導入鏈上代理投票","summary":"DTCC與Broadridge計畫以智慧合約將代理投票帶上鏈，首階段涵蓋DTCC代幣化服務發行的股票。","theme":"blockchain"}
+]

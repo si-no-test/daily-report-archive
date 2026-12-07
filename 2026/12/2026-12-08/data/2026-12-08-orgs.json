@@ -1,0 +1,17 @@
+[
+ {"name":"美國銀行","url":"https://www.bankofamerica.com","intro":"美國資產規模第二大的商業銀行，CashPro為其企業與機構數位銀行平台。"},
+ {"name":"iProov","url":"https://www.iproov.com","intro":"總部位於倫敦的生物辨識身分驗證業者，主打活體偵測與防深偽。"},
+ {"name":"Signicat","url":"https://www.signicat.com","intro":"歐洲數位身分驗證與文件核驗服務商。"},
+ {"name":"萬事達卡","url":"https://www.mastercard.com","intro":"全球主要信用卡與支付網路業者。"},
+ {"name":"第一資本","url":"https://www.capitalone.com","intro":"美國大型發卡銀行，2025年完成併購Discover，擁有自有卡網路。"},
+ {"name":"美國聯邦存款保險公司","url":"https://www.fdic.gov","intro":"美國負責存款保險與銀行監理的聯邦機關。"},
+ {"name":"Glia","url":"https://www.glia.com","intro":"專注金融機構客服的數位互動與銀行AI平台業者。"},
+ {"name":"輝達","url":"https://www.nvidia.com","intro":"全球主要AI晶片（GPU）供應商，AI運算基礎設施核心廠商。"},
+ {"name":"OpenAI","url":"https://openai.com","intro":"ChatGPT開發商，全球主要生成式AI模型公司。"},
+ {"name":"Notion","url":"https://www.notion.com","intro":"雲端協作與知識管理軟體公司。"},
+ {"name":"美國國家信用合作社管理局","url":"https://www.ncua.gov","intro":"美國負責監理聯邦信用合作社並管理股金保險基金的聯邦機關。"},
+ {"name":"駿懋銀行","url":"https://www.lloydsbankinggroup.com","intro":"英國最大零售銀行集團之一，旗下包括Lloyds Bank、Halifax等品牌。"},
+ {"name":"美國存管信託結算公司","url":"https://www.dtcc.com","intro":"美國證券集中保管與結算的核心市場基礎設施機構。"},
+ {"name":"Broadridge","url":"https://www.broadridge.com","intro":"美國金融科技公司，全球主要股東通訊與代理投票服務供應商。"},
+ {"name":"洲際交易所","url":"https://www.ice.com","intro":"紐約證券交易所母公司，經營多家期貨交易所與清算所。"}
+]
