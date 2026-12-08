@@ -1,0 +1,6 @@
+FINAL_URL: https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors
+STATUS: fail
+CHARS: 59
+NOTE: 正文過短（<1500 字元），可能是殼頁/摘要頁
+---CONTENT---
+Strategy buys 500 Bitcoin despite $24B in unrealized losses

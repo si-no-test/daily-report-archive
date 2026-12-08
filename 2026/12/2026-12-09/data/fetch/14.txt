@@ -1,0 +1,6 @@
+FINAL_URL: https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes
+STATUS: fail
+CHARS: 71
+NOTE: 正文過短（<1500 字元），可能是殼頁/摘要頁
+---CONTENT---
+Qivalis begins euro stablecoin rollout on Ethereum with select partners

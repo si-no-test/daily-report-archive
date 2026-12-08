@@ -1,0 +1,6 @@
+FINAL_URL: https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners
+STATUS: fail
+CHARS: 64
+NOTE: 正文過短（<1500 字元），可能是殼頁/摘要頁
+---CONTENT---
+Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap

@@ -1,0 +1,21 @@
+FINAL_URL: https://www.pymnts.com/credit-cards/2026/synchrony-agrees-to-acquire-wayfairs-card-portfolio/
+STATUS: ok
+CHARS: 2875
+---CONTENT---
+Synchrony Agrees to Acquire Wayfair’s Card Portfolio
+Synchrony has agreed to acquire the co-branded and private label credit card portfolio of furniture seller Wayfair .
+The agreement went into effect Dec. 1 and was announced in a Synchrony Securities and Exchange Commission (SEC) filing Tuesday (Dec. 8). The portfolio comes with loan receivables of $500 million, with Synchrony becoming the issuer of the portfolio.
+“In connection with this portfolio acquisition, we expect to record a reserve of approximately $70 million during the fourth quarter of 2026,” the consumer finance company said.
+“The completion of the portfolio acquisition and launch of the credit card program are expected to occur in the second half of 2027. The portfolio acquisition is subject to reasonable and customary closing conditions.”
+Synchrony in October reported record third-quarter purchase volume , with both discretionary and non-discretionary out-of-partner spend on its consumer co-branded cards increasing by double digits, PYMNTS reported.
+“Strength in discretionary spend came from categories like electronics and entertainment, while in non-discretionary, gas station and discount store spend grew fastest,” Synchrony President and CEO Brian Doubles said during an earnings call.
+The purchase volume was broad-based, with Synchrony seeing increases across all five of its sales platforms: diversified & value, home & auto, lifestyle, digital, and health & wellness.
+In other credit card news, recent PYMNTS Intelligence research shows that cardholders who switched their primary cards pointed to a higher limit nearly as often as a bonus when asked what would have caused them to keep their previous card as their main card.
+In “ The Switching Trigger: How Issuers Can Stop Their Credit Cards From Losing Top-of-Wallet Status ,” a PYMNTS Intelligence and Elan Credit Card collaboration, 24% of the 884 consumers who had swapped primary cards said a higher limit would have kept them.
+That’s compared to 25% who cited a meaningful loyalty or retention bonus, and 23% cited a matched or improved rewards rate.
+“For an issuer, the three offers carry different economics,” PYMNTS wrote last week. “A one-time bonus puts a fixed price on keeping the customer. Matching a rewards rate changes what the issuer pays on future purchases. A higher limit leaves the rewards rate in place and increases the amount the customer can borrow. The issuer has to weigh the value of keeping those purchases against the risk of a larger unpaid balance.”
+Anthropic Tightens Claude Safeguards to Prevent Attacks on Cryptography
+Obin Raises $35 Million For Agentic Financial Solutions
+Meta Targets Business Workflows With Efficiency-Focused Muse Ember 1.1 Model
+Chipotle Lets AI Decide How Much Guacamole to Make
+acquisitions , credit cards , News , PYMNTS News , Retail , Synchrony , Wayfair , What's Hot

@@ -1,0 +1,296 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T07:13:14.852483+08:00",
+ "counts": {
+  "ai": 3,
+  "blockchain": 4,
+  "innovation": 5
+ },
+ "items": [
+  {
+   "theme": "innovation",
+   "title": "Fiserv Brings Real-Time Pay By Bank to Walmart Shoppers",
+   "display_title": "費哲金融服務（Fiserv）於12月8日推出與沃爾瑪合作的即時「銀行帳戶付款」服務，擴大雙方30年合作關係",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/news/payment-methods/2026/fiserv-brings-real-time-pay-by-bank-to-walmart-shoppers/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/news/payment-methods/2026/fiserv-brings-real-time-pay-by-bank-to-walmart-shoppers/",
+     "status": "ok",
+     "chars": 3250
+    }
+   ],
+   "date_evidence": "Tue, 08 Dec 2026 20:34:18 +0000",
+   "summary": "支付服務商費哲金融服務（Fiserv）於12月8日宣布與沃爾瑪（Walmart）推出其稱為首創的即時Pay by Bank功能，消費者在沃爾瑪App或官網結帳時可直接從銀行帳戶扣款，資金以即時流動方式完成，並享有更快的退款與更清楚的現金流掌",
+   "core_fact": "支付服務商費哲金融服務（Fiserv）於12月8日宣布與沃爾瑪（Walmart）推出其稱為首創的即時Pay by Bank功能，消費者在沃爾瑪App或官網結帳時可直接從銀行帳戶扣款，資金以即時流動方式完成，並享有更快的退款與更清楚的現金流掌握。雙方合作已達30年；接上Fiserv NOW Network的金融機構，可從過去經ACH處理的帳戶付款交易中取得新的分潤機會。PYMNTS Intelligence調查則顯示，付款方式是否被受理已影響近三分之二美國消費者選擇商家，比率高於2023年1月的58%。",
+   "deep_facts": [
+    "接上Fiserv NOW Network的金融機構可從過去經ACH處理的帳戶付款交易中取得分潤",
+    "Fiserv商家解決方案產品長Sanjay Saraf表示此模式讓金融機構參與交易經濟",
+    "Fiserv與沃爾瑪合作關係已達30年，新服務提供更快退款與現金流可視性",
+    "PYMNTS調查：付款方式受理影響近三分之二美國消費者選擇商家，高於2023年1月的58%"
+   ]
+  },
+  {
+   "theme": "innovation",
+   "title": "金管會督促金融業加快資安防護及應變步調，明年第1季底逐步汰除網銀非約定轉帳簡訊OTP",
+   "display_title": "金融監督管理委員會（金管會）於12月7日提出四大資安優先檢視重點，訂明年第1季底前逐步汰除網銀非約定轉帳簡訊OTP",
+   "source": "iThome",
+   "source_tier": "T1",
+   "url": "https://www.ithome.com.tw/news/181094",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.ithome.com.tw/news/181094",
+     "status": "ok",
+     "chars": 1729
+    }
+   ],
+   "date_evidence": "2026-12-08  01:12:12（標題與內文明示12月7日業務會報，人工覆核落在審計窗內）",
+   "summary": "金管會在11月26日已要求金融機構年底前完成14項資安自評並提報董事會，12月7日再提出四大優先檢視重點與四項配套措施，四大重點為對外曝險、管理介面與非人類身分、身分驗證與個資查詢管控，以及應變決策時效。金管會明訂明年第1季底前逐步汰除網路",
+   "core_fact": "金管會在11月26日已要求金融機構年底前完成14項資安自評並提報董事會，12月7日再提出四大優先檢視重點與四項配套措施，四大重點為對外曝險、管理介面與非人類身分、身分驗證與個資查詢管控，以及應變決策時效。金管會明訂明年第1季底前逐步汰除網路銀行與行動銀行非約定轉帳使用的簡訊OTP，研議改採人臉、指紋等生物辨識；同時與金融資安資訊分享與分析中心（F-ISAC）評估導入AI代理漏洞檢測工具，並決議將資安列為2027年度金融檢查重點。背景是近期網銀盜轉案與台灣人壽約54萬筆個資遭異常存取等事件。",
+   "deep_facts": [
+    "金管會四大優先檢視重點為對外曝險、管理介面與非人類身分、身分驗證與個資查詢管控、應變決策時效",
+    "金管會與F-ISAC評估導入採用AI代理技術的資安漏洞檢測工具，聯防擬擴及關鍵供應商",
+    "保險業與證券期貨業被要求全面盤點OTP驗證業務情境",
+    "12月7日業務會報決議將資安列為2027年度金融檢查重點"
+   ]
+  },
+  {
+   "theme": "innovation",
+   "title": "Synchrony Agrees to Acquire Wayfair's Card Portfolio",
+   "display_title": "Synchrony於12月8日申報收購Wayfair聯名卡與自有品牌卡組合，應收帳款約5億美元",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/credit-cards/2026/synchrony-agrees-to-acquire-wayfairs-card-portfolio/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "Tue, 08 Dec 2026 20:28:15 +0000",
+   "summary": "美國消費金融業者Synchrony於12月8日向美國證券交易委員會申報，已於12月1日與家具電商Wayfair簽約，收購其聯名卡與自有品牌信用卡組合，該組合放款應收帳款約5億美元，Synchrony將成為發卡機構。Synchrony預計在2",
+   "core_fact": "美國消費金融業者Synchrony於12月8日向美國證券交易委員會申報，已於12月1日與家具電商Wayfair簽約，收購其聯名卡與自有品牌信用卡組合，該組合放款應收帳款約5億美元，Synchrony將成為發卡機構。Synchrony預計在2026年第四季提列約7,000萬美元的備抵準備，收購完成與新卡計畫上線預計在2027年下半年，交易仍須符合一般交割條件。Synchrony10月公布的第三季消費金額創同期新高，五大事業平台全面成長。",
+   "deep_facts": []
+  },
+  {
+   "theme": "innovation",
+   "title": "National Bank of Canada Partners with Wise for International Payments",
+   "display_title": "加拿大國家銀行（National Bank of Canada）於12月7日宣布採用Wise Platform，將跨境匯款嵌入數位銀行，Wise網路涵蓋逾200個國家與地區",
+   "source": "Finovate",
+   "source_tier": "T2",
+   "url": "https://finovate.com/national-bank-of-canada-partners-with-wise-for-international-payments/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "Mon, 07 Dec 2026 23:54:44 +0000",
+   "summary": "加拿大六家系統性重要銀行之一的加拿大國家銀行（National Bank of Canada）於12月7日宣布與Wise合作，透過Wise Platform的API把國際匯款功能整合進既有數位銀行，客戶可直接從原本帳戶更快速地匯款海外。Wi",
+   "core_fact": "加拿大六家系統性重要銀行之一的加拿大國家銀行（National Bank of Canada）於12月7日宣布與Wise合作，透過Wise Platform的API把國際匯款功能整合進既有數位銀行，客戶可直接從原本帳戶更快速地匯款海外。Wise的全球支付網路持有80張牌照，涵蓋逾200個國家與地區、超過110種貨幣，服務1,900萬名活躍客戶，累計處理逾2,430億美元跨境交易。Wise稱超過半數加拿大人至少有一項國際金融活動。",
+   "deep_facts": []
+  },
+  {
+   "theme": "innovation",
+   "title": "SILQ Raises $43 Million to Help Saudi Manufacturers Access Working Capital",
+   "display_title": "SILQ於12月8日完成1.62億沙烏地里亞爾（約4,300萬美元）募資，擴大B2B嵌入式營運資金平台Fina",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/news/investment-tracker/2026/silq-raises-43-million-to-help-saudi-manufacturers-access-working-capital/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "Tue, 08 Dec 2026 19:49:17 +0000",
+   "summary": "沙烏地阿拉伯金融科技業者SILQ於12月8日宣布完成1.62億沙烏地里亞爾（約4,300萬美元）募資，用於擴大其B2B嵌入式金融與商務平台Fina，深化與企業生態系的整合並強化機構資金合作。本輪投資人包括Fasanara Capital、G",
+   "core_fact": "沙烏地阿拉伯金融科技業者SILQ於12月8日宣布完成1.62億沙烏地里亞爾（約4,300萬美元）募資，用於擴大其B2B嵌入式金融與商務平台Fina，深化與企業生態系的整合並強化機構資金合作。本輪投資人包括Fasanara Capital、Growth Catalyst Investment Company、Amwal Capital Partners，以及沙烏地阿美旗下創投Wa'ed Ventures。Fasanara Capital同日表示，對Fina平台的融資額度再增加約9,400萬里亞爾（約2,500萬美元），總額度達約3.2億里亞爾（約8,500萬美元）。",
+   "deep_facts": []
+  },
+  {
+   "theme": "ai",
+   "title": "Anthropic bans use of Claude to develop new ways to break cryptography",
+   "display_title": "Anthropic於12月8日更新使用政策，禁止以Claude研發破解廣泛使用密碼學的新方法，預估影響不到0.006%的Opus對話",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592",
+     "status": "ok",
+     "chars": 5186
+    }
+   ],
+   "date_evidence": "Tue, 08 Dec 2026 19:14:01 +0000",
+   "summary": "AI業者Anthropic於12月8日更新使用政策並擴大資安防護，禁止用Claude開發破解廣泛使用密碼學的新方法或改良方法，也禁止求解現行密碼學安全性所依賴的數學問題，範圍涵蓋現行演算法、後量子替代演算法與安全通訊協定。新防護已上線於Cl",
+   "core_fact": "AI業者Anthropic於12月8日更新使用政策並擴大資安防護，禁止用Claude開發破解廣泛使用密碼學的新方法或改良方法，也禁止求解現行密碼學安全性所依賴的數學問題，範圍涵蓋現行演算法、後量子替代演算法與安全通訊協定。新防護已上線於Claude Opus 5.5、Fable 5.2與Mythos 5.2，適用所有客戶，包括參與網路安全驗證計畫者，預估影響不到0.006%的Opus對話。比特幣上週從約6萬美元一度跌至約4.1萬美元，政策公布後回升至約4萬7,600美元，美國現貨比特幣ETF上週淨流出約18億美元。",
+   "deep_facts": [
+    "新防護上線於Claude Opus 5.5、Fable 5.2與Mythos 5.2，預估影響不到0.006%的Opus對話，適用含網路安全驗證計畫在內的所有客戶",
+    "Anthropic與OpenAI聯合聲明計畫於2027年上半年完成自身系統的後量子遷移",
+    "紐約時報報導弱點涉及橢圓曲線密碼學；路透社報導NSA評估限制AI輔助密碼研究",
+    "比特幣從約6萬美元一度跌至約4.1萬美元，美國現貨比特幣ETF上週淨流出約18億美元"
+   ]
+  },
+  {
+   "theme": "ai",
+   "title": "Napier AI Unveils New AML Platform Continuum V3",
+   "display_title": "Napier AI於12月8日發表反洗錢平台Continuum V3，北美年度經常性收入於2026年倍增",
+   "source": "Finovate",
+   "source_tier": "T2",
+   "url": "https://finovate.com/napier-ai-unveils-new-aml-platform-continuum-v3/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://finovate.com/napier-ai-unveils-new-aml-platform-continuum-v3/",
+     "status": "ok",
+     "chars": 3420
+    }
+   ],
+   "date_evidence": "Tue, 08 Dec 2026 21:11:36 +0000",
+   "summary": "總部位於倫敦、2015年成立的反洗錢科技業者Napier AI於12月8日發表Continuum V3，在同一平台整合客戶篩檢、交易篩檢與交易監控，該平台9月首度推出並已上架微軟Marketplace。Napier AI表示其2026年北美",
+   "core_fact": "總部位於倫敦、2015年成立的反洗錢科技業者Napier AI於12月8日發表Continuum V3，在同一平台整合客戶篩檢、交易篩檢與交易監控，該平台9月首度推出並已上架微軟Marketplace。Napier AI表示其2026年北美年度經常性收入倍增，新業務量一年內翻倍，並計畫在2027年將北美團隊規模再擴大一倍；已簽下一家美國金融機構，以及一家服務北美區域銀行、已把反洗錢架構轉移至Continuum的銀行即服務業者。",
+   "deep_facts": [
+    "Continuum V3分核心引擎、代理層與持續學習層，代理決策可解釋並可由分析師推翻",
+    "持續學習層回饋犯罪態樣但客戶交易與告警資料不離開其環境",
+    "Napier AI北美年度經常性收入2026年倍增，計畫2027年北美團隊再擴大一倍",
+    "已簽下服務北美區域銀行、轉移反洗錢架構至Continuum的銀行即服務業者"
+   ]
+  },
+  {
+   "theme": "ai",
+   "title": "Obin Raises $35 Million For Agentic Financial Solutions",
+   "display_title": "Obin於12月8日宣布完成3,500萬美元融資，擴大金融業代理式AI治理與模型風險管理平台",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/news/investment-tracker/2026/obin-raises-35-million-for-agentic-financial-solutions/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "Tue, 08 Dec 2026 21:07:21 +0000",
+   "summary": "為金融業開發代理式AI解決方案的Obin於12月8日宣布取得3,500萬美元資金，包含A輪與先前募資，將用於強化平台的治理、稽核與模型風險管理能力，提升在不同雲端環境與底層AI模型之間的可攜性，並擴編工程、產品與市場團隊。Obin已與Goo",
+   "core_fact": "為金融業開發代理式AI解決方案的Obin於12月8日宣布取得3,500萬美元資金，包含A輪與先前募資，將用於強化平台的治理、稽核與模型風險管理能力，提升在不同雲端環境與底層AI模型之間的可攜性，並擴編工程、產品與市場團隊。Obin已與Google Cloud合作並取得Claude合作夥伴網路認證，強調金融機構保有資料、模型與智慧財產的控制權。PYMNTS研究顯示近九成企業至少在一個領域使用代理式AI，但僅18%允許代理在人工核准下執行任務。",
+   "deep_facts": []
+  },
+  {
+   "theme": "blockchain",
+   "title": "SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut",
+   "display_title": "美國證券交易委員會（SEC）於12月8日提出券商財務責任規則修正案，為非證券型加密資產訂20%資本折扣標準並給合規支付型穩定幣2%折扣",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
+     "status": "ok",
+     "chars": 3088
+    }
+   ],
+   "date_evidence": "Tue, 08 Dec 2026 16:18:00 +0000",
+   "summary": "美國證券交易委員會（SEC）於12月8日提案修正券商財務責任規則，建立代幣化證券與非證券型加密資產的保管與處理框架，修正範圍涵蓋客戶保護、帳冊紀錄與申報要求，並針對非證券型加密資產新設一條客戶保護規則。提案訂出客觀標準，判斷哪些非證券型加密",
+   "core_fact": "美國證券交易委員會（SEC）於12月8日提案修正券商財務責任規則，建立代幣化證券與非證券型加密資產的保管與處理框架，修正範圍涵蓋客戶保護、帳冊紀錄與申報要求，並針對非證券型加密資產新設一條客戶保護規則。提案訂出客觀標準，判斷哪些非證券型加密資產可適用現行「易於變現現貨商品」的20%淨資本折扣，並對符合GENIUS法案要求的支付型穩定幣訂定2%折扣。提案刊登聯邦公報後公開徵詢60天；SEC幕僚曾於今年2月發布指引允許券商對自營持有的支付型穩定幣適用2%折扣。",
+   "deep_facts": [
+    "提案新設非證券型加密資產專屬客戶保護規則，並修正帳冊紀錄與申報要求",
+    "SEC幕僚今年2月曾以指引允許券商對自營支付型穩定幣部位適用2%折扣",
+    "SEC主席Atkins稱資本處理應反映經濟風險而非技術新穎性；交易與市場部主任Jamie Selway說明提案目的"
+   ]
+  },
+  {
+   "theme": "blockchain",
+   "title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
+   "display_title": "美國勞工部（Department of Labor）於12月8日發布最終規則，為401(k)計畫受託人納入數位資產等另類資產建立法律安全港",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607",
+     "status": "ok",
+     "chars": 2955
+    }
+   ],
+   "date_evidence": "Tue, 08 Dec 2026 19:38:12 +0000",
+   "summary": "美國勞工部（Department of Labor）於12月8日發布最終規則，為401(k)計畫受託人在投資選單中納入數位資產、私募股權與不動產等另類資產建立法律安全港。勞工部長Keith Sonderling表示，規則讓一般美國人能接觸過",
+   "core_fact": "美國勞工部（Department of Labor）於12月8日發布最終規則，為401(k)計畫受託人在投資選單中納入數位資產、私募股權與不動產等另類資產建立法律安全港。勞工部長Keith Sonderling表示，規則讓一般美國人能接觸過去只有退休基金與合格投資人才能參與的私募市場機會。勞工部於今年3月提出草案，起因是川普總統以行政命令要求為退休計畫納入另類資產鋪路；參議員華倫與桑德斯先前批評此規則會讓民眾暴露於數位資產波動風險。",
+   "deep_facts": [
+    "勞工部長Keith Sonderling表示規則讓一般人接觸過去僅退休基金與合格投資人可參與的私募市場機會",
+    "勞工部今年3月提出草案，起因為川普行政命令",
+    "加密創新委員會George Leonardo肯定程序導向、資產中立的設計；參議員華倫與桑德斯曾要求撤回"
+   ]
+  },
+  {
+   "theme": "blockchain",
+   "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
+   "display_title": "Qivalis於12月8日經報導啟動歐元穩定幣EURqi在以太坊的初步上線，預計2027年初公開上市交易",
+   "source": "Cointelegraph",
+   "source_tier": "T2",
+   "url": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "Tue, 08 Dec 2026 12:33:11 +0000",
+   "summary": "由多家歐洲銀行組成、依歐盟MiCA規範籌備歐元穩定幣的Qivalis，於12月8日經Cointelegraph報導已在以太坊上與特定合作夥伴啟動歐元穩定幣EURqi的初步上線，合作夥伴即日起可將EURqi整合進自身系統，Qivalis同步測",
+   "core_fact": "由多家歐洲銀行組成、依歐盟MiCA規範籌備歐元穩定幣的Qivalis，於12月8日經Cointelegraph報導已在以太坊上與特定合作夥伴啟動歐元穩定幣EURqi的初步上線，合作夥伴即日起可將EURqi整合進自身系統，Qivalis同步測試發行與贖回流程，並規劃於2027年初在公開市場上市交易。這是歐洲銀行業聯合發行穩定幣的計畫從宣布邁入實際部署的一步。",
+   "deep_facts": []
+  },
+  {
+   "theme": "blockchain",
+   "title": "Singapore's largest bank opens its gold vault to retail with 1-gram tokens",
+   "display_title": "星展銀行（DBS）於12月8日經報導開放零售客戶透過digibank App交易黃金代幣，每枚代幣對應新加坡金庫內1公克實體黃金",
+   "source": "Cointelegraph",
+   "source_tier": "T2",
+   "url": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "Tue, 08 Dec 2026 10:31:57 +0000",
+   "summary": "新加坡最大銀行星展銀行（DBS）於12月8日經Cointelegraph報導，開放星展與POSB零售客戶透過digibank App交易黃金代幣，每一枚代幣對應存放在星展銀行新加坡金庫中的1公克實體黃金。此舉讓過去主要服務高資產或機構客戶的",
+   "core_fact": "新加坡最大銀行星展銀行（DBS）於12月8日經Cointelegraph報導，開放星展與POSB零售客戶透過digibank App交易黃金代幣，每一枚代幣對應存放在星展銀行新加坡金庫中的1公克實體黃金。此舉讓過去主要服務高資產或機構客戶的實體黃金保管能力，以代幣化方式延伸到一般零售客戶，投資門檻降至1公克的價格。",
+   "deep_facts": []
+  }
+ ],
+ "search_log": {
+  "rss_feeds": 17,
+  "rss_failed": [
+   "CoinDesk",
+   "Finextra",
+   "Fintech Futures",
+   "Fintech Nexus",
+   "Crowdfund Insider"
+  ],
+  "A_site_searches": 10,
+  "B_topic_queries": 5,
+  "C_rss_fallback_searches": 5,
+  "regional_searches": 6,
+  "A_B_C_qualified_results": 0,
+  "supplementary_keyword_searches": 0
+ },
+ "dedup_skipped": [
+  "NYDFS seeks more info on AI use in finance（與12-07已報NYDFS代理式AI資訊徵詢同事件，純重複）"
+ ],
+ "nonqualified_fetch_attempts": [
+  {
+   "url": "https://www.bankingdive.com/news/nydfs-ai-agent-benefits-risk-rfi-information-data/876702/",
+   "status": "fail",
+   "chars": 0
+  },
+  {
+   "url": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners",
+   "status": "fail",
+   "chars": 64
+  },
+  {
+   "url": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors",
+   "status": "fail",
+   "chars": 59
+  },
+  {
+   "url": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes",
+   "status": "fail",
+   "chars": 71
+  }
+ ]
+}

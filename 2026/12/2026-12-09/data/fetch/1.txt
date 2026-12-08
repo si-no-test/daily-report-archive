@@ -1,0 +1,21 @@
+FINAL_URL: https://www.pymnts.com/news/payment-methods/2026/fiserv-brings-real-time-pay-by-bank-to-walmart-shoppers/
+STATUS: ok
+CHARS: 3250
+---CONTENT---
+Fiserv Brings Real-Time Pay By Bank to Walmart Shoppers
+Payments company Fiserv has launched what it calls a first-of-its-kind real-time Pay by Bank capability with Walmart .
+This new offering lets customers instantly make purchases from their bank account “while leveraging a real-time funds flow,” Fiserv said in its announcement Tuesday (Dec. 8).
+“The launch expands on existing Pay by Bank capabilities by bringing together Fiserv technology across acquiring, banking and digital payments to deliver secure, trusted and convenient payment experiences across the payment ecosystem,” the announcement said.
+“The capability is designed to give Walmart customers another convenient way to pay, with faster refunds and better visibility into their cash flow. Participating financial institutions connected to the Fiserv NOW Network gain a new opportunity to monetize Pay by Bank transactions that historically were processed through ACH.”
+Pay by Bank from Fiserv allows users to securely pay directly from their bank account when shopping with the Walmart app or website, letting transactions from customers whose financial institutions participate in the network move in real time.
+“Real-time payments become much more powerful when they connect consumers, businesses and financial institutions at scale,” said Sanjay Saraf , chief product officer for Fiserv’s merchant solutions business. “By connecting Pay by Bank and the NOW Network, we are creating a model where consumers gain choice, businesses gain efficiency and financial institutions can participate in the economics of the transaction. This is an important step in expanding real-time payments into everyday commerce.”
+The companies call this a “significant expansion” of their 30-year relationship , coming at a time when consumers increasingly expect a greater number of payment options.
+In fact, research by PYMNTS Intelligence shows that payment acceptance now influences merchant choice for nearly two-thirds of American shoppers.
+According to the “Global Digital Shopping Index: U.S. Playbook, The New American Shopper,” a joint effort from PYMNTS Intelligence and Visa Acceptance Solutions, that number has climbed from 58% in January 2023 and 59% in January 2024.
+“The implications extend beyond the 7-percentage-point increase,” PYMNTS wrote in August. “Payment preference carries particular weight among consumers who are already among the most active digital shoppers. That puts acceptance closer to the decisions merchants make about attracting and retaining valuable customers, rather than treating it solely as a checkout function.”
+AI shoppers provide the clearest example. Among consumers who employed artificial intelligence during their most recent shopping journey, 78% said acceptance of their preferred payment method strongly determined where they shop. That’s compared to 40% for shoppers who did not use AI.
+Anthropic Tightens Claude Safeguards to Prevent Attacks on Cryptography
+Obin Raises $35 Million For Agentic Financial Solutions
+Meta Targets Business Workflows With Efficiency-Focused Muse Ember 1.1 Model
+Chipotle Lets AI Decide How Much Guacamole to Make
+Fiserv , News , partnerships , Pay By Bank , PYMNTS News , Real-Time Payments , Walmart , What's Hot

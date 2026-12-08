@@ -1,0 +1,14 @@
+[
+ {"name": "沃爾瑪", "url": "https://www.walmart.com", "intro": "美國最大零售商，經營實體量販與線上電商。"},
+ {"name": "Synchrony", "url": "https://www.synchrony.com", "intro": "美國大型消費金融業者，以零售聯名卡與自有品牌信用卡為主力。"},
+ {"name": "Wayfair", "url": "https://www.wayfair.com", "intro": "美國線上家具與居家用品電商平台。"},
+ {"name": "Wise", "url": "https://wise.com", "intro": "英國跨境匯款與多幣別帳戶金融科技公司，並以Wise Platform提供銀行跨境支付基礎設施。"},
+ {"name": "加拿大國家銀行", "url": "https://www.nbc.ca", "intro": "加拿大六大系統性重要銀行之一，總部位於蒙特婁。"},
+ {"name": "Anthropic", "url": "https://www.anthropic.com", "intro": "美國AI公司，開發Claude系列大型語言模型。"},
+ {"name": "OpenAI", "url": "https://openai.com", "intro": "美國AI公司，開發GPT系列模型與ChatGPT。"},
+ {"name": "Napier AI", "url": "https://www.napier.ai", "intro": "總部位於倫敦的反洗錢與金融犯罪防制科技公司。"},
+ {"name": "美國證券交易委員會", "url": "https://www.sec.gov", "intro": "美國證券市場主管機關，負責證券發行、交易與券商監理。"},
+ {"name": "美國勞工部", "url": "https://www.dol.gov", "intro": "美國聯邦政府部會，主管勞動與401(k)等退休計畫受託人規範。"},
+ {"name": "星展銀行", "url": "https://www.dbs.com", "intro": "新加坡最大銀行，亦為東南亞主要金融集團。"},
+ {"name": "金管會", "url": "https://www.fsc.gov.tw", "intro": "台灣金融監督管理委員會，主管銀行、證券、保險等金融業監理。"}
+]

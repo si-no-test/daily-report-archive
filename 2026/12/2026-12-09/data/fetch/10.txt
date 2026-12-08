@@ -1,0 +1,22 @@
+FINAL_URL: https://www.pymnts.com/news/investment-tracker/2026/obin-raises-35-million-for-agentic-financial-solutions/
+STATUS: ok
+CHARS: 3328
+---CONTENT---
+Obin Raises $35 Million For Agentic Financial Solutions
+Obin , a company developing agentic artificial intelligence (AI) solutions for the financial sector, has raised $35 million.
+The new financing, a mix of Series A and prior funding, will allow Obin to “deepen and scale its platform capabilities across governance, audit, and model risk management,” the company said in a Tuesday (Dec. 8) news release .
+The new capital will also enhance “portability across cloud environments and underlying AI models” and help Obin expand its “engineering, product, go-to-market, and domain expertise teams,” the release added.
+“The first wave of enterprise AI was about proving what agents could do, but the next is about putting them into production across institutions,” said Apoorv Saxena , Obin’s co-founder and chief executive officer.
+“We are already seeing customers expand from one workflow into multiple parts of the organization as they recognize the potential for agentic AI to transform how their businesses operate,” Saxena added. “This funding allows us to compound that advantage and build the platform that can support AI agents across the world’s largest financial institutions.”
+The release added that the investment is happening amid “rapid expansion” of Obin’s work with some of the biggest financial institutions in the world, and as the company amasses a growing number of technological partners, including Google Cloud .
+Odin is also certified through the Claude Partner Network , letting it “work across leading foundation models while maintaining an open architecture in which financial institutions retain control of their data, models and intellectual property,” the company said.
+Meanwhile, recent PYMNTS Intelligence research—from the report “The PYMNTS Agentic Edge Index: How Leading Companies Put AI to Work” —finds a tension at play when it comes to enterprise use of AI agents.
+“Having AI available is not the same as putting it to work,” the report said. “And using agents somewhere in the business is not the same as trusting them to act.”
+The study found that nearly 90% of enterprises use agentic AI in at least one business area of their business, but 78% would limit agents to read-only access to company directories without executing tasks.
+Just 18% of these businesses would let their AI agents act with human approval , and 2% would let them handle routine work on their own. AI agents have entered the enterprise space faster than businesses are willing to grant them authority to act, which makes a difference for competitive advantage, the report said.
+“A company can accumulate pilots, assistants and isolated use cases while its employees still move information from one step to the next,” the report added. “Another can use AI to handle more of a consequential workflow, with people supervising the exceptions and decisions that demand judgment. Both count as AI adopters. Only the second has substantially changed how work gets done.”
+Anthropic Tightens Claude Safeguards to Prevent Attacks on Cryptography
+Obin Raises $35 Million For Agentic Financial Solutions
+Meta Targets Business Workflows With Efficiency-Focused Muse Ember 1.1 Model
+Chipotle Lets AI Decide How Much Guacamole to Make
+Agentic AI , AI Agents , AI investments , funding , fundraising , News , PYMNTS News , What's Hot

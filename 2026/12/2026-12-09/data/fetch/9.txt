@@ -1,0 +1,20 @@
+FINAL_URL: https://www.pymnts.com/news/investment-tracker/2026/silq-raises-43-million-to-help-saudi-manufacturers-access-working-capital/
+STATUS: ok
+CHARS: 3473
+---CONTENT---
+SILQ Raises $43 Million to Help Saudi Manufacturers Access Working Capital
+SILQ secured 162 million Saudi Arabian riyal (about $43 million) to scale its B2B embedded financial and commercial solutions platform, Fina, in Saudi Arabia, the company said in a Tuesday (Dec. 8) press release .
+SILQ brings together embedded financial and commercial solutions, digital commerce and business operations on one connected platform, while its ecosystem connects businesses to inventory, payments, digital operations and Fina’s B2B embedded financial and commerce solutions, according to the release.
+With the new capital, SILQ will expand its embedded financial and commerce solutions infrastructure, deepen its integrations with business ecosystems and strengthen its institutional capital partnerships, the release said.
+SILQ aims to support the growth of Saudi manufacturing and supply chains by connecting commercial ecosystems and helping these companies expand into regional markets, advance localization and strengthen local content, per the release.
+“Through its embedded-first approach, SILQ integrates financial capabilities directly into existing business workflows, connecting businesses with capital partners at the point of commercial activity,” the company said in the release. “This approach enables manufacturers, distributors and [small and medium-sized businesses] to access Fina’s B2B embedded financial and commercial solutions, improve cash flow and expand their commercial reach, while creating new distribution opportunities for financial institutions.”
+SILQ’s funding round included participation from Fasanara Capital , Growth Catalyst Investment Company , Amwal Capital Partners and Wa’ed Ventures , which is the domestic venture capital arm of Aramco , according to the release.
+Wa’ed Ventures said in a Tuesday post on X that SILQ’s platform enables manufacturers and SMBs to access working capital, streamline procurement and strengthen their participation in local supply chains.
+“At Wa’ed Ventures, we believe that innovative financial technologies play a pivotal role in unlocking industrial growth, advancing localization and enhancing the competitiveness of Saudi businesses,” the company said in its post. “We look forward to supporting [SILQ CEO] Afeef Zaman , [SILQ Financial Services CEO] Mohammed Aldossary and SILQ team as it continues to scale its operations, expand its impact and achieve new milestones.”
+Fasanara Capital said in a Tuesday press release that it increased its financing exposure to SILQ’s Fina platform by about 94 million Saudi Arabian riyal (about $25 million), bringing its total exposure to about 320 million Saudi Arabian riyal (about $85 million).
+“Being able to deploy institutional capital in a Shariah-compliant manner is particularly important in Saudi Arabia,” Fasanara Capital Head of Origination Matt Kus said in the release. “We believe that flexibility, combined with Fina’s technology-enabled approach to working capital, can help support the continued development of financing solutions for [SMBs] across the Kingdom.”
+Anthropic Tightens Claude Safeguards to Prevent Attacks on Cryptography
+Obin Raises $35 Million For Agentic Financial Solutions
+Meta Targets Business Workflows With Efficiency-Focused Muse Ember 1.1 Model
+Chipotle Lets AI Decide How Much Guacamole to Make
+B2B , B2B Payments , funding , manufacturing , News , PYMNTS News , saudi arabia , What's Hot , What's Hot In B2B , working capital

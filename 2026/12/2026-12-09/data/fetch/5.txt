@@ -1,0 +1,22 @@
+FINAL_URL: https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551
+STATUS: ok
+CHARS: 3088
+---CONTENT---
+SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut
+The proposal would update customer protection, books and records, reporting and other requirements, while creating a new customer protection rule specifically for non-security crypto assets.
+By Jason Shubnell • Edited by Kyle Baird
+Markets • December 8, 2026, 11:18AM EST
+The SEC will accept public comments for 60 days after the proposal is published in the Federal Register.
+“More broadly, regulatory capital treatment should reflect economic risk, not technological novelty,” Chair Paul Atkins said. “That principle is especially important as securities increasingly take tokenized form.”
+The U.S. Securities and Exchange Commission has proposed amendments to its broker-dealer financial responsibility rules that would establish a framework for the custody and treatment of tokenized securities and non-security crypto assets.
+The proposal would update customer protection, books and records, reporting and other requirements, while creating a new customer protection rule specifically for non-security crypto assets.
+The proposal would establish objective criteria for determining which non-security crypto assets qualify for the existing 20% net capital haircut applicable to readily marketable spot commodities. It would also prescribe a 2% haircut for payment stablecoins that comply with the requirements of the GENIUS Act .
+In February, SEC staff issued guidance allowing broker-dealers to apply a 2% haircut to proprietary payment stablecoin positions when calculating net capital. Firms apply "haircuts" to assets to account for risk, with more volatile assets generally subject to larger reductions in their capital value, as The Block previously reported.
+"For many years, the broker-dealer financial responsibility rules have been a cornerstone of the regulatory framework, facilitating prudent operation to protect investors," said Jamie Selway, director of the SEC's Division of Trading and Markets, in a release. "Today's proposal to explicitly extend these rules to crypto assets would provide further support for the Commission's broker-dealer financial responsibility requirements, while providing flexibility to engage with crypto assets."
+The SEC will accept public comments for 60 days after the proposal is published in the Federal Register.
+SEC Chairman Paul Atkins is set to speak Tuesday at the Blockchain Association Policy Summit. In prepared remarks viewed by The Block, Atkins said: "More broadly, regulatory capital treatment should reflect economic risk, not technological novelty. That principle is especially important as securities increasingly take tokenized form."
+Last year, SEC guidance said broker-dealers can meet custody rules by controlling private keys and must guard against blockchain malfunctions, attacks and hard forks.
+More videos → PEOPLE MENTIONED IN THIS ARTICLE
+GENIUS Act SEC Stablecoins Tokenization
+SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds
+Dec 08, 2026, 12:20PM EST Regulation
