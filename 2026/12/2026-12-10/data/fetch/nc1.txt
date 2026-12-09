@@ -1,0 +1,28 @@
+FINAL_URL: https://www.pymnts.com/news/banking/2026/banks-build-international-transfers-into-everyday-accounts/
+STATUS: ok
+CHARS: 4397
+---CONTENT---
+Banks Build International Transfers Into Everyday Accounts
+GoTyme Bank expanded its outbound transfer service from eight to 20 currencies.
+Odola launched in the United States with banking services provided by Lead Bank.
+Wells Fargo now offers mobile remittances to 12 countries.
+International money transfers are becoming part of the competition for consumers’ primary bank accounts. Recent developments in the Philippines and the United States indicate various approaches to securing that business.
+The Philippines’ GoTyme Bank recently expanded its Wise Platform-powered Send Money Abroad service from eight currencies to 20. The additions include the Canadian dollar, the Saudi riyal and the United Arab Emirates dirham. Customers send money directly from their existing GoTyme accounts, with the app displaying fees, exchange rates and the amount the recipient will receive before they authorize the transfer.
+In the United States, WorldRemit Founder Ismail Ahmed late last month announced the launch of Odola , operating as a FinTech serving migrant workers. Customers receive their pay, spend with a Visa debit card and send money overseas through the same app. Lead Bank provides the banking services and issues the debit card.
+Odola’s approach places the remittance alongside the domestic financial obligations that compete for a worker’s earnings. Receiving a paycheck directly gives the company an opportunity to serve customers throughout the pay period, including when they are buying groceries, paying bills or setting money aside.
+From Payment Provider to Primary Account
+Digital payment services already command a substantial share of international money movement. In “ Global Money Movement: U.S. Edition ,” PYMNTS Intelligence and TerraPay found that 63% of U.S. consumers who made cross-border payments used digital wallets for those transactions.
+Winning primary banking relationships presents a separate commercial opportunity. In a more recent PYMNTS Intelligence study of generational banking and spending habits , digital-only banks, FinTechs and neobanks collectively accounted for 21% of millennials’ primary accounts and 14% of Gen X consumers’ primary accounts.
+For established banks, bringing remittances into mobile banking reduces the need for customers to move money to another provider before sending it overseas.
+In September, Wells Fargo introduced ExpressSend Mobile , enabling customers to send money from the United States to family and friends in 12 countries, including Mexico, India, the Philippines and Vietnam.
+Customers manage recipients, track transfers and choose between bank deposits and cash pickup. The availability of cash pickup is particularly relevant to households whose members have different preferences or access to banking services. The sender’s choice of financial institution still has to accommodate the recipient’s circumstances.
+Customers Have Room for Multiple Providers
+Small businesses offer another example of how banks and specialist payment providers coexist in international money movement.
+In “ The Cross-Border Opportunity ,” a May 2026 study from PYMNTS Intelligence and Mastercard, 64% of surveyed U.S. small and medium-sized businesses that purchased production inputs from overseas suppliers used traditional banks for those payments in 2025. Thirty percent used FinTechs or payment providers.
+Sixty-nine percent expected to use traditional banks in 2026, while 36% expected to use FinTechs or payment providers. Both categories stood to gain customers. Businesses continue to have reasons to maintain multiple financial relationships, depending on payment costs, settlement times and the services available in individual markets.
+For remittance providers entering everyday banking, the economics extend beyond the fees earned on international transfers. Debit card usage and retained balances introduce additional revenue opportunities, alongside the expenses associated with administering accounts, safeguarding customer information and servicing domestic transactions.
+Global Insurance Regulators Flag Rising AI Cyber and Liability Risks
+Fig Founder Raises $41 Million to Challenge Salesforce and SAP With AI
+Tight Budgets Can’t Stop Consumers From Paying for AI
+Curium Raises $9 Million to Help Brands Get Recommended by AI
+banking , Banks , cross-border payments , Digital Payments , News , PYMNTS News , remittances

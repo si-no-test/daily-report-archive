@@ -1,0 +1,20 @@
+FINAL_URL: https://www.theblock.co/news/business/2026-12-09-broadridge-tokenizes-its-own-shares-claiming-sp-500-first-452597
+STATUS: ok
+CHARS: 2493
+---CONTENT---
+Broadridge tokenizes its own shares, claiming S&P 500 first
+The company's own transfer agent will keep the official shareholder records, with plans to extend access to all registered shareholders.
+By James Hunt • Edited by Brian Danga
+Business • December 9, 2026, 6:01AM EST
+Broadridge’s pilot will allow eligible employees to tokenize stock they already hold.
+The tokens carry shareholder rights, including onchain voting, Broadridge said.
+Financial technology and shareholder services provider Broadridge has tokenized its own common stock in a pilot program, saying it is the first S&P 500 company to do so.
+Eligible employees will be able to tokenize shares they already hold, the NYSE-listed company said Tuesday. Broadridge plans to open the program to all of its registered shareholders as it develops.
+Its own transfer agency, Broadridge Corporate Issuer Solutions, minted the stock token and will continue to maintain the official shareholder records. Each tokenized share is issued 1:1 against registered shares and continuously reconciled with the shareholder register. Broadridge said the model preserves shareholder rights, including onchain voting. The firm did not name the blockchain used for the pilot.
+"We are putting the infrastructure we've built for tokenized markets to work with our own shares," CEO Tim Gokey said. "Today’s announcement underscores our commitment to building the connective tissue for tokenized markets by enabling full governance and onchain voting rights for holders of tokenized equities."
+Earlier this week, Broadridge and the Depository Trust & Clearing Corporation announced plans to bring onchain proxy voting to DTC-tokenized equities. They expect to launch the service in the first half of 2027, subject to regulatory review and approval. DTCC's Tokenization Service went live on Oct. 28, allowing digital representations of securities to be held at DTC.
+Galaxy Digital previously tapped Broadridge for an onchain shareholder vote in May. Kraken parent Payward also partnered with Broadridge in August to let eligible xStocks holders submit proxy-voting preferences.
+Broadridge's tokenization business includes its DLX digital asset operating system and Distributed Ledger Repo platform. The company said it tokenizes an average of $397 billion in notional value of repo contracts per day.
+EXCLUSIVE - Chainlink deepens ties with S&P
+DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027
+Dec 07, 2026, 11:45AM EST Business

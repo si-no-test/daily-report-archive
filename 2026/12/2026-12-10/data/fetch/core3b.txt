@@ -1,0 +1,7 @@
+FINAL_URL: https://democrats-financialservices.house.gov/news/documentquery.aspx?DocumentTypeID=27
+STATUS: fail
+CHARS: 73
+NOTE: 正文過短（<1500 字元），可能是殼頁/摘要頁
+---CONTENT---
+DocumentType with id 27 does not exist.
+Browse Documents by Date or Issue

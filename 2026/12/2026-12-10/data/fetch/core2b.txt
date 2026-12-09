@@ -1,0 +1,7 @@
+FINAL_URL: https://www.americanbanker.com/articles/truist-explores-sale-of-specialty-lender-afco-credit
+STATUS: fail
+CHARS: 252
+NOTE: 正文過短（<1500 字元），可能是殼頁/摘要頁
+---CONTENT---
+Corp. is exploring a sale of specialty lender Afco Credit Corp. as new Chief Executive Officer Mike Lyons unloads non-core lending businesses to better focus on banking operations, according to people familiar with the matter.
+Matt Monks and Yizhu Wang

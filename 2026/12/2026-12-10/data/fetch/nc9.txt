@@ -1,0 +1,24 @@
+FINAL_URL: https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120
+STATUS: ok
+CHARS: 3461
+---CONTENT---
+Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats
+Sen. Lummis introduced the Hard Fork Oversight and Limited Disposition Act, or HOLD, that would require ETF issuers to make certain disclosures ahead of time on how they would handle a fork.
+By Sarah Wynn • Edited by Kyle Baird
+Regulation • December 9, 2026, 5:20PM EST
+“As developers work toward quantum-resistant security, we have to take seriously the possibility that the network could one day split,” Sen. Lummis said in a statement. “If that happens, one large institution’s business decision should not steer the entire market.”
+Post-quantum security and concerns about its impact on the encryption underpinning cryptocurrencies, banks and other financial services came into the spotlight last week.
+Amid concerns about cryptographic and artificial intelligence threats, outgoing Sen. Cynthia Lummis introduced a bill that would protect customers' assets in digital asset exchange-traded funds in case the network splits.
+On Wednesday, the Wyoming Republican introduced the Hard Fork Oversight and Limited Disposition Act, or HOLD, that would require ETF issuers to make certain disclosures ahead of time on how they would handle a fork and to hold onto assets for 180 days, instead of selling them.
+"As developers work toward quantum-resistant security, we have to take seriously the possibility that the network could one day split," Lummis said in a statement. "If that happens, one large institution’s business decision should not steer the entire market."
+Post-quantum security and concerns about its impact on the encryption underpinning cryptocurrencies, banks and other financial services came into the spotlight last week when the National Security Agency released guidance urging owners, operators and vendors of U.S. national security systems to immediately accelerate the transition to post-quantum cryptography.
+The warning came after researchers at OpenAI and Anthropic reported vulnerabilities in certain cryptographic systems that help secure the internet while testing unreleased AI models.
+Their findings have sparked wider concerns about the resilience of encryption technologies used to protect financial services and digital assets, including bitcoin and Ethereum. However, both companies stressed that the discoveries do not undermine existing post-quantum cryptographic standards and pose no immediate threat to the public.
+Specifically, the 14-page bill would require Form 8-K filings, documents filed with the Securities and Exchange Commission to announce significant, unscheduled events, in the case of "material forks and related developments." To determine if a fork counts as significant, the forked asset's market cap would have to be at or above "10% of the reference-chain assets for 30 consecutive trading days."
+The SEC would take the role in enforcing the bill. If the bill becomes law, the SEC would have to issue its rules within 180 days and send a report to Congress.
+Lummis' term ends on Jan. 3, 2027, after she announced in 2025 that she would not be seeking reelection.
+"As I leave the Senate, I still believe bitcoin and digital assets belong to their users," Lummis said in a post on X. "Its rules change 'only when those users choose to change them.'"
+Yat Siu Predicts 100B AI Agents
+Bitcoin ETF Ethereum ETF Solana ETF
+Cboe and Ondo Finance sign MOU to explore tokenized equities and ETFs
+Dec 09, 2026, 11:33AM EST Business

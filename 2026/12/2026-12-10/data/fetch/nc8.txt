@@ -1,0 +1,19 @@
+FINAL_URL: https://www.theblock.co/news/regulation/2026-12-09-occs-gould-says-agency-is-restoring-credibility-as-democratic-oversight-looms-452669
+STATUS: ok
+CHARS: 3085
+---CONTENT---
+OCC’s Gould says agency is ‘restoring’ credibility as Democratic oversight looms
+Comptroller Jonathan Gould said past political pressure had “chilled” bank formations, as the agency accelerates efforts to approve new types of bank charters, including those for crypto firms.
+By Sarah Wynn • Edited by Jason Shubnell
+Regulation • December 9, 2026, 12:46PM EST
+On Wednesday at the Blockchain Association Policy Summit, Gould said the federal government still has a high bar for bank formation.
+One approval that has drawn particular scrutiny on Capitol Hill is the application from World Liberty Financial , the cryptocurrency venture backed by President Donald Trump’s family.
+Comptroller of the Currency Jonathan Gould said past political pressure had "chilled" bank formations, as the agency accelerates efforts to approve new types of bank charters, including those for crypto firms.
+On Wednesday at the Blockchain Association Policy Summit, Gould said the federal government still has a high bar for bank formation.
+"We are in the process of restoring our credibility at being a straight-shooter at the agency and being transparent around our expectations and processing applications in a timely fashion," Gould said, attributing that to the influx of applications.
+Since 2025, the OCC has received 56 de novo charter applications and has approved 28 of those, while denying just two, as of Nov. 23, according to its website. The increase follows years in which the OCC said it received fewer than four charter applications per year on average. The agency has attributed those lows to a "regulatory approach that stifled the formation of new banks, reduced competition, and weakened the resilience of the banking system."
+One approval that has drawn particular scrutiny on Capitol Hill is the application from World Liberty Financial , the cryptocurrency venture backed by President Donald Trump’s family. In August, the OCC granted conditional approval for the World Liberty National Trust bank, bringing it one step closer to final approval to become a bank and then be able to offer stablecoin issuance and redemption, as well as custody services.
+Democrats have raised concerns about Trump's ties, particularly to WLF, from which the president has profited hundreds of dollars, as his administration, including the OCC, contemplates a full bank charter. More recently, Democratic Reps. Sam Liccardo, Ritchie Torres, Nikema Williams and Bill Foster sent a letter to Gould calling for an investigation and pressed the OCC to pause or outright deny WLF a bank charter following volatility of WLF's token last month .
+The OCC is likely to face heightened scrutiny in the coming year, as Democrats prepare to take control of both chambers of Congress following the November midterm elections. The agency's charter approvals, its handling of the World Liberty application, and its broader approach to bank supervision could become targets of congressional oversight.
+Democrats push to block World Liberty Financial bank charter after crypto turmoil
+Dec 04, 2026, 3:36PM EST Regulation

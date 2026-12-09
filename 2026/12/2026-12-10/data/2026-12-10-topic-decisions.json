@@ -1,0 +1,8 @@
+[
+ {"action": "skip"},
+ {"action": "skip"},
+ {"action": "skip"},
+ {"action": "skip"},
+ {"action": "match", "topic_id": "blockchain-pqc-migration", "headline": "Coinbase、Ripple、PayPal等83家業者聯署承諾後量子安全遷移", "one_line_update": "區塊鏈協會12月9日發布83家加密與支付業者聯署信，承諾支持後量子密碼研究並依NIST標準制定遷移路線圖，遷移從個別公鏈擴大為全產業共同承諾。", "source_title": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter", "source_url": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800"},
+ {"action": "match", "topic_id": "tokenized-equities-market-growth", "headline": "Cboe與Ondo Finance簽署代幣化股票與ETF合作備忘錄", "one_line_update": "Cboe於12月9日與Ondo簽署MOU，探索把Cboe掛牌股票與ETF代幣化供美國境外投資人交易，並研議美國代幣化股票場所，繼ICE/NYSE與Nasdaq之後第三大美國交易所集團入局。", "source_title": "Cboe and Ondo Finance sign MOU to explore tokenized equities and ETFs", "source_url": "https://www.theblock.co/news/business/2026-12-09-cboe-ondo-finance-tokenized-equities-etfs-mou-452638"}
+]

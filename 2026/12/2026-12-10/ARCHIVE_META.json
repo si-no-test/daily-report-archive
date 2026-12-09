@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-10",
+  "archived_at": "2026-12-09T23:13:59Z",
+  "source_repo": "si-no-test/financial-daily-report",
+  "source_commit": "b0efeae6460543f8cecf8940bf661abc9866b42d",
+  "archive_repo": "si-no-test/daily-report-archive",
+  "mode": "PROD",
+  "test_mode": false,
+  "file_count": 41,
+  "total_bytes": 1044195,
+  "files": [
+    {
+      "path": "data/2026-12-10-candidates.txt",
+      "bytes": 55919,
+      "sha256": "5ef725ca083066bc9dbe27cb75b8da96796285048c3adc42c15f5efba2fec14b"
+    },
+    {
+      "path": "data/2026-12-10-glossary.json",
+      "bytes": 2128,
+      "sha256": "1d2a11f7f642662f424e9ac896d3c18b16627f7135bf9c6e75bdc756c68a6b5d"
+    },
+    {
+      "path": "data/2026-12-10-manifest.txt",
+      "bytes": 3460,
+      "sha256": "e4969c8ea98e936b45aa78a8dcfbe9974f7d4d98918a95aabfee50996b93446f"
+    },
+    {
+      "path": "data/2026-12-10-orgs.json",
+      "bytes": 1415,
+      "sha256": "68d50aae0f842a5fd0d6748e8c3c23fbc371e9dfe417386b838a5d5c52da19bb"
+    },
+    {
+      "path": "data/2026-12-10-topic-cases.json",
+      "bytes": 2485,
+      "sha256": "6f3cf1d87a5081b5b0f994afead75d6a6b626fe77c7fbe93c8e80d60234953d1"
+    },
+    {
+      "path": "data/2026-12-10-topic-decisions.json",
+      "bytes": 1305,
+      "sha256": "4c378996efdd8425bd6c10e3184aad8e6c157df13c6d9f9eb1ca35211d7db270"
+    },
+    {
+      "path": "data/2026-12-10.json",
+      "bytes": 25403,
+      "sha256": "e656a08721c2bcef47ca2e551d302987f54373f0e48af14a5d385903c6a6c04f"
+    },
+    {
+      "path": "data/collect_stdout.txt",
+      "bytes": 56149,
+      "sha256": "78919cd6e94f708713b1595ceffd7cbada875aea2b071a2c0449eb10e95edad7"
+    },
+    {
+      "path": "data/fetch/core1.txt",
+      "bytes": 6338,
+      "sha256": "94df75824ed34f90ff1a4e0601903c5a844905f22c00302e617d2e152e22e471"
+    },
+    {
+      "path": "data/fetch/core2.txt",
+      "bytes": 166,
+      "sha256": "2d6de5ac0626f2290a7e64c13ab6c966ee31541d35677ded5d0dbdfab528b576"
+    },
+    {
+      "path": "data/fetch/core2b.txt",
+      "bytes": 460,
+      "sha256": "a786d0788dbc0a958b2f2a483eacdcbc8cb599f6d7785bcb95d251004caf33c0"
+    },
+    {
+      "path": "data/fetch/core3.txt",
+      "bytes": 177,
+      "sha256": "81192895c03f47a428ba705bda58eb4094aea264261a6b7edaf4de04a2c41d9d"
+    },
+    {
+      "path": "data/fetch/core3b.txt",
+      "bytes": 275,
+      "sha256": "5a17142b4d19bae644c88ecf33226550879dcf348bb8cdb16cc9ce55e1e60ef0"
+    },
+    {
+      "path": "data/fetch/core4.txt",
+      "bytes": 3037,
+      "sha256": "7c281c90e49b52dc4599222481d6bc19329c2a6503943b81750ae6540b4f3d85"
+    },
+    {
+      "path": "data/fetch/core5.txt",
+      "bytes": 3594,
+      "sha256": "b9afeed25891ec63435ed9ab187abf2030d6a07ed3632da69cb59292870ac6e2"
+    },
+    {
+      "path": "data/fetch/core6.txt",
+      "bytes": 3531,
+      "sha256": "2a24ea62bd69fb666ab2dce254aca0614aede5a8147178bd3ff4b343a6be8138"
+    },
+    {
+      "path": "data/fetch/nc1.txt",
+      "bytes": 4573,
+      "sha256": "4cf5eaa3c6f7bcdb2c8b8596bec4bf7a1f3b3d25d31b6f07969eb5024bbb62b1"
+    },
+    {
+      "path": "data/fetch/nc10.txt",
+      "bytes": 262,
+      "sha256": "f12b540c7ddfb939c432ece68c6d36ea9aeb981fa28cb14a2c57826b03178970"
+    },
+    {
+      "path": "data/fetch/nc2.txt",
+      "bytes": 3269,
+      "sha256": "ff66bdb15cf1761bef4ed82adbaab450726db83eb0ebae98c2a8945ba1415252"
+    },
+    {
+      "path": "data/fetch/nc3.txt",
+      "bytes": 3625,
+      "sha256": "6b80eaba502d533f94dd3652118e2e96abcaeab02d74ce8ccbe52ac834f2aefc"
+    },
+    {
+      "path": "data/fetch/nc4.txt",
+      "bytes": 3005,
+      "sha256": "9fa7db0cddc3cb6a662697cd58556ad7a66761727751ce4e26c4ceb94056ae71"
+    },
+    {
+      "path": "data/fetch/nc5.txt",
+      "bytes": 3818,
+      "sha256": "eacec1b636439712110f5a5f15c046ebdebfdd120d4776e3fd33f07d48dfea47"
+    },
+    {
+      "path": "data/fetch/nc6.txt",
+      "bytes": 2664,
+      "sha256": "b19b0e383eafcf25c69f78e2eb88af1979e5b9f68e3e4b62233d77fb24cf8bab"
+    },
+    {
+      "path": "data/fetch/nc7.txt",
+      "bytes": 4183,
+      "sha256": "03dbe58067dc8afc9fcfd0697ff4291a89f398de204c3d9814c825a35e1bf70f"
+    },
+    {
+      "path": "data/fetch/nc8.txt",
+      "bytes": 3288,
+      "sha256": "12dc320b8e1948bd93d36a5321cb26e581c356554e1ca0f4ffd9b700d220f05e"
+    },
+    {
+      "path": "data/fetch/nc9.txt",
+      "bytes": 3656,
+      "sha256": "ab5eff9dfefa313b8cdac47808c3dbdf38163180d2c3c39a1741f4d6f72885ef"
+    },
+    {
+      "path": "data/recent.txt",
+      "bytes": 22676,
+      "sha256": "905f89140d43bcae7e93bdf888be0de2ab0b2adc2a9c2a2287c4a584a57b2d87"
+    },
+    {
+      "path": "outbox/2026-12-10-archive.html",
+      "bytes": 112819,
+      "sha256": "d747ec15db19fee6e67a9dbdc50571568545c8f2a95b6ab4e65b093d0a093495"
+    },
+    {
+      "path": "outbox/2026-12-10-email.html",
+      "bytes": 12015,
+      "sha256": "09ad2ed94d5b32186cbc1854d1873514cbf57a50b1c74f10a09951c2b919f899"
+    },
+    {
+      "path": "published/2026-12-10.html",
+      "bytes": 555,
+      "sha256": "c9dd08206bf859e8836608de4084f4175d1ec0446f66336635947e6ce1c3297f"
+    },
+    {
+      "path": "published/2026-12-10/ai.html",
+      "bytes": 43159,
+      "sha256": "122ce4b4e4af3e183617a26eaf2152e049aee4ee914197155a324923cf354d43"
+    },
+    {
+      "path": "published/2026-12-10/blockchain.html",
+      "bytes": 54807,
+      "sha256": "ff41ea1039da90d595f683d53ebee28712662f3cd945d46acc0aff4446b74441"
+    },
+    {
+      "path": "published/2026-12-10/index.html",
+      "bytes": 26163,
+      "sha256": "744617d6b8b8d19c451f2a78ccc3222f98f1fb9396db5764d2e596ba4e15c2b8"
+    },
+    {
+      "path": "published/2026-12-10/innovation.html",
+      "bytes": 56552,
+      "sha256": "9ff00029950d2383480dc17305a8dd3378378d959b990dc82a48992e2b064cc9"
+    },
+    {
+      "path": "published/glossary.html",
+      "bytes": 460854,
+      "sha256": "9399b370efe669c02ef2093bba989023bfa8b7a0c89f981de06c4fa1bf11bf6c"
+    },
+    {
+      "path": "published/index.html",
+      "bytes": 792,
+      "sha256": "9854743df417d8579ec39472b97117a882999a0ccc351b584e7812c747f6f3de"
+    },
+    {
+      "path": "published/latest.html",
+      "bytes": 555,
+      "sha256": "c9dd08206bf859e8836608de4084f4175d1ec0446f66336635947e6ce1c3297f"
+    },
+    {
+      "path": "published/topics/blockchain-pqc-migration.html",
+      "bytes": 2566,
+      "sha256": "7646ac2b5e4017e26534e347e4f9abc1f3842e20f0d6ada5060f998466879bbf"
+    },
+    {
+      "path": "published/topics/tokenized-equities-market-growth.html",
+      "bytes": 7053,
+      "sha256": "e3b2ab5126c0210bf96dadae07a0a7a4bef4b7277583d0a93d012f9845b6379d"
+    },
+    {
+      "path": "source/2026-12-10-report.txt",
+      "bytes": 41934,
+      "sha256": "d531b8b23e58f276223bfc25fc032a59c04ab72ef82ba3fe781e3c507cd6325a"
+    },
+    {
+      "path": "source/2026-12-10-summary.txt",
+      "bytes": 3510,
+      "sha256": "3639b33a628ffe28966df3891f26cbccd918c50b6372ba792b569bbeccc1f461"
+    }
+  ]
+}

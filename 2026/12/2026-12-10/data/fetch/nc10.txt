@@ -1,0 +1,6 @@
+FINAL_URL: https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc
+STATUS: fail
+CHARS: 64
+NOTE: 正文過短（<1500 字元），可能是殼頁/摘要頁
+---CONTENT---
+Crypto in 401(k)s gets new ground rules from US Labor Department

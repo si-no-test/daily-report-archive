@@ -1,0 +1,21 @@
+FINAL_URL: https://www.pymnts.com/cybersecurity/2026/global-insurance-regulators-flag-rising-ai-cyber-and-liability-risks/
+STATUS: ok
+CHARS: 2854
+---CONTENT---
+Global Insurance Regulators Flag Rising AI Cyber and Liability Risks
+The impact of artificial intelligence (AI) on insurers’ cyber resilience has become a priority for supervisors in the global insurance sector, according to a report released Wednesday (Dec. 9) by the International Association of Insurance Supervisors (IAIS).
+“The growing use of frontier AI models and the advent of quantum computing may increase cyber vulnerabilities, highlighting the importance of operational resilience, third-party governance and accelerated implementation of defensive measures,” IAIS said in the report.
+AI could also pose a challenge to the insurance sector in the form of AI-related exposures in general liability policies, cyber insurance and other lines of business, according to the report. These exposures include AI-related claims that unintentionally fall within existing policy wording if they are not specifically excluded.
+“Insurers and supervisors are still assessing these risks, with early responses including revised policy wording, exclusions and updated underwriting guidelines,” IAIS said in the report.
+IAIS Secretary General Gerry Cross said in a Wednesday report by Bloomberg that the organization will prepare a special report focused on the risks that insurance companies face from AI.
+The special report will focus on “insurers’ business models which change with AI, exposures to AI liabilities, exposure to cyber liabilities and cyber threats,” Cross said.
+The PYMNTS Intelligence report “ Financial Services Pulls Ahead in the Enterprise AI Race ” found that financial services and insurance firms are going all in on AI. Firms in this sector have reached high adoption, with at least half actively using AI for 27 of the 75 tasks included in a survey, according to the report.
+At the same time, insurance firms are facing challenges caused by AI.
+It was reported in August that the rise of AI-powered hacks had cyber insurance firms rethinking their policies. The incidents put the spotlight on the changing cyber risks faced by companies and insurers, and insurers were reviewing their cyber policies and changing their language to cover risks posed by AI.
+PYMNTS reported in March that the battle against payments fraud was entering a more complicated phase as AI allows criminals to replicate human activity with unsettling accuracy. These developments are creating new vulnerabilities across insurance payments and other financial services.
+For all daily PYMNTS AI coverage, subscribe to At The Prompt .
+Banks Build International Transfers Into Everyday Accounts
+Global Insurance Regulators Flag Rising AI Cyber and Liability Risks
+Fig Founder Raises $41 Million to Challenge Salesforce and SAP With AI
+Tight Budgets Can’t Stop Consumers From Paying for AI
+AI , digital transformation , Insurance , News , PYMNTS News , What's Hot

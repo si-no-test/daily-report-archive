@@ -1,0 +1,19 @@
+FINAL_URL: https://www.pymnts.com/news/artificial-intelligence/2026/google-challenges-enterprise-software-rivals-with-global-ai-agent-rollout/
+STATUS: ok
+CHARS: 2800
+---CONTENT---
+Google Challenges Enterprise Software Rivals With Global AI Agent Rollout
+Google has expanded access to the Gemini artificial intelligence agent for business that it introduced in October, Google and Alphabet CEO Sundar Pichai said in a Wednesday (Dec. 9) blog post .
+“The early customer feedback has been very strong, and starting today, we’re expanding access globally with new capabilities for the work teams do every day,” Pichai said. “You’ll also see us bringing a new personal agent experience to consumers soon.”
+The new capabilities include the availability of the Gemini agent directly in Google Workspace, including Gmail’s AI Inbox; the ability of teams to query Databricks and Snowflake in plain language, with the agent understanding their business context and seeing only authorized records; and the addition of specialized coworker AI agents called “minis” that can perform repeatable tasks with no custom code required.
+Customers also now have more choice of models as they can now opt to include Anthropic Claude Opus 5.5 and Claude Sonnet 5.5 as well as Google’s Gemini 4 family. Next week, OpenAI models will also roll out inside the Gemini agent, per the post.
+In a separate blog post published Wednesday, Google Cloud CEO Thomas Kurian said the Gemini agent for business is designed so that small businesses, agencies and lean teams can sign up in minutes, connect their existing tools and start delegating multi-step work to the agent on day one.
+Kurian said in his post that since the October launch of the agent, early-access customers of all sizes have moved it into daily production and that their feedback has said, “the Gemini agent is transforming how they do their work.”
+In a third blog post about the expansion of the Gemini agent for business, Yulie Kwon Kim , vice president, product, Workspace, and Chandu Thota , vice president, engineering, Workspace, said the changes will introduce the era of an agentic workspace in which people and AI agents work side by side.
+The addition of the Gemini agent and minis to Google Workspace apps will help turn incoming work into one-click delegation, allow coordination across organizations and enable people to collaboration with AI inside their work, Kim and Thota said.
+Google announced its Gemini agent for work on Oct. 8, saying the agent can answer questions, handle knowledge work, create images and media, and write and run code.
+Curium Raises $9 Million to Help Brands Get Recommended by AI
+Google Quantum Paper Eases Bitcoin Threat Fears
+Bitcoin Rebounds Past $50,000 as Crypto Giants Team Up Against Quantum Threats
+Google Challenges Enterprise Software Rivals With Global AI Agent Rollout
+artificial intelligence , B2B , B2B Payments , enterprise AI , Google , News , PYMNTS News , What's Hot , What's Hot In B2B

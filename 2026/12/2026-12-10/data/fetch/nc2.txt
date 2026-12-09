@@ -1,0 +1,18 @@
+FINAL_URL: https://www.pymnts.com/credit-cards/2026/american-express-adds-ai-powered-travel-and-dining-discovery-tools/
+STATUS: ok
+CHARS: 3105
+---CONTENT---
+American Express Adds AI-Powered Travel and Dining Discovery Tools
+American Express is expanding its use of artificial intelligence across its travel and dining platforms, introducing new tools designed to help cardholders discover hotels, plan trips and find restaurants based on their individual preferences.
+The company on Wednesday (Dec. 9) announced a suite of AI-powered features spanning its Amex Travel app, American Express website, Resy iOS app and Amex mobile app. The tools use the company’s proprietary Amex Intelligence Platform, which draws on cardholder insights and aggregated spending patterns to generate personalized recommendations. Some features also incorporate conversational AI, allowing users to describe what they want in natural language.
+Among the additions is Wishlist Builder, available through the Amex Travel app, which lets cardholders describe an ideal trip and receive curated hotel recommendations, including properties in the Fine Hotels + Resorts and The Hotel Collection programs. Users can save their selections for future planning and booking.
+American Express is also introducing Trip Explorer on its travel website, where eligible U.S. Platinum Card members can explore hotel recommendations based on customizable travel themes.
+Dining is another focus. Resy Blends, now being piloted among users searching for New York restaurants, lets two diners combine their tastes to generate shared restaurant recommendations. Meanwhile, an enhanced Dining Companion in the Amex app lets eligible cardholders describe their dining preferences and receive personalized U.S. Resy restaurant suggestions, including explanations for why particular restaurants were recommended and searches based on reservation availability.
+The company is also introducing personalized restaurant recommendations for eligible Platinum Card members with upcoming domestic trips booked through American Express Travel.
+The expansion reflects a broader American Express strategy to embed AI across both consumer-facing experiences and business operations. During its October earnings call , CEO Steve Squeri said the company was developing AI-powered customer service and commerce capabilities while restricting outside agents’ access to its systems to approved API or Model Context Protocol channels.
+That approach is also reflected in Amex Ventures’ investment in Fazeshift , whose AI agents automate accounts receivable workflows and are expanding into additional finance operations. Together, the initiatives illustrate how American Express is pursuing artificial intelligence both as a way to deepen cardholder engagement and as an opportunity to support the automation of financial services and business processes.
+Google Quantum Paper Eases Bitcoin Threat Fears
+Bitcoin Rebounds Past $50,000 as Crypto Giants Team Up Against Quantum Threats
+Google Challenges Enterprise Software Rivals With Global AI Agent Rollout
+AI Companies Give Assistants Personalities to Win Loyalty
+American Express , artificial intelligence , credit cards , News , PYMNTS News , Restaurants , travel , What's Hot

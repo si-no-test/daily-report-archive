@@ -1,0 +1,21 @@
+FINAL_URL: https://www.theblock.co/news/business/2026-12-09-cboe-ondo-finance-tokenized-equities-etfs-mou-452638
+STATUS: ok
+CHARS: 3374
+---CONTENT---
+Cboe and Ondo Finance sign MOU to explore tokenized equities and ETFs
+Cboe is potentially providing traditional exchange infrastructure and market data to Ondo's existing tokenized-securities business.
+By Jason Shubnell • Edited by Kyle Baird
+Business • December 9, 2026, 11:34AM EST
+The firms will also look at a U.S. venue for tokenized equities, tokenized products built on Cboe data and indexes, and related derivatives.
+The deal follows similar tokenization moves by ICE/NYSE and Nasdaq, as well as the SEC’s September innovation exemption for tokenized securities venues.
+Cboe Global Markets and Ondo Finance have signed a memorandum of understanding to explore bringing Cboe-listed and traded equities and ETFs onchain through Ondo's tokenization platform for eligible investors outside the United States.
+The firms will also explore a U.S. venue for tokenized equities , the use of Cboe market data and indexes in tokenized products, and derivatives for risk management in tokenized markets. Any resulting products or services would be subject to regulatory approvals and definitive agreements.
+"As demand for U.S. and European securities trading and data continues to grow globally, investors are looking for more ways to gain exposure to these markets," said Heidi Fischer, EVP and global head of equities and spot markets at Cboe, in a release. "Cboe has consistently worked to expand market access, and we see tokenization as a potential next step in that effort."
+The announcement comes as U.S. regulators and traditional financial exchanges increasingly explore tokenized securities. In September, the Securities and Exchange Commission introduced a long-awaited five-year innovation exemption allowing qualifying tokenized securities venues to trade tokenized U.S. stocks without registering as national securities exchanges, subject to certain conditions.
+Cboe, the exchange operator formerly known as the Chicago Board Options Exchange, had previously signaled its interest in tokenized markets. In November 2025, the company submitted a comment letter to the SEC supporting the exploration of tokenization while arguing that tokenized stocks should remain subject to existing securities-market protections. Earlier this year, Cboe CEO Craig Donohue also discussed tokenization and blockchain-based clearing and settlement opportunities on an earnings call.
+Ondo launched Ondo Global Markets in February 2025, aiming to provide non-U.S. investors with tokenized exposure to U.S.-listed stocks, bonds and ETFs. In April 2026, the company sought SEC clearance for its tokenized equities model on Ethereum .
+Other traditional market operators are also moving into the space. Last month, a joint venture between Intercontinental Exchange, the parent company of the New York Stock Exchange, and OKX launched a tokenized securities venue .
+The NYSE announced plans in January for a tokenized securities platform supporting 24/7 trading and later signed an agreement with Blockchain.com to give its users access to tokenized U.S.-listed stocks and ETFs. Meanwhile, Nasdaq partnered with Payward to build infrastructure connecting traditional equity markets with decentralized finance networks.
+EXCLUSIVE - Chainlink deepens ties with S&P
+Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter
+Dec 09, 2026, 2:26PM EST Regulation

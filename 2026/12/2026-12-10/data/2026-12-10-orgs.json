@@ -1,0 +1,42 @@
+[
+ {
+  "name": "美國運通",
+  "url": "https://www.americanexpress.com",
+  "intro": "美國大型發卡與支付網路業者，以高端信用卡與旅遊服務著稱。"
+ },
+ {
+  "name": "國際保險監理官協會",
+  "url": "https://www.iais.org",
+  "intro": "全球保險監理機關組成的國際標準制定組織，負責制定保險業監理原則與標準。"
+ },
+ {
+  "name": "區塊鏈協會",
+  "url": "https://theblockchainassociation.org",
+  "intro": "美國數位資產產業的主要政策倡議團體，成員涵蓋交易所、支付與區塊鏈業者。"
+ },
+ {
+  "name": "Ondo Finance",
+  "url": "https://ondo.finance",
+  "intro": "專注於把美國股票、債券與基金代幣化的區塊鏈金融業者。"
+ },
+ {
+  "name": "Broadridge",
+  "url": "https://www.broadridge.com",
+  "intro": "美國金融科技與股東服務供應商，提供代理投票、過戶代理與證券交易後台服務。"
+ },
+ {
+  "name": "谷歌",
+  "url": "https://www.google.com",
+  "intro": "Alphabet旗下全球主要網路搜尋與雲端服務公司，開發Gemini系列AI模型。"
+ },
+ {
+  "name": "Ramp",
+  "url": "https://ramp.com",
+  "intro": "美國企業支出管理與公司卡平台，提供費用管理與支出數據分析。"
+ },
+ {
+  "name": "Dotfile",
+  "url": "https://www.dotfile.com",
+  "intro": "法國監理科技業者，提供法人客戶KYB與反洗錢合規自動化平台。"
+ }
+]

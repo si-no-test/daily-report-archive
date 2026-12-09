@@ -1,0 +1,23 @@
+FINAL_URL: https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800
+STATUS: ok
+CHARS: 3407
+---CONTENT---
+Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter
+Over 80 crypto organizations from Coinbase to PayPal are vowing to commit to post-quantum security in a joint industry letter amid emerging cryptographic and AI threats.
+By Sarah Wynn • Edited by Jason Shubnell
+Regulation • December 9, 2026, 2:27PM EST
+Companies including Aave Labs, Chainalysis, Coinbase, OKX, PayPal and Ripple were among those who signed the letter on Wednesday.
+Concerns about the potential impact of advances in artificial intelligence and quantum computing on the encryption underpinning cryptocurrencies, banks and other financial services have surged over the past week.
+Over 80 crypto organizations from Coinbase to PayPal are vowing to commit to post-quantum security in a joint industry letter amid emerging cryptographic and AI threats.
+In a letter released by the Blockchain Association on Wednesday, the signatories said they were committing to protecting the blockchain ecosystem .
+"Through continued collaboration, including forums convened by Blockchain Association, we are committed to meeting this challenge and ensuring that blockchain technology remains a secure, resilient, and trusted foundation for the future of finance and the digital economy," they said.
+Concerns about the potential impact of advances in artificial intelligence and quantum computing on the encryption underpinning cryptocurrencies, banks and other financial services have surged over the past week.
+Last week, the National Security Agency released guidance urging owners, operators and vendors of U.S. national security systems to immediately accelerate the transition to post-quantum cryptography — warning that delaying the move could expose sensitive information, increase costs and disrupt critical systems.
+The warning followed discoveries by researchers at OpenAI and Anthropic, who said they had identified weaknesses in some of the cryptographic systems that protect the internet while testing unreleased AI models. The findings have raised broader concerns about the security of encryption technologies underpinning financial services and digital assets, including bitcoin and ethereum . Both companies said the findings do not affect current post-quantum standards and are not an immediate threat to the public.
+Since then, the price of bitcoin fell to its lowest level since 2024 , despite crypto company executives' assertions that quantum algorithms do not pose an immediate threat.
+Last week, the National Institute of Standards and Technology said that it remains "confident in the security of our post-quantum cryptography standards," but said organizations should quickly transition to post-quantum cryptography, in a statement.
+Specifically, the 83 firms said they would support research and build on NIST's cryptography standards and develop roadmaps in the future.
+"Preparing for a post-quantum future is a responsibility our industry takes seriously," said Lindsay Fraser, chief policy officer at Blockchain Association, in a statement. "Today's letter demonstrates the digital asset industry's commitment to getting ahead of that challenge and leading the transition to a post-quantum future."
+The Starting Block live from Singapore at Digital Asset Summit Asia
+Coinbase now offers stock rewards on credit card purchases, expanding beyond bitcoin
+Dec 09, 2026, 12:00PM EST Business

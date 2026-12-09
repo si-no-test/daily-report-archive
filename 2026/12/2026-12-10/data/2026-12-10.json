@@ -1,0 +1,343 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T07:13:24.718687+08:00",
+ "counts": {
+  "ai": 4,
+  "blockchain": 4,
+  "innovation": 5
+ },
+ "search_log": {
+  "rss_feeds": 17,
+  "rss_failed": [
+   "CoinDesk",
+   "Finextra",
+   "Fintech Futures",
+   "Fintech Nexus"
+  ],
+  "A_site_searches": 10,
+  "B_topic_queries": 5,
+  "C_rss_fallback_searches": 4,
+  "regional_searches": 6,
+  "A_B_C_qualified_results": 0,
+  "supplementary_keyword_searches": 0
+ },
+ "dedup_skipped": [
+  "NYSE Parent ICE to Accept USDC for Crypto Futures Margin（12-08已報ICE接受USDC保證金，純重複）",
+  "Digital Assets, Alts Now Allowed in Retirement Accounts（12-09已報勞工部401(k)規則，純重複）",
+  "EU Considers Transaction Ban on KuCoin（12-09各地監管已提及，純重複）",
+  "Napier AI Unveils New AML Platform Continuum V3（12-09已報，純重複）",
+  "NYDFS seeks more info on AI use in finance（12-07已報，純重複）"
+ ],
+ "nonqualified_fetch_attempts": [
+  {
+   "url": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc",
+   "status": "fail",
+   "chars": 64
+  }
+ ],
+ "items": [
+  {
+   "theme": "innovation",
+   "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+   "display_title": "Karta於12月9日宣布完成5,000萬美元B輪募資，以客戶在美國的既有資產為授信基礎，發行美國信用卡給高資產外籍人士",
+   "source": "TechCrunch",
+   "source_tier": "T2",
+   "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+     "status": "ok",
+     "chars": 6108
+    }
+   ],
+   "date_evidence": "Wed, 09 Dec 2026 16:44:28 +0000",
+   "summary": "總部位於邁阿密的金融科技業者Karta於12月9日宣布完成5,000萬美元B輪募資，由Norwest領投，Galaxy Ventures、Illuminate、Canary、F-Prime與VanEck參投。Karta專為在美國持有資產的外",
+   "core_fact": "總部位於邁阿密的金融科技業者Karta於12月9日宣布完成5,000萬美元B輪募資，由Norwest領投，Galaxy Ventures、Illuminate、Canary、F-Prime與VanEck參投。Karta專為在美國持有資產的外籍高資產人士發行美國本地信用卡，客戶通常須在美國持有至少10萬美元資產，年費300美元、額度最高20萬美元且不收交易手續費；公司已與逾130家金融機構合作，過去8個月年化營收成長逾7倍，6月時已募得1,500萬美元股權資金並取得1.25億美元信貸額度。",
+   "deep_facts": [
+    "客戶通常須在美國持有至少10萬美元資產，年費300美元、額度最高20萬美元且不收交易手續費",
+    "與逾130家金融機構合作，過去8個月年化營收成長逾7倍；6月已募1,500萬美元股權並取得1.25億美元信貸額度",
+    "巴西持卡人海外刷卡須另付3.5%稅負；瑞銀要求非美籍持卡人維持至少200萬美元管理資產",
+    "提供WhatsApp AI禮賓服務，並推出企業卡、全球支付帳戶，本月起測試供財富管理後勤使用的AI助理"
+   ]
+  },
+  {
+   "theme": "innovation",
+   "title": "Truist aims to exit $7.5B insurance finance business",
+   "display_title": "Truist金融集團（Truist Financial）於12月9日經報導表示將退出規模約75億美元的保險費融資業務，執行長Mike Lyons坦言過去缺乏明確策略",
+   "source": "Banking Dive",
+   "source_tier": "T2",
+   "url": "https://www.bankingdive.com/news/truist-bank-cuts-ceo-lyons-strategic-review-afco/876785/",
+   "deep_dived": true,
+   "degraded": true,
+   "fetch_log": [
+    {
+     "url": "https://www.bankingdive.com/news/truist-bank-cuts-ceo-lyons-strategic-review-afco/876785/",
+     "status": "fail",
+     "chars": 0
+    },
+    {
+     "url": "https://www.americanbanker.com/articles/truist-explores-sale-of-specialty-lender-afco-credit",
+     "status": "fail",
+     "chars": 252
+    }
+   ],
+   "date_evidence": "Wed, 09 Dec 2026 07:25:43 -0500",
+   "summary": "美國大型區域銀行Truist金融集團於12月9日經Banking Dive報導，執行長Mike Lyons表示銀行將尋求退出規模約75億美元的保險費融資業務，並直言過去「缺乏明確策略」導致銀行進入一連串彼此不相干的業務。Lyons預計在20",
+   "core_fact": "美國大型區域銀行Truist金融集團於12月9日經Banking Dive報導，執行長Mike Lyons表示銀行將尋求退出規模約75億美元的保險費融資業務，並直言過去「缺乏明確策略」導致銀行進入一連串彼此不相干的業務。Lyons預計在2027年1月說明Truist的成本削減與再投資計畫。此前Truist已出售近優級車貸部位，這次保險費融資業務是新任執行長上任後另一項非核心業務調整，也是銀行策略全面檢討的一部分。",
+   "deep_facts": []
+  },
+  {
+   "theme": "innovation",
+   "title": "Banks Build International Transfers Into Everyday Accounts",
+   "display_title": "GoTyme銀行（GoTyme Bank）於12月9日經報導將Wise Platform支援的海外匯款服務從8種貨幣擴大至20種，新增加幣、沙烏地里亞爾與阿聯迪拉姆",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/news/banking/2026/banks-build-international-transfers-into-everyday-accounts/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/news/banking/2026/banks-build-international-transfers-into-everyday-accounts/",
+     "status": "ok",
+     "chars": 4397
+    }
+   ],
+   "date_evidence": "Wed, 09 Dec 2026 21:59:34 +0000",
+   "summary": "菲律賓數位銀行GoTyme銀行近期把以Wise Platform支援的Send Money Abroad服務，從8種貨幣擴大至20種，新增加拿大幣、沙烏地里亞爾與阿聯迪拉姆等，客戶可直接從既有帳戶匯款，App在授權前即顯示手續費、匯率與收款",
+   "core_fact": "菲律賓數位銀行GoTyme銀行近期把以Wise Platform支援的Send Money Abroad服務，從8種貨幣擴大至20種，新增加拿大幣、沙烏地里亞爾與阿聯迪拉姆等，客戶可直接從既有帳戶匯款，App在授權前即顯示手續費、匯率與收款人實收金額。同一篇PYMNTS報導指出，富國銀行（Wells Fargo）9月推出ExpressSend Mobile，可從美國匯款至墨西哥、印度、菲律賓與越南等12國；WorldRemit創辦人另推出服務移工的Odola。PYMNTS與TerraPay研究顯示，63%有跨境付款的美國消費者使用數位錢包。",
+   "deep_facts": []
+  },
+  {
+   "theme": "innovation",
+   "title": "American Express Adds AI-Powered Travel and Dining Discovery Tools",
+   "display_title": "美國運通（American Express）於12月9日推出以Amex Intelligence Platform為核心的AI旅遊與餐飲探索工具，橫跨旅遊App、官網、Resy與Amex App四個通路",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/credit-cards/2026/american-express-adds-ai-powered-travel-and-dining-discovery-tools/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/credit-cards/2026/american-express-adds-ai-powered-travel-and-dining-discovery-tools/",
+     "status": "ok",
+     "chars": 3105
+    }
+   ],
+   "date_evidence": "Wed, 09 Dec 2026 19:49:19 +0000",
+   "summary": "美國運通於12月9日宣布在Amex Travel App、美國運通官網、Resy iOS App與Amex行動App推出一系列AI功能，以自有的Amex Intelligence Platform結合持卡人洞察與彙總消費模式產生個人化推薦。",
+   "core_fact": "美國運通於12月9日宣布在Amex Travel App、美國運通官網、Resy iOS App與Amex行動App推出一系列AI功能，以自有的Amex Intelligence Platform結合持卡人洞察與彙總消費模式產生個人化推薦。新功能包括可用自然語言描述理想旅程並取得精選飯店的Wishlist Builder、供美國白金卡會員依主題探索飯店的Trip Explorer、在紐約試行讓兩位用餐者合併口味推薦餐廳的Resy Blends，以及升級版Dining Companion；執行長Steve Squeri曾在10月財報會議表示，外部AI代理只能透過核准的API或MCP通道存取其系統。",
+   "deep_facts": []
+  },
+  {
+   "theme": "innovation",
+   "title": "Verification Platform Dotfile Raises $12 Million in Series A Funding",
+   "display_title": "Dotfile於12月8日完成1,200萬美元A輪募資，擴大服務15國逾100家金融機構的KYB與反洗錢合規自動化平台",
+   "source": "Finovate",
+   "source_tier": "T2",
+   "url": "https://finovate.com/verification-platform-dotfile-raises-12-million-in-series-a-funding/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://finovate.com/verification-platform-dotfile-raises-12-million-in-series-a-funding/",
+     "status": "ok",
+     "chars": 3468
+    }
+   ],
+   "date_evidence": "Tue, 08 Dec 2026 23:01:27 +0000",
+   "summary": "法國監理科技業者Dotfile於12月8日宣布完成1,200萬美元A輪募資，由Proofpoint Capital與Companyon Ventures領投，既有投資人Seaya Ventures、Serena Capital與Hexa跟投",
+   "core_fact": "法國監理科技業者Dotfile於12月8日宣布完成1,200萬美元A輪募資，由Proofpoint Capital與Companyon Ventures領投，既有投資人Seaya Ventures、Serena Capital與Hexa跟投。執行長Vasco Alexandre表示，公司已服務15個國家逾100家金融機構，涵蓋大型銀行、金融科技獨角獸與數位資產業者，美國客戶已占營收逾三分之一，計畫在2027年初開設首個美國辦公室；資金將用於擴大KYC與KYB合規自動化系統、推出AI詐欺偵測功能並擴編工程團隊。",
+   "deep_facts": []
+  },
+  {
+   "theme": "ai",
+   "title": "Global Insurance Regulators Flag Rising AI Cyber and Liability Risks",
+   "display_title": "國際保險監理官協會（IAIS）於12月9日發布報告，將前沿AI模型與量子運算帶來的資安脆弱性及AI責任險曝險列為全球保險監理優先事項",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/cybersecurity/2026/global-insurance-regulators-flag-rising-ai-cyber-and-liability-risks/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/cybersecurity/2026/global-insurance-regulators-flag-rising-ai-cyber-and-liability-risks/",
+     "status": "ok",
+     "chars": 2854
+    }
+   ],
+   "date_evidence": "Wed, 09 Dec 2026 21:43:22 +0000",
+   "summary": "國際保險監理官協會（IAIS）於12月9日發布報告指出，AI對保險業資安韌性的影響已成為全球保險監理機關的優先事項，報告明言前沿AI模型的普及與量子運算的到來可能增加資安脆弱性，凸顯營運韌性、第三方治理與加速部署防禦措施的重要。報告同時警告",
+   "core_fact": "國際保險監理官協會（IAIS）於12月9日發布報告指出，AI對保險業資安韌性的影響已成為全球保險監理機關的優先事項，報告明言前沿AI模型的普及與量子運算的到來可能增加資安脆弱性，凸顯營運韌性、第三方治理與加速部署防禦措施的重要。報告同時警告，一般責任險、資安險與其他險種可能因條款未明確排除，而非預期地承保AI相關理賠；IAIS秘書長Gerry Cross表示將另撰AI風險專題報告。PYMNTS研究則顯示，金融與保險業至少半數業者已在75項工作中的27項積極使用AI。",
+   "deep_facts": [
+    "IAIS指出前沿AI模型與量子運算可能增加資安脆弱性，強調營運韌性、第三方治理與加速部署防禦措施",
+    "一般責任險、資安險等可能因條款未明確排除而非預期承保AI相關理賠，業者初步以修改條款、除外與更新核保準則回應",
+    "IAIS秘書長Gerry Cross表示將另撰AI風險專題報告，涵蓋商業模式、AI責任與資安曝險",
+    "PYMNTS研究：金融與保險業至少半數業者已在75項工作中的27項積極使用AI"
+   ]
+  },
+  {
+   "theme": "ai",
+   "title": "Waters warns regulators to 'prioritize' AI issues in finance",
+   "display_title": "美國眾議員華特斯（Maxine Waters）於12月9日呼籲金融監理機關在本週金融穩定監督委員會（FSOC）會議上優先處理金融業AI風險",
+   "source": "Banking Dive",
+   "source_tier": "T2",
+   "url": "https://www.bankingdive.com/news/waters-ai-unauthorized-access-bank-accounts-fsoc-regulators/876857/",
+   "deep_dived": true,
+   "degraded": true,
+   "fetch_log": [
+    {
+     "url": "https://www.bankingdive.com/news/waters-ai-unauthorized-access-bank-accounts-fsoc-regulators/876857/",
+     "status": "fail",
+     "chars": 0
+    },
+    {
+     "url": "https://democrats-financialservices.house.gov/news/documentquery.aspx?DocumentTypeID=27",
+     "status": "fail",
+     "chars": 73
+    }
+   ],
+   "date_evidence": "Wed, 09 Dec 2026 13:41:49 -0500",
+   "summary": "美國眾議院金融服務委員會資深民主黨議員華特斯於12月9日經Banking Dive報導，援引近期銀行發生的服務中斷事件，要求聯邦金融監理機關在金融穩定監督委員會（FSOC）週四召開的會議上「重新聚焦」並辨識新興威脅，把AI議題列為優先事項。",
+   "core_fact": "美國眾議院金融服務委員會資深民主黨議員華特斯於12月9日經Banking Dive報導，援引近期銀行發生的服務中斷事件，要求聯邦金融監理機關在金融穩定監督委員會（FSOC）週四召開的會議上「重新聚焦」並辨識新興威脅，把AI議題列為優先事項。報導標題直指AI帶來的銀行帳戶未授權存取風險。這項呼籲發生在美國期中選舉後民主黨即將取得國會兩院多數之際，意味2027年起監理機關的AI監督作為將面臨更多國會質詢。",
+   "deep_facts": []
+  },
+  {
+   "theme": "ai",
+   "title": "Google Challenges Enterprise Software Rivals With Global AI Agent Rollout",
+   "display_title": "谷歌（Google）於12月9日將企業版Gemini代理擴大至全球開放，並讓企業可選用Anthropic Claude Opus 5.5與Sonnet 5.5等外部模型",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/google-challenges-enterprise-software-rivals-with-global-ai-agent-rollout/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/google-challenges-enterprise-software-rivals-with-global-ai-agent-rollout/",
+     "status": "ok",
+     "chars": 2800
+    }
+   ],
+   "date_evidence": "Wed, 09 Dec 2026 20:03:45 +0000",
+   "summary": "谷歌與Alphabet執行長皮蔡（Sundar Pichai）於12月9日宣布，10月推出的企業版Gemini代理即日起全球開放，並新增多項功能：Gemini代理可直接在Google Workspace與Gmail的AI收件匣中使用，團隊可",
+   "core_fact": "谷歌與Alphabet執行長皮蔡（Sundar Pichai）於12月9日宣布，10月推出的企業版Gemini代理即日起全球開放，並新增多項功能：Gemini代理可直接在Google Workspace與Gmail的AI收件匣中使用，團隊可用自然語言查詢Databricks與Snowflake資料且代理只能看到授權紀錄，另推出無需撰寫程式即可執行重複性工作的「minis」協作代理。客戶可選用Anthropic的Claude Opus 5.5、Claude Sonnet 5.5與谷歌Gemini 4系列模型，下週起OpenAI模型也將納入。",
+   "deep_facts": []
+  },
+  {
+   "theme": "ai",
+   "title": "AI's Jevons paradox may be losing steam",
+   "display_title": "城堡證券（Citadel Securities）與Ramp於12月9日經報導發布研究，指出7月下旬以來AI代幣消耗量成長89%但總支出持平，平均單價下跌47%",
+   "source": "TechCrunch",
+   "source_tier": "T2",
+   "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+     "status": "ok",
+     "chars": 3659
+    }
+   ],
+   "date_evidence": "Wed, 09 Dec 2026 20:04:30 +0000",
+   "summary": "TechCrunch於12月9日報導，城堡證券與企業支出管理平台Ramp的研究顯示，自7月下旬以來AI代幣消耗量增加89%，但總支出持平，主因是平均代幣價格下跌47%。Ramp資料指出，企業導入AI第一年支出平均每月成長23.6%，到第18",
+   "core_fact": "TechCrunch於12月9日報導，城堡證券與企業支出管理平台Ramp的研究顯示，自7月下旬以來AI代幣消耗量增加89%，但總支出持平，主因是平均代幣價格下跌47%。Ramp資料指出，企業導入AI第一年支出平均每月成長23.6%，到第18個月降至每月6.8%；近70%企業在一年內同時使用多家模型供應商，每月約8%會更換供應商。11月企業在OpenAI的代幣支出減少6.2%，Anthropic增加5.5%，整體僅增0.6%，開源模型則占企業支出約1%。",
+   "deep_facts": []
+  },
+  {
+   "theme": "blockchain",
+   "title": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter",
+   "display_title": "區塊鏈協會（Blockchain Association）於12月9日發布Coinbase、Ripple、PayPal等83家業者聯署信，承諾依美國國家標準暨技術研究院（NIST）標準推動後量子安全遷移",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800",
+     "status": "ok",
+     "chars": 3407
+    }
+   ],
+   "date_evidence": "Wed, 09 Dec 2026 19:27:10 +0000",
+   "summary": "美國產業團體區塊鏈協會於12月9日發布由83家業者聯署的公開信，簽署者包括Aave Labs、Chainalysis、Coinbase、OKX、PayPal與Ripple，承諾透過協會召集的論壇持續合作，支持後量子密碼研究、以NIST既有密",
+   "core_fact": "美國產業團體區塊鏈協會於12月9日發布由83家業者聯署的公開信，簽署者包括Aave Labs、Chainalysis、Coinbase、OKX、PayPal與Ripple，承諾透過協會召集的論壇持續合作，支持後量子密碼研究、以NIST既有密碼標準為基礎，並在未來制定遷移路線圖。背景是美國國家安全局上週要求國安系統業者立即加速遷移至後量子密碼，而OpenAI與Anthropic研究人員在測試未發布模型時發現部分保護網路的密碼系統存在弱點，比特幣價格隨後跌至2024年以來低點；NIST則表示對其後量子標準的安全性仍有信心。",
+   "deep_facts": [
+    "簽署者包括Aave Labs、Chainalysis、Coinbase、OKX、PayPal與Ripple，共83家",
+    "承諾支持後量子密碼研究、以NIST標準為基礎並制定未來遷移路線圖",
+    "背景為NSA上週要求國安系統加速後量子遷移，以及OpenAI與Anthropic測試未發布模型時發現部分密碼系統弱點",
+    "區塊鏈協會政策長Lindsay Fraser發表聲明；NIST表示對其後量子標準安全性有信心"
+   ]
+  },
+  {
+   "theme": "blockchain",
+   "title": "Cboe and Ondo Finance sign MOU to explore tokenized equities and ETFs",
+   "display_title": "芝加哥期權交易所集團（Cboe Global Markets）於12月9日與Ondo Finance簽署合作備忘錄，探索把Cboe掛牌股票與ETF代幣化提供給美國境外投資人",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/business/2026-12-09-cboe-ondo-finance-tokenized-equities-etfs-mou-452638",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/business/2026-12-09-cboe-ondo-finance-tokenized-equities-etfs-mou-452638",
+     "status": "ok",
+     "chars": 3374
+    }
+   ],
+   "date_evidence": "Wed, 09 Dec 2026 16:34:20 +0000",
+   "summary": "Cboe Global Markets於12月9日與代幣化業者Ondo Finance簽署合作備忘錄，探索透過Ondo的代幣化平台，把在Cboe掛牌與交易的股票及ETF上鏈，提供給美國境外的合格投資人；雙方也將研議美國的代幣化股票交易場所、",
+   "core_fact": "Cboe Global Markets於12月9日與代幣化業者Ondo Finance簽署合作備忘錄，探索透過Ondo的代幣化平台，把在Cboe掛牌與交易的股票及ETF上鏈，提供給美國境外的合格投資人；雙方也將研議美國的代幣化股票交易場所、以Cboe市場資料與指數建構代幣化商品，以及代幣化市場的避險衍生品，任何產品仍須取得監理核准與正式協議。Cboe股票與現貨市場全球主管Heidi Fischer表示，代幣化是擴大市場可及性的可能下一步。Ondo於2025年2月推出Ondo Global Markets，2026年4月曾就其以太坊代幣化股票模式向SEC尋求許可。",
+   "deep_facts": [
+    "SEC於9月推出五年期創新豁免，允許合格代幣化證券場所不登記為全國性交易所即可交易代幣化美股",
+    "Cboe曾於2025年11月致函SEC支持代幣化，但主張代幣化股票應受既有證券市場保護",
+    "Ondo於2025年2月推出Ondo Global Markets，2026年4月就以太坊代幣化股票模式向SEC尋求許可",
+    "雙方還將研議美國代幣化股票場所、以Cboe指數與市場資料建構代幣化商品及避險衍生品"
+   ]
+  },
+  {
+   "theme": "blockchain",
+   "title": "Broadridge tokenizes its own shares, claiming S&P 500 first",
+   "display_title": "Broadridge金融解決方案（Broadridge Financial Solutions）於12月8日宣布將自家普通股代幣化，成為首家代幣化自身股票的標普500成分股公司",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/business/2026-12-09-broadridge-tokenizes-its-own-shares-claiming-sp-500-first-452597",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/business/2026-12-09-broadridge-tokenizes-its-own-shares-claiming-sp-500-first-452597",
+     "status": "ok",
+     "chars": 2493
+    }
+   ],
+   "date_evidence": "Wed, 09 Dec 2026 11:01:37 +0000",
+   "summary": "在紐約證交所掛牌的Broadridge於12月8日宣布啟動試辦計畫，讓符合資格的員工把已持有的公司股票代幣化，並計畫逐步開放給所有登記股東，公司稱是首家這麼做的標普500成分股公司。代幣由其旗下過戶代理機構Broadridge Corpor",
+   "core_fact": "在紐約證交所掛牌的Broadridge於12月8日宣布啟動試辦計畫，讓符合資格的員工把已持有的公司股票代幣化，並計畫逐步開放給所有登記股東，公司稱是首家這麼做的標普500成分股公司。代幣由其旗下過戶代理機構Broadridge Corporate Issuer Solutions鑄造，每一枚代幣與登記股份1比1發行並持續與股東名冊對帳，官方股東紀錄仍由過戶代理機構維護，代幣保留包括鏈上投票在內的股東權利。Broadridge也表示其分散式帳本附買回平台平均每日代幣化名目價值3,970億美元的附買回合約。",
+   "deep_facts": []
+  },
+  {
+   "theme": "blockchain",
+   "title": "Senate defense bill seeks to bar military, intelligence personnel from insider trading on prediction markets",
+   "display_title": "美國參議院軍事委員會（Senate Armed Services Committee）於12月8日公布2027財年國防授權法案妥協版，禁止軍事與情報人員利用非公開資訊交易預測市場，並將CBDC禁令延至2031年",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589",
+     "status": "ok",
+     "chars": 4029
+    }
+   ],
+   "date_evidence": "Wed, 09 Dec 2026 10:45:27 +0000",
+   "summary": "美國參議院軍事委員會於12月8日公布2027財年國防授權法案（NDAA）妥協版本，條文禁止部分軍人、國防部員工、承包商與次承包商及情報人員利用重大非公開資訊交易或操縱預測市場，禁令在離職或合約結束後仍持續兩年，並把預測市場明確定義為涵蓋體育",
+   "core_fact": "美國參議院軍事委員會於12月8日公布2027財年國防授權法案（NDAA）妥協版本，條文禁止部分軍人、國防部員工、承包商與次承包商及情報人員利用重大非公開資訊交易或操縱預測市場，禁令在離職或合約結束後仍持續兩年，並把預測市場明確定義為涵蓋體育、軍事行動與選舉等非金融事件。據Cointelegraph報導，法案也把聯準會發行CBDC的禁令延長至2031年，並訂出量子安全的時程要求。The Block資料顯示，Kalshi的11月交易量達1,245.7億美元，高於10月的981.5億美元。",
+   "deep_facts": []
+  }
+ ]
+}
