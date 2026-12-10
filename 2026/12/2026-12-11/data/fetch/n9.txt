@@ -1,0 +1,6 @@
+FINAL_URL: https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control
+STATUS: fail
+CHARS: 77
+NOTE: 正文過短（<1500 字元），可能是殼頁/摘要頁
+---CONTENT---
+Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance

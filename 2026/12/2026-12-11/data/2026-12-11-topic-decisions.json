@@ -1,0 +1,50 @@
+[
+ {
+  "action": "create",
+  "topic_id": "affirm-ilc-bank-charter",
+  "title": "Affirm申設內華達州工業貸款銀行（Affirm Bank）進程",
+  "theme": "innovation",
+  "keywords": [
+   "Affirm",
+   "Affirm Bank",
+   "ILC",
+   "FDIC",
+   "內華達",
+   "先買後付"
+  ],
+  "headline": "Affirm於12月10日取得FDIC存款保險附條件核准，將設立內華達州特許的Affirm Bank",
+  "one_line_update": "FDIC核准Affirm Bank存款保險申請（1月23日遞件），預計自2027年7月1日起的2028財年開業，聚焦全美無擔保消費分期貸款。",
+  "source_title": "FDIC Clears Affirm to Build Its Own Bank",
+  "source_url": "https://www.pymnts.com/legal/bank-regulation/2026/fdic-clears-affirm-to-build-its-own-bank/"
+ },
+ {
+  "action": "match",
+  "topic_id": "google-gemini-agentic-commerce-rollout",
+  "headline": "谷歌於12月10日將通用商務協定UCP結帳擴大至YouTube廣告",
+  "one_line_update": "UCP結帳繼Gemini App與搜尋AI模式後延伸至YouTube廣告（行動裝置與連網電視），以Google Pay處理交易，本週在美國全面上線。",
+  "source_title": "Google Brings Direct Checkout to YouTube Ads Through Commerce Protocol",
+  "source_url": "https://www.pymnts.com/commerce/ecommerce/2026/google-brings-direct-checkout-to-youtube-ads-through-commerce-protocol/"
+ },
+ {
+  "action": "skip"
+ },
+ {
+  "action": "match",
+  "topic_id": "microsoft-ai-transparency-initiative",
+  "headline": "微軟總裁於12月8日發布65頁AI安全白皮書，呼籲防範AI代理以neuralese溝通",
+  "one_line_update": "微軟要求AI代理間溝通保持人類可讀，並呼籲美國國會於2027年上半年跨黨派通過AI安全立法。",
+  "source_title": "Microsoft Pushes to Keep AI Agents' Conversations Readable",
+  "source_url": "https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-pushes-to-keep-ai-agents-conversations-readable/"
+ },
+ {
+  "action": "match",
+  "topic_id": "tokenized-equities-market-growth",
+  "headline": "NYSE代幣化股票ATS選定Clear Street為清算經紀商",
+  "one_line_update": "Clear Street將以Avalanche帳本對NYSE代幣化股票ATS做代幣化股票與穩定幣的即時款券同步交割，平台仍待監理核准、目標年底前上線。",
+  "source_title": "NYSE taps Clear Street as clearing broker for planned tokenized stock platform using Avalanche",
+  "source_url": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180"
+ },
+ {
+  "action": "skip"
+ }
+]

@@ -1,0 +1,21 @@
+FINAL_URL: https://www.pymnts.com/cbdc/2026/eu-lawmakers-back-digital-euro-and-mandate-cash-acceptance/
+STATUS: ok
+CHARS: 2950
+---CONTENT---
+EU Lawmakers Back Digital Euro and Mandate Cash Acceptance
+A digital euro is another step closer to be implemented after the European Council and the European Parliament reached an agreement, according to a pair of Thursday (Dec. 10) press releases from the organizations.
+The agreement covers the creation of a digital euro as well as safeguards for the role of cash in the European Union, according to a European Council press release .
+The next steps after this agreement are finalization and formal endorsement of the legal texts by the European Council and the European Parliament, and then the setting of a timeline for issuance of a digital euro by the European Central Bank , according to the release.
+A pilot exercise of the digital euro is expected to take place in 2027, the release said.
+The digital euro will provide a payment method for both online and offline purchases across the euro area. It will be directly backed by the European Central Bank, will be underpinned by European public infrastructure and governance, and will operate alongside existing national and international private means of payment, per the release.
+Offline payments will be processed through local storage devices, according to a European Parliament press release . Both offline and online payments will be private by design, with transactions verified without exposing personal data, and the European Central Bank having no access to user identities, the release said.
+Basic services such as holding, sending and receiving digital euros in a digital euro account would be free of charge for consumers, while additional services may be provided by payment service providers for an extra charge, according to the European Council’s release.
+Interchange and merchant service charges will be capped at a level based on fees for comparable digital means of payment during a transitional period, and they will then be capped based on actual costs associated with the digital euro when the transitional period ends.
+The agreement’s safeguards for the use of cash include requiring member states to ensure cash availability across their territories, and requiring shops and businesses in the EU to accept euro notes and coins, with few exceptions, per the release.
+Businesses will be able to decide not to accept cash for B2B transactions, if there is mutual agreement with other businesses, according to the European Parliament’s release.
+The European Central Bank said in September that it was inviting online and mobile merchants to participate in a digital euro pilot that was expected to begin in the second half of 2027 and last 12 months.
+Meta Connects Muse to 7 More Business Apps Ahead of Paid Plan Rollout
+Microsoft Pushes to Keep AI Agents’ Conversations Readable
+What Happens to Businesses When Uncle Sam Can’t Pay?
+Bilt Adds Lufthansa, Rental Car Bookings to Travel Platform
+Central Bank Digital Currency , Digital Euro , News , PYMNTS News , What's Hot

@@ -1,0 +1,60 @@
+FINAL_URL: https://www.crowdfundinsider.com/2026/12/328807-solana-brings-mastercard-and-stripe-into-post-quantum-working-group-as-networks-accelerate-cryptography-overhaul/
+STATUS: ok
+CHARS: 8668
+---CONTENT---
+The Solana Foundation has formed a Post-Quantum Working Group that brings together roughly 60 organizations spanning payments, exchanges, custody providers, wallet developers, infrastructure teams, and cryptography specialists.
+Payments companies Mastercard ( NYSE: MA ) and Stripe are among the participants, alongside exchanges such as Coinbase, Kraken , and OKX; stablecoin issuers including Circle, Tether , and Paxos; and hardware wallet makers Ledger and Trezor.
+The group’s mandate is to coordinate the network’s migration to cryptographic methods designed to remain secure against future quantum computers and related advances in cryptanalysis.
+Solana ’s core development teams have pursued quantum-readiness work since 2025.
+Those efforts have accelerated, with a target of introducing post-quantum protection for user assets on mainnet by March 31, 2027.
+A subsequent upgrade aimed at making the consensus mechanism quantum-resistant is planned for the end of 2027.
+The working group is intended to ensure that the many systems that interact with the network— wallets , custodians, applications, validators, and payment interfaces—can identify required changes, test implementations, and align their upgrades with the core protocol timeline.
+Coordination of this kind is viewed as essential so that a protocol-level shift does not strand assets or fragment user access.
+Current Solana asset security relies on elliptic-curve signature schemes, which are theoretically vulnerable to sufficiently large quantum computers running algorithms capable of deriving private keys from public keys.
+Consensus mechanisms on the network also depend on related elliptic-curve constructions.
+While no practical quantum computer capable of executing such attacks exists today, and the network’s assets are considered secure against known threats, the industry has treated the risk as a planning horizon rather than an immediate emergency.
+Recent disclosures involving artificial-intelligence research tools that have uncovered new cryptanalytic insights, together with public statements from U.S. government cybersecurity agencies urging faster adoption of post-quantum standards, have compressed that planning horizon for many projects.
+The working group’s membership reflects the breadth of systems that must change.
+Payments firms bring experience with high-volume transaction routing, compliance frameworks, and institutional integration.
+Custody and wallet providers control the key-management interfaces that end users and exchanges rely upon. Infrastructure and oracle teams handle data feeds and performance-critical components.
+By involving these parties early, the foundation aims to surface compatibility issues, performance trade-offs, and migration procedures before the mainnet deadlines.
+Post- quantum signature schemes typically produce larger signatures and keys than the elliptic-curve methods they replace, so testing under realistic network conditions is part of the group’s expected work.
+Solana is not alone in accelerating these preparations.
+Other major blockchain networks have published roadmaps or formed similar coordination efforts in response to the same combination of quantum hardware progress estimates and AI -assisted cryptanalysis results.
+In parallel, standards bodies have already published lattice-based and hash-based post-quantum algorithms, and several of those candidates are under evaluation or early implementation testing within the Solana ecosystem.
+Core teams have reported successful operation of prototype clusters using post- quantum signatures, along with supporting protocol changes such as larger transaction size limits and new system calls that reduce verification costs.
+For users, the foundation and working-group participants have emphasized that no immediate action is required.
+Migration paths under discussion include the ability to register recovery keys under multiple signature schemes so that ownership can still be demonstrated if a particular algorithm is later weakened.
+The stated goal is that existing holders will not lose access during the transition.
+Validators and infrastructure operators face a longer sequence of upgrades, including a planned shift of the consensus signature scheme toward hash-based constructions that fit within existing packet constraints.
+The participation of Mastercard and Stripe underscores the growing institutional footprint of public blockchains.
+As stablecoin volumes and tokenized-asset activity on high-throughput networks continue to rise, payments and custody firms have a direct interest in the long-term cryptographic assumptions underpinning those systems.
+Their involvement also signals that quantum-migration planning is moving from research labs into the operational roadmaps of regulated financial entities.
+Whether the March 2027 and year-end 2027 targets are met will depend on testing results, community governance processes, and the readiness of the broader ecosystem.
+The formation of the working group itself indicates that Solana’s maintainers view the transition as a multi-party engineering problem rather than a purely protocol-level change. Similar coordination models are likely to appear across other networks as the industry moves from theoretical quantum risk assessments to concrete cryptographic upgrades.
+Sponsored Links by DQ Promote
+Private Securities Insight Updated 3:50 PM ET
+Weekly Private Securities Filings Digest: Nov. 30-Dec. 4, 2026
+Brevan Howard and PanAgora updates top Reg D totals as Stoke Space and SambaNova report near-billion-dollar rounds, Ministry Partners files a $75M Reg A and…
+Read the weekly digest → All weekly digests
+Share: X LinkedIn Facebook WhatsApp SMS
+Hourly filings check for Thursday, Dec. 10, covering filings accepted by SEC EDGAR since Wednesday's 5 PM ET check through about 2:57 PM ET today.
+Reg D 506(b)/506(c): 121 new Form D notices and 91 Form D/A amendments.
+Reg CF: 0 new Form C offerings, plus 0 Form C/A amendments and 1 Form C-U progress update.
+Reg A: 1 periodic report (Forms 1-U, 1-K and 1-SA).
+C-AR: 1 new Reg CF annual report from Called Higher Studios, Inc. .
+AQR TA Legacy Fund reports $2.39B sold to 1,535 investors in a Reg D 506(b) update.
+AQR TA Delphi Long Short Equity Fund reports $4.74B sold to 5,410 investors in a Reg D 506(b) update.
+GIS NYC Infrastructure Emerging Manager Opportunities Fund III reports $613.2M sold to 7 investors in new Reg D 506(b) notice.
+SignSplit reports $400M sold to 1 investors in new Reg D 506(b) notice.
+AQR Style Premia Fund reports $5.82B sold to 129 investors in a Reg D 506(b) update.
+AQR TA Delphi Long Short Equity Fund II reports $713.5M sold to 578 investors in a Reg D 506(b) update.
+Audax Direct Lending Solutions Fund III-D, SCSp reports $649.6M sold to 9 investors in a Reg D 506(b) update.
+Audax Direct Lending Solutions Fund III-D Feeder, SCSp reports $503M sold to 7 investors in a Reg D 506(b) update.
+Share: X LinkedIn Facebook WhatsApp SMS
+Commonfund OCIO Core Real Estate Fund reports $568.8M sold to 126 investors in a Reg D 506(b) update
+Form D/A | Reg D 506(b) | Filed Dec 10, 2026 (accepted 2:55 PM ET) | Commonfund OCIO Core Real Estate Fund , LLC | $568,796,485 sold, indefinite offering, 126 investors | first sale Jun 30, 2011 | Norwalk, CT | pooled investment fund | sales compensation recipients include Commonfund Securities, Inc. Reg D 506(b)
+Commonfund OCIO Core Real Estate Fund, LLC , a Norwalk, CT limited liability company, filed a Reg D 506(b) amendment on Thursday, Dec. 10, reporting $568.8 million sold to 126 investors in an indefinite offering. That compares with $524.69 million sold to 120 investors in the previous filing, a change of +$44.1 million. Sales compensation recipients include Commonfund Securities, Inc. . The first sale was on Jun. 30, 2011. Related persons listed include Commonfund OCIO, Inc., Timothy Yates, Jr. and Carolyn Blanch.
+Outline: (1) Commonfund OCIO Core Real Estate Fund, LLC updates its offering un
+
+[已截斷：全文 8668 字元，僅輸出前 8000]

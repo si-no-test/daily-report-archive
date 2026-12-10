@@ -1,0 +1,26 @@
+FINAL_URL: https://www.theblock.co/news/defi/2026-12-10-navra-figure-aaa-onchain-heloc-bonds-custody-financing-454237
+STATUS: ok
+CHARS: 3414
+---CONTENT---
+Cagney's Navra says investors bought and financed AAA-rated onchain bonds in Figure's $261M HELOC deal
+Investors completed the entire process — purchase, qualified custody and financing — through one platform.
+By Jason Shubnell • Edited by Kyle Baird
+DeFi • December 10, 2026, 12:40PM EST
+UPDATED: December 10, 2026, 1:23PM EST
+An asset manager and a family office used Navra to buy, custody, and finance AAA-rated onchain bonds from Figure’s $261 million HELOC securitization.
+“We anticipate most of the large DeFi protocols to set up lending pools against these liquid securities,” cofounder Mike Cagney told The Block.
+Navra said institutional investors used its platform to purchase, take custody of, and finance AAA-rated bonds issued natively onchain as part of Figure Technology's $261 million home equity line of credit (HELOC) securitization.
+A large asset manager and a family office purchased the senior bonds and hold them in Navra's MPC wallets, according to a release shared with The Block. The asset manager also uses embedded qualified custody through tZERO.
+Both investors financed their positions through Figure's Prime lending marketplace, in what Navra described as the first transaction to combine the purchase, onchain delivery, qualified custody and financing of a AAA-rated security through a single platform.
+"We had meaningful interest from existing ABS buyers, as well as interest from family offices and blockchain protocols that have not participated in our ABS deals," Navra CEO Mike Cagney told The Block. "We expect this first transaction to both de-risk and provide an operational roadmap for even more participation in the next."
+Founded in August to bridge traditional finance and decentralized finance, Navra provides institutional investors with access to onchain assets, custody and financing. Provenance Blockchain carries more than $28 billion in real-world assets, according to Navra, while Figure's ecosystem originates more than $2 billion per month onchain.
+"We anticipate most of the large DeFi protocols to set up lending pools against these liquid securities," Cagney added. "DeFi disintermediates the rent and friction of the capital allocator. That disintermediation can translate into lower borrowing costs and better total returns."
+In January, Figure Figure Technology Solutions, Inc. (FIGR) launched an onchain equity network that allows companies to list equity on Provenance, with onchain trading and direct stock lending through its Prime protocol. Black Lake and Nuva Labs tokenized $25 million in mortgage loans on Provenance in June.
+Cagney is also cofounder and chairman of Figure, as well as the cofounder of SoFi Technologies.
+Figure nearly tripled its net income in the second quarter, reporting a 192% year-over-year increase to $87 million. Its consumer loan marketplace volume rose 132% to $4.3 billion.
+"Figure is committed to bringing its multi-billion-dollar securitization program onchain, and Navra is set up to give TradFi players access to this opportunity with best-in-class usability, qualified custody and the enterprise controls institutions expect," Cagney said.
+EXCLUSIVE - Chainlink deepens ties with S&P
+More videos → STOCKS MENTIONED IN THIS ARTICLE
+Figure Technology Solutions, Inc. FIGR -5.78%
+Bitcoin Core developer may sell bitcoin held since 2011 unless security migration advances by March
+Dec 10, 2026, 12:14PM EST Ecosystems

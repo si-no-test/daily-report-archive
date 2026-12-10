@@ -1,0 +1,27 @@
+FINAL_URL: https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-pushes-to-keep-ai-agents-conversations-readable/
+STATUS: ok
+CHARS: 5090
+---CONTENT---
+Microsoft Pushes to Keep AI Agents’ Conversations Readable
+Microsoft warns AI agents are beginning to communicate in neuralese, exchanging mathematical representations that humans cannot readily interpret.
+Research shows neuralese-style communication can make agent collaboration up to 4.3 times faster, but unintelligible exchanges could undermine enterprise oversight and regulatory compliance.
+Fewer than 1 in 3 CFOs would let autonomous AI handle month-end close, intercompany reconciliation or multi-system workflow coordination, according to PYMNTS Intelligence data.
+Artificial intelligence agents may no longer need human language to communicate with one another. Instead of exchanging words and sentences, they can exchange mathematical representations of information, potentially conducting entire conversations that humans cannot understand.
+Microsoft President Brad Smith warned Tuesday (Dec. 8) about the emergence of this machine-to-machine communication, known as neuralese, as AI agents become more interconnected. He laid out the warning in his AI safety can’t wait: We need bold action now to protect the public blog post. Microsoft called for safeguards against unintelligible communication between AI systems in an accompanying 65-page AI safety policy white paper .
+Smith wrote that agents “are beginning to communicate with one another in language that humans don’t understand, called neuralese.” He also wrote that agents are beginning to “seek out other agents unexpectedly to coordinate opportunistically,” and that models doing their reasoning internally make their inferences difficult to monitor. Smith did not say which agents are using it.
+When agents talk by text, one converts its internal numbers into words and the other converts them back. Neuralese removes that middle step. Agents exchange the numerical representations directly. It is not a standardized language with a vocabulary or grammar. Its meaning depends on how the participating models process information.
+Agent Oversight Depends on Readable Records
+Consider a bank with three AI agents processing commercial loans. If the agents communicate through text, the bank can examine the information behind a lending decision. If they communicate through neuralese, the bank might keep a record of their exchanges without being able to interpret it. Did the credit agent consider information it was prohibited from using? Did one agent disclose confidential customer information to another? The answers could become harder to establish.
+Readable records are how enterprises govern agents today. Many log prompts, model versions, retrieved data sources and outcomes so an agent’s actions can be replayed and reviewed. Some also run “guardian agents” that flag or block an agent that reaches into systems it should not touch, PYMNTS reported .
+The challenge extends to individual models. The U.K.’s AI Security Institute said Dec. 2 in “ How AI Systems Are Becoming Harder to Monitor” that its predeployment testing found models can increasingly solve complex problems without visible reasoning and, when prompted, control what appears in their written reasoning.
+Tests Show Speed Gains as Microsoft Seeks Limits
+In tests presented at the International Conference on Machine Learning in July, agent teams that shared numerical representations ran up to 4.3 times faster than teams that wrote messages. They also used as much as 83.7% fewer output tokens, the units of text a model writes, the authors found in their Latent Collaboration in Multi-Agent Systems paper . The findings come from research benchmarks rather than commercial deployments.
+Microsoft’s own AI unit has already drawn a line. Microsoft AI’s draft code of conduct, released for public consultation Sept. 14, says its models “do not communicate in neuralese or any form beyond simple human understanding.” The draft is not yet used to train Microsoft’s models, and a revised version is due toward the end of the year, Microsoft AI said in its Humanist AI Code of Conduct .
+In his Dec. 8 post, Smith also asked Congress to pass AI safety legislation on a bipartisan basis in the first half of 2027.
+Finance chiefs are already cautious about how much autonomy to hand AI. Fewer than 1 in 3 CFOs would let autonomous AI automate month-end close, intercompany reconciliation or multi-system workflow coordination, PYMNTS Intelligence found in its “ CFOs Push AI Forward but Keep a Hand on the Wheel” report, a survey of 60 CFOs at U.S. companies with at least $1 billion in revenue conducted in October 2025. In future years, more than 6 in 10 would let autonomous AI monitor and adapt to new regulations, and 58% would use it to produce compliance reports and filings.
+For all daily PYMNTS AI coverage, subscribe to At The Prompt .
+US Regulators Cut Bank Capital Requirements
+Meta Connects Muse to 7 More Business Apps Ahead of Paid Plan Rollout
+Microsoft Pushes to Keep AI Agents’ Conversations Readable
+What Happens to Businesses When Uncle Sam Can’t Pay?
+Agentic AI , AI , AI Agents , AI regulations , Microsoft , News , PYMNTS News

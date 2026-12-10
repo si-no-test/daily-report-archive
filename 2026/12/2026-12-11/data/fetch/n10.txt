@@ -1,0 +1,21 @@
+FINAL_URL: https://www.theblock.co/news/business/2026-12-10-upbit-moves-bitcoin-holdings-to-new-wallets-453197
+STATUS: ok
+CHARS: 2704
+---CONTENT---
+Upbit moves bitcoin holdings to new cold wallets in preemptive security measure against cryptographic threats
+Upbit said it holds more than 99% of users' digital assets by value in cold wallets disconnected from the internet.
+By Danny Park • Edited by James Hunt
+Business • December 10, 2026, 5:51AM EST
+Upbit moved bitcoin to new cold-wallet addresses as a preemptive security measure to prepare for changes in cryptographic technology.
+South Korea's largest crypto exchange, Upbit, completed an internal transfer of its bitcoin Bitcoin (BTC) holdings to new cold-wallet addresses on Thursday, describing the move as a preemptive security measure against cryptographic risks.
+In a notice , the crypto exchange stated that it made transfers between cold wallets it controls directly, and that these have no impact on user asset balances or its services.
+"To securely store your assets over the long term, Upbit has taken a preemptive security measure in preparation for changes in the cryptographic technology environment," Upbit stated in a translated notice.
+Upbit also noted that more than 99% of users' digital asset holdings are now held in cold wallets that are disconnected from the internet, which it described as "well above" the 80% minimum that South Korean law requires. It also warned users against scams that solicit transfers under pretexts such as a "quantum upgrade" or migration to "quantum-safe wallets."
+Jay Jo, Head of Product at Tiger Research, reported on X that Upbit moved about 100,000 BTC out of its two main cold wallets. Taipei-based news outlet BlockTempo flagged that Upbit moved 186,939 BTC, worth more than $9 billion, while Upbit did not disclose the exact amount moved in its notice.
+"Both are Legacy (P2PKH) addresses with a long withdrawal history. Every withdrawal puts the wallet's public key on-chain," Jo said. "That's safe today, but a powerful enough quantum computer could one day use it to crack the wallet."
+Jo added that the receiving addresses were 13 fresh SegWit (P2WPKH) addresses that have never sent a transaction, and that Binance made a similar move last week with about 340,000 BTC.
+The migration comes amid industry-wide concerns over AI-accelerated threats to cryptography. Recent disclosures from frontier AI labs have shown faster-than-expected progress in quantum research, prompting major blockchain organizations to publish accelerated timelines for post-quantum migration.
+Debunking Bitcoin quantum fears with Cory Klippsten + inside The Block's EOY report
+More videos → ASSETS MENTIONED IN THIS ARTICLE
+Bitcoin Core developer may sell bitcoin held since 2011 unless security migration advances by March
+Dec 10, 2026, 12:14PM EST Ecosystems

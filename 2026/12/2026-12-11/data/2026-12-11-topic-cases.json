@@ -1,0 +1,32 @@
+[
+ {
+  "title": "- **Affirm控股（Affirm Holdings）**於12月10日取得美國聯邦存款保險公司（FDIC）存款保險核准，將設立內華達州特許的Affirm Bank，預計自2027年7月1日起的2028財年開業",
+  "summary": "Affirm取得FDIC存款保險核准，將設立內華達州特許ILC Affirm Bank，聚焦無擔保消費分期貸款，預計2028財年開業。",
+  "theme": "innovation"
+ },
+ {
+  "title": "- **谷歌（Google）**於12月10日將通用商務協定（UCP）擴大至YouTube廣告直接結帳，以Google Pay處理交易並於本週在美國全面上線",
+  "summary": "谷歌把通用商務協定UCP擴大到YouTube廣告直接結帳，由Google Pay處理交易，美國全面上線。",
+  "theme": "innovation"
+ },
+ {
+  "title": "- **高盛集團（Goldman Sachs）**於12月10日經Tearsheet報導，持續以Anthropic的Claude開發交易會計、客戶盡職調查與開戶代理，並正視自動化侵蝕初階人才養成的風險",
+  "summary": "高盛以Anthropic Claude開發交易會計、客戶盡職調查與開戶代理，同時擔憂自動化侵蝕初階人才養成。",
+  "theme": "ai"
+ },
+ {
+  "title": "- **微軟（Microsoft）**於12月8日由總裁史密斯（Brad Smith）發布65頁AI安全政策白皮書，呼籲防範AI代理以人類無法解讀的neuralese溝通",
+  "summary": "微軟總裁發布AI安全白皮書，警告AI代理以neuralese溝通難以監督，呼籲國會2027上半年通過AI安全立法。",
+  "theme": "ai"
+ },
+ {
+  "title": "- **Clear Street**於12月10日宣布獲選為紐約證券交易所（NYSE）代幣化股票另類交易系統的清算經紀商，將以Avalanche帳本提供24小時款券同步交割",
+  "summary": "Clear Street獲選為NYSE代幣化股票ATS清算經紀商，以Avalanche帳本對代幣化股票與穩定幣做即時款券同步交割。",
+  "theme": "blockchain"
+ },
+ {
+  "title": "- **Navra**於12月10日宣布機構投資人透過其平台完成Figure科技（Figure Technology）2.61億美元房屋淨值信用額度（HELOC）證券化AAA級鏈上債券的購買、託管與融資",
+  "summary": "機構投資人透過Navra購買、託管並融資Figure 2.61億美元HELOC證券化AAA級鏈上債券。",
+  "theme": "blockchain"
+ }
+]

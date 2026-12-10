@@ -1,0 +1,18 @@
+FINAL_URL: https://www.pymnts.com/transportation/travel-payments/2026/bilt-adds-lufthansa-rental-car-bookings-to-travel-platform/
+STATUS: ok
+CHARS: 2648
+---CONTENT---
+Bilt Adds Lufthansa, Rental Car Bookings to Travel Platform
+Bilt is expanding its travel offerings, adding a new airline loyalty transfer partner, direct rental car bookings and enhanced trip-planning capabilities to its mobile app.
+The company announced Wednesday (Dec. 10) that Lufthansa Group’s Miles & More program has joined its network of airline loyalty partners. Bilt members can now transfer Bilt Points to Miles & More at a 1:1 ratio, opening another redemption option for flights across Lufthansa Group’s global network and participating partner airlines.
+The update also introduces direct rental car bookings through Hertz and SIXT . Members booking through the Bilt Travel Portal can earn 2X Bilt Points on base rental rates and eligible mileage charges. Because reservations are made directly with the rental companies, members can also retain applicable rental car status benefits and earn rewards through their existing loyalty memberships. Bilt said it expects to add more rental car providers throughout 2027.
+The expanded travel experience includes a redesigned Travel tab that brings together flight and hotel bookings, rental cars, activities and reservations. Members can build personalized itineraries and access Bilt Concierge for travel recommendations and assistance.
+Bilt has also enhanced its award search capabilities through PointsPath, giving members additional tools to compare award pricing, transfer points and book flights. Gold and Platinum members can set alerts to track changes in award pricing for trips they are considering.
+The broader booking experience also includes an expanded selection of travel rates.
+Bilt’s latest travel expansion builds on a broader push to establish itself in the hospitality and travel markets. In August, the company introduced Bilt OS for Hospitality, an operating platform for travel advisers that combines booking tools with an AI-enabled concierge and client self-service capabilities.
+Earlier, in June, Bilt added Preferred Hotels & Resorts’ I Prefer Hotel Rewards program as a transfer partner, allowing members to convert Bilt Points into I Prefer points at a 1:2 ratio for use at more than 700 participating properties worldwide. The additions reflect Bilt’s effort to extend its rewards ecosystem beyond housing and neighborhood commerce into a broader travel experience.
+Meta Connects Muse to 7 More Business Apps Ahead of Paid Plan Rollout
+Microsoft Pushes to Keep AI Agents’ Conversations Readable
+What Happens to Businesses When Uncle Sam Can’t Pay?
+Bilt Adds Lufthansa, Rental Car Bookings to Travel Platform
+hospitality , News , PYMNTS News , travel , What's Hot

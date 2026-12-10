@@ -1,0 +1,24 @@
+FINAL_URL: https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180
+STATUS: ok
+CHARS: 3567
+---CONTENT---
+NYSE taps Clear Street as clearing broker for planned tokenized stock platform using Avalanche
+Clear Street will use an Avalanche-based settlement ledger to instantly settle trades involving tokenized equities and stablecoins between sellers and buyers on the ATS.
+By Danny Park • Edited by James Hunt
+Markets • December 10, 2026, 9:00AM EST
+Capital markets tech firm Clear Street said it has been selected as the clearing broker for NYSE’s upcoming tokenized stock platform.
+Clear Street will instantly settle trades involving tokenized equities and stablecoins between sellers and buyers on the ATS.
+Capital markets technology firm Clear Street announced Thursday that it has been selected as the clearing broker for the New York Stock Exchange-affiliated tokenized equity alternative trading system (ATS).
+Clear Street, using an Avalanche-based settlement ledger , is expected to instantly settle trades involving tokenized equities and stablecoins between sellers and buyers on the ATS via a delivery-versus-payment transaction, according to the firm.
+The company said it aims to offer atomic settlement for users familiar with spot crypto markets and allow users to fund or withdraw assets from Clear Street custodial wallets around the clock.
+"As global interest in tokenized equities continues to grow, investors are looking for increased flexibility and innovative capabilities," Clear Street said in a statement shared with The Block. "The ATS and Clear Street's on-chain settlement layer support 24/7 operations for investors who want to trade outside of conventional market hours as well as the ability to trade in dollar-based notional terms."
+NYSE's tokenized equity ATS, which Archipelago Trading Services will operate, is currently pending regulatory approval. NYSE is targeting a launch before the end of this year, the Wall Street Journal reported last month.
+The development follows the Securities and Exchange Commission's efforts to enable regulated trading of tokenized NMS stocks, primarily through its Innovation Exemption it issued in September. The five-year temporary order allows tokenized securities venues to trade stock tokens through permissioned automated market makers and liquidity pools without registering as exchanges.
+Intercontinental Exchange (ICE), NYSE's parent company, has moved in tandem with the SEC's efforts. Earlier this year, ICE joined OKX to form a joint venture, OKXICE, which launched a tokenized securities venue last month.
+It primarily offers tokens of crypto-linked companies, such as Coinbase and Strategy, after dozens of major issuers opted out of having their tokenized equities trade on the platform. OKX's venue is distinct from the NYSE's upcoming ATS with Clear Street.
+Nasdaq is also working with Kraken parent company Payward on tokenized equities infrastructure, while Cboe announced Wednesday that it signed a memorandum of understanding with Ondo Finance to explore bringing Cboe-traded equities and ETFs onchain via Ondo's tokenization infrastructure.
+Meanwhile, Jamie Selway, director of the SEC's Division of Trading and Markets, said at Wednesday's Blockchain Association Policy Summit in Washington that the agency is exploring the expansion of its Innovation Exemption beyond NMS stocks to include over-the-counter stocks, according to journalist Eleanor Terrett.
+EXCLUSIVE - Chainlink deepens ties with S&P
+More videos → ASSETS MENTIONED IN THIS ARTICLE
+Bitcoin Core developer may sell bitcoin held since 2011 unless security migration advances by March
+Dec 10, 2026, 12:14PM EST Ecosystems

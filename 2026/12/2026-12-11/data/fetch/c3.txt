@@ -1,0 +1,40 @@
+FINAL_URL: https://tearsheet.co/banking/goldman-sachs-is-automating-parts-of-banking-while-trying-to-protect-the-human-judgment-banking-runs-on/
+STATUS: ok
+CHARS: 5476
+---CONTENT---
+AI Innovation , Banking , Member Exclusive Goldman Sachs is automating parts of banking while trying to protect the human judgment banking runs on
+Goldman Sachs is developing Claude-powered agents for trade accounting, client due diligence, and onboarding, with potential applications extending to investment banking pitchbook preparation.
+CEO David Solomon wants humans accountable for AI's decisions, but automating junior-level work risks eroding the expertise employees need to identify errors and challenge AI outputs.
+Javarya Kamran | December 10, 2026
+Goldman Sachs faces the question of what it risks losing when it automates the work through which its people learn to make decisions.
+In February 2026, Goldman Sachs confirmed it was working with Anthropic to develop autonomous agents built on Claude for internal banking operations. The initial applications included trade and transaction accounting, client due diligence, and onboarding. Goldman CIO Marco Argenti said the agents were still in the early stages of development and were intended to reduce the time spent on complex, process-intensive tasks.
+But as Goldman moves to embed AI more deeply into its operations, its leadership is also weighing the risks that come with the technology’s rapid expansion. On its third quarter earnings call in October, Goldman CEO David Solomon pointed to estimates that building out U.S. data center capacity could require more than $10 trillion in investment through 2032. Goldman helps arrange financing for these infrastructure projects, giving it a direct view of the capital flowing into the sector. But Solomon also acknowledged uncertainty about how quickly demand for computing power will grow and how much capital the industry will ultimately need. Higher interest rates and other disruptions could affect which projects move forward and whether they generate the returns investors expect.
+The question of returns has also become more prominent among investors. At The Information’s WTF Summit on October 28, Kim Posnett, Goldman’s global co-head of Investment Banking, said investors are becoming more selective and discerning about which AI companies and projects they back. She also warned that projects could struggle to deliver expected returns if interest rates remained elevated for an extended period. There is another risk that is less visible in the economics of AI investment: the effect automation could have on how banks develop talent. Chris Churchman, head of Marquee, Goldman’s digital platform for institutional clients, raised that concern on the bank’s Exchanges podcast. He said overreliance on AI could leave junior traders without the “tacit and intuitive knowledge” they build by working through problems alongside more experienced colleagues.
+This concern runs through Goldman’s AI push. The technology could make parts of banking faster and more efficient, but many of the tasks being automated have also served as training grounds for junior employees. Banks now have to find ways to capture the productivity gains while ensuring employees still develop the judgment needed to oversee systems, challenge their outputs, and manage risk.
+Junior bankers learn judgment by doing the work AI puts at risk
+0 comments on “Goldman Sachs is automating parts of banking while trying to protect the human judgment banking runs on”
+You must be logged in the post a comment.
+Member Exclusive , Payments , Podcasts
+N3XT’s Scott Shay: Payments are ‘broken because the banks like it broken’
+Founder Scott Shay says N3XT holds every dollar in cash or short-term Treasuries and does not lend.
+He expects big banks to move from stablecoins to deposit tokens.
+Zack Miller | December 09, 2026
+Banking , Member Exclusive
+From radio promo to The Infatuation to Chase: how Chris Stang brings startup speed to banking
+Chase CPO for Digital Chris Stang, co-founder of The Infatuation, is pairing startup urgency with the responsibility of protecting trust at one of the biggest names in banking.
+He talks about how AI speeds up prototyping and testing, and urges leaders to skip vague mandates and use the tech to prototype their own ideas.
+Rabab Ahsan | December 08, 2026
+Who gets to decide to what extent AI agents can operate in finance?
+BNY is testing how AI agents can negotiate financial transactions. Wells Fargo is warning customers that they assume the risk when outside agents access their accounts.
+Their moves reveal a growing contest over who controls an agent's authority, actions, and accountability.
+Sara Khairi | December 07, 2026
+Member Exclusive , Opinion
+Why financial services companies are looking inward for their next growth opportunity
+Banks, fintechs, and payments companies have traditionally pursued growth through expansion. The opportunity at hand increasingly lies in improving capital productivity, deepening customer relationships, and getting more from existing infrastructure.
+AI could accelerate this shift, but its value will depend on whether institutions can increase productivity and business capacity without allowing costs and complexity to grow at the same pace.
+Sara Khairi | December 04, 2026
+Lending , Member Exclusive
+Bitcoin finds a place in Cross River’s lending playbook
+Cross River Bank is using a long-standing fintech partnership to let borrowers unlock cash from their Bitcoin holdings.
+The challenge is managing an asset whose value can change faster than a loan can be repaid.
+Sara Khairi | December 03, 2026

@@ -1,0 +1,61 @@
+FINAL_URL: https://www.crowdfundinsider.com/2026/12/328793-apple-nvidia-and-alphabet-lead-wave-of-corporate-opt-outs-against-sec-tokenized-stock-pilot/
+STATUS: ok
+CHARS: 7645
+---CONTENT---
+More than sixty U.S. headquartered public companies have declined to participate in a Securities and Exchange Commission (SEC) initiative designed to let blockchain-based platforms trade digital versions of listed stocks.
+Apple ( NASDAQ: AAPL ), Nvidia ( NASDAQ: NVDA ), and Alphabet ( NASDAQ: GOOG ) stand among the sixty-six issuers that have formally opted out, according to regulatory notices tied to one of the first venues operating under the framework.
+The resistance highlights growing caution among large corporations about how tokenized shares might affect ownership records, pricing integrity, and existing shareholder protections.
+The SEC introduced its innovation exemption in September as a five-year pilot.
+The measure lets qualifying blockchain trading venues, known as tokenized securities venues, offer tokenized versions of national market system stocks without meeting every requirement that applies to traditional stock exchanges and broker-dealers.
+Under the order, a venue must notify an issuer before offering a tokenized form of its shares created by an unaffiliated third party.
+The issuer then has thirty days to object.
+If the company objects, the venue cannot list that tokenized stock under the exemption.
+Corporate pushback became visible when OKXICE , a joint venture between a cryptocurrency exchange and Intercontinental Exchange , prepared to launch its tokenized trading platform.
+As of late November, the venture’s notices showed that at least sixty-six issuers had objected. Only six issuers had agreed to participate.
+OKXICE began operations on November 23 with one hundred thirteen tokenized assets that included stocks, exchange-traded funds, and other products, yet the limited number of willing issuers meant far fewer traditional stocks were available than the platform had initially targeted.
+The list of companies that opted out includes some of the most widely held names in U.S. equity portfolios. Apple , Nvidia, and Alphabet together represent a substantial portion of many index and retirement funds.
+Their decisions carry weight beyond any single trading venue. Earlier notices had already named other large firms, and the total climbed rapidly from nine objectors in mid-October to sixty-six by late November.
+The pattern suggests broad skepticism rather than isolated concerns.
+Companies have pointed to several practical risks. Tracking beneficial ownership becomes more complicated when shares exist both in traditional form and as blockchain tokens.
+Price dislocations could arise if a tokenized version trades at a level that diverges from the price of the underlying stock on conventional exchanges.
+Some issuers also worry about weaker safeguards around investor protection and market integrity compared with the rules that govern established trading venues.
+These issues matter because tokenized shares are intended to carry the same economic and governance rights as ordinary shares.
+Industry groups have raised parallel objections.
+The Securities Industry and Financial Markets Association and Nasdaq have criticized the opt-out structure and called for affirmative issuer consent instead.
+Under an opt-in model, a company would have to give explicit permission before any third party could offer a tokenized version of its stock.
+Nasdaq has also expressed concerns about real-time pricing and trade reporting requirements.
+The current design places the burden on issuers to monitor notices and file objections within a short window for each venue.
+Proponents of the pilot, including some digital-asset firms, argue that existing
+Regulation National Market System rules hinder features such as continuous around-the-clock trading and near-instant settlement.
+The SEC has described the five-year period as an opportunity to gather data that could inform permanent rules for blockchain-based equity trading.
+Agency leadership has indicated that the exemption is meant to test innovation while still preserving core market standards.
+Yet the volume of issuer objections already shows that many public companies prefer to keep their shares off these platforms for now.
+The episode illustrates a gap between regulatory willingness to experiment and corporate comfort with the details.
+Venues can still operate under the exemption for issuers that do not object, and a small number of crypto -linked companies have chosen to participate.
+For the largest technology and industrial names, however, the risks of fragmented ownership records and potential pricing differences have outweighed the promised benefits of blockchain trading.
+As the pilot continues, regulators will face pressure either to adjust the consent mechanism or to demonstrate that the model can function with broader issuer support.
+Sponsored Links by DQ Promote
+Private Securities Insight Updated 10:57 AM ET
+Weekly Private Securities Filings Digest: Nov. 30-Dec. 4, 2026
+Brevan Howard and PanAgora updates top Reg D totals as Stoke Space and SambaNova report near-billion-dollar rounds, Ministry Partners files a $75M Reg A and…
+Read the weekly digest → All weekly digests
+Share: X LinkedIn Facebook WhatsApp SMS
+Hourly filings check for Thursday, Dec. 10, covering filings accepted by SEC EDGAR since Wednesday's 5 PM ET check through about 9:57 AM ET today.
+Reg D 506(b)/506(c): 58 new Form D notices and 24 Form D/A amendments.
+Reg CF: 0 new Form C offerings, plus 0 Form C/A amendments.
+Reg A: no new or amended offering statements so far.
+C-AR: 1 new Reg CF annual report from Called Higher Studios, Inc. .
+SignSplit reports $400M sold to 1 investors in new Reg D 506(b) notice.
+jermond davis life estate &, reports $150M sold in new Reg D 506(b) notice.
+Balbec CA Asset Credit Co-Investment Fund reports $100M sold to 1 investor in new Reg D 506(b) notice.
+Audax Direct Lending Solutions Fund III-D reports $649.6M sold to 9 investors in a Reg D 506(b) update.
+Audax Direct Lending Solutions Fund III-D Feeder reports $503M sold to 7 investors in a Reg D 506(b) update.
+Norv Markets reports $100M sold to 10,000 investors in new Reg D 506(c) notice.
+Hammes Income &, Growth Healthcare Fund reports $461.5M sold to 20 investors in a Reg D 506(b) update.
+Callodine BDC Income Fund reports $103.6M sold to 124 investors in a Reg D 506(b) update.
+Share: X LinkedIn Facebook WhatsApp SMS
+SignSplit reports $400M sold to 1 investors in new Reg D 506(b) notice
+Form D (new notice) | Reg D 506(b) | Filed Dec 10, 2026 (accepted 9:40 AM ET) | SignSplit PBC | $400,000,000 sold of $400,000,000 offered, 1 investors | first sale Dec 3, 2026 | New York, NY | other technology | no broker listed Reg D 506(b)
+SignSplit PBC , a New York, NY corporation, filed a new Reg D 506(b) notice on Thursday, Dec. 10, reporting $400 million sold to 1 investors out of $400 million offered. No broker or sales commissions are listed. The first sale was on Dec. 3, 2026. Related persons listed include Alessandro Monterosso, Glib Denisov and Volodymyr Nosov.
+Outline: (1) SignSplit PBC files a new notice under Reg D 506(b): $400M sold, 1 investors; (2) offering size $400M; (3) no placement agent or broker is listed; (4) why it matters: Large private-fund updates show where institutional and wealth-channel capital keeps flowing under Reg D. Filing: Form D .
+Market context: Markets backdrop: U.S. stocks ended mixed on Thursday, Dec. 10 (as of the latest check): the S&P 500 fell 0.21% to 7,242.79, the Nasdaq Composite rose 0.46% to 24,173.03, while the Dow fell 1.08% to 50,184.91. The 10-year Treasury yield stood near 4.99%, Bitcoin traded near $48,237 (-4.3% on the day), and WTI crude near $82.74 a barrel and Brent near $90.44.

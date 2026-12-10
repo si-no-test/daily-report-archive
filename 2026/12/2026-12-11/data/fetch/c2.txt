@@ -1,0 +1,18 @@
+FINAL_URL: https://www.pymnts.com/commerce/ecommerce/2026/google-brings-direct-checkout-to-youtube-ads-through-commerce-protocol/
+STATUS: ok
+CHARS: 2889
+---CONTENT---
+Google Brings Direct Checkout to YouTube Ads Through Commerce Protocol
+Google is expanding its shopping infrastructure to let consumers purchase products directly from YouTube advertisements, bringing checkout closer to the point of product discovery.
+The company announced Thursday (Dec. 10) that it is expanding its Universal Commerce Protocol (UCP) to support purchases through YouTube ads on mobile devices and connected TVs. The feature, which uses Google Pay to process transactions, is becoming generally available in the United States this week following a testing period, according to a Thursday blog post.
+UCP is an open commerce standard Google developed with companies including Shopify, Amazon, Salesforce, Square and Microsoft. The protocol is designed to help artificial intelligence agents manage shopping transactions across multiple stages, from product discovery and checkout to post-purchase support, without requiring merchants to establish separate integrations for each platform.
+With the YouTube expansion, consumers who encounter products in eligible advertisements can complete purchases without navigating away to a retailer’s website. Product listings are drawn from merchants’ Google Merchant Center feeds, which contain catalog and inventory information.
+The checkout capability works with Demand Gen and Performance Max advertising campaigns through Google Ads and Display & Video 360. Google said the expansion is part of a broader effort to make UCP easier for merchants of different sizes to adopt.
+The YouTube functionality builds on Google’s broader effort to incorporate commerce into its consumer-facing products. UCP-powered checkout is already available through the Gemini AI app and AI Mode in Google Search, while the company’s Universal Cart allows shoppers to collect and track products from multiple retailers.
+The expansion also gives merchants additional opportunities to convert consumer interest into purchases across Google’s advertising and discovery platforms while maintaining their role as the merchant of record.
+The move builds on YouTube’s broader push to make social content a direct path to commerce. In September, PYMNTS reported that Amazon had joined YouTube’s Shopping Affiliate Program in the United States, allowing eligible creators to tag Amazon products in Shorts, long-form videos and livestreams while earning commissions on resulting purchases. The partnership gives Amazon access to consumers earlier in the shopping journey, while giving YouTube access to a much larger product catalog.
+US Regulators Cut Bank Capital Requirements
+Meta Connects Muse to 7 More Business Apps Ahead of Paid Plan Rollout
+Microsoft Pushes to Keep AI Agents’ Conversations Readable
+What Happens to Businesses When Uncle Sam Can’t Pay?
+advertising , artificial intelligence , checkout , ecommerce , Google , News , PYMNTS News , What's Hot

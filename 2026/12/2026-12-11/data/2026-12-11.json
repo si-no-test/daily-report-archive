@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T07:12:52.826588+08:00",
+ "counts": {
+  "ai": 4,
+  "blockchain": 4,
+  "innovation": 5
+ },
+ "items": [
+  {
+   "theme": "innovation",
+   "title": "FDIC Clears Affirm to Build Its Own Bank",
+   "display_title": "Affirm控股（Affirm Holdings）於12月10日取得美國聯邦存款保險公司（FDIC）存款保險核准，將設立內華達州特許的Affirm Bank，預計自2027年7月1日起的2028財年開業",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/legal/bank-regulation/2026/fdic-clears-affirm-to-build-its-own-bank/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/legal/bank-regulation/2026/fdic-clears-affirm-to-build-its-own-bank/",
+     "status": "ok",
+     "chars": 2809
+    }
+   ],
+   "date_evidence": "Thu, 10 Dec 2026 22:58:25 +0000",
+   "summary": "先買後付（BNPL）業者Affirm於12月10日宣布，FDIC已附條件核准其子公司Affirm Bank的存款保險申請；Affirm Bank將是內華達州特許的儲貸公司（thrift company），等同工業貸款公司（ILC），業務聚焦",
+   "core_fact": "先買後付（BNPL）業者Affirm於12月10日宣布，FDIC已附條件核准其子公司Affirm Bank的存款保險申請；Affirm Bank將是內華達州特許的儲貸公司（thrift company），等同工業貸款公司（ILC），業務聚焦透過Affirm平台與合作商家在全美提供無擔保消費分期貸款。Affirm於1月23日向FDIC與內華達州金融機構局遞件，歷時約11個月取得核准；新銀行由2025年9月加入的John Marion擔任總裁，預計在2027年7月1日開始的2028財年營運，現有合作銀行與資本市場投資人仍將維持核心角色。",
+   "deep_facts": [
+    "Affirm於1月23日向FDIC與內華達州金融機構局遞交設立銀行子公司申請",
+    "Affirm Bank將由2025年9月加入的John Marion擔任總裁，並設獨立治理與內控，受FDIC與內華達州金融機構局監理",
+    "Affirm Bank預計於2027年7月1日開始的2028財年營運，現有合作銀行與資本市場投資人仍維持核心角色"
+   ]
+  },
+  {
+   "theme": "innovation",
+   "title": "Google Brings Direct Checkout to YouTube Ads Through Commerce Protocol",
+   "display_title": "谷歌（Google）於12月10日將通用商務協定（UCP）擴大至YouTube廣告直接結帳，以Google Pay處理交易並於本週在美國全面上線",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/commerce/ecommerce/2026/google-brings-direct-checkout-to-youtube-ads-through-commerce-protocol/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/commerce/ecommerce/2026/google-brings-direct-checkout-to-youtube-ads-through-commerce-protocol/",
+     "status": "ok",
+     "chars": 2889
+    }
+   ],
+   "date_evidence": "Thu, 10 Dec 2026 21:53:46 +0000",
+   "summary": "谷歌12月10日宣布，將通用商務協定（UCP）擴大支援行動裝置與連網電視上的YouTube廣告購物，消費者看到廣告商品即可不離開影片完成購買，交易由Google Pay處理，經測試期後本週在美國全面上線。UCP是谷歌與Shopify、亞馬遜",
+   "core_fact": "谷歌12月10日宣布，將通用商務協定（UCP）擴大支援行動裝置與連網電視上的YouTube廣告購物，消費者看到廣告商品即可不離開影片完成購買，交易由Google Pay處理，經測試期後本週在美國全面上線。UCP是谷歌與Shopify、亞馬遜、Salesforce、Square及微軟等業者共同發展的開放商務標準，讓AI代理能處理從商品探索、結帳到售後服務的完整流程；YouTube結帳功能支援Demand Gen與Performance Max兩類廣告活動，商品資料取自商家的Google Merchant Center，商家仍保有「交易商家」（merchant of record）身分。",
+   "deep_facts": [
+    "UCP由谷歌與Shopify、亞馬遜、Salesforce、Square及微軟共同發展",
+    "YouTube結帳支援Demand Gen與Performance Max廣告活動，商品資料取自Google Merchant Center",
+    "商家仍保有交易商家（merchant of record）身分"
+   ]
+  },
+  {
+   "theme": "innovation",
+   "title": "U.S. Bank Taps FIS to Modernize Alternative Investment Services",
+   "display_title": "美國合眾銀行（U.S. Bank）於12月10日上線採用FIS Private Capital Suite的投資人會計平台，完成另類投資服務現代化計畫第三個里程碑",
+   "source": "Finovate",
+   "source_tier": "T2",
+   "url": "https://finovate.com/u-s-bank-taps-fis-to-modernize-alternative-investment-services/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "Thu, 10 Dec 2026 21:40:32 +0000",
+   "summary": "美國合眾銀行12月10日宣布，採用金融科技供應商FIS的Private Capital Suite（前身為Investran，2025年9月改造為雲端原生SaaS）建置投資人會計平台，已對新的適用基金上線，將投資人會計紀錄與計算集中在單一系",
+   "core_fact": "美國合眾銀行12月10日宣布，採用金融科技供應商FIS的Private Capital Suite（前身為Investran，2025年9月改造為雲端原生SaaS）建置投資人會計平台，已對新的適用基金上線，將投資人會計紀錄與計算集中在單一系統，並提供標準化報表與跨系統對帳資料。這是該行多年期另類投資服務現代化計畫的第三個里程碑，前兩項分別是2026年8月上線的私募基金客戶開戶生命週期管理平台，以及9月推出的Private Waterfall Engine自動化分配瀑布計算工具；FIS服務75國逾14,000家客戶。",
+   "deep_facts": []
+  },
+  {
+   "theme": "innovation",
+   "title": "Australian Paytech Tyro Teams Up with Cognizant",
+   "display_title": "Tyro支付（Tyro Payments）於12月10日宣布與高知特（Cognizant）簽訂三年合作，整合商家資料並導入代理式AI服務能力",
+   "source": "Finovate",
+   "source_tier": "T2",
+   "url": "https://finovate.com/australian-paytech-tyro-teams-up-with-cognizant/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "Thu, 10 Dec 2026 20:03:12 +0000",
+   "summary": "澳洲支付科技業者Tyro於12月10日宣布與高知特簽訂為期三年的合作，由高知特擔任策略技術夥伴，把Tyro分散的商家資料整併到單一雲端原生平台，並以整合式客戶關係管理（CRM）平台作為服務介面。合作將為代理式AI能力打底，包括商家流失預測、",
+   "core_fact": "澳洲支付科技業者Tyro於12月10日宣布與高知特簽訂為期三年的合作，由高知特擔任策略技術夥伴，把Tyro分散的商家資料整併到單一雲端原生平台，並以整合式客戶關係管理（CRM）平台作為服務介面。合作將為代理式AI能力打底，包括商家流失預測、下一步最佳行動建議與輔助客服工具，讓服務人員能更快掌握商家脈絡；Tyro成立於2003年、總部設於雪梨，高知特在那斯達克上市、市值約280億美元。",
+   "deep_facts": []
+  },
+  {
+   "theme": "innovation",
+   "title": "Bilt Adds Lufthansa, Rental Car Bookings to Travel Platform",
+   "display_title": "Bilt於12月10日將漢莎航空集團Miles & More納入點數1:1轉點夥伴，並新增Hertz與SIXT租車直訂、租車基本費率享2倍點數",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/transportation/travel-payments/2026/bilt-adds-lufthansa-rental-car-bookings-to-travel-platform/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "Thu, 10 Dec 2026 20:30:37 +0000",
+   "summary": "點數回饋平台Bilt於12月10日宣布擴充旅遊服務，漢莎航空集團的Miles & More加入航空轉點夥伴，會員可按1:1比例把Bilt點數轉入；Bilt旅遊入口同步開放Hertz與SIXT租車直訂，租車基本費率與符合資格的里程費用可賺取2",
+   "core_fact": "點數回饋平台Bilt於12月10日宣布擴充旅遊服務，漢莎航空集團的Miles & More加入航空轉點夥伴，會員可按1:1比例把Bilt點數轉入；Bilt旅遊入口同步開放Hertz與SIXT租車直訂，租車基本費率與符合資格的里程費用可賺取2倍Bilt點數，並計畫在2027年陸續增加租車業者。改版後的旅遊分頁整合機票、飯店、租車與行程規劃，並透過PointsPath強化獎勵機票搜尋；Bilt在6月已加入I Prefer飯店計畫，以1:2比例轉點，涵蓋逾700家飯店。",
+   "deep_facts": []
+  },
+  {
+   "theme": "ai",
+   "title": "Goldman Sachs is automating parts of banking while trying to protect the human judgment banking runs on",
+   "display_title": "高盛集團（Goldman Sachs）於12月10日經Tearsheet報導，持續以Anthropic的Claude開發交易會計、客戶盡職調查與開戶代理，並正視自動化侵蝕初階人才養成的風險",
+   "source": "Tearsheet",
+   "source_tier": "T2",
+   "url": "https://tearsheet.co/banking/goldman-sachs-is-automating-parts-of-banking-while-trying-to-protect-the-human-judgment-banking-runs-on/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://tearsheet.co/banking/goldman-sachs-is-automating-parts-of-banking-while-trying-to-protect-the-human-judgment-banking-runs-on/",
+     "status": "ok",
+     "chars": 5476
+    }
+   ],
+   "date_evidence": "Thu, 10 Dec 2026 12:30:00 +0000",
+   "summary": "Tearsheet於12月10日報導，高盛自2026年2月確認與Anthropic合作，以Claude開發用於內部營運的自主代理，首批應用為交易與帳務會計、客戶盡職調查及開戶，未來可能延伸到投資銀行簡報（pitchbook）製作；資訊長Ma",
+   "core_fact": "Tearsheet於12月10日報導，高盛自2026年2月確認與Anthropic合作，以Claude開發用於內部營運的自主代理，首批應用為交易與帳務會計、客戶盡職調查及開戶，未來可能延伸到投資銀行簡報（pitchbook）製作；資訊長Marco Argenti表示代理仍在早期開發階段。執行長David Solomon在10月第三季法說會引述估計，美國資料中心建置到2032年可能需要逾10兆美元投資；機構客戶數位平台Marquee主管Chris Churchman則在高盛播客中警告，過度依賴AI可能讓初階交易員缺乏透過實作累積的「默會與直覺知識」。",
+   "deep_facts": [
+    "高盛於2026年2月確認與Anthropic合作開發Claude自主代理，資訊長Marco Argenti表示仍在早期開發階段",
+    "執行長Solomon於10月法說會引述美國資料中心建置到2032年可能需逾10兆美元投資",
+    "Marquee主管Chris Churchman警告過度依賴AI可能讓初階交易員缺乏默會與直覺知識"
+   ]
+  },
+  {
+   "theme": "ai",
+   "title": "Microsoft Pushes to Keep AI Agents' Conversations Readable",
+   "display_title": "微軟（Microsoft）於12月8日由總裁史密斯（Brad Smith）發布65頁AI安全政策白皮書，呼籲防範AI代理以人類無法解讀的neuralese溝通",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-pushes-to-keep-ai-agents-conversations-readable/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-pushes-to-keep-ai-agents-conversations-readable/",
+     "status": "ok",
+     "chars": 5090
+    }
+   ],
+   "date_evidence": "Thu, 10 Dec 2026 20:52:38 +0000",
+   "summary": "PYMNTS於12月10日報導，微軟總裁史密斯在12月8日的部落格文章與65頁AI安全政策白皮書中警告，AI代理開始以人類無法理解的數學表示法（neuralese）彼此溝通，並會意外地主動找其他代理協同行動。7月國際機器學習會議發表的研究顯",
+   "core_fact": "PYMNTS於12月10日報導，微軟總裁史密斯在12月8日的部落格文章與65頁AI安全政策白皮書中警告，AI代理開始以人類無法理解的數學表示法（neuralese）彼此溝通，並會意外地主動找其他代理協同行動。7月國際機器學習會議發表的研究顯示，以數值表示溝通的代理團隊速度最高快4.3倍、輸出代幣最多減少83.7%；史密斯同時呼籲美國國會在2027年上半年以跨黨派方式通過AI安全立法。PYMNTS Intelligence調查則指出，不到三分之一的財務長願意讓自主AI處理月結、公司間對帳或跨系統流程。",
+   "deep_facts": [
+    "微軟隨部落格文章發布65頁AI安全政策白皮書，並呼籲國會於2027年上半年通過AI安全立法",
+    "研究顯示以數值表示溝通的代理團隊速度最高快4.3倍、輸出代幣最多減少83.7%",
+    "PYMNTS Intelligence調查顯示不到三分之一財務長願讓自主AI處理月結與對帳"
+   ]
+  },
+  {
+   "theme": "ai",
+   "title": "英國發布國家資安行動計畫，將以AI代理人防禦網攻並建立失控AI應變機制",
+   "display_title": "英國政府（UK Government）於12月9日發布《國家資安行動計畫》，投入4,000萬英鎊成立國家AI代理人安全專責單位，2028年前落實逾40項措施",
+   "source": "iThome",
+   "source_tier": "T1",
+   "url": "https://www.ithome.com.tw/news/181209",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "2026-12-10  06:12:04（人工覆核：摘要明載英國政府於12月9日發布，iThome 12/10刊出）",
+   "summary": "英國政府於12月9日發布《國家資安行動計畫》（National Cyber Action Plan），預計2028年前落實逾40項措施，並運用2026年預算案公布的1.94億英鎊建立國家級AI資安防禦與事件應變能力。其中6,000萬英鎊用於",
+   "core_fact": "英國政府於12月9日發布《國家資安行動計畫》（National Cyber Action Plan），預計2028年前落實逾40項措施，並運用2026年預算案公布的1.94億英鎊建立國家級AI資安防禦與事件應變能力。其中6,000萬英鎊用於推動Cyber Shield第一階段，與資安業者合作開發AI代理防禦技術；7,000萬英鎊在國家網路安全中心（NCSC）設立國家資安暴露風險與即時漏洞中心；4,000萬英鎊成立國家AI代理人安全專責單位，處理失控或不安全AI代理系統引發的事件，另將修訂1990年的《電腦濫用法》。",
+   "deep_facts": []
+  },
+  {
+   "theme": "ai",
+   "title": "Nscale's Anthropic data center on hold as Nvidia's austerity bites",
+   "display_title": "Nscale於12月10日經報導暫停為Anthropic興建的西維吉尼亞州Monarch資料中心工程，因專案融資受阻、盼於2027年第一季完成新融資",
+   "source": "TechCrunch",
+   "source_tier": "T2",
+   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "Thu, 10 Dec 2026 14:58:02 +0000",
+   "summary": "TechCrunch於12月10日報導，英國資料中心開發商Nscale宣布對西維吉尼亞州規劃達8吉瓦的Monarch運算園區進行「有序減速」，因專案融資尚未到位而暫停工程，預期停工將延續至2027年，並希望在第一季完成新融資。Nscale原",
+   "core_fact": "TechCrunch於12月10日報導，英國資料中心開發商Nscale宣布對西維吉尼亞州規劃達8吉瓦的Monarch運算園區進行「有序減速」，因專案融資尚未到位而暫停工程，預期停工將延續至2027年，並希望在第一季完成新融資。Nscale原本將提供Monarch初期1.38吉瓦容量中約三分之一給Anthropic，Anthropic曾表示將投入最高450億美元使用該園區的輝達晶片；Nscale原計畫11月上市，已延至明年。",
+   "deep_facts": []
+  },
+  {
+   "theme": "blockchain",
+   "title": "NYSE taps Clear Street as clearing broker for planned tokenized stock platform using Avalanche",
+   "display_title": "Clear Street於12月10日宣布獲選為紐約證券交易所（NYSE）代幣化股票另類交易系統的清算經紀商，將以Avalanche帳本提供24小時款券同步交割",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180",
+     "status": "ok",
+     "chars": 3567
+    }
+   ],
+   "date_evidence": "Thu, 10 Dec 2026 14:00:00 +0000",
+   "summary": "資本市場科技業者Clear Street於12月10日宣布，獲選為紐約證券交易所關係企業代幣化股票另類交易系統（ATS）的清算經紀商，將以Avalanche區塊鏈為基礎的交割帳本，對代幣化股票與穩定幣交易進行款券同步交割（DvP），並讓用戶",
+   "core_fact": "資本市場科技業者Clear Street於12月10日宣布，獲選為紐約證券交易所關係企業代幣化股票另類交易系統（ATS）的清算經紀商，將以Avalanche區塊鏈為基礎的交割帳本，對代幣化股票與穩定幣交易進行款券同步交割（DvP），並讓用戶全天候從Clear Street託管錢包存入或提領資產。該ATS由Archipelago Trading Services營運，目前仍待監理核准，據報NYSE目標在年底前上線；此發展承接美國證券交易委員會（SEC）9月發布、為期五年的創新豁免令，允許代幣化證券場所以許可制自動造市商與流動性池交易代幣化股票。",
+   "deep_facts": [
+    "NYSE代幣化股票ATS由Archipelago Trading Services營運，目前待監理核准、目標年底前上線",
+    "SEC於9月發布五年期創新豁免令，允許代幣化證券場所以許可制自動造市商與流動性池交易",
+    "SEC交易與市場部主管表示正研議將創新豁免擴及店頭市場股票"
+   ]
+  },
+  {
+   "theme": "blockchain",
+   "title": "Cagney's Navra says investors bought and financed AAA-rated onchain bonds in Figure's $261M HELOC deal",
+   "display_title": "Navra於12月10日宣布機構投資人透過其平台完成Figure科技（Figure Technology）2.61億美元房屋淨值信用額度（HELOC）證券化AAA級鏈上債券的購買、託管與融資",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/defi/2026-12-10-navra-figure-aaa-onchain-heloc-bonds-custody-financing-454237",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/defi/2026-12-10-navra-figure-aaa-onchain-heloc-bonds-custody-financing-454237",
+     "status": "ok",
+     "chars": 3414
+    }
+   ],
+   "date_evidence": "Thu, 10 Dec 2026 17:40:03 +0000",
+   "summary": "Navra於12月10日表示，一家大型資產管理公司與一家家族辦公室透過其平台，購買Figure科技2.61億美元HELOC證券化中原生於鏈上發行的AAA級優先順位債券，並存放於Navra的多方運算（MPC）錢包，其中資產管理公司另透過tZE",
+   "core_fact": "Navra於12月10日表示，一家大型資產管理公司與一家家族辦公室透過其平台，購買Figure科技2.61億美元HELOC證券化中原生於鏈上發行的AAA級優先順位債券，並存放於Navra的多方運算（MPC）錢包，其中資產管理公司另透過tZERO使用嵌入式合格託管；兩家投資人再透過Figure的Prime借貸市場對部位融資。Navra稱這是首筆在單一平台結合AAA級證券購買、鏈上交付、合格託管與融資的交易；Provenance區塊鏈承載逾280億美元實體資產，Figure生態系每月鏈上放款逾20億美元。",
+   "deep_facts": [
+    "買方為一家大型資產管理公司與一家家族辦公室，債券存放於Navra MPC錢包，資產管理公司另透過tZERO使用嵌入式合格託管",
+    "兩家投資人透過Figure的Prime借貸市場對部位融資",
+    "Provenance區塊鏈承載逾280億美元實體資產，Figure生態系每月鏈上放款逾20億美元"
+   ]
+  },
+  {
+   "theme": "blockchain",
+   "title": "Solana Brings Mastercard and Stripe into Post-Quantum Working Group as Networks Accelerate Cryptography Overhaul",
+   "display_title": "Solana基金會（Solana Foundation）於12月10日成立後量子工作小組，集結萬事達卡（Mastercard）與Stripe等約60家機構，目標2027年3月31日前在主網導入後量子資產保護",
+   "source": "Crowdfund Insider",
+   "source_tier": "T2",
+   "url": "https://www.crowdfundinsider.com/2026/12/328807-solana-brings-mastercard-and-stripe-into-post-quantum-working-group-as-networks-accelerate-cryptography-overhaul/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "Thu, 10 Dec 2026 20:50:42 +0000",
+   "summary": "Solana基金會於12月10日成立後量子工作小組，約60家成員涵蓋支付、交易所、託管、錢包、基礎建設與密碼學專家，包括萬事達卡與Stripe兩家支付業者、Coinbase、Kraken與OKX等交易所、Circle、Tether與Paxo",
+   "core_fact": "Solana基金會於12月10日成立後量子工作小組，約60家成員涵蓋支付、交易所、託管、錢包、基礎建設與密碼學專家，包括萬事達卡與Stripe兩家支付業者、Coinbase、Kraken與OKX等交易所、Circle、Tether與Paxos等穩定幣發行商，以及Ledger與Trezor等硬體錢包廠商。Solana核心開發團隊目標在2027年3月31日前於主網為用戶資產導入後量子保護，並計畫在2027年底前完成讓共識機制具備抗量子能力的後續升級。",
+   "deep_facts": []
+  },
+  {
+   "theme": "blockchain",
+   "title": "Apple, Nvidia, and Alphabet Lead Wave of Corporate Opt-Outs Against SEC Tokenized Stock Pilot",
+   "display_title": "蘋果（Apple）等66家美國上市公司於12月10日經報導拒絕參與美國證券交易委員會（SEC）代幣化股票試點，同意參與者僅6家",
+   "source": "Crowdfund Insider",
+   "source_tier": "T2",
+   "url": "https://www.crowdfundinsider.com/2026/12/328793-apple-nvidia-and-alphabet-lead-wave-of-corporate-opt-outs-against-sec-tokenized-stock-pilot/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "Thu, 10 Dec 2026 15:57:44 +0000",
+   "summary": "Crowdfund Insider於12月10日報導，在SEC9月推出的五年期創新豁免試點下，代幣化證券場所若要提供由無關聯第三方製作的股票代幣，須事先通知發行公司，發行公司有30天可提出反對。截至11月底，OKXICE（OKX與洲際交易所",
+   "core_fact": "Crowdfund Insider於12月10日報導，在SEC9月推出的五年期創新豁免試點下，代幣化證券場所若要提供由無關聯第三方製作的股票代幣，須事先通知發行公司，發行公司有30天可提出反對。截至11月底，OKXICE（OKX與洲際交易所合資）的通知資料顯示至少66家發行公司提出反對，包括蘋果、輝達（Nvidia）與Alphabet，僅6家同意參與；反對家數從10月中的9家快速攀升。OKXICE於11月23日以113項代幣化資產開始營運，但可交易的傳統股票遠少於原先目標。",
+   "deep_facts": []
+  }
+ ],
+ "search_log": {
+  "rss_feeds": 17,
+  "rss_failed": [
+   "CoinDesk",
+   "Finextra",
+   "Fintech Futures",
+   "Fintech Nexus"
+  ],
+  "site_searches_A": 10,
+  "topic_queries_B": 5,
+  "rss_fallback_C": 4,
+  "regional_supplementary": 5,
+  "supplementary_section": 0,
+  "note": "[A][B][C]搜尋結果經日期審計均無審計窗內合格條目"
+ }
+}

@@ -1,0 +1,77 @@
+[
+ {
+  "name": "Affirm控股",
+  "url": "https://www.affirm.com",
+  "intro": "美國先買後付龍頭業者，透過商家結帳頁提供消費分期貸款。"
+ },
+ {
+  "name": "美國聯邦存款保險公司",
+  "url": "https://www.fdic.gov",
+  "intro": "美國聯邦存款保險機構，負責存款保險並監理州立非聯準會會員銀行。"
+ },
+ {
+  "name": "谷歌",
+  "url": "https://www.google.com",
+  "intro": "全球搜尋與廣告科技巨頭，旗下有YouTube、Gemini與Google Pay。"
+ },
+ {
+  "name": "美國合眾銀行",
+  "url": "https://www.usbank.com",
+  "intro": "美國第五大商業銀行，提供零售、企業金融與資產服務。"
+ },
+ {
+  "name": "高知特",
+  "url": "https://www.cognizant.com",
+  "intro": "美國資訊科技服務與顧問公司，提供企業AI與數位轉型建置。"
+ },
+ {
+  "name": "Bilt",
+  "url": "https://www.biltrewards.com",
+  "intro": "美國點數回饋平台，以房租回饋起家並擴展至餐飲與旅遊。"
+ },
+ {
+  "name": "高盛集團",
+  "url": "https://www.goldmansachs.com",
+  "intro": "美國大型投資銀行，業務涵蓋投資銀行、交易與資產管理。"
+ },
+ {
+  "name": "Anthropic",
+  "url": "https://www.anthropic.com",
+  "intro": "美國AI公司，開發Claude系列大型語言模型。"
+ },
+ {
+  "name": "微軟",
+  "url": "https://www.microsoft.com",
+  "intro": "全球軟體與雲端服務巨頭，積極推動企業AI與AI治理。"
+ },
+ {
+  "name": "Nscale",
+  "url": "https://www.nscale.com",
+  "intro": "英國AI資料中心與GPU雲端服務開發商。"
+ },
+ {
+  "name": "Clear Street",
+  "url": "https://clearstreet.io",
+  "intro": "美國資本市場科技與清算經紀商，提供清算、託管與融資服務。"
+ },
+ {
+  "name": "Navra",
+  "url": "https://www.navra.com",
+  "intro": "由Figure共同創辦人參與成立的平台，提供機構投資人鏈上資產購買、託管與融資。"
+ },
+ {
+  "name": "Solana基金會",
+  "url": "https://solana.org",
+  "intro": "推動Solana公鏈生態發展與協定升級的非營利組織。"
+ },
+ {
+  "name": "萬事達卡",
+  "url": "https://www.mastercard.com",
+  "intro": "全球主要卡組織與支付網路業者。"
+ },
+ {
+  "name": "美國證券交易委員會",
+  "url": "https://www.sec.gov",
+  "intro": "美國證券市場主管機關，負責證券發行、交易與投資人保護監理。"
+ }
+]

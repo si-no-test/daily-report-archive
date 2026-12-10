@@ -1,0 +1,20 @@
+FINAL_URL: https://www.pymnts.com/legal/bank-regulation/2026/fdic-clears-affirm-to-build-its-own-bank/
+STATUS: ok
+CHARS: 2809
+---CONTENT---
+FDIC Clears Affirm to Build Its Own Bank
+Buy now, pay later (BNPL) provider Affirm will soon have an Affirm Bank subsidiary that will take deposits and originate loans, the company said in a Thursday (Dec. 10) press release .
+Affirm will begin establishing Affirm Bank now that the Federal Deposit Insurance Corporation (FDIC) approved the deposit insurance application for Affirm Bank, a proposed Nevada-chartered industrial loan company, on Thursday, subject to specified conditions.
+Affirm expects Affirm Bank to begin operations in the company’s fiscal year 2028, which begins July 1, 2027, according to the release.
+The ability of Affirm Bank to take deposits and originate loans will provide Affirm with greater resilience and flexibility in how it funds and offers loans. Affirm’s current bank partners and capital markets investors will remain central to its business, according to the release.
+“Affirm Bank is a long-term investment in making honest credit the expectation, not the exception,” Affirm Founder and CEO Max Levchin said in the release. “That’s what Affirm was built on: we never profit when people fall behind, and we show people the full cost of credit and the finish line before they commit. We’ve proven it works at scale, and we’re just getting started.”
+The FDIC said in a Thursday press release that Affirm Bank will be a Nevada-chartered thrift company, which is the state’s equivalent of an industrial loan company, and that its proposed business model will focus on providing unsecured consumer installment loans nationwide through Affirm’s platform and merchant relationships.
+Affirm submitted its applications to establish a bank subsidiary to FDIC and the Nevada Financial Institutions Division (NFID) on Jan. 23, PYMNTS reported at the time.
+Affirm Bank will operate as a wholly owned subsidiary of Affirm, will have its own independent governance and internal controls, and will be supervised by the FDIC and the NFID, according to Affirm’s press release.
+Affirm Bank’s management team will include John Marion , president of Affirm Bank, who joined Affirm in September 2025 to lead the application and build the bank.
+“We appreciate the close engagement with both the FDIC and the NFID throughout this process,” Marion said. “Now our focus is getting the people, systems and controls in place to run a safe, sound and well-managed bank that delivers on Affirm’s mission of providing honest financial products that improve lives.”
+FDIC Clears Affirm to Build Its Own Bank
+New Inflation Data Shows Uneven Relief for Holiday Spending
+Google Brings Direct Checkout to YouTube Ads Through Commerce Protocol
+US Regulators Cut Bank Capital Requirements
+Affirm , B2B , B2B Payments , banking , BNPL , buy now pay later , FDIC , News , PYMNTS News , What's Hot , What's Hot In B2B

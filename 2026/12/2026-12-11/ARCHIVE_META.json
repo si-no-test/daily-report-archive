@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-11",
+  "archived_at": "2026-12-10T23:13:37Z",
+  "source_repo": "si-no-test/financial-daily-report",
+  "source_commit": "d7dd867b4e17da5a107cd665afdba157a53333fc",
+  "archive_repo": "si-no-test/daily-report-archive",
+  "mode": "PROD",
+  "test_mode": false,
+  "file_count": 46,
+  "total_bytes": 1067519,
+  "files": [
+    {
+      "path": "data/2026-12-11-candidates.txt",
+      "bytes": 55636,
+      "sha256": "e79f86b5bd7bd7790c6eb43f87c72b4f1861b1961f495ace6247c4ad872d91d4"
+    },
+    {
+      "path": "data/2026-12-11-glossary.json",
+      "bytes": 2790,
+      "sha256": "38d09d330e8f32d34a9088048a0a6e47b3d60a60fa1fe9b06bcff97ecb342a8a"
+    },
+    {
+      "path": "data/2026-12-11-manifest.txt",
+      "bytes": 3460,
+      "sha256": "a9be19b40d04c27b6d721aeaf3666460055a9c718a21c0415d83f9ed9b78b44a"
+    },
+    {
+      "path": "data/2026-12-11-orgs.json",
+      "bytes": 2377,
+      "sha256": "740e8e3917bd9f7c319b2c9c169de5acb8b49795ec4887b1a95a01a52c07ffc8"
+    },
+    {
+      "path": "data/2026-12-11-topic-cases.json",
+      "bytes": 2263,
+      "sha256": "df130641bc620c5228f21e2c4ec71a726107131d1b62403c48a378ecc09ad5f9"
+    },
+    {
+      "path": "data/2026-12-11-topic-decisions.json",
+      "bytes": 2570,
+      "sha256": "7dc775042785056b4903aaa52822272c656ab03577aec39a21e66270e3fe9ae4"
+    },
+    {
+      "path": "data/2026-12-11.json",
+      "bytes": 23755,
+      "sha256": "62650234b98b7e2238b1251ac6c4186bb938192cd19cb43c6f58eabb8cc39516"
+    },
+    {
+      "path": "data/collect_stdout.txt",
+      "bytes": 55866,
+      "sha256": "c188ff37bef3aabdc27364b3fa11d7e5dcabd460cdea8dbf598d21aafabfba15"
+    },
+    {
+      "path": "data/fetch/c1.txt",
+      "bytes": 2986,
+      "sha256": "c78a32fcb03d76c67159944191d5ff0b274768979fcdab6de4b45b74903f240e"
+    },
+    {
+      "path": "data/fetch/c2.txt",
+      "bytes": 3075,
+      "sha256": "3b675e3d82e6de7340cbb0693284238758b55a902fce3157bf86b38aadcafc71"
+    },
+    {
+      "path": "data/fetch/c3.txt",
+      "bytes": 5687,
+      "sha256": "5cca836eb1bcbb04ba2051517adf5c61dbc4e3f736c05e361fa7ab5144f25b45"
+    },
+    {
+      "path": "data/fetch/c4.txt",
+      "bytes": 5299,
+      "sha256": "b84c03e91ffb7051b0ea8aab3eaba2778f23bae55b34bcab20034c9950d34fe6"
+    },
+    {
+      "path": "data/fetch/c5.txt",
+      "bytes": 3768,
+      "sha256": "d4abc89cd92a011af40d11997716b9e71f4484861ba95f1d713ca8fd3218310d"
+    },
+    {
+      "path": "data/fetch/c6.txt",
+      "bytes": 3586,
+      "sha256": "4031ac69696a8436fd3f18368ebb683def7772e5d4ddf61460a4df0d92a9a373"
+    },
+    {
+      "path": "data/fetch/n1.txt",
+      "bytes": 4602,
+      "sha256": "e73c041ea384565c6adda20af31a24182182ac0e515f8e444e260218746418fd"
+    },
+    {
+      "path": "data/fetch/n10.txt",
+      "bytes": 2859,
+      "sha256": "2d9283b7a962137591ebcfb1ae5e408a11935beafd43323d5c003c6aab32df1f"
+    },
+    {
+      "path": "data/fetch/n11.txt",
+      "bytes": 2830,
+      "sha256": "90c60c1702da8e3371d2dccc513f5170054542e443b4befa3192bf30d2f1ec69"
+    },
+    {
+      "path": "data/fetch/n12.txt",
+      "bytes": 165,
+      "sha256": "72584dda0015ae894aa4d80597c605579152625b38860e6740b109dbadd1d101"
+    },
+    {
+      "path": "data/fetch/n13.txt",
+      "bytes": 195,
+      "sha256": "fe425dd290e9896503c86827d6e7884114be4007eb25b4af4c176c0b2b965ada"
+    },
+    {
+      "path": "data/fetch/n14.txt",
+      "bytes": 7841,
+      "sha256": "2e5852b3dbf88799e525afc7c2b8a1877d0e63914386e7cc5f25f8116584e0fa"
+    },
+    {
+      "path": "data/fetch/n2.txt",
+      "bytes": 3630,
+      "sha256": "5f942ffe847472ca0ee18447e94fc7ecd1aae71ca37b21926d54352913b42f89"
+    },
+    {
+      "path": "data/fetch/n3.txt",
+      "bytes": 145,
+      "sha256": "91b92fd89b739b7f37430a6851a7566839c5c260dc695abed8b4e294544949b4"
+    },
+    {
+      "path": "data/fetch/n4.txt",
+      "bytes": 3957,
+      "sha256": "65fcdd8da45749e20a961c25b5c6e4df86a975909da582547bf4eba12ac74c1e"
+    },
+    {
+      "path": "data/fetch/n5.txt",
+      "bytes": 2366,
+      "sha256": "cf370b004bebd527b36b9e91b1c092bbb2b5390a8894f0cd6983603814b80acf"
+    },
+    {
+      "path": "data/fetch/n6.txt",
+      "bytes": 267,
+      "sha256": "d0c43a0a0b17bbfd23d6e932acd115515c1e32e85d6688a49db19037ba76079b"
+    },
+    {
+      "path": "data/fetch/n7.txt",
+      "bytes": 8287,
+      "sha256": "c5843cfc3a2e0fafc882aeaea595ebd402a4edcaf9e6a71524217a55f385d599"
+    },
+    {
+      "path": "data/fetch/n8.txt",
+      "bytes": 3102,
+      "sha256": "1d743974fbb7d5522921230596c04e2e7e12fd6d2219d3f8ce76940aeb2bfdda"
+    },
+    {
+      "path": "data/fetch/n9.txt",
+      "bytes": 281,
+      "sha256": "157128181aa87f82a0092d64bcf9440c828ee7d8d63d54a27781fa64760e96be"
+    },
+    {
+      "path": "data/recent.txt",
+      "bytes": 23346,
+      "sha256": "0e12ebaacf391f748e9076963c4d83b34bd0109602267dfcb0610737d8b7d9f9"
+    },
+    {
+      "path": "data/selfcheck.txt",
+      "bytes": 3517,
+      "sha256": "47ada7dfef22e3b65858943b89a997bf2c8c03f4937680d30d50d04318ddf351"
+    },
+    {
+      "path": "outbox/2026-12-11-archive.html",
+      "bytes": 109233,
+      "sha256": "74d5cd5414aef07f2c85ce6d431f41f26fceab9c5a83ecc3dd17d89ac324bae5"
+    },
+    {
+      "path": "outbox/2026-12-11-email.html",
+      "bytes": 11717,
+      "sha256": "2cc06b8ce8b070000c01e24e2b3c3a4a3a21c4ae22243c19f12ef60305c12441"
+    },
+    {
+      "path": "published/2026-12-11.html",
+      "bytes": 555,
+      "sha256": "0bb6c44fe2e34e73b136bea23ac62beb9e4e271b182a17d0d4be28804c2ccc6c"
+    },
+    {
+      "path": "published/2026-12-11/ai.html",
+      "bytes": 44405,
+      "sha256": "6e8ecf35ef940e3afa391da45b1acfdd7f2fb543a23c8cccb39076c9ebd7761d"
+    },
+    {
+      "path": "published/2026-12-11/blockchain.html",
+      "bytes": 54172,
+      "sha256": "1ccef476f530a2cda145af7ea75e4782f619f2b1821b2e40b32d45bc0eb5b0b3"
+    },
+    {
+      "path": "published/2026-12-11/index.html",
+      "bytes": 24738,
+      "sha256": "a31a5aedbd1a3f4a8467f9a76726ea5a4005590208ce852fc0b1833317f45afa"
+    },
+    {
+      "path": "published/2026-12-11/innovation.html",
+      "bytes": 57158,
+      "sha256": "0706051f40dfb5d79854fd68319fdd24c40ae9513ae60f037ce02e745f393665"
+    },
+    {
+      "path": "published/glossary.html",
+      "bytes": 465722,
+      "sha256": "593c123b5479b83889a7ecca0411e428d98f582aa942faa8245e24904617e586"
+    },
+    {
+      "path": "published/index.html",
+      "bytes": 792,
+      "sha256": "6fdf1f7fdca0b56c83cd9f7fec46268f2317d865cadc04e8418bdc6aa03fe3fb"
+    },
+    {
+      "path": "published/latest.html",
+      "bytes": 555,
+      "sha256": "0bb6c44fe2e34e73b136bea23ac62beb9e4e271b182a17d0d4be28804c2ccc6c"
+    },
+    {
+      "path": "published/topics/affirm-ilc-bank-charter.html",
+      "bytes": 1528,
+      "sha256": "8ac8c53863d8148afa8cadd19ed3c973a515e99cdbb782268a311aa3219ec772"
+    },
+    {
+      "path": "published/topics/google-gemini-agentic-commerce-rollout.html",
+      "bytes": 2375,
+      "sha256": "e33f5f6353e0d32e3617efa2b20ba4f50ea6b54ea0a64f747aac0dc8bed2e351"
+    },
+    {
+      "path": "published/topics/microsoft-ai-transparency-initiative.html",
+      "bytes": 2453,
+      "sha256": "5679e3824ed15f382ca200378140a940e549ababbe45c22b7beb639ccaeb5044"
+    },
+    {
+      "path": "published/topics/tokenized-equities-market-growth.html",
+      "bytes": 7944,
+      "sha256": "adfc07caea2a5363d7e1a861a4e6773551533b6006f585f1feb27efe7835e7da"
+    },
+    {
+      "path": "source/2026-12-11-report.txt",
+      "bytes": 40597,
+      "sha256": "95d719fedce0c041f06d873876033f522a411f99010bc64ebdc7fe895bbd577c"
+    },
+    {
+      "path": "source/2026-12-11-summary.txt",
+      "bytes": 3067,
+      "sha256": "1fe3910569b5a118d114f5b82009699d2625402206fd0ed049072f54ce97370b"
+    }
+  ]
+}
