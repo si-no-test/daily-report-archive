@@ -1,0 +1,16 @@
+[
+ {"name":"荷蘭國際集團","url":"https://www.ing.com","intro":"總部位於荷蘭阿姆斯特丹的跨國銀行集團，零售與批發金融業務遍及歐洲與亞洲。"},
+ {"name":"TrueLayer","url":"https://truelayer.com","intro":"英國開放銀行平台，提供帳戶資料連結與帳戶對帳戶付款服務。"},
+ {"name":"普萊德","url":"https://plaid.com","intro":"美國金融資料連結平台，讓消費者把銀行帳戶安全連接到各類金融App。"},
+ {"name":"西聯匯款","url":"https://www.westernunion.com","intro":"創立於1851年的全球跨境匯款業者，服務約200個國家。"},
+ {"name":"羅賓漢","url":"https://robinhood.com","intro":"美國零售投資平台，提供股票、選擇權、加密貨幣與預測市場交易。"},
+ {"name":"星展集團","url":"https://www.dbs.com","intro":"總部位於新加坡的亞洲大型銀行集團，以數位轉型與AI應用聞名。"},
+ {"name":"奧義智慧","url":"https://cycraft.com","intro":"台灣AI資安公司，提供端點偵測與應變、事件鑑識及攻擊面管理服務。"},
+ {"name":"帕蘭泰爾","url":"https://www.palantir.com","intro":"美國資料分析與AI平台公司，主要產品包括Foundry與AIP。"},
+ {"name":"花旗","url":"https://www.citigroup.com","intro":"美國大型跨國金融集團，業務涵蓋企業金融、財富管理與支付服務。"},
+ {"name":"嘉信理財","url":"https://www.schwab.com","intro":"美國大型券商與財富管理機構，提供投資交易、理財顧問與銀行服務。"},
+ {"name":"美國聯邦存款保險公司","url":"https://www.fdic.gov","intro":"美國聯邦存款保險機構，負責存款保險並監理州立非聯準會會員銀行。"},
+ {"name":"以太坊","url":"https://ethereum.org","intro":"支援智慧合約的公有區塊鏈，是代幣化資產與穩定幣的主要發行平台之一。"},
+ {"name":"Coinbase","url":"https://www.coinbase.com","intro":"美國上市的加密資產交易所，提供交易、託管與質押服務。"},
+ {"name":"高盛","url":"https://www.goldmansachs.com","intro":"美國大型投資銀行與資產管理集團。"}
+]

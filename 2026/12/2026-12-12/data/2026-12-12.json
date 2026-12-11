@@ -1,0 +1,335 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T07:13:08+08:00",
+ "counts": {
+  "ai": 4,
+  "blockchain": 4,
+  "innovation": 5
+ },
+ "items": [
+  {
+   "theme": "innovation",
+   "title": "ING Plans Q1 Launch for AI Assistant That Executes Customer Payments",
+   "display_title": "荷蘭國際集團（ING）於12月11日宣布將於2027年第一季在荷蘭推出可直接代客執行付款的對話式AI助理",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/ing-plans-q1-launch-for-ai-assistant-that-executes-customer-payments/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/ing-plans-q1-launch-for-ai-assistant-that-executes-customer-payments/",
+     "status": "ok",
+     "chars": 2691
+    }
+   ],
+   "date_evidence": "Fri, 11 Dec 2026 17:18:02 +0000",
+   "summary": "ING is set to roll out in its home market of the Netherlands an artificial intelligence assistant that will carry out transactions such as payments for customers, Pinar Abay, head of retail, market le",
+   "core_fact": "荷蘭國際集團零售與成長市場主管Pinar Abay於12月11日經彭博報導表示，ING將於2027年第一季在母國荷蘭推出「對話式銀行」AI助理，客戶只要以自然語言說出「我要付一筆款」，助理就會直接完成付款等交易。ING於今年6月已擴大一款代理式AI房貸助理，負責分析申請案、解釋可能結果並建議後續步驟，但最終核貸決定仍保留給行員。",
+   "deep_facts": [
+    "ING於今年6月已擴大一款代理式AI房貸助理，分析申請案並建議後續步驟，最終核貸決定仍由行員負責",
+    "KPMG調查指出51%的銀行已在試點AI代理",
+    "麥肯錫調查顯示72%使用AI的零售銀行客戶願讓銀行代理執行一項金融任務，但多把自主核准上限設在500美元"
+   ]
+  },
+  {
+   "theme": "innovation",
+   "title": "TrueLayer Brings Open Banking to Claude",
+   "display_title": "TrueLayer於本週推出TrueLayer for Agents，以開放銀行授權讓英國銀行帳戶連接Claude，其平台年處理1,500億美元帳戶付款",
+   "source": "Finovate",
+   "source_tier": "T2",
+   "url": "https://finovate.com/truelayer-brings-open-banking-to-claude/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://finovate.com/truelayer-brings-open-banking-to-claude/",
+     "status": "ok",
+     "chars": 5106
+    }
+   ],
+   "date_evidence": "Fri, 11 Dec 2026 22:00:58 +0000",
+   "summary": "UK open banking platform TrueLayer launched TrueLayer for Agents this week. The new AI-enabled financial planning tool allows anyone with an account at a major UK bank to connect to Claude through ope",
+   "core_fact": "英國開放銀行平台TrueLayer於12月11日當週推出TrueLayer for Agents，讓任何持有英國主要銀行帳戶的消費者，透過開放銀行授權把帳戶即時資料接上Claude，用來分析訂閱數量、餐飲支出、編列預算與尋找更便宜的寬頻方案。該服務為唯讀連線，目前支援macOS與Windows版Claude Desktop，由TrueLayer獨立營運、並非與Anthropic的正式合作。TrueLayer成立於2016年，每年處理1,500億美元線上帳戶付款，服務22國逾3,000萬名消費者。",
+   "deep_facts": [
+    "TrueLayer for Agents為唯讀連線，由TrueLayer獨立營運，並非與Anthropic的正式合作",
+    "TrueLayer上個月與Papa John's試點，AI代理在銀行設定的消費上限內直接以帳戶扣款完成訂餐",
+    "摩根大通、嘉信理財等已禁止外部AI代理以客戶帳密登入，但仍支援開放銀行授權分享",
+    "TrueLayer每年處理1,500億美元帳戶付款，服務22國逾3,000萬名消費者，累計募資3.488億美元"
+   ]
+  },
+  {
+   "theme": "innovation",
+   "title": "Fintech Firm Plaid Aims for Early 2027 Market IPO with $15B+ Valuation Target",
+   "display_title": "普萊德（Plaid）經報導於12月11日已聘請投資銀行籌備最快2027年第一季上市，目標估值150億美元以上",
+   "source": "Crowdfund Insider",
+   "source_tier": "T2",
+   "url": "https://www.crowdfundinsider.com/2026/12/329009-fintech-firm-plaid-aims-for-early-2027-market-ipo-with-15b-valuation-target/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.crowdfundinsider.com/2026/12/329009-fintech-firm-plaid-aims-for-early-2027-market-ipo-with-15b-valuation-target/",
+     "status": "ok",
+     "chars": 7227
+    }
+   ],
+   "date_evidence": "Fri, 11 Dec 2026 21:00:39 +0000",
+   "summary": "San Francisco-based financial infrastructure Fintech Plaid is actively preparing for a long-anticipated initial public offering that could arrive as early as the first quarter of 2027. According to re",
+   "core_fact": "據華爾街日報報導、Crowdfund Insider於12月11日整理，舊金山金融基礎設施業者普萊德已聘請投資銀行籌備首次公開發行，最快2027年第一季掛牌，考慮的公開市場估值為150億美元以上，幾乎是今年稍早員工股權轉讓時80億美元私募估值的兩倍，也高於2021年的134億美元高點。普萊德2025年底年化經常性收入已突破5億美元並轉為正營運現金流，但尚未向證管會公開遞交S-1文件。",
+   "deep_facts": []
+  },
+  {
+   "theme": "innovation",
+   "title": "Western Union can’t halt Intermex deal, court says",
+   "display_title": "西聯匯款（Western Union）於12月10日遭德拉瓦州衡平法院暫時禁止終止5億美元收購國際匯款業者Intermex",
+   "source": "Payments Dive",
+   "source_tier": "T2",
+   "url": "https://www.paymentsdive.com/news/western-union-cant-halt-intermex-deal-court-says/877100/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.paymentsdive.com/news/western-union-cant-halt-intermex-deal-court-says/877100/",
+     "status": "fail",
+     "chars": 0
+    }
+   ],
+   "date_evidence": "Fri, 11 Dec 2026 10:52:00 -0500",
+   "summary": "The cross-border payments company was prohibited by the Delaware Court of Chancery from terminating its purchase of International Money Express, at least for now.",
+   "core_fact": "國際匯款業者Intermex於12月10日宣布，德拉瓦州衡平法院發出暫時限制令，禁止西聯匯款終止這樁5億美元的收購案，也不得撤回尚在審查中的監理核准申請，法院並排定2027年3月29日開庭審理西聯解約是否違法、是否須完成交易。西聯於2025年8月同意收購Intermex，以擴大拉丁美洲布局，但在11月10日交易期限當天以加州金融監理機關的最終核准條件將迫使其大幅改變商業模式與代理據點關係為由宣布解約。",
+   "deep_facts": []
+  },
+  {
+   "theme": "innovation",
+   "title": "Robinhood: Crypto Trading Down, Stock Trading and Prediction Markets Up",
+   "display_title": "羅賓漢（Robinhood）於12月11日經報導公布11月營運數據，預測市場交易量年增117%、加密貨幣交易量年減48%",
+   "source": "Crowdfund Insider",
+   "source_tier": "T2",
+   "url": "https://www.crowdfundinsider.com/2026/12/329111-robinhood-crypto-trading-down-stock-trading-prediction-markets-up/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.crowdfundinsider.com/2026/12/329111-robinhood-crypto-trading-down-stock-trading-prediction-markets-up/",
+     "status": "ok",
+     "chars": 4307
+    }
+   ],
+   "date_evidence": "Fri, 11 Dec 2026 14:36:12 +0000",
+   "summary": "Robinhood (NASDAQ:HOOD) released its November platform activity data, and crypto trading is declining. According to the report crypto trading volumes were $14.9 billion during November down 12% from O",
+   "core_fact": "羅賓漢公布的11月平台數據顯示，加密貨幣交易量149億美元，月減12%、年減48%；旗下Bitstamp交易量84億美元，年減49%。相對地，股票交易量達3,480億美元，月增7%、年增73%；預測市場交易量月增10%、年增117%。11月淨存入資金90億美元、年增28%，有資金帳戶數持平於2,880萬戶，較去年同期增加190萬戶。",
+   "deep_facts": []
+  },
+  {
+   "theme": "ai",
+   "title": "星展前三季賺 103 億超車去年！執行總裁陳淑珊喊讓每項任務都有 AI 代理",
+   "display_title": "星展集團（DBS）於12月11日由執行總裁陳淑珊來台宣布擴大代理式AI規模化應用，星展台灣前三季稅後盈餘近103億元",
+   "source": "TechNews",
+   "source_tier": "T2",
+   "url": "https://finance.technews.tw/2026/12/11/dbs-remit/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://finance.technews.tw/2026/12/11/dbs-remit/",
+     "status": "ok",
+     "chars": 1965
+    }
+   ],
+   "date_evidence": "Fri, 11 Dec 2026 08:16:57 +0000",
+   "summary": "星展集團執行總裁陳淑珊今日來台與星展銀行（台灣）現任總經理黃思翰及候任總經理林子聰（Chu Chong）交流， […]",
+   "core_fact": "星展集團執行總裁陳淑珊於12月11日來台，與星展銀行（台灣）總經理黃思翰及候任總經理林子聰交流，公布星展台灣2026年前三季稅後盈餘近103億元、年增54%，總收入297億元、年增18%，存款總額9,550億元、逼近1兆元。陳淑珊表示集團目標是「每位員工都有AI助理、每項任務都有AI代理」，已針對企業金融開發垂直型AI代理撰寫授信報告，並能一鍵調閱與客戶四年來的所有會議紀錄。",
+   "deep_facts": [
+    "星展台灣總收入297億元、年增18%，存款9,550億元逼近1兆元",
+    "星展把軟體修補週期由21天壓縮至1天內，並以AI自動化抵禦攻擊",
+    "星展以Marshall Goldsmith心法打造AI教練，星展台灣逾50%員工使用",
+    "DBS Remit交易量自整併前後成長5倍，線上交易占比67%"
+   ]
+  },
+  {
+   "theme": "ai",
+   "title": "奧義智慧祭出兩大因應自主AI攻擊肆虐的方案，以地端AI在2天內產生鑑識報告，並以受控ARTEX AI預先找出破口",
+   "display_title": "奧義智慧於12月9日推出地端AI快速鑑識服務XecIR，非既有客戶可在48小時內取得鑑識報告",
+   "source": "iThome",
+   "source_tier": "T1",
+   "url": "https://www.ithome.com.tw/news/181243",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.ithome.com.tw/news/181243",
+     "status": "ok",
+     "chars": 3344
+    }
+   ],
+   "date_evidence": "2026-12-11  06:12:06",
+   "summary": "自主AI攻擊不僅加劇企業遭駭風險，也使國內外資安服務市場面臨事件應變（IR）人力吃緊、服務量能不足的窘境。奧義智慧於12月9日揭露近期開源自主AI滲透測試框架ARTEX遭駭客濫用的攻擊態勢之餘，也提出兩項因應方案，一是提供AI快速鑑識服務，加速企業遭駭後的事件調查；另一是運用特製且落地受控的ARTEX AI提供漏洞檢測服務，協助企業搶在駭客發動攻擊之前，找出自身系統的安全盲區。",
+   "core_fact": "奧義智慧於12月9日舉行ARTEX技術分享會，揭露開源自主AI滲透測試框架ARTEX遭駭客濫用的攻擊態勢，並推出XecIR AI快速鑑識服務：既有EDR客戶整合端點遙測資料約2至3小時即可完成全場域鑑識報告，非既有客戶提供Windows事件日誌與Linux Web服務日誌後，約24至48小時可取得報告。董事長邱銘彰指出，有同業每月事件應變案件從約20件暴增至60件，人力卻未同步增加。",
+   "deep_facts": [
+    "既有EDR客戶約2至3小時即可完成全場域AI鑑識報告",
+    "有同業每月事件應變案件從約20件暴增至60件，人力未同步增加",
+    "奧義事件應變等一次性服務占營收比重從約一成升至15%至20%",
+    "鑑識分析與報告生成均在奧義自購GPU伺服器的台灣地端環境完成"
+   ]
+  },
+  {
+   "theme": "ai",
+   "title": "Palantir Partners With Thinking Machines Lab to Promote Open-Weight Models",
+   "display_title": "帕蘭泰爾（Palantir）於12月10日宣布與Thinking Machines Lab合作，讓AIP客戶以Tinker平台微調開放權重模型Inkling並自持權重",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/palantir-partners-with-thinking-machines-lab-to-promote-open-weight-models/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/palantir-partners-with-thinking-machines-lab-to-promote-open-weight-models/",
+     "status": "ok",
+     "chars": 2812
+    }
+   ],
+   "date_evidence": "Fri, 11 Dec 2026 19:21:19 +0000",
+   "summary": "Palantir and Thinking Machines Lab have partnered to enable Palantir customers to train their own artificial intelligence models, Palantir said in a Thursday (Dec. 10) press release. Palantir’s commer",
+   "core_fact": "帕蘭泰爾於12月10日發布新聞稿，宣布與Thinking Machines Lab合作，讓帕蘭泰爾商業客戶可在AIP平台上使用Thinking Machines的開放權重模型Inkling與微調平台Tinker。客戶可把Foundry中的決策軌跡整理成訓練資料，在Tinker上微調Inkling，再於AIP既有權限與稽核控管下執行，並擁有微調後模型權重及底層資料。Tinker於2025年10月推出，是讓企業完全掌控模型訓練與微調、由廠商管理底層基礎設施的API。",
+   "deep_facts": []
+  },
+  {
+   "theme": "ai",
+   "title": "How Citi, Ally and Charles Schwab gain value from AI investments",
+   "display_title": "花旗（Citi）、艾萊金融（Ally）與嘉信理財（Charles Schwab）主管於AI Summit分享AI投資價值實現方法，艾萊100%工程團隊已導入代理式程式工具",
+   "source": "Banking Dive",
+   "source_tier": "T2",
+   "url": "https://www.bankingdive.com/news/citi-ally-charles-schwab-gain-value-ai-investments/877063/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.bankingdive.com/news/citi-ally-charles-schwab-gain-value-ai-investments/877063/",
+     "status": "fail",
+     "chars": 0
+    }
+   ],
+   "date_evidence": "Fri, 11 Dec 2026 09:40:00 -0500",
+   "summary": "Chasing only “game-changing” AI projects, focusing on trust and improving visibility are key strategic priorities, executives said Wednesday.",
+   "core_fact": "Banking Dive於12月11日轉載CIO Dive報導，花旗AI與企業轉型董事總經理Femi Agboola、艾萊金融資訊暨資料長Mark Mathewson與嘉信理財策略暨創新長Nikhil Sudan在紐約AI Summit分享AI投資心法。報導引述Evident研究指出，50家全球大型金融機構2025年推進AI的速度約為過去的三倍，但埃森哲調查僅20%的銀行領導者認為AI計畫已帶來廣泛且持續的價值。艾萊已讓100%工程團隊使用代理式程式工具。",
+   "deep_facts": []
+  },
+  {
+   "theme": "blockchain",
+   "title": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
+   "display_title": "美國聯邦存款保險公司（FDIC）於12月10日通過GENIUS法案穩定幣最終規則，要求1:1準備金並於2027年1月18日生效",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
+     "status": "ok",
+     "chars": 3598
+    }
+   ],
+   "date_evidence": "Fri, 11 Dec 2026 09:10:43 +0000",
+   "summary": "The rule mandates 1:1 reserve backing, a two-day redemption window, and corporate deposit insurance treatment for stablecoin reserves.",
+   "core_fact": "美國聯邦存款保險公司理事會於12月10日通過GENIUS法案施行最終規則，與貨幣監理署框架對齊，讓受其監理的銀行可透過子公司發行支付型穩定幣。規則要求1:1準備金，單一交易對手曝險上限40%（美國公債與集中清算附買回除外），經驗證的贖回須在兩個營業日內完成，24小時內贖回超過流通量10%須立即通報；最低資本500萬美元，申請案須在30天內確認完整、120天內准駁，規則於2027年1月18日生效。",
+   "deep_facts": [
+    "單一交易對手曝險上限40%（美國公債與集中清算附買回除外），24小時內贖回逾流通量10%須立即通報",
+    "最低資本500萬美元，FDIC須在30天內確認申請完整、120天內准駁",
+    "準備金存款不對代幣持有人轉保而視為發行人公司存款，符合存款定義的代幣化存款則享一般存保",
+    "母行計算法定資本時須將穩定幣發行子公司去合併"
+   ]
+  },
+  {
+   "theme": "blockchain",
+   "title": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
+   "display_title": "以太坊（Ethereum）核心開發者於12月10日決議自Hegotá分叉移除非關鍵升級，加速推進後量子共識設計Orbit",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
+     "status": "ok",
+     "chars": 2679
+    }
+   ],
+   "date_evidence": "Thu, 10 Dec 2026 18:41:19 +0000",
+   "summary": "Ethereum core devs will drop non-critical upgrades from the H* fork to speed up Orbit, a post-quantum consensus design, Vitalik Buterin said.",
+   "core_fact": "以太坊共同創辦人Vitalik Buterin於12月10日在核心開發者會議後表示，開發者同意從Hegotá分叉移除非關鍵升級，優先推進名為Orbit的後量子安全共識設計：餘額高於一定門檻（例如2,048枚ETH，或動態設定在4,000至8,000枚）的驗證者每個區塊都參與驗證，較小的質押者則以隨機抽選方式參與，以控制抗量子簽章的資料量，兩類驗證者都維持類似報酬並可被罰沒。Buterin上週末才表示驗證者使用的密碼學「已不再安全無虞」。",
+   "deep_facts": [
+    "Orbit設計中餘額高於門檻（例如2,048枚ETH或動態4,000至8,000枚）的驗證者每區塊驗證，小型質押者隨機抽選參與",
+    "Buterin上週末表示以太坊驗證者使用的密碼學已不再安全無虞，路線圖改為盡快轉向雜湊式密碼學",
+    "比特幣開發者預計2027年1月底前備妥以SHRINCS雜湊簽章為核心的後量子升級草案"
+   ]
+  },
+  {
+   "theme": "blockchain",
+   "title": "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle",
+   "display_title": "Coinbase於12月10日獲華盛頓州行政法官裁定質押服務非證券，免除州政府400萬美元罰款並終結3年半爭訟",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
+     "status": "ok",
+     "chars": 3399
+    }
+   ],
+   "date_evidence": "Fri, 11 Dec 2026 06:00:20 +0000",
+   "summary": "The judge ruled that Coinbase's staking service does not constitute the offer of a security under Washington law.",
+   "core_fact": "華盛頓州行政法官Terry A. Schuh於12月10日裁定，Coinbase質押服務依華盛頓州法「不構成證券的要約或銷售」，准許Coinbase簡易判決聲請，駁回華盛頓州金融機構廳的停止令要求與400萬美元罰款，終結長達3年半的爭訟。Coinbase主張客戶保有質押資產所有權、報酬由區塊鏈協定決定而非交易所設定，參與質押服務也沒有投資損失風險。",
+   "deep_facts": []
+  },
+  {
+   "theme": "blockchain",
+   "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+   "display_title": "高盛（Goldman Sachs）於12月11日撤回比特幣溢價收益ETF申請，改由收購資產規模360億美元的NEOS承接加密收益型ETF",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
+     "status": "ok",
+     "chars": 2258
+    }
+   ],
+   "date_evidence": "Fri, 11 Dec 2026 17:51:22 +0000",
+   "summary": "Goldman Sachs asked the SEC to withdraw its Bitcoin Premium Income ETF after seven delays, after buying income ETF issuer NEOS Investments.",
+   "core_fact": "高盛於12月11日向美國證券交易委員會申請撤回比特幣溢價收益ETF的登記修正案，文件指出尚未售出任何份額、也不打算推出。高盛於4月首次申請該基金，今年至少延後生效日7次。撤回前高盛剛完成收購選擇權收益型ETF發行商NEOS Investments，後者監管資產360億美元，旗下比特幣高收益ETF資產規模8億美元，是市場上最大的比特幣收益型ETF，現已併入高盛資產管理。",
+   "deep_facts": []
+  }
+ ],
+ "run_notes": {
+  "since": "2026-12-11",
+  "rss_sources": 17,
+  "rss_failed": [
+   "CoinDesk",
+   "Finextra",
+   "Fintech Futures",
+   "Fintech Nexus"
+  ],
+  "searches_A": 10,
+  "searches_B": 5,
+  "searches_C": 4,
+  "supplementary_region_searches": [
+   "台灣",
+   "香港",
+   "日本",
+   "韓國",
+   "新加坡",
+   "中國"
+  ],
+  "keyword_backfill": 0,
+  "manual_fetch_note": "Western Union與Citi兩則非核心案例之全文以抓取工具手動補讀（腳本403）"
+ }
+}

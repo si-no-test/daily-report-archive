@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-12",
+  "archived_at": "2026-12-11T23:13:47Z",
+  "source_repo": "si-no-test/financial-daily-report",
+  "source_commit": "995cfb49048316c88e7ad6bc3c357096c77cf135",
+  "archive_repo": "si-no-test/daily-report-archive",
+  "mode": "PROD",
+  "test_mode": false,
+  "file_count": 26,
+  "total_bytes": 990390,
+  "files": [
+    {
+      "path": "data/2026-12-12-candidates.txt",
+      "bytes": 55897,
+      "sha256": "ea62aa2c1d934aace1ae68c0e74144b345596792f36045febf4fb1792ebeb5cf"
+    },
+    {
+      "path": "data/2026-12-12-glossary.json",
+      "bytes": 2492,
+      "sha256": "435e6a945fd999476bf0c74235c24c4df32912a4bc7ec12e3639a77f498271c8"
+    },
+    {
+      "path": "data/2026-12-12-manifest.txt",
+      "bytes": 3460,
+      "sha256": "b346397146ec29e84ed88fa54f14ea117be8c0ace06511716f8eae063a7672e1"
+    },
+    {
+      "path": "data/2026-12-12-orgs.json",
+      "bytes": 2146,
+      "sha256": "49bfbd7886251d141364d534bc1c4e91a8bccb865b5ce490674cbaa7a9bc967a"
+    },
+    {
+      "path": "data/2026-12-12-topic-cases.json",
+      "bytes": 3738,
+      "sha256": "789c8f2a5ddf302dba8ba76ecee27f95b874d5824ea4674fa1acf85b9aefa947"
+    },
+    {
+      "path": "data/2026-12-12-topic-decisions.json",
+      "bytes": 3406,
+      "sha256": "0ae7216739f65ae4f1fc99c69dbfe3a85534ca6678fca669376d11f8d3d7fae1"
+    },
+    {
+      "path": "data/2026-12-12.json",
+      "bytes": 22262,
+      "sha256": "20fba127627c7df89431893c07f64d3835545f0f8cf8b16d8191d7c873ca0c80"
+    },
+    {
+      "path": "data/collect_stdout.txt",
+      "bytes": 56127,
+      "sha256": "4d81d153ced0189c7780c73e1066e6d904cdd00944d73a844480b66d0b530b3b"
+    },
+    {
+      "path": "outbox/2026-12-12-archive.html",
+      "bytes": 109105,
+      "sha256": "d6bf8b52dd2e21af18eb30e7949d4087292df23226dc5f082e8b498621db3336"
+    },
+    {
+      "path": "outbox/2026-12-12-email.html",
+      "bytes": 12258,
+      "sha256": "e57684eb71e064c80e4b849ab179841fbd8348e330473e74829b39bc50569fc8"
+    },
+    {
+      "path": "published/2026-12-12.html",
+      "bytes": 555,
+      "sha256": "76bb30a75bd39842190ffa7a79dec8c932c329018efdd31ac0cfbcfe8ec8d16e"
+    },
+    {
+      "path": "published/2026-12-12/ai.html",
+      "bytes": 42902,
+      "sha256": "7440fa18aceeee1556547a1c03cc973c6f67c9e4a295f1be5de65c94d656227c"
+    },
+    {
+      "path": "published/2026-12-12/blockchain.html",
+      "bytes": 50668,
+      "sha256": "f68d64869d95a0afab7494df2605f41582eef74c1f88935a8717b9a663bd1a75"
+    },
+    {
+      "path": "published/2026-12-12/index.html",
+      "bytes": 26204,
+      "sha256": "1c4f30e63ef5000bca6d8b6f9d7a7f1e6798e071f516dc0b052b681e55ad743b"
+    },
+    {
+      "path": "published/2026-12-12/innovation.html",
+      "bytes": 57031,
+      "sha256": "8811d087c8bbd8bd28a4b6dc88e226d308a378f146a6c39419b83aa64e66c556"
+    },
+    {
+      "path": "published/glossary.html",
+      "bytes": 469084,
+      "sha256": "073edba22f1ae4063b176a427df334fcf3fc8df509860d3175fbca46dce4642e"
+    },
+    {
+      "path": "published/index.html",
+      "bytes": 792,
+      "sha256": "99e9d082c1c3c1a5c9db028421faa6286a0b985e1ad33c96dffbf5cb0b759619"
+    },
+    {
+      "path": "published/latest.html",
+      "bytes": 555,
+      "sha256": "76bb30a75bd39842190ffa7a79dec8c932c329018efdd31ac0cfbcfe8ec8d16e"
+    },
+    {
+      "path": "published/topics/ai-automated-cyberattack-wave-asia.html",
+      "bytes": 4106,
+      "sha256": "2617a0deed5f92dfac57ec7105c161767274099b314c09d777f97b7e251504d4"
+    },
+    {
+      "path": "published/topics/ai-chatbot-personal-finance-bank-link.html",
+      "bytes": 2481,
+      "sha256": "ee87210a57184598c2d5621de35930e22cf3ea5c3a99c111a09f85c86e2a5bc5"
+    },
+    {
+      "path": "published/topics/blockchain-pqc-migration.html",
+      "bytes": 3511,
+      "sha256": "3777a5c8bb8dc8777a5d4d5c2a052e44a5ce30a766ac210f88fabeb792bce786"
+    },
+    {
+      "path": "published/topics/dbs-agentic-ai-corporate-banking.html",
+      "bytes": 2521,
+      "sha256": "8395213136626dc02c8f1135cb445e39af7f553077f2d12f65320c938fdbe4dd"
+    },
+    {
+      "path": "published/topics/us-genius-act-stablecoin-rules.html",
+      "bytes": 12208,
+      "sha256": "52e8f345c7c70a1701d1661299e06e8aa793a31c50fc79a7a326f3d0215310c6"
+    },
+    {
+      "path": "published/topics/western-union-intermex-merger.html",
+      "bytes": 3146,
+      "sha256": "1da9e40089341bd5c77db838f68e3a4958900cdffba2dff65ad24444e80af1be"
+    },
+    {
+      "path": "source/2026-12-12-report.txt",
+      "bytes": 40264,
+      "sha256": "96dad4b4cd65aa7ebb721c070a5705664b82ecabdbc45f97c2c064c32f33ea42"
+    },
+    {
+      "path": "source/2026-12-12-summary.txt",
+      "bytes": 3471,
+      "sha256": "3f137f0443b977e1f12b10ce3db10d29b5bca4722912f9afe453dbbf3d8894ff"
+    }
+  ]
+}
