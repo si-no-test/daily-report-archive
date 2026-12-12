@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-13",
+  "archived_at": "2026-12-12T23:14:58Z",
+  "source_repo": "si-no-test/financial-daily-report",
+  "source_commit": "a7406d85ba679e08939dc671b9ffdbe4b34b0d6f",
+  "archive_repo": "si-no-test/daily-report-archive",
+  "mode": "PROD",
+  "test_mode": false,
+  "file_count": 21,
+  "total_bytes": 862499,
+  "files": [
+    {
+      "path": "data/2026-12-13-candidates.txt",
+      "bytes": 32731,
+      "sha256": "00529ad92ffc0fcddf2ae3191ecf9625aea811312d4ca043ad8547ca32cb1de3"
+    },
+    {
+      "path": "data/2026-12-13-glossary.json",
+      "bytes": 2441,
+      "sha256": "bb9deab1b07158a355f316578d85997a75f1988dc1d7ad2a337eb1ea809f9a89"
+    },
+    {
+      "path": "data/2026-12-13-manifest.txt",
+      "bytes": 3460,
+      "sha256": "7598f002a4f5017166a83fb855d1d0ef60573fd422a2c4ae4da4bc42b24162df"
+    },
+    {
+      "path": "data/2026-12-13-orgs.json",
+      "bytes": 1560,
+      "sha256": "2dfb9a288fe588fe178bd3462f982c5f188f8d285b6760dc435ec4851b46c07f"
+    },
+    {
+      "path": "data/2026-12-13-topic-cases.json",
+      "bytes": 2154,
+      "sha256": "89455627a658348d94357d5901e46d8cda9777ae6f5dccc5f6b9691f75373ff2"
+    },
+    {
+      "path": "data/2026-12-13-topic-decisions.json",
+      "bytes": 1466,
+      "sha256": "af35a415d0bea1f60c8008ab5d4c9d5037aa0fca523aeef04e2aa17811d1b9bc"
+    },
+    {
+      "path": "data/2026-12-13.json",
+      "bytes": 20110,
+      "sha256": "5439310ea00ad93d0a5f4b3de52792be48718f791748b6453ee241b9ca47aaa4"
+    },
+    {
+      "path": "outbox/2026-12-13-archive.html",
+      "bytes": 103086,
+      "sha256": "07ee533f7700f7e6454c2476b3ce3ff556813cdafecda837b9428378ba506f3b"
+    },
+    {
+      "path": "outbox/2026-12-13-email.html",
+      "bytes": 12271,
+      "sha256": "f714577dde7694c5bb9c2af9cd2675c0c84b2b83149656277f278e5333f8b4e2"
+    },
+    {
+      "path": "published/2026-12-13.html",
+      "bytes": 555,
+      "sha256": "2829fc7368910007f41e220165ecbaa52abaee0809b7c0c15f1e06327d3c652a"
+    },
+    {
+      "path": "published/2026-12-13/ai.html",
+      "bytes": 35609,
+      "sha256": "5cdd3160eaccafd29b24fe34440b8ae578b3f7e0cd51ccccf58b6693f9bdc88c"
+    },
+    {
+      "path": "published/2026-12-13/blockchain.html",
+      "bytes": 49629,
+      "sha256": "84104ecf4475c5717cae885479a528a7e953559519a4794e71255ca2b6c4407a"
+    },
+    {
+      "path": "published/2026-12-13/index.html",
+      "bytes": 23594,
+      "sha256": "5a60751ee819ad07a310d02e50225861299cccfff0af55356b44a276aa0756e7"
+    },
+    {
+      "path": "published/2026-12-13/innovation.html",
+      "bytes": 52250,
+      "sha256": "9a52ef49d0a608792dd0154b14b8c71de1e731125f2f2bc36ea43f2003c1e599"
+    },
+    {
+      "path": "published/glossary.html",
+      "bytes": 473445,
+      "sha256": "11fcd49ee43fe245d88cf2b7baeae67dcdb5d159edcb4bbf953db473039c9373"
+    },
+    {
+      "path": "published/index.html",
+      "bytes": 792,
+      "sha256": "c9f63cdf8a6b4588ae8ae542c94c3de3f95909ed7c7ecc06b7d17ce6cdbedabf"
+    },
+    {
+      "path": "published/latest.html",
+      "bytes": 555,
+      "sha256": "2829fc7368910007f41e220165ecbaa52abaee0809b7c0c15f1e06327d3c652a"
+    },
+    {
+      "path": "published/topics/blockchain-pqc-migration.html",
+      "bytes": 4470,
+      "sha256": "5b562246aa41846eb2de928a88d92ef26794e5187a642f74d9ff7a855a95dd3e"
+    },
+    {
+      "path": "published/topics/meta-whatsapp-ai-agent-access-antitrust.html",
+      "bytes": 1549,
+      "sha256": "f19347d2edae0eaf2aed7eb7472614046dea4af7040851362877e80e2184a6a6"
+    },
+    {
+      "path": "source/2026-12-13-report.txt",
+      "bytes": 37147,
+      "sha256": "ab0c6cbc61242b4a006ccafdb9e1a1bd0b71245be64d4e5fe41e35e8a3fd328b"
+    },
+    {
+      "path": "source/2026-12-13-summary.txt",
+      "bytes": 3625,
+      "sha256": "facc293d9736c3b1b0eae20557d3ef61244884c29ceba330635eb339706cd45b"
+    }
+  ]
+}

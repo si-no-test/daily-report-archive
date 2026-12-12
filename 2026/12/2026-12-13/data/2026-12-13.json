@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T07:14:13+08:00",
+  "counts": {
+    "ai": 3,
+    "blockchain": 4,
+    "innovation": 5
+  },
+  "items": [
+    {
+      "theme": "innovation",
+      "title": "Corporate Travel Challenges the Fixed Spending Limit",
+      "display_title": "BILL控股（BILL Holdings）於12月8日推出依同航線票價中位數浮動的差旅機票上限，58%美國中型企業已按事業單位追蹤現金流目標",
+      "source": "PYMNTS",
+      "source_tier": "T1",
+      "url": "https://www.pymnts.com/transportation/travel-payments/2026/corporate-travel-challenges-the-fixed-spending-limit/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.pymnts.com/transportation/travel-payments/2026/corporate-travel-challenges-the-fixed-spending-limit/",
+          "status": "ok",
+          "chars": 4600
+        }
+      ],
+      "date_evidence": "Fri, 11 Dec 2026 21:50:13 +0000",
+      "summary": "BILL推出依票價中位數浮動的機票上限，Pliant擴大與Sabre的虛擬卡合作，企業差旅支出控管轉向市價基準。",
+      "core_fact": "費用管理平台BILL控股於12月8日推出可調整的機票上限，系統依可比航線、日期與艙等的票價中位數自動設定員工可報銷金額，取代傳統固定美元上限；同日Pliant宣布擴大與旅遊科技商Sabre的合作，讓美國旅行社與差旅管理公司以可客製消費限制的虛擬卡支付航空公司與飯店。PYMNTS Intelligence與摩根大通合作、針對年營收2.5億至25億美元企業財務長的調查顯示，按事業單位追蹤現金流目標的企業比率由2025年的5%升至58%。",
+      "deep_facts": [
+        "Pliant於12月8日擴大與Sabre合作，提供美國旅行社與差旅管理公司可客製消費限制的虛擬卡支付供應商",
+        "PYMNTS Intelligence與摩根大通的調查對象為年營收2.5億至25億美元的美國企業財務長",
+        "表現頂尖的中型企業有16%把虛擬卡視為融資工具，落後者僅3%"
+      ]
+    },
+    {
+      "theme": "innovation",
+      "title": "Rakuten Securities to Pay $12 Each to 2.7 Million Clients After Data Breach",
+      "display_title": "樂天證券（Rakuten Securities）於12月11日經報導宣布向11月資料外洩受影響的270萬名客戶每人一次性補償2,000日圓",
+      "source": "PYMNTS",
+      "source_tier": "T1",
+      "url": "https://www.pymnts.com/cybersecurity/2026/rakuten-securities-to-pay-12-each-to-2-7-million-clients-after-data-breach/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.pymnts.com/cybersecurity/2026/rakuten-securities-to-pay-12-each-to-2-7-million-clients-after-data-breach/",
+          "status": "ok",
+          "chars": 2710
+        }
+      ],
+      "date_evidence": "Fri, 11 Dec 2026 21:57:51 +0000",
+      "summary": "樂天證券將向270萬名受11月資料外洩影響的客戶各支付2,000日圓，並視個案補償損失。",
+      "core_fact": "據彭博12月11日報導，日本網路券商樂天證券將向受11月資料外洩影響的270萬名客戶每人一次性支付2,000日圓（約12美元），並視個案考慮補償實際損失；社長楠雄治坦言這不足以彌補對客戶的責任。樂天證券12月4日公告指出，11月17日揭露的事件起因是外部人士未經授權存取公司的測試（staging）環境並取出部分客戶資料，目前由樂天集團與樂天銀行主導、集團外的瑞穗金融集團與外部專家參與的調查小組釐清全貌。",
+      "deep_facts": [
+        "外洩起因為外部人士未經授權存取樂天證券的測試（staging）環境並取出客戶資料",
+        "調查小組由樂天集團與樂天銀行主導，集團外的瑞穗金融集團與外部專家參與",
+        "樂天集團電商事業於事件後取消2,000億日圓公司債發行",
+        "日本兩大產險公司的網路險理賠增加逾一倍"
+      ]
+    },
+    {
+      "theme": "innovation",
+      "title": "臺灣啟動碳排放交易試行平臺，2027年3月展開排放額度模擬拍賣",
+      "display_title": "環境部（Ministry of Environment）於12月11日宣布與臺灣碳權交易所、歐洲能源交易所（EEX）建置碳排放交易試行平臺，2027年3月展開排放額度模擬拍賣",
+      "source": "iThome",
+      "source_tier": "T1",
+      "url": "https://www.ithome.com.tw/news/181260",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [],
+      "date_evidence": "2026-12-12  11:12:34（低信心日期，人工覆核：內文載明環境部周五12/11宣布，落在審計窗內）",
+      "summary": "環境部啟動ETS試行計畫，與臺灣碳權交易所及EEX建置試行平臺，2027至2028年試行，涵蓋19家企業集團、36家公司、約127座工廠。",
+      "core_fact": "環境部12月11日宣布啟動總量管制排放交易（ETS）試行計畫，與臺灣碳權交易所及歐洲能源交易所（EEX）合作建置試行平臺，於2027年與2028年進行為期兩年的試行，初估涵蓋19家企業集團、36家公司及約127座工廠。規劃2027年2月前完成試行帳戶建置與額度核配，3月開始試行拍賣，2028年再加入企業間試行交易；試行期間拍賣與交易均不涉及實際金流收付。",
+      "deep_facts": []
+    },
+    {
+      "theme": "innovation",
+      "title": "Finovate Global Nigeria: Entering New Markets, Scaling Services, and Licensing Crypto",
+      "display_title": "Flutterwave於12月11日經報導在奈及利亞首都阿布加設立新據點，並以甫取得的奈及利亞央行微型金融銀行執照擴大金融服務範圍",
+      "source": "Finovate",
+      "source_tier": "T2",
+      "url": "https://finovate.com/finovate-global-nigeria-entering-new-markets-scaling-services-and-licensing-crypto/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [],
+      "date_evidence": "Fri, 11 Dec 2026 22:08:12 +0000",
+      "summary": "Flutterwave在阿布加設立新辦公室，並以奈及利亞央行微型金融銀行執照擴大金融服務。",
+      "core_fact": "Finovate於12月11日報導，2016年在奈及利亞創立的支付基礎設施業者Flutterwave在首都阿布加的Maitama區開設新辦公室，鄰近政府機關、監理機構與各國使館，以深化與政府和監理機關的互動。該公司採舊金山與奈及利亞雙總部，主要營運橫跨奈及利亞、肯亞、迦納、南非與烏干達5國，並以近期取得的奈及利亞央行（CBN）微型金融銀行（MFB）執照，向企業與個人提供更廣泛的金融服務。",
+      "deep_facts": []
+    },
+    {
+      "theme": "innovation",
+      "title": "National Australia Bank DDoS Attack Disrupts Digital Banking Services : NAB Claims Customer Systems Were Not Hacked",
+      "display_title": "澳洲國民銀行（National Australia Bank）於12月9日遭分散式阻斷服務（DDoS）攻擊，網路銀行與行動App中斷數小時",
+      "source": "Crowdfund Insider",
+      "source_tier": "T2",
+      "url": "https://www.crowdfundinsider.com/2026/12/329016-national-australia-bank-ddos-attack-disrupts-digital-banking-services-nab-claims-customer-systems-were-not-hacked/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [],
+      "date_evidence": "Sat, 12 Dec 2026 12:01:01 +0000",
+      "summary": "澳洲國民銀行網銀與App因DDoS攻擊中斷數小時，銀行表示客戶資料未遭入侵。",
+      "core_fact": "澳洲國民銀行（NAB）於12月9日下午約4時45分（澳洲東部夏令時間）遭分散式阻斷服務攻擊，網路銀行與行動App大規模中斷，據報數千名客戶在數小時內無法查詢餘額、轉帳或付款，部分企業無法執行有時效性的付款。NAB表示這不是竊取資料的駭客入侵，核心系統未遭攻破、無證據顯示客戶帳戶或資料受損，登入功能於當晚深夜恢復，隨後全面恢復正常營運。",
+      "deep_facts": []
+    },
+    {
+      "theme": "ai",
+      "title": "OpenAI Introduces GPT-6.3 Astra That Can Perceive Motion and Sound",
+      "display_title": "OpenAI於12月11日發表旗艦模型GPT-6.3 Astra，首度直接感知動態與聲音，持續模式可連續自主作業逾一天",
+      "source": "PYMNTS",
+      "source_tier": "T1",
+      "url": "https://www.pymnts.com/news/2026/openai-introduces-gpt-6-3-astra-that-can-perceive-motion-and-sound/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.pymnts.com/news/2026/openai-introduces-gpt-6-3-astra-that-can-perceive-motion-and-sound/",
+          "status": "ok",
+          "chars": 2361
+        }
+      ],
+      "date_evidence": "Fri, 11 Dec 2026 23:07:54 +0000",
+      "summary": "OpenAI推出首款可直接感知動態與聲音的旗艦模型GPT-6.3 Astra。",
+      "core_fact": "OpenAI於12月11日發布新聞稿推出旗艦模型GPT-6.3 Astra，這是其首款可直接感知動態與聲音的模型，能理解語音、聲音與動作如何結合，捕捉逐字稿或靜態影格會遺漏的細節。新模型同時在Codex與Responses API導入「持續模式」，讓模型在單一請求上投入比最高推理強度更多的時間，OpenAI表示其可獨立工作數小時、有時超過一天，並從每次嘗試中學習以改進下一步；在最常用的中等推理強度下，該模型在主要基準測試取得最高分且單一任務成本最低。",
+      "deep_facts": [
+        "持續模式導入Codex與Responses API，可獨立工作數小時、有時超過一天",
+        "中等推理強度下在主要基準取得最高分且單一任務成本最低",
+        "《華爾街日報》12月3日報導OpenAI年化營收至11月底持平在約500億美元"
+      ]
+    },
+    {
+      "theme": "ai",
+      "title": "Meta Boots $10 Billion Instinct From WhatsApp",
+      "display_title": "Meta平台（Meta Platforms）宣布自12月14日起將估值100億美元的AI代理Instinct逐出WhatsApp多數市場",
+      "source": "PYMNTS",
+      "source_tier": "T1",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-boots-10-billion-instinct-from-whatsapp/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-boots-10-billion-instinct-from-whatsapp/",
+          "status": "ok",
+          "chars": 5438
+        }
+      ],
+      "date_evidence": "Fri, 11 Dec 2026 21:39:08 +0000",
+      "summary": "Meta自12月14日起將AI代理Instinct移出WhatsApp多數市場。",
+      "core_fact": "Meta援引WhatsApp Business API自1月15日起禁止通用型AI助理的政策，自12月14日起在多數市場切斷AI代理Instinct的WhatsApp存取，僅在監理機關已介入的歐洲、巴西與土耳其保留；另一家募資逾900萬美元的AI代理Twin也被給予30天退場期。Instinct於9月28日以100億美元估值募得10億美元，執行長Noah Shinn表示其年化交易量逼近10億美元、約半數為旅遊；Meta自家AI代理Muse下載量已逾3,500萬次、日活躍用戶690萬。",
+      "deep_facts": [
+        "英國CMA於12月9日對Meta是否濫用支配地位立案調查，歐盟執委會6月9日已命令恢復存取",
+        "Instinct於9月28日以100億美元估值募資10億美元，年化交易量逼近10億美元、約半數為旅遊",
+        "Meta自家AI代理Muse下載逾3,500萬次、日活躍用戶690萬",
+        "WhatsApp Business API自1月15日起禁止通用型AI助理"
+      ]
+    },
+    {
+      "theme": "ai",
+      "title": "輝達加強自主審查！技嘉葉培城稱「審過才排產」，肯定黃仁勳貢獻",
+      "display_title": "技嘉科技（GIGABYTE）於12月10日表示AI伺服器將依美國出口管制新制事先送審、通過才排產，旗下技鋼每筆出貨須走14道合規程序",
+      "source": "TechNews",
+      "source_tier": "T2",
+      "url": "https://finance.technews.tw/2026/12/12/gigabyte-ceo-agree-wz-nvidia-kyc/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [],
+      "date_evidence": "Sat, 12 Dec 2026 07:00:16 +0000",
+      "summary": "技嘉表示將依美國新制事先送審、通過才排產出貨，GPU採購審查流程拉長。",
+      "core_fact": "技嘉董事長葉培城12月10日出席旗下技算力科技與技鋼的算力中心啟用記者會時表示，將依美國新制事先送審、審核通過後才安排生產與出貨。技算力業務主管說明，輝達的GPU採購審查約需6至8週，技鋼自身合規審查約10週，加上簽約與資源調度約2週，合計約18至20週；技鋼每筆出貨須走完涉及台灣主管機關與美國商務部的14道合規程序，每筆費用達新台幣上百萬元，未獲核准也由公司自行吸收。",
+      "deep_facts": []
+    },
+    {
+      "theme": "blockchain",
+      "title": "Bitcoin cryptographer says moving to new signature cryptography 'has to be Bitcoin's top priority'",
+      "display_title": "比特幣開發社群（Bitcoin）於12月12日由簽章函式庫維護者Tim Ruffing呼籲以汰換secp256k1曲線為第一優先，示警新攻擊一次性成本僅數億至數十億美元",
+      "source": "The Block",
+      "source_tier": "T1",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+          "status": "ok",
+          "chars": 6149
+        }
+      ],
+      "date_evidence": "Sat, 12 Dec 2026 21:12:07 +0000",
+      "summary": "Tim Ruffing表示AI實驗室發現的新攻擊可能一次性成本高、之後破解每把金鑰便宜，主張比特幣優先遷移簽章密碼。",
+      "core_fact": "曾參與把Schnorr簽章引入比特幣的簽章函式庫維護者Tim Ruffing，12月12日在開發者論壇Delving Bitcoin發文，主張比特幣應以汰換Schnorr與ECDSA兩種簽章共同依賴的secp256k1橢圓曲線為第一優先。起因是Anthropic與OpenAI上週六聯合聲明，各自在測試未發布模型時發現部分網路密碼學弱點；《紐約時報》其後報導弱點涉及橢圓曲線，Anthropic研究人員估計以傳統電腦破解需數億至數十億美元。Ruffing並於12月3日與另外8名開發者一同將後量子簽章列為首要工作。",
+      "deep_facts": [
+        "Ruffing以2015年Logjam攻擊類比：絕大部分運算可一次性預先完成",
+        "《紐約時報》報導Anthropic研究人員估計以傳統電腦破解需數億至數十億美元",
+        "Sjors Provoost建議先加入更大的P-521曲線，再處理量子抗性",
+        "Ruffing於12月3日與另外8名開發者將後量子簽章列為首要工作"
+      ]
+    },
+    {
+      "theme": "blockchain",
+      "title": "Fed's Waller says 'DeFi crypto bros' can't escape the need for trust",
+      "display_title": "美國聯準會（Federal Reserve）理事Christopher Waller於12月11日表示代幣化資產終究離不開信任，並重申CBDC是找問題的解方",
+      "source": "The Block",
+      "source_tier": "T1",
+      "url": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
+          "status": "ok",
+          "chars": 2871
+        }
+      ],
+      "date_evidence": "Fri, 11 Dec 2026 20:16:59 +0000",
+      "summary": "Waller表示代幣化資產仍依賴信任、法律與治理，並稱CBDC是找問題的解方。",
+      "core_fact": "聯準會理事Christopher Waller於12月11日在大西洋理事會2026年跨大西洋地緣經濟論壇受訪時表示，代幣化資產與加密資產融入傳統金融市場終究需要信任，「一旦進入標準的中心化金融，信任就會重新出現」。他提到自己在聯準會主持的代幣化圓桌會議上，業者一致認為關鍵在於信任與治理規則；被問及美國是唯一未探索央行數位貨幣（CBDC）的G20國家時，他重申2021年8月演講的立場，認為CBDC是找問題的解方，並稱多數國家已在退縮。",
+      "deep_facts": [
+        "發言場合為大西洋理事會2026年跨大西洋地緣經濟論壇",
+        "Waller提及其在聯準會主持的代幣化圓桌會議，業者一致認為關鍵是信任與治理規則",
+        "聯準會今年已表明銀行持有代幣化證券須適用與傳統證券相同的資本規則"
+      ]
+    },
+    {
+      "theme": "blockchain",
+      "title": "Coinbase's Quantum Resistant Bitcoin Custody Rollout Signals Series of Large Digital Asset On-Chain Transfers",
+      "display_title": "Coinbase於12月4日起分階段將託管比特幣移轉至單次性金鑰架構，預計2027年1月19日前完成全數比特幣託管遷移",
+      "source": "Crowdfund Insider",
+      "source_tier": "T2",
+      "url": "https://www.crowdfundinsider.com/2026/12/329053-coinbases-quantum-resistant-bitcoin-custody-rollout-signals-series-of-large-digital-asset-on-chain-transfers/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [],
+      "date_evidence": "Fri, 11 Dec 2026 21:09:23 +0000",
+      "summary": "Coinbase啟動加速的抗量子託管升級，將產生大量鏈上移轉。",
+      "core_fact": "據Crowdfund Insider報導，Coinbase已啟動加速的託管基礎設施升級，以防範未來量子運算威脅：一般託管比特幣的遷移自12月4日開始，預計2027年1月19日前後全數完成；機構客戶Prime Vault的地址輪換於12月16日開始；萊特幣、狗狗幣等UTXO架構資產自12月14日起遷移、2027年2月28日完成；以太幣、USDC等帳戶型資產則自2027年1月6日開始。Coinbase預估2027年2月底前約85%託管資產將納入強化保護。",
+      "deep_facts": []
+    },
+    {
+      "theme": "blockchain",
+      "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+      "display_title": "美國比特幣交易所交易基金（Bitcoin ETFs）於12月12日經報導單週淨流入5.71億美元，終結連續六週淨流出",
+      "source": "The Block",
+      "source_tier": "T1",
+      "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [],
+      "date_evidence": "Sat, 12 Dec 2026 19:01:02 +0000",
+      "summary": "比特幣ETF單週淨流入5.71億美元終結六週淨流出，美國現貨加密ETF合計吸金約4.933億美元。",
+      "core_fact": "據The Block 12月12日報導，比特幣交易所交易基金上週合計淨流入5.71億美元，終結連續六週的淨流出，儘管週五比特幣價格走跌；在15個加密基金類別中，僅比特幣與Hyperliquid兩類錄得單週淨流入，美國現貨加密ETF合計吸金約4.933億美元。此次回流打破了過去六週資金持續撤出加密基金的趨勢。",
+      "deep_facts": []
+    }
+  ],
+  "search_log": {
+    "rss_feeds": 17,
+    "rss_failed": [
+      "CoinDesk",
+      "Finextra",
+      "Fintech Futures",
+      "Fintech Nexus"
+    ],
+    "A_site_searches": 10,
+    "B_topic_queries": 5,
+    "C_rss_fallback_searches": 4,
+    "regional_supplementary_searches": 6,
+    "supplementary_keyword_searches": 0,
+    "note": "[A][B][C] 19 條搜尋均執行，無落在審計窗內的合格條目"
+  }
+}

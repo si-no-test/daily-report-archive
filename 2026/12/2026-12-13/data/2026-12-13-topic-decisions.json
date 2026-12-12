@@ -1,0 +1,8 @@
+[
+{"action":"skip"},
+{"action":"skip"},
+{"action":"skip"},
+{"action":"create","topic_id":"meta-whatsapp-ai-agent-access-antitrust","title":"Meta封鎖WhatsApp第三方AI代理之反壟斷爭議","theme":"ai","keywords":["Meta","WhatsApp","Instinct","AI代理","CMA","反壟斷","Muse"],"headline":"Meta自12月14日起將AI代理Instinct與Twin逐出WhatsApp多數市場","one_line_update":"Meta援引WhatsApp Business API禁止通用型AI助理政策切斷第三方代理存取，僅保留歐洲、巴西與土耳其；英國CMA已於12月9日立案調查，歐盟執委會6月即命令恢復存取。","source_title":"Meta Boots $10 Billion Instinct From WhatsApp","source_url":"https://www.pymnts.com/news/artificial-intelligence/2026/meta-boots-10-billion-instinct-from-whatsapp/"},
+{"action":"match","topic_id":"blockchain-pqc-migration","headline":"比特幣簽章函式庫維護者呼籲優先汰換secp256k1曲線","one_line_update":"Tim Ruffing示警AI實驗室揭露的橢圓曲線弱點可能一次性投入數億至數十億美元即可大量破解金鑰，主張比特幣不等證明即啟動簽章遷移，Provoost建議先加入P-521曲線。","source_title":"Bitcoin cryptographer says moving to new signature cryptography 'has to be Bitcoin's top priority'","source_url":"https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046"},
+{"action":"skip"}
+]

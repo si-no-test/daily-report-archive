@@ -1,0 +1,8 @@
+[
+{"title":"- **BILL控股（BILL Holdings）**於12月8日推出依同航線票價中位數浮動的差旅機票上限，58%美國中型企業已按事業單位追蹤現金流目標","summary":"BILL推出以可比航線、日期與艙等票價中位數設定的浮動機票上限；同日Pliant擴大與Sabre合作，提供旅行社可客製消費限制的虛擬卡。","theme":"innovation"},
+{"title":"- **樂天證券（Rakuten Securities）**於12月11日經報導宣布向11月資料外洩受影響的270萬名客戶每人一次性補償2,000日圓","summary":"樂天證券因測試環境遭未授權存取導致客戶資料外洩，宣布一次性補償，並由樂天集團、樂天銀行與瑞穗金融集團組成調查小組。","theme":"innovation"},
+{"title":"- **OpenAI**於12月11日發表旗艦模型GPT-6.3 Astra，首度直接感知動態與聲音，持續模式可連續自主作業逾一天","summary":"OpenAI推出GPT-6.3 Astra，可直接理解語音、聲音與動作，並在Codex與Responses API導入可長時間自主工作的持續模式。","theme":"ai"},
+{"title":"- **Meta平台（Meta Platforms）**宣布自12月14日起將估值100億美元的AI代理Instinct逐出WhatsApp多數市場","summary":"Meta援引WhatsApp Business API禁止通用型AI助理的政策切斷Instinct與Twin的存取，英國CMA已立案調查，歐盟先前已命令恢復存取。","theme":"ai"},
+{"title":"- **比特幣開發社群（Bitcoin）**於12月12日由簽章函式庫維護者Tim Ruffing呼籲以汰換secp256k1曲線為第一優先，示警新攻擊一次性成本僅數億至數十億美元","summary":"Ruffing認為Anthropic與OpenAI揭露的橢圓曲線弱點可能讓私鑰在量子電腦問世前即遭破解，主張立即推動簽章遷移。","theme":"blockchain"},
+{"title":"- **美國聯準會（Federal Reserve）**理事Christopher Waller於12月11日表示代幣化資產終究離不開信任，並重申CBDC是找問題的解方","summary":"Waller在大西洋理事會論壇表示DeFi去信任化願景在進入主流金融後已不復存在，代幣化仍需法律、治理與資安信任。","theme":"blockchain"}
+]

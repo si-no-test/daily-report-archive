@@ -1,0 +1,13 @@
+[
+{"name":"BILL控股","url":"https://www.bill.com","intro":"美國中小企業財務自動化平台，提供應付帳款、應收帳款與費用管理服務。"},
+{"name":"樂天證券","url":"https://www.rakuten-sec.co.jp","intro":"日本樂天集團旗下的大型網路券商。"},
+{"name":"環境部","url":"https://www.moenv.gov.tw","intro":"台灣負責環境保護與氣候變遷政策的中央主管機關，主導碳費與碳交易制度。"},
+{"name":"臺灣碳權交易所","url":"https://www.tcx.com.tw","intro":"由臺灣證券交易所與國發基金合資成立的碳權交易平台。"},
+{"name":"Flutterwave","url":"https://flutterwave.com","intro":"源自奈及利亞的非洲支付基礎設施業者，提供商戶收單與跨境支付服務。"},
+{"name":"澳洲國民銀行","url":"https://www.nab.com.au","intro":"澳洲四大銀行之一，總部位於墨爾本。"},
+{"name":"OpenAI","url":"https://openai.com","intro":"美國AI研究與產品公司，ChatGPT與GPT系列模型的開發商。"},
+{"name":"Meta平台","url":"https://about.meta.com","intro":"Facebook、Instagram與WhatsApp的母公司。"},
+{"name":"技嘉科技","url":"https://www.gigabyte.com","intro":"台灣電腦硬體大廠，產品涵蓋主機板、顯示卡與AI伺服器。"},
+{"name":"美國聯準會","url":"https://www.federalreserve.gov","intro":"美國中央銀行體系，負責貨幣政策與銀行監理。"},
+{"name":"Coinbase","url":"https://www.coinbase.com","intro":"美國最大的上市加密資產交易所，亦提供機構託管服務。"}
+]
