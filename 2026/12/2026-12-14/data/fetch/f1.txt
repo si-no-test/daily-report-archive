@@ -1,0 +1,20 @@
+FINAL_URL: https://www.pymnts.com/news/acquiring/2026/equifax-finalizes-825-million-mexican-credit-bureau-purchase/
+STATUS: ok
+CHARS: 3021
+---CONTENT---
+Equifax Finalizes $825 Million Mexican Credit Bureau Purchase
+Equifax is expanding its Latin American footprint by acquiring Mexico’s Círculo de Crédito .
+The $825 million deal, which became final Dec. 7, gives Equifax ownership of Mexico’s fastest growing credit bureau, while offering Círculo de Crédito customers access to things like Equifax’s decision and analytics capabilities, and identity protection/fraud prevention offerings.
+“Círculo de Crédito is the only Mexican credit bureau currently operating both consumer and commercial credit bureau services — with more than 1,700 bank, fintech, neobanks, retail, micro-finance, and telecommunications customers, among others,” Equifax said in a news release.
+“Consumer credit growth in Mexico is driven by inclusion and digitization, and Círculo de Crédito has been a first-mover in the market with innovative solutions built on the country’s broadest dataset.”
+Juan Manuel Ruiz Palmieri , president of Círculo de Crédito, will continue in his role as the company becomes part of Equifax’s international business unit, the release added.
+Equifax first announced the acquisition in July, noting in that time Círculo de Crédito’s role as a leader in alternative data , such as gig economy transactions and utility and telecommunications payment history.
+“This alternative data can responsibly expand access to credit and support a more inclusive economy, critical in a country where nearly 33 million people are engaged in an informal employment, such as unregistered microbusinesses or gig employment,” Equifax CEO Mark Begor said on an earnings call a few weeks after the deal was announced.
+In other consumer credit news, recent PYMNTS Intelligence research finds that 63% of Americans would permit an artificial intelligence agent to search for and compare credit offers from various lenders. But just under half (49%) let an agent complete and submit a credit application, even with the consumer’s final approval.
+“That statistically significant gap exposes a key constraint on agentic commerce . Its ability to identify an attractive financial product does not automatically translate into permission to initiate a financial obligation,” PYMNTS wrote earlier this month. “An agent capable of explaining why one offer is preferable, including its interest rate, fees, repayment terms and potential trade-offs, could help bridge that divide.”
+That report noted that while comparison tools can generate recommendations and referrals, applications present a more consequential moment in the customer journey, “potentially triggering underwriting, credit inquiries and new financial commitments.”
+Equifax Finalizes $825 Million Mexican Credit Bureau Purchase
+Santa’s Adult Wish List Requires a Bigger Sleigh
+Rent the Runway Boosts Engagement With AI-Powered Personalization and Virtual Try-ons
+Goldman Sachs Scraps Bitcoin ETF
+acquisitions , B2B , B2B Payments , consumer credit , credit , Latin America , mexico , News , PYMNTS News , What's Hot , What's Hot In B2B

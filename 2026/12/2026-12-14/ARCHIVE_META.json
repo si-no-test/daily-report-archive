@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-14",
+  "archived_at": "2026-12-13T23:14:01Z",
+  "source_repo": "si-no-test/financial-daily-report",
+  "source_commit": "ce7b076abfe8d0a1b692c197dd655dfd882c8013",
+  "archive_repo": "si-no-test/daily-report-archive",
+  "mode": "PROD",
+  "test_mode": false,
+  "file_count": 41,
+  "total_bytes": 1063389,
+  "files": [
+    {
+      "path": "data/2026-12-14-candidates.txt",
+      "bytes": 58553,
+      "sha256": "83d82deebfbba6c54cb2d6f6cbc96ead58a75f98c23b9465157f4dd91959781c"
+    },
+    {
+      "path": "data/2026-12-14-glossary.json",
+      "bytes": 2841,
+      "sha256": "809f0ba44202f035e7c2f59ef90d8645b999c9fffd708f8aea6cb2a34a33cab9"
+    },
+    {
+      "path": "data/2026-12-14-manifest.txt",
+      "bytes": 3460,
+      "sha256": "2485811eab2e626e8b228667290e261b7f722f559c27387404334e9d910a64d0"
+    },
+    {
+      "path": "data/2026-12-14-orgs.json",
+      "bytes": 2116,
+      "sha256": "9f56e65bb6910fa7dc42946868e2d5c57b426d8a723507a483e3be8efb2b56b6"
+    },
+    {
+      "path": "data/2026-12-14-topic-cases.json",
+      "bytes": 1718,
+      "sha256": "d1909e5a9f7f3851189c039419618305c55531dfcfae1793c1d2975ee7d6e500"
+    },
+    {
+      "path": "data/2026-12-14-topic-decisions.json",
+      "bytes": 998,
+      "sha256": "373689d4872e41f5c4aad4877f92ec5fbad622e9c0b1372a347e591eb2dc95b3"
+    },
+    {
+      "path": "data/2026-12-14.json",
+      "bytes": 21051,
+      "sha256": "a5c9ad9f02d330f31dff6fcf8347ff93a84f84573713aa370e3963ca2094b4bd"
+    },
+    {
+      "path": "data/collect_stdout.txt",
+      "bytes": 58817,
+      "sha256": "4547afeaa921b66d2b295bd810388441db5b16bf6cec82123bd6c035f0f4f975"
+    },
+    {
+      "path": "data/fetch/f1.txt",
+      "bytes": 3229,
+      "sha256": "29eb024cf7b69dd2cf1e627e68d805fed4ce7d0a56bbaa9e2097ca38f7e3cd66"
+    },
+    {
+      "path": "data/fetch/f2.txt",
+      "bytes": 2930,
+      "sha256": "3cd341adbc597e8c2d8bcfb63f623ab1a3d169656aa61b59ac5dcfc32daad3a0"
+    },
+    {
+      "path": "data/fetch/f3.txt",
+      "bytes": 6082,
+      "sha256": "866e55361cfd0d70d8ca3cc9d3c96bda680f2ae417cb19de3e69a2efdd942a34"
+    },
+    {
+      "path": "data/fetch/f4.txt",
+      "bytes": 182,
+      "sha256": "0462520cabf6308aaf8b650ebb4904fc924158bcf704b9a9c3f2216659150a34"
+    },
+    {
+      "path": "data/fetch/f4b.txt",
+      "bytes": 859,
+      "sha256": "159641a28f015168fb1b22dc0b3a50cd1f87757396f76ca4b8a675474f1421a2"
+    },
+    {
+      "path": "data/fetch/f5.txt",
+      "bytes": 6434,
+      "sha256": "58bb0c8a9798e7847ae1a681fd3835d26ddcccfcadd1e945f575a6121c75343b"
+    },
+    {
+      "path": "data/fetch/f6.txt",
+      "bytes": 266,
+      "sha256": "fa79dd14ef9aff64cf89e38f91d1ed2a406e9a5f8ef49a546c09df51a73066fc"
+    },
+    {
+      "path": "data/fetch/f6b.txt",
+      "bytes": 6614,
+      "sha256": "acb687e5898962e4971cde2b6e7dddc572cd87c3fbeff75c605c30056cdb476d"
+    },
+    {
+      "path": "data/fetch/n1.txt",
+      "bytes": 145,
+      "sha256": "91b92fd89b739b7f37430a6851a7566839c5c260dc695abed8b4e294544949b4"
+    },
+    {
+      "path": "data/fetch/n10.txt",
+      "bytes": 8063,
+      "sha256": "cf9de7bfb14673982a01a035b4d9369095224c2124efc4566a4e2a2377699a53"
+    },
+    {
+      "path": "data/fetch/n11.txt",
+      "bytes": 2309,
+      "sha256": "14c7ee2abbe412fcb8dda3b37f63c83a902455051ab8eff9da9d809588586dc4"
+    },
+    {
+      "path": "data/fetch/n2.txt",
+      "bytes": 195,
+      "sha256": "fe425dd290e9896503c86827d6e7884114be4007eb25b4af4c176c0b2b965ada"
+    },
+    {
+      "path": "data/fetch/n3.txt",
+      "bytes": 2586,
+      "sha256": "a443625e408400ebae6fed5c683e4cbada791d8a9ff766ff8093db66677e965a"
+    },
+    {
+      "path": "data/fetch/n4.txt",
+      "bytes": 288,
+      "sha256": "5eca16a579829b5b6edbd54c3f8d4b40c8d45e0d0e8216eb6544c94596e0e0d2"
+    },
+    {
+      "path": "data/fetch/n5.txt",
+      "bytes": 3197,
+      "sha256": "5501c41250ddd36443d99237bf8dca30a88229fb9511f8abc30bf5d1f41261e2"
+    },
+    {
+      "path": "data/fetch/n6.txt",
+      "bytes": 1973,
+      "sha256": "1cf46ad9642e2676685a4e361da648ae41604c4107f73c48b83e82f0644778c0"
+    },
+    {
+      "path": "data/fetch/n7.txt",
+      "bytes": 5928,
+      "sha256": "a3a763bf3ebd18a68bae747ff07e6e5109d6950eadc51b4b57b36876d951b060"
+    },
+    {
+      "path": "data/fetch/n8.txt",
+      "bytes": 4441,
+      "sha256": "30e6477f8a2fbb8b94b16e5dd079517b16aa5bf807d68a484961aeff1abfc707"
+    },
+    {
+      "path": "data/fetch/n9.txt",
+      "bytes": 7933,
+      "sha256": "40ddd838a19045e105b67dde2951070d717f513d834c47e913ba248714da62d4"
+    },
+    {
+      "path": "data/recent.txt",
+      "bytes": 24842,
+      "sha256": "d28997cb7d3e8ebbb111b38843d61a74809344091ce5bfb81359b2aa6a089ffc"
+    },
+    {
+      "path": "outbox/2026-12-14-archive.html",
+      "bytes": 110465,
+      "sha256": "5284aa0eba4b284ba01851019fb0a43f8a198b252ba9e6a3d49d3a1d8f7e8bd2"
+    },
+    {
+      "path": "outbox/2026-12-14-email.html",
+      "bytes": 11512,
+      "sha256": "5c9bd47cc502f2c6449f18caaab7c29dc2dff4622cbfa06e8a8e02998cca4f9d"
+    },
+    {
+      "path": "published/2026-12-14.html",
+      "bytes": 555,
+      "sha256": "76bd6e2fca5271e4f730db46d7578493ea4c6c54becde6de6293a0f8615f3c8c"
+    },
+    {
+      "path": "published/2026-12-14/ai.html",
+      "bytes": 44712,
+      "sha256": "b486d2c3dc1ed1f36d2e0318af476f5ef32b0dcbda2f0a1a37a81cb5e4285015"
+    },
+    {
+      "path": "published/2026-12-14/blockchain.html",
+      "bytes": 51890,
+      "sha256": "e69f9d437d9d7412fbd4f503dc8275cce6703355038e6957f65a1486e6ed8214"
+    },
+    {
+      "path": "published/2026-12-14/index.html",
+      "bytes": 24483,
+      "sha256": "9511086c1dcf31a211aebd28b2be23b6612a2763f9eb8c93cbcfac64fa4255e5"
+    },
+    {
+      "path": "published/2026-12-14/innovation.html",
+      "bytes": 55326,
+      "sha256": "c3a0104f4539531a58d1b8b4868dfc86a4c788a182f8ace499376169fea809c9"
+    },
+    {
+      "path": "published/glossary.html",
+      "bytes": 479740,
+      "sha256": "6f576107b5fe7eb149d424be1aea969db35bd333a096e2e7afea14a4cbe81127"
+    },
+    {
+      "path": "published/index.html",
+      "bytes": 792,
+      "sha256": "2699864ed07d71af3871b5052e1d3869a46315c6b2846785fdbb92f4ea4bef20"
+    },
+    {
+      "path": "published/latest.html",
+      "bytes": 555,
+      "sha256": "76bd6e2fca5271e4f730db46d7578493ea4c6c54becde6de6293a0f8615f3c8c"
+    },
+    {
+      "path": "published/topics/a7-network-stablecoin-sanctions-evasion.html",
+      "bytes": 1694,
+      "sha256": "21adceae54de7cd2f2be37d7997f52d7840d0a4c657a1b6c8e5898126b831cb2"
+    },
+    {
+      "path": "source/2026-12-14-report.txt",
+      "bytes": 40613,
+      "sha256": "09915de8733f87c8496cea3d9f8f24945442f7b009ad84a321b8e087d9611603"
+    },
+    {
+      "path": "source/2026-12-14-summary.txt",
+      "bytes": 3002,
+      "sha256": "af2ff367290566fdd5ac0717c55028deddef38e1289fd9e6831a3c6e68854380"
+    }
+  ]
+}

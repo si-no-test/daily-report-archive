@@ -1,0 +1,43 @@
+FINAL_URL: https://crypto.news/mesh-acquires-aurex-capital-stablecoins-pix-brazil/
+STATUS: ok
+CHARS: 6436
+---CONTENT---
+The payment rail for your crypto. One card. Every chain. No limits. Spend with Apple Pay or Google Pay in 180+ countries.
+Crypto payments infrastructure provider Mesh has acquired São Paulo-based Aurex Capital to connect stablecoins with the Brazilian real through Pix, Brazil’s instant payment system.
+Mesh acquires Aurex Capital to connect stablecoins with Brazil’s Pix payment network.
+Mesh Brasil has applied for central bank authorization to provide cryptocurrency services.
+Brazil recorded R$283 billion in crypto transactions in H1 2026, led by stablecoins.
+Stablecoins accounted for roughly 91% of Brazil’s reported crypto buy and sell volume.
+Pix processed nearly 80 billion transactions worth over R$35 trillion during 2025.
+In a Dec. 10 announcement , Mesh confirmed that the acquisition establishes Mesh Brasil, a local entity equipped with payment infrastructure connected to Pix. The companies did not disclose the financial terms of the transaction.
+Mesh Brasil has submitted an application to the Central Bank of Brazil for authorization to operate as a virtual asset service provider. The application covers intermediary, custody and brokerage services.
+As part of the acquisition, Aurex’s founding team will join Mesh to oversee the transition and maintain relationships with existing Brazilian customers and business partners.
+Visa partners with Mesh to enable crypto payments at 175 million merchants
+Mesh brings stablecoins closer to Pix
+Through Aurex’s technology, Mesh plans to offer services that allow customers to convert Brazilian reais into stablecoins and exchange digital currencies back into local currency using Pix.
+The Brazilian operation will support incoming international payments, remittances, merchant settlement and local currency swaps. Businesses will have access to Brazilian real liquidity and Mesh’s SmartFunding technology.
+Bam Azizi, CEO and co-founder of Mesh, said the acquisition builds on existing stablecoin usage and the widespread adoption of instant payments among Brazilian consumers.
+“Brazil is where crypto stopped being a trade and became a way to move money. Brazilians already hold stablecoins and pay with Pix. We’re making moving between the two as easy as sending a Pix. Every market is headed there, and Brazil is already living it,” Azizi said.
+Before the acquisition, Aurex operated a foreign exchange and international payments platform supporting multiple currencies, including the Brazilian real, U.S. dollar, euro, USDT and USDC.
+The company’s infrastructure connects customers with exchange rate quotations from a network of licensed banks, cryptocurrency exchanges and virtual asset service providers. Its existing payment process allows customers to fund international transfers through Pix using QR codes.
+Felipe Sabino, co-founder of Aurex, explained that the company was established to address operational difficulties within traditional foreign exchange services.
+“Aurex was founded to solve problems we know firsthand in foreign exchange: complex processes, limited integration and an experience that needed improvement. With Mesh, we’re connecting what we built in Brazil to global payments infrastructure,” Sabino said.
+Stablecoins dominate Brazil’s crypto market
+Brazil accounted for $252.5 billion in cryptocurrency activity during the 12 months ending June 30, 2026, securing first place in Chainalysis’ 2026 Global Crypto Adoption Index.
+Data from the blockchain analytics firm’s regional report showed that Brazil represented 43.7% of Latin America’s cryptocurrency economy, compared with 31.6% during the 2022 reporting period.
+Meanwhile, figures from Brazil’s federal tax authority, Receita Federal, cited by Mesh placed reported cryptocurrency transactions at a record R$283 billion during the first six months of 2026. Stablecoins accounted for roughly 91% of reported purchase and sale volume.
+Their growing popularity follows several years of expansion within Brazil’s digital asset market. In a July 2026 report , Receita Federal disclosed that stablecoins represented just 3.5% of reported trading volume in 2019.
+Between August 2019 and December 2025, Tether’s USDT accounted for 88.7% of declared stablecoin trading volume, followed by USDC at 7.1% and Brazilian Digital Token at 3.4%.
+Meanwhile, Pix processed nearly 80 billion transactions worth more than R$35 trillion during 2025, based on central bank figures cited in Mesh’s announcement.
+Brazil tightens crypto payment rules
+Mesh’s expansion into Brazil follows the introduction of new operating requirements for cryptocurrency businesses under central bank Resolutions 519, 520 and 521, which took effect in February 2026.
+The regulations established authorization procedures for virtual asset service providers and brought certain transactions involving foreign currency-backed stablecoins under the country’s foreign exchange framework.
+As crypto.news previously reported, the central bank introduced further cross-border payment restrictions through Resolution 561.
+The measure requires regulated electronic foreign exchange providers to settle transactions with overseas counterparties using conventional foreign exchange operations or nonresident Brazilian real accounts, excluding virtual assets from those specific settlements.
+Other cryptocurrency companies have pursued integrations with Brazil’s domestic payment infrastructure. Earlier this week, MetaMask introduced stablecoin payroll services in Brazil and the United States through a partnership with MoonPay.
+Brazilian customers receive a Pix key through which incoming payments are converted into MetaMask’s dollar-backed stablecoin, mUSD, with local provider Avenia handling currency conversion.
+Mesh expands its payment network
+The Aurex acquisition follows Mesh’s October partnership with Visa , designed to let customers spend cryptocurrency and stablecoin balances across more than 175 million merchant locations worldwide.
+Under the arrangement, Mesh handles transaction funding and currency conversion while merchants receive payments through Visa’s existing infrastructure.
+The company has since introduced Link Chat, an artificial intelligence-powered feature allowing users to fund accounts through natural language instructions. Its Mesh Alliance Program has grown to include more than 50 participating companies.
+Japan’s Ripple partner SBI Holdings sits on $111M paper loss on XRP treasury firm Evernorth

@@ -1,0 +1,16 @@
+[
+ {"name":"艾可飛","url":"https://www.equifax.com","intro":"美國三大信用評等機構之一，提供信用報告、評分與身分防詐服務。"},
+ {"name":"美國運通","url":"https://www.americanexpress.com","intro":"美國大型發卡與支付網路業者，以高端信用卡與商戶收單網路著稱。"},
+ {"name":"摩根大通","url":"https://www.jpmorganchase.com","intro":"美國資產規模最大的銀行集團，業務涵蓋消費金融、投資銀行與資產管理。"},
+ {"name":"富國銀行","url":"https://www.wellsfargo.com","intro":"美國大型商業銀行，以零售銀行與房貸業務為主。"},
+ {"name":"美國銀行","url":"https://www.bankofamerica.com","intro":"美國第二大銀行集團，經營消費金融、企業金融與財富管理。"},
+ {"name":"第一資本","url":"https://www.capitalone.com","intro":"美國大型信用卡發卡銀行，已收購Discover並擁有自有卡組織網路。"},
+ {"name":"OpenAI","url":"https://openai.com","intro":"美國AI研究與產品公司，ChatGPT與GPT系列模型的開發者。"},
+ {"name":"科威特國際銀行","url":"https://www.kib.com.kw","intro":"科威特伊斯蘭銀行，前身為1973年成立的科威特不動產銀行。"},
+ {"name":"泰達幣公司","url":"https://tether.to","intro":"全球市值最大美元穩定幣USDT的發行商。"},
+ {"name":"Strategy","url":"https://www.strategy.com","intro":"全球持有最多比特幣的上市公司，前身為MicroStrategy。"},
+ {"name":"香港金融管理局","url":"https://www.hkma.gov.hk","intro":"香港的中央銀行機構，負責貨幣穩定、銀行監理與穩定幣發行人發牌。"},
+ {"name":"Hargreaves Lansdown","url":"https://www.hl.co.uk","intro":"英國最大的散戶直投平台，提供股票、基金、ISA與退休金帳戶服務。"},
+ {"name":"貝恩策略顧問","url":"https://www.bain.com","intro":"國際管理顧問公司，提供企業策略與產業研究分析。"},
+ {"name":"歐洲中央銀行","url":"https://www.ecb.europa.eu","intro":"歐元區中央銀行，負責貨幣政策並主導數位歐元計畫。"}
+]

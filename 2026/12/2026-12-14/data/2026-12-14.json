@@ -1,0 +1,286 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T07:13:07+08:00",
+  "counts": {
+    "ai": 4,
+    "blockchain": 4,
+    "innovation": 5
+  },
+  "items": [
+    {
+      "theme": "innovation",
+      "title": "Equifax Finalizes $825 Million Mexican Credit Bureau Purchase",
+      "display_title": "艾可飛（Equifax）於12月7日完成以8.25億美元收購墨西哥信用局Círculo de Crédito，取得逾1,700家金融與零售客戶",
+      "source": "PYMNTS",
+      "source_tier": "T1",
+      "url": "https://www.pymnts.com/news/acquiring/2026/equifax-finalizes-825-million-mexican-credit-bureau-purchase/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.pymnts.com/news/acquiring/2026/equifax-finalizes-825-million-mexican-credit-bureau-purchase/",
+          "status": "ok",
+          "chars": 3021
+        }
+      ],
+      "date_evidence": "Sun, 13 Dec 2026 22:12:56 +0000",
+      "summary": "艾可飛完成以8.25億美元收購墨西哥信用局Círculo de Crédito，交易於12月7日生效。",
+      "core_fact": "美國三大信用評等機構之一的艾可飛（Equifax）於12月7日完成以8.25億美元收購墨西哥信用局Círculo de Crédito的交易，PYMNTS於12月13日報導。Círculo de Crédito是墨西哥成長最快、也是唯一同時經營消費者與企業信用局業務的機構，客戶涵蓋銀行、金融科技、純網銀、零售、微型金融與電信業者等逾1,700家；該公司總裁Juan Manuel Ruiz Palmieri續任，併入艾可飛國際事業單位。艾可飛執行長Mark Begor指出，墨西哥有近3,300萬人從事非正式就業，替代數據可負責任地擴大信用可及性。",
+      "deep_facts": [
+        "Círculo de Crédito為墨西哥唯一同時經營消費者與企業信用局業務者，客戶逾1,700家（銀行、金融科技、純網銀、零售、微型金融、電信）",
+        "艾可飛執行長Mark Begor指出墨西哥近3,300萬人從事非正式就業，替代數據可擴大信用可及性",
+        "Círculo de Crédito總裁Juan Manuel Ruiz Palmieri續任，併入艾可飛國際事業單位"
+      ]
+    },
+    {
+      "theme": "innovation",
+      "title": "Indian FinTech Navi Aims to Rise $323 Million With IPO",
+      "display_title": "Navi於12月10日送件申請首次公開發行，擬募資至多3.237億美元並撥1.298億美元增資旗下放款子公司",
+      "source": "PYMNTS",
+      "source_tier": "T1",
+      "url": "https://www.pymnts.com/news/investment-tracker/ipo/2026/indian-fintech-navi-aims-to-rise-323-million-with-ipo/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.pymnts.com/news/investment-tracker/ipo/2026/indian-fintech-navi-aims-to-rise-323-million-with-ipo/",
+          "status": "ok",
+          "chars": 2748
+        }
+      ],
+      "date_evidence": "Sun, 13 Dec 2026 22:31:06 +0000",
+      "summary": "印度金融科技Navi申請IPO擬募資至多3.237億美元。",
+      "core_fact": "路透於12月11日引述前一天送出的公開說明書草案報導，由Flipkart共同創辦人Sachin Bansal於2018年創立的印度金融科技公司Navi申請IPO，擬募資至多3.237億美元，其中120億盧比（約1.298億美元）將投入子公司Navi Finserv強化資本，其餘用於償債、獲客與品牌推廣，PYMNTS於12月13日整理報導。Navi業務涵蓋UPI數位支付、放款、共同基金與健康保險，先前已獲Prosus等投資人各1億美元挹注，8月傳出目標估值約20億美元。",
+      "deep_facts": [
+        "募資中120億盧比（約1.298億美元）將增資子公司Navi Finserv",
+        "Navi曾於2022年9月取得IPO核准後暫緩，8月傳出目標估值約20億美元",
+        "同業PhonePe處理UPI近半交易量，預計2027年2月上市、募資約10億美元"
+      ]
+    },
+    {
+      "theme": "innovation",
+      "title": "Piermont Bank's Wenni Wu on Fintechs, Bank Charters, and the Future of Partnerships",
+      "display_title": "皮爾蒙特銀行（Piermont Bank）於12月10日經Finovate專訪指出今年銀行新設核准件數倍增，合作銀行定位轉向監理基礎設施供應商",
+      "source": "Finovate",
+      "source_tier": "T2",
+      "url": "https://finovate.com/piermont-banks-wenni-wu-on-fintechs-bank-charters-and-the-future-of-partnerships/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [],
+      "date_evidence": "Thu, 10 Dec 2026 22:54:50 +0000",
+      "summary": "Piermont Bank高層談金融科技申照潮與銀行合作模式，新設銀行核准件數倍增。",
+      "core_fact": "Finovate於12月10日刊出對紐約數位商業銀行皮爾蒙特銀行（Piermont Bank）成長長Wenni Wu的專訪，指出2026年尋求銀行執照的金融科技數量大增，新設銀行核准件數是去年的兩倍，有條件核准的國家信託銀行執照也大幅增加，主要由數位資產與金融科技申請者帶動。皮爾蒙特銀行由Wendy Cai-Lee於2019年創立，截至2026年9月30日總資產逾5.05億美元，Wu負責嵌入式金融、計畫管理與整體存款策略。",
+      "deep_facts": []
+    },
+    {
+      "theme": "innovation",
+      "title": "Hargreaves Lansdown Data Breach: National Insurance Numbers and Account Details Exposed",
+      "display_title": "Hargreaves Lansdown於12月9日通知部分客戶遭網攻外洩國民保險號碼與持倉餘額，平台服務逾200萬名投資人",
+      "source": "Crowdfund Insider",
+      "source_tier": "T2",
+      "url": "https://www.crowdfundinsider.com/2026/12/328786-hargreaves-lansdown-data-breach-national-insurance-numbers-and-account-details-exposed-in-cyberattack-on-uk-investment-platform/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [],
+      "date_evidence": "Sun, 13 Dec 2026 06:22:06 +0000",
+      "summary": "英國最大散戶投資平台Hargreaves Lansdown遭網攻外洩部分客戶個資與持倉餘額。",
+      "core_fact": "英國最大的散戶直投平台Hargreaves Lansdown證實遭網路攻擊，未經授權者取得部分客戶的姓名、出生日期、國民保險號碼、聯絡資料與持倉餘額等帳戶資訊，該公司於12月9日通知受影響客戶，Crowdfund Insider於12月13日報導。平台服務逾200萬名投資人，管理資產約1,700億至逾2,000億英鎊；公司表示客戶資金與投資安全、銀行帳戶與密碼未外洩，並已通報英國資訊專員辦公室，提供免費信用與身分監控服務。",
+      "deep_facts": []
+    },
+    {
+      "theme": "innovation",
+      "title": "Amex weighs in on rate cap",
+      "display_title": "美國運通（American Express）於12月10日由執行長表態信用卡利率若設10%上限將不可行，卡業定價監理角力升溫",
+      "source": "Payments Dive",
+      "source_tier": "T2",
+      "url": "https://www.paymentsdive.com/news/amex-weighs-in-on-rate-cap/876977/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [],
+      "date_evidence": "Thu, 10 Dec 2026 11:21:00 -0500",
+      "summary": "美國運通執行長表示信用卡利率上限若訂10%不可行。",
+      "core_fact": "Payments Dive於12月10日報導，美國運通（American Express）執行長針對美國討論中的信用卡利率上限表示，辯論結果取決於任何上限提案的具體設計，但若將上限訂在10%則「不可行」。這是美國大型發卡機構最高層級對利率上限議題的公開回應，時間點落在年底政策討論升溫之際，也反映發卡業者已開始為可能的定價管制預作表態。",
+      "deep_facts": []
+    },
+    {
+      "theme": "ai",
+      "title": "Kuwait International Bank Gets Central Bank Approval for AI Deployment",
+      "display_title": "科威特國際銀行（Kuwait International Bank）於12月13日經報導獲科威特央行核准部署Microsoft 365 Copilot等三項微軟生成式AI方案",
+      "source": "Crowdfund Insider",
+      "source_tier": "T2",
+      "url": "https://www.crowdfundinsider.com/2026/12/329553-kuwait-international-bank-gets-central-bank-approval-for-ai-deployment/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.crowdfundinsider.com/2026/12/329553-kuwait-international-bank-gets-central-bank-approval-for-ai-deployment/",
+          "status": "ok",
+          "chars": 5895
+        }
+      ],
+      "date_evidence": "Sun, 13 Dec 2026 20:19:59 +0000",
+      "summary": "科威特國際銀行獲央行核准部署三項微軟AI方案。",
+      "core_fact": "Crowdfund Insider於12月13日報導，伊斯蘭銀行科威特國際銀行（KIB）獲科威特中央銀行核准，在微軟Azure雲端上部署Microsoft 365 Copilot、Microsoft 365 Copilot Chat與Microsoft Foundry三項AI方案。Copilot將整合進Outlook、Word、Excel、PowerPoint與Teams，協助員工撰寫摘要文件、分析資料與準備報告；Foundry則提供受控環境開發、測試與管理行內自有AI應用。該行成立於1973年、2007年轉型為伊斯蘭銀行，數位創新與資料智能部總經理Mohamed El-Shareef表示，這是從探索AI走向系統化整合的重要里程碑。",
+      "deep_facts": [
+        "核准範圍為Microsoft 365 Copilot、Copilot Chat與Microsoft Foundry，部署於Azure",
+        "部署前已建立涵蓋資料保護、資安與負責任使用的AI治理框架以符合央行要求",
+        "Foundry將作為行內AI工廠，開發文件密集流程自動化、交易處理加速與法遵風控應用"
+      ]
+    },
+    {
+      "theme": "ai",
+      "title": "How JPMorgan, Wells Fargo and others prioritize cyber defenses",
+      "display_title": "摩根大通（JPMorgan Chase）等美國大型銀行於12月10日經報導表明資安預算「不設上限」，富國銀行、美國銀行與第一資本同步加碼AI攻防",
+      "source": "Banking Dive",
+      "source_tier": "T2",
+      "url": "https://www.bankingdive.com/news/jpmorgan-wells-fargo-bofa-capital-one-cyber-defenses-spending-ai/877049/",
+      "deep_dived": true,
+      "degraded": true,
+      "fetch_log": [
+        {
+          "url": "https://www.bankingdive.com/news/jpmorgan-wells-fargo-bofa-capital-one-cyber-defenses-spending-ai/877049/",
+          "status": "fail",
+          "chars": 0
+        },
+        {
+          "url": "https://www.americanbanker.com/news/big-banks-vow-unconstrained-spending-on-cybersecurity",
+          "status": "fail",
+          "chars": 638
+        }
+      ],
+      "date_evidence": "Fri, 11 Dec 2026 08:32:09 -0500",
+      "summary": "美國大型銀行主管談資安優先順序，形容預算不受限制。",
+      "core_fact": "Banking Dive於12月11日報導摩根大通、富國銀行、美國銀行與第一資本等美國四大銀行主管談資安優先順序，一位主管形容資安預算「不受限制」，另一位以「競賽」形容當前攻防態勢，至少一家大行希望塑造「永不停機」的形象。相關報導並指出，富國銀行執行長Charlie Scharf表示各項預算都在追求效率，唯獨資安的問題是還能再多投入多少；美國銀行預期資安相關成本將在未來數季維持高檔，執行長Brian Moynihan提到後量子密碼威脅比原先預期的時程更近。",
+      "deep_facts": []
+    },
+    {
+      "theme": "ai",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "display_title": "OpenAI於12月12日經報導11月多數營收目標未達標，企業產品營收低於目標42%、年化營收約500億美元",
+      "source": "TechCrunch",
+      "source_tier": "T2",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [],
+      "date_evidence": "Sat, 12 Dec 2026 17:27:55 +0000",
+      "summary": "OpenAI 11月多數營收目標未達標。",
+      "core_fact": "TechCrunch於12月12日引述《華爾街日報》報導，OpenAI在11月未能達成多數營收目標，夏季至初秋後成長明顯放緩：企業產品營收低於目標42%，消費者訂閱亦未達標，對大型廣告主的營收拓展也不順。企業客戶營收月增僅1%、消費者業務月增6%，GitHub、Jane Street與OpenRouter等主要客戶支出明顯下滑；先前報導指出其11月底年化營收約500億美元，成長已停滯數月。",
+      "deep_facts": []
+    },
+    {
+      "theme": "ai",
+      "title": "AI 單價腰斬、用量卻暴增 4.5 倍！企業深陷算力「成本反彈」，分層路由成省錢關鍵",
+      "display_title": "貝恩策略顧問（Bain & Company）於12月13日經TechNews報導指出每百萬Token成本一年下降約50%、企業用量卻暴增4.5倍",
+      "source": "TechNews",
+      "source_tier": "T2",
+      "url": "https://finance.technews.tw/2026/12/13/ai-cost-myth/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [],
+      "date_evidence": "Sun, 13 Dec 2026 14:45:52 +0000",
+      "summary": "貝恩分析每百萬Token成本下降約50%但用量增4.5倍。",
+      "core_fact": "TechNews於12月13日報導，貝恩策略顧問引用富國銀行數據的分析顯示，2024年12月至2025年12月間，每百萬Token平均成本下降約50%，但同期企業消耗的Token總量暴增約4.5倍，使整體AI支出不減反增。報導指出，工作已由單次問答轉向需要多輪規劃、自我驗證與重試的代理式流程，單一請求可能觸發多次模型呼叫；Gartner並預測2027年企業使用小型任務專屬模型的頻率將是一般大型語言模型的三倍以上。",
+      "deep_facts": []
+    },
+    {
+      "theme": "blockchain",
+      "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether's USDT in $10 billion scheme: FT",
+      "display_title": "A7於12月13日經英國《金融時報》揭露在2025年六個月內經手逾100億美元泰達幣（USDT）協助俄國企業規避制裁",
+      "source": "The Block",
+      "source_tier": "T1",
+      "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+          "status": "ok",
+          "chars": 6237
+        }
+      ],
+      "date_evidence": "Sun, 13 Dec 2026 17:01:42 +0000",
+      "summary": "FT揭露俄國支付公司A7半年經手逾100億美元USDT規避制裁。",
+      "core_fact": "The Block於12月13日引述英國《金融時報》分析外洩文件報導，由俄國政府支持、國防工業銀行Promsvyazbank共同持有的莫斯科支付公司A7，透過169個加密錢包累計收取108億美元USDT，其中2025年六個月內達104億美元，2025年7月單月流量逾28億美元。A7向俄國及香港賣家買入USDT（先經吉爾吉斯中轉），再轉售給遭西方制裁、無法使用國際銀行體系的俄企支付進口貨款；最大來源為歸屬香港HashKey與HTX的錢包，各約11.3億與10.5億美元。泰達幣公司僅凍結其中6個錢包。",
+      "deep_facts": [
+        "FT辨識出A7控制的169個錢包，累計收取108億美元USDT，2025年7月單月逾28億美元",
+        "最大來源為歸屬HashKey（11.3億美元）與HTX（10.5億美元）的錢包；泰達幣公司僅凍結其中6個錢包",
+        "單一A7群組約10週記錄3,610億盧布現金轉入Promsvyazbank帳戶；泰達幣公司稱累計凍結逾72億美元非法資產"
+      ]
+    },
+    {
+      "theme": "blockchain",
+      "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+      "display_title": "Mesh於12月10日宣布收購巴西外匯與穩定幣平台Aurex Capital成立Mesh Brasil，串接處理年逾800億筆交易的Pix即時支付",
+      "source": "crypto.news",
+      "source_tier": "T2",
+      "url": "https://crypto.news/mesh-acquires-aurex-capital-stablecoins-pix-brazil/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network",
+          "status": "fail",
+          "chars": 67
+        },
+        {
+          "url": "https://crypto.news/mesh-acquires-aurex-capital-stablecoins-pix-brazil/",
+          "status": "ok",
+          "chars": 6436
+        }
+      ],
+      "date_evidence": "Fri, 11 Dec 2026 21:32:38 +0000",
+      "summary": "Mesh收購巴西Aurex Capital串接Pix與穩定幣。",
+      "core_fact": "美國加密支付基礎設施業者Mesh於12月10日宣布收購聖保羅外匯與國際支付平台Aurex Capital，成立在地公司Mesh Brasil，交易金額未揭露，crypto.news報導。Mesh Brasil已向巴西央行申請虛擬資產服務商執照，涵蓋中介、保管與經紀業務。根據巴西稅務機關數據，2026年上半年巴西申報加密交易額創2,830億里爾新高，其中穩定幣約占買賣量91%；Pix在2025年處理近800億筆、逾35兆里爾交易。Mesh執行長Bam Azizi表示，巴西人已持有穩定幣並使用Pix，目標是讓兩者互換像發送Pix一樣簡單。",
+      "deep_facts": [
+        "Mesh Brasil已向巴西央行申請虛擬資產服務商執照，涵蓋中介、保管與經紀",
+        "巴西2026上半年申報加密交易額2,830億里爾，穩定幣占買賣量約91%；Pix 2025年處理近800億筆",
+        "巴西央行第561號決議限制受監理電子外匯業者以虛擬資產與境外對手結算"
+      ]
+    },
+    {
+      "theme": "blockchain",
+      "title": "Saylor hints at another bitcoin buy as Strategy's STRC buybacks top $2 billion this quarter",
+      "display_title": "Strategy於12月13日經The Block統計本季前67天買回20.2億美元STRC特別股，同期購買比特幣僅3.783億美元",
+      "source": "The Block",
+      "source_tier": "T1",
+      "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [],
+      "date_evidence": "Sun, 13 Dec 2026 19:49:19 +0000",
+      "summary": "Strategy本季買回STRC特別股逾20億美元，購幣僅3.783億美元。",
+      "core_fact": "The Block於12月13日分析Strategy向美國證券交易委員會提交的週報，10月1日至12月6日共支出20.2億美元買回約2,050萬股浮動利率永續特別股Stretch（STRC），同期僅以3.783億美元購買比特幣；截至12月6日當週，該公司出售普通股募得3.197億美元，其中2.927億美元用於買回STRC，僅2,410萬美元（7.5%）購入500枚比特幣，持幣增至853,000枚。其持幣平均成本約75,409美元、總成本約643.2億美元，以週日價格計算帳面價值約408億美元。",
+      "deep_facts": []
+    },
+    {
+      "theme": "blockchain",
+      "title": "Hong Kong Quantum Warning Leads to Post-Quantum AI Push Across Seven Blockchains",
+      "display_title": "香港金融管理局（HKMA）於12月13日經報導示警加密防線遭侵蝕恐衝擊金融服務，持續推動銀行於2030年前完成後量子密碼遷移",
+      "source": "Crowdfund Insider",
+      "source_tier": "T2",
+      "url": "https://www.crowdfundinsider.com/2026/12/329055-hong-kong-quantum-warning-leads-to-post-quantum-ai-push-across-seven-blockchains/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [],
+      "date_evidence": "Sun, 13 Dec 2026 16:11:14 +0000",
+      "summary": "香港金管局示警加密防線並推動2030年前後量子遷移。",
+      "core_fact": "Crowdfund Insider於12月13日報導，香港金融管理局近期提醒銀行與金融機構，現行密碼防護若遭侵蝕將可能中斷關鍵金融服務並動搖大眾信心，雖現行加密協定仍安全，機構須加速遷移至後量子密碼；金管局已於7月發布整備白皮書與業界準備度指數，承諾引導本地銀行在2030年前全面符合後量子要求。同時DeFi Llama量子準備度追蹤顯示，Stellar、NEAR、Sui、Bittensor、Algorand、Starknet與Arc共七條公鏈已提供可選用的抗量子保護，另有以太坊、XRPL等六條網路在測試網試行。",
+      "deep_facts": []
+    }
+  ],
+  "search_log": {
+    "fixed_rss_sources": 17,
+    "site_search_A": 10,
+    "topic_query_B": 5,
+    "rss_fail_site_C": 4,
+    "regional_supplement": 6,
+    "rss_failed_feeds": [
+      "CoinDesk",
+      "Finextra",
+      "Fintech Futures",
+      "Fintech Nexus"
+    ],
+    "note": "A/B/C 搜尋結果多為審計窗外舊文，未採用；補充地區搜尋（台灣、香港、日本、韓國、新加坡、中國）無審計窗內合格條目"
+  }
+}

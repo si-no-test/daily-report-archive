@@ -1,0 +1,32 @@
+FINAL_URL: https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059
+STATUS: ok
+CHARS: 6237
+---CONTENT---
+Sanctioned Russian firm A7 swapped Moscow cash for Tether's USDT in $10 billion scheme: FT
+Leaked files obtained by the Financial Times show Moscow payments firm A7 bought USDT from sellers in Russia and Hong Kong and resold it to Russian companies cut off by Western sanctions.
+Regulation • December 13, 2026, 12:01PM EST
+UPDATED: December 13, 2026, 1:09PM EST
+Kremlin-backed Russian payments firm A7 took in more than $10 billion in USDT over six months in 2025, according to a Financial Times analysis of leaked company files.
+Wallets tied to crypto exchanges HashKey and HTX supplied about $2.2 billion to A7, making them its largest sources.
+Tether froze six of the 169 A7-controlled wallets the FT identified, in August and November 2025.
+A7, a Moscow-based payments company backed by the Russian government, moved more than $10 billion of Tether's stablecoin USDT Tether (USDT) through its wallets in six months of 2025 to help Russian businesses pay for imports despite Western sanctions, the Financial Times reported early Sunday.
+The FT said it identified 169 crypto wallets controlled by A7 by scouring hundreds of thousands of leaked company files, then traced their activity on the blockchain. Those wallets took in $10.8 billion in USDT in total, including $10.4 billion over six months in 2025, according to the FT. Monthly flows peaked in July 2025 at more than $2.8 billion.
+Tether can freeze its stablecoin tokens held in any wallet, stopping the holder from moving them, and the leaked files show that A7 worried about the risk of tainted tokens getting its other wallets blocked. One A7 crypto staffer joked that the company had to use only "the purest Hong Kong tether," the FT reported.
+A7 bought USDT from two major sources: local Russian suppliers, who sometimes struggled to meet demand, and firms in Hong Kong, though it first routed funds through Kyrgyzstan. A7 then resold the USDT to Russian companies cut off from international banking, which used the tokens to pay for imports, according to the FT.
+The largest single sources of USDT for A7 were wallets that crypto analytics firms attribute to Hong Kong exchange HashKey and Seychelles-registered HTX, according to the FT. The HashKey wallet sent $1.13 billion between February and August 2025, and the HTX wallet sent $1.05 billion between January and November 2025. HTX told the FT it rejects any suggestion it knowingly helped A7 and is challenging the sanctions the U.K. and the EU imposed on it, while HashKey, which operates Hong Kong's largest licensed crypto exchange , said it never onboarded A7 or its affiliates.
+The U.K. sanctioned Huobi Global, HTX's operator, in May for allegedly providing financial services to A7, The Block reported at the time. An HTX spokesperson told The Block then that regulatory compliance was its "absolute top priority."
+A7's clients reportedly ranged from major exporters and buyers of war-related goods to small consumer businesses. About $2.2 billion went to nine large clients the files don't name, including one wallet that received $575 million over two months. A7 also sold about $2.1 billion of USDT to people who had first bought or received A7A5 (A7A5) , the company's ruble-pegged token.
+A7 also reportedly ran a cash business. Customers brought stacks of cash to two skyscrapers in Moscow's financial district, where A7 traded USDT for cash in partnership with Grinex, a crypto exchange sanctioned by the U.S. Over about 10 weeks, one A7 chat group logged 361 billion rubles, about $4.3 billion, in cash that was then moved to an account at Promsvyazbank, the state defense-industry bank that co-owns A7.
+The chats also describe couriers carrying suitcases of rubles, the largest worth 5 billion rubles (about $49 million), and an A7 associate who received $1.2 billion in U.S. banknotes in August 2025 alone, the FT reported. A7's expense logs, obtained by the FT, list 48 purchases of bags, rucksacks and suitcases between March 2024 and August 2025.
+Tether froze six of the 169 A7 wallets in August and November 2025, according to the FT. In a statement to The Block, Tether said it froze A7 wallets in August 2025, the same month the U.S. first sanctioned the company, and that it freezes wallets in line with OFAC's sanctions list. Tether said it does not comment on specific wallets or investigations and has frozen more than $7.2 billion tied to illicit activity to date, up from the more than $4.4 billion it reported in April .
+"The FT's own reporting shows why USDT is a risky choice for a sanctioned network," Tether said, adding that the FT could trace A7's flows because USDT transactions are recorded on a public ledger, unlike the billions A7 moved in physical cash and through the banking system.
+Earlier, in March 2025, Tether helped U.S. authorities freeze about $23 million tied to Garantex as part of an international takedown of the exchange.
+Tom Robinson, co-founder of blockchain analytics firm Elliptic, told the FT that USDT was moving through A7 faster than through any other sanctions evasion scheme the firm had seen. Elliptic reported in September 2025 that wallets it tied to A7 had received $8 billion in stablecoins over 18 months, based on an earlier leak of the company's files.
+The U.S. Treasury Department sanctioned A7 and two affiliates in August 2025, along with Grinex and Old Vector, the Kyrgyz company that issues A7A5. On Oct. 1, Treasury designated the wider A7 Network a significant transnational criminal organization, and the Financial Crimes Enforcement Network proposed barring U.S. financial institutions from transfers involving the network's foreign agents. FinCEN said those agents processed more than $17 billion between January 2025 and June 2026.
+The leaked files run through late August 2025. The FT said A7 largely stopped using the wallets later that year, after U.S. sanctions and a hack of the company, but that A7 still runs and advertises a USDT business.
+A7 did not respond to the FT's request for comment.
+Updated at 1:00 p.m. ET to include Tether's comments.
+ASSETS MENTIONED IN THIS ARTICLE
+Tether USDT -0.01% A7A5 +0.68%
+Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment
+Dec 08, 2026, 9:42AM EST Business

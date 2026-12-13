@@ -1,0 +1,6 @@
+FINAL_URL: https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says
+STATUS: fail
+CHARS: 65
+NOTE: 正文過短（<1500 字元），可能是殼頁/摘要頁
+---CONTENT---
+Anthropic warns it may be unable to stop AI from deploying itself

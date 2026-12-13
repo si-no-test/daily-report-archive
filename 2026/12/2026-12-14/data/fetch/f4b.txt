@@ -1,0 +1,9 @@
+FINAL_URL: https://www.americanbanker.com/news/big-banks-vow-unconstrained-spending-on-cybersecurity
+STATUS: fail
+CHARS: 638
+NOTE: 正文過短（<1500 字元），可能是殼頁/摘要頁
+---CONTENT---
+Supporting data : JPMorganChase CFO Jeremy Barnum said the bank spends well over $800 million per year on cybersecurity.
+Expert quote : “When we go into the budgeting process … the conversation is always tough, tough, tough, drive efficiency. When it comes to the cyber conversation, it’s ‘How much can we spend?’” —Charlie Scharf, CEO of Wells Fargo
+How much are banks willing to spend to fend off AI-powered cyberattacks? Whatever it takes.
+Nathan Place is a national reporter at American Banker. A native of New York City, he has worked for more than a decade in both print and video journalism. He got his start in Beijing, where he …
