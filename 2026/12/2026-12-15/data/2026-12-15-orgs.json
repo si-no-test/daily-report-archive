@@ -1,0 +1,67 @@
+[
+ {
+  "name": "Monzo",
+  "url": "https://monzo.com",
+  "intro": "英國數位銀行，提供帳戶、儲蓄、投資與退休金服務，已拓展至愛爾蘭與西班牙。"
+ },
+ {
+  "name": "Revolut",
+  "url": "https://www.revolut.com",
+  "intro": "英國金融科技公司與數位銀行，提供多幣別帳戶、支付與投資服務。"
+ },
+ {
+  "name": "Atlanticus",
+  "url": "https://www.atlanticus.com",
+  "intro": "美國亞特蘭大的消費金融科技業者，提供信用卡等信貸產品服務信用條件較弱的族群。"
+ },
+ {
+  "name": "桑坦德銀行",
+  "url": "https://www.santander.com",
+  "intro": "西班牙大型跨國銀行集團，業務遍及歐洲與美洲，旗下有數位消費金融平台Openbank。"
+ },
+ {
+  "name": "亞馬遜",
+  "url": "https://www.amazon.com",
+  "intro": "全球最大電商與雲端服務公司之一。"
+ },
+ {
+  "name": "Perplexity",
+  "url": "https://www.perplexity.ai",
+  "intro": "美國AI公司，從AI問答搜尋引擎轉型提供企業工作代理服務。"
+ },
+ {
+  "name": "輝達",
+  "url": "https://www.nvidia.com",
+  "intro": "全球主要AI晶片（GPU）供應商，AI運算基礎設施核心廠商。"
+ },
+ {
+  "name": "谷歌",
+  "url": "https://www.google.com",
+  "intro": "Alphabet旗下科技公司，提供搜尋、Gemini AI與Google Pay等服務。"
+ },
+ {
+  "name": "OpenAI",
+  "url": "https://openai.com",
+  "intro": "美國AI研究公司，ChatGPT與GPT系列模型的開發者。"
+ },
+ {
+  "name": "美國通貨監理局",
+  "url": "https://www.occ.gov",
+  "intro": "美國財政部轄下負責核發國家銀行執照與監理國家銀行的機關，簡稱OCC。"
+ },
+ {
+  "name": "SBI控股",
+  "url": "https://www.sbigroup.co.jp",
+  "intro": "日本大型金融集團，業務涵蓋證券、銀行與加密資產，積極布局穩定幣。"
+ },
+ {
+  "name": "Kraken",
+  "url": "https://www.kraken.com",
+  "intro": "美國大型加密貨幣交易所，提供現貨、衍生品與借貸等服務。"
+ },
+ {
+  "name": "美國聯邦貿易委員會",
+  "url": "https://www.ftc.gov",
+  "intro": "美國負責消費者保護與反壟斷執法的聯邦機關，簡稱FTC。"
+ }
+]

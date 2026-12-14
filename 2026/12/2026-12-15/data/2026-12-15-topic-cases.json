@@ -1,0 +1,32 @@
+[
+ {
+  "title": "- **Monzo（Monzo Bank）**於12月14日宣布完成近5億美元募資，估值升至94億美元",
+  "summary": "Monzo完成近5億美元募資、估值94億美元，加速歐陸擴張並擴大投資、退休金等產品。",
+  "theme": "innovation"
+ },
+ {
+  "title": "- **Atlanticus控股（Atlanticus Holdings）**於12月14日宣布以全股票交易收購國家特許銀行Axiom Bank，後者9月底帳面價值8,720萬美元",
+  "summary": "Atlanticus以全股票收購國家特許銀行Axiom Bank，待OCC與聯準會核准，金融科技以併購取得銀行執照。",
+  "theme": "innovation"
+ },
+ {
+  "title": "- **Perplexity**於12月14日宣布完成估值350億美元的新一輪募資，營收年增4.5倍",
+  "summary": "Perplexity估值350億美元，營收年增4.5倍，企業占48%，轉型為企業工作代理。",
+  "theme": "ai"
+ },
+ {
+  "title": "- **谷歌（Google）**於12月14日推出消費版Gemini代理，可透過通用商務協定（UCP）代用戶下單並首波上線四個市場",
+  "summary": "谷歌推出消費版Gemini代理，可透過UCP代下單、代打電話預約，首波上線美加澳韓。",
+  "theme": "ai"
+ },
+ {
+  "title": "- **美國通貨監理局（OCC）**於12月14日開放支付型穩定幣發行執照與豁免申請窗口，距GENIUS法案2027年1月18日生效僅數週",
+  "summary": "OCC開放支付型穩定幣執照與豁免申請窗口，GENIUS法案2027年1月18日生效。",
+  "theme": "blockchain"
+ },
+ {
+  "title": "- **南韓K銀行（Kbank）**於12月14日經報導與日本SBI控股（SBI Holdings）簽署合作備忘錄，研究以日圓穩定幣JPYSC建置韓日匯款系統",
+  "summary": "南韓Kbank與日本SBI簽署MOU，以日圓穩定幣JPYSC與Swap Pool建置韓日匯款。",
+  "theme": "blockchain"
+ }
+]

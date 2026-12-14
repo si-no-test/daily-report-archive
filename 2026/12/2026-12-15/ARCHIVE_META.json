@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-15",
+  "archived_at": "2026-12-14T23:12:51Z",
+  "source_repo": "si-no-test/financial-daily-report",
+  "source_commit": "d8c1217e7482215793387cb55ea18c00d1f94750",
+  "archive_repo": "si-no-test/daily-report-archive",
+  "mode": "PROD",
+  "test_mode": false,
+  "file_count": 23,
+  "total_bytes": 889050,
+  "files": [
+    {
+      "path": "data/2026-12-15-candidates.txt",
+      "bytes": 53415,
+      "sha256": "2bf9b16efd1c94bf7772d2feca5d8b9bbe866064997841030aa9ffe997fc237e"
+    },
+    {
+      "path": "data/2026-12-15-glossary.json",
+      "bytes": 2340,
+      "sha256": "720da6ff73fb676edd2279e8d31dfca47cec628710a9f24f0699157df13498af"
+    },
+    {
+      "path": "data/2026-12-15-manifest.txt",
+      "bytes": 3460,
+      "sha256": "90e1ff921b70051431129d56074e7c4036c9a239885b8696f5b43c7b51cb0e66"
+    },
+    {
+      "path": "data/2026-12-15-orgs.json",
+      "bytes": 2163,
+      "sha256": "9a88acf58781ed085975ba7e449e327f87e729777abee41cac759d776d024f31"
+    },
+    {
+      "path": "data/2026-12-15-topic-cases.json",
+      "bytes": 1812,
+      "sha256": "a60e688a89149ff8472be7050562aab2d5e7d35c185e4daecbb3c57a24c5aa46"
+    },
+    {
+      "path": "data/2026-12-15-topic-decisions.json",
+      "bytes": 2449,
+      "sha256": "f58a39c161b38061515d7541ff052a3a78ae7c2e9a65a81d15658ad9173e63be"
+    },
+    {
+      "path": "data/2026-12-15.json",
+      "bytes": 17007,
+      "sha256": "07696f182a9baf4ed09b31c87f4083b70c7e82da2bd919e192a793e7f9df793d"
+    },
+    {
+      "path": "outbox/2026-12-15-archive.html",
+      "bytes": 97891,
+      "sha256": "933028bd2263f23e501049f63b95f2138fb4a629a5aee0ddfb95ea8af00a59e0"
+    },
+    {
+      "path": "outbox/2026-12-15-email.html",
+      "bytes": 11395,
+      "sha256": "aa5157ae299af46521442127bda7ffaa28f8d656be3a0fc8e6d80c3f87f0c9ca"
+    },
+    {
+      "path": "published/2026-12-15.html",
+      "bytes": 555,
+      "sha256": "6ff650a70dcd1e4f7762e70f3db348cb2c491a91699039eec7391b52e571b95c"
+    },
+    {
+      "path": "published/2026-12-15/ai.html",
+      "bytes": 35942,
+      "sha256": "5997290debeeee9dfb879611d4b6cbb90335f8e7b70391ac3723c45d9bbf4d62"
+    },
+    {
+      "path": "published/2026-12-15/blockchain.html",
+      "bytes": 44055,
+      "sha256": "0077409785e21472df4e77f247188aebe3f00000e2d0082d4cdba6fce5207271"
+    },
+    {
+      "path": "published/2026-12-15/index.html",
+      "bytes": 22699,
+      "sha256": "9699d58781c3cc236f35df7aac5cf78d793b1cb364c8b33abfea9c0997082090"
+    },
+    {
+      "path": "published/2026-12-15/innovation.html",
+      "bytes": 52170,
+      "sha256": "1e64652b93f3b2bd1e5df887958562b42f984217af27a4565522250b9eeb9c91"
+    },
+    {
+      "path": "published/glossary.html",
+      "bytes": 484644,
+      "sha256": "f75f76eedcd25fd7b25f4aeb5d88d204821b7cc6f0602062eed4704f8595a177"
+    },
+    {
+      "path": "published/index.html",
+      "bytes": 792,
+      "sha256": "f72b979481d34fb4075a1d23068d4678c8b8b409fa5e6243b193c2d7b867cf45"
+    },
+    {
+      "path": "published/latest.html",
+      "bytes": 555,
+      "sha256": "6ff650a70dcd1e4f7762e70f3db348cb2c491a91699039eec7391b52e571b95c"
+    },
+    {
+      "path": "published/topics/atlanticus-axiom-bank-acquisition.html",
+      "bytes": 1477,
+      "sha256": "75c63f150da21260a41586a9401cb06ceac91e130911ee31aea25d27a429defc"
+    },
+    {
+      "path": "published/topics/google-gemini-agentic-commerce-rollout.html",
+      "bytes": 3154,
+      "sha256": "802add6ad96dbe2edf754659b40ce79777029c33d30f1f9e851c89a3fc0fcb45"
+    },
+    {
+      "path": "published/topics/kbank-sbi-stablecoin-remittance.html",
+      "bytes": 1531,
+      "sha256": "2077d6e22a2993874b46c693ecf30c3ef383b20a013e765c465fc7a492378e9a"
+    },
+    {
+      "path": "published/topics/us-genius-act-stablecoin-rules.html",
+      "bytes": 13059,
+      "sha256": "cb21381278417e18bd5efe6b47699afed7754c98dc197fffcb3d2d2bb6967476"
+    },
+    {
+      "path": "source/2026-12-15-report.txt",
+      "bytes": 33595,
+      "sha256": "64340fefa3957ceda510973dbb72ebf88e9d3f7d7aca979c8197a250aba7bd4e"
+    },
+    {
+      "path": "source/2026-12-15-summary.txt",
+      "bytes": 2890,
+      "sha256": "287b4fd65955fe2a0a4d39a637fdfaa397e170a5faffb4463d14562c0e963286"
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-14T23:12:31.730625+00:00",
+ "counts": {
+  "ai": 3,
+  "blockchain": 3,
+  "innovation": 5
+ },
+ "items": [
+  {
+   "theme": "innovation",
+   "title": "Monzo Raises $500 Million to Fuel European Expansion, Hits $9.4 Billion Valuation",
+   "display_title": "Monzo（Monzo Bank）於12月14日宣布完成近5億美元募資，估值升至94億美元",
+   "source": "Finovate",
+   "source_tier": "T2",
+   "url": "https://finovate.com/monzo-raises-500-million-to-fuel-european-expansion-hits-9-4-billion-valuation/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://finovate.com/monzo-raises-500-million-to-fuel-european-expansion-hits-9-4-billion-valuation/",
+     "status": "ok",
+     "chars": 4315
+    }
+   ],
+   "date_evidence": "Mon, 14 Dec 2026 21:52:33 +0000",
+   "summary": "Monzo完成近5億美元募資、估值94億美元，將用於歐陸擴張與英國產品多元化。",
+   "core_fact": "英國數位銀行Monzo於12月14日宣布完成近5億美元（3.78億英鎊）募資，由D. E. Shaw Ventures領投，美國運通旗下Amex Ventures及既有股東ICONIQ、GIC參與，估值達94億美元，較2024年10月上升逾60%。Monzo在2026財年營收成長39%至22億美元、調整後稅前利潤成長20%至2.21億美元，客戶數達1,700萬，其中逾100萬為英國企業戶。",
+   "deep_facts": [
+    "2026財年營收成長39%至22億美元、調整後稅前利潤成長20%至2.21億美元",
+    "近200萬客戶訂閱付費方案、逾500萬人使用儲蓄投資或退休金產品，退休金兩年多流入逾12億英鎊",
+    "Amex Ventures參與本輪，Monzo今年4月進入愛爾蘭、10月進入西班牙",
+    "Revolut上月估值1,150億美元、零售客戶逾8,000萬，兩者將在歐陸同場競爭"
+   ]
+  },
+  {
+   "theme": "innovation",
+   "title": "Axiom Bank Acquired by Consumer FinTech Atlanticus",
+   "display_title": "Atlanticus控股（Atlanticus Holdings）於12月14日宣布以全股票交易收購國家特許銀行Axiom Bank，後者9月底帳面價值8,720萬美元",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/news/acquiring/2026/axiom-bank-acquired-by-consumer-fintech-atlanticus/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/news/acquiring/2026/axiom-bank-acquired-by-consumer-fintech-atlanticus/",
+     "status": "ok",
+     "chars": 2925
+    }
+   ],
+   "date_evidence": "Mon, 14 Dec 2026 19:53:49 +0000",
+   "summary": "Atlanticus以全股票交易收購國家特許銀行Axiom Bank，待OCC、聯準會與股東核准。",
+   "core_fact": "總部位於亞特蘭大的消費金融業者Atlanticus於12月14日宣布，以全股票方式收購具國家銀行執照的Axiom Bank，交易價格等於交割前一個月月底Axiom扣除交易費用後的帳面價值，而Axiom截至9月30日的帳面價值為8,720萬美元。本案仍須經美國通貨監理局（OCC）、聯準會及雙方股東核准，Atlanticus執行長Jeff Howard表示將結合自身資料分析與服務能力，提供簽帳、信用卡、存款與儲蓄產品。",
+   "deep_facts": [
+    "交易價格等於交割前月底Axiom扣除交易費用後帳面價值，9月30日帳面價值為8,720萬美元",
+    "OCC過去18個月收到40件新設銀行申請，2011年至2024年合計僅48件",
+    "交易須經OCC、聯準會及雙方股東核准"
+   ]
+  },
+  {
+   "theme": "innovation",
+   "title": "Amazon and Santander Bring BNPL Partnership to Ireland",
+   "display_title": "桑坦德銀行（Banco Santander）旗下Openbank Pay於12月14日宣布與亞馬遜（Amazon）在愛爾蘭推出分期付款，雙方合作擴及第五個國家",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/bnpl/2026/amazon-santander-bring-bnpl-partnership-ireland/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/bnpl/2026/amazon-santander-bring-bnpl-partnership-ireland/",
+     "status": "ok",
+     "chars": 2633
+    }
+   ],
+   "date_evidence": "Mon, 14 Dec 2026 20:15:55 +0000",
+   "summary": "Openbank Pay與亞馬遜在愛爾蘭推出分期付款，為雙方第五個合作國家。",
+   "core_fact": "桑坦德銀行旗下數位消費金融平台Openbank Pay於12月14日宣布，與亞馬遜合作在愛爾蘭Amazon.ie提供分期付款，愛爾蘭成為雙方繼奧地利、德國、波蘭與西班牙之後的第五個合作國家。購物金額在99至250歐元之間可分三期零利率，225至3,000歐元之間則可選擇3至48個月的「分攤費用」方案。",
+   "deep_facts": []
+  },
+  {
+   "theme": "innovation",
+   "title": "AAZZUR Teams Up with Odynn to Offer Embedded Travel and Rewards Tech to Banks",
+   "display_title": "AAZZUR於12月14日宣布與紐約業者Odynn結盟，將差旅預訂與回饋技術以白標方式提供英國與歐盟銀行",
+   "source": "Finovate",
+   "source_tier": "T2",
+   "url": "https://finovate.com/aazzur-teams-up-with-odynn-to-offer-embedded-travel-and-rewards-tech-to-banks/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://finovate.com/aazzur-teams-up-with-odynn-to-offer-embedded-travel-and-rewards-tech-to-banks/",
+     "status": "ok",
+     "chars": 4069
+    }
+   ],
+   "date_evidence": "Mon, 14 Dec 2026 19:26:59 +0000",
+   "summary": "AAZZUR與Odynn結盟，向英國與歐盟銀行提供嵌入式差旅與回饋功能。",
+   "core_fact": "2020年成立、總部位於德國柏林的嵌入式金融協作平台AAZZUR於12月14日宣布，與2022年成立的紐約業者Odynn建立策略合作，讓AAZZUR客戶可在自家App中加入差旅預訂、回饋與忠誠度功能。Odynn的Awayz Agentic SDK可把商務差旅預訂直接嵌入產品，並讓每趟行程資料自動流入費用管理，雙方目標是在英國與歐盟共同開發銀行與金融科技客戶名單。",
+   "deep_facts": []
+  },
+  {
+   "theme": "innovation",
+   "title": "Rocket Money to pay $27.5M over unwanted-subscription allegations",
+   "display_title": "Rocket Money於12月14日同意支付2,750萬美元，與美國聯邦貿易委員會（FTC）及四州檢察長和解訂閱爭議",
+   "source": "Banking Dive",
+   "source_tier": "T2",
+   "url": "https://www.bankingdive.com/news/rocket-money-pay-27-million-unwanted-subscription-allegations-ftc/877204/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.bankingdive.com/news/rocket-money-pay-27-million-unwanted-subscription-allegations-ftc/877204/",
+     "status": "fail",
+     "chars": 0
+    }
+   ],
+   "date_evidence": "Mon, 14 Dec 2026 12:27:00 -0500",
+   "summary": "Rocket Money同意支付2,750萬美元與FTC及四州檢察長和解訂閱取消與誤導宣傳指控。",
+   "core_fact": "據Banking Dive於12月14日報導，個人理財App業者Rocket Money同意支付2,750萬美元，和解美國聯邦貿易委員會與四個州檢察長提出的指控。監理機關指控該App讓消費者取消訂閱的流程過於繁瑣，並對產品功能做出具誤導性的宣傳，此案凸顯以訂閱收入為主的理財工具在消費者保護上的風險。",
+   "deep_facts": []
+  },
+  {
+   "theme": "ai",
+   "title": "Perplexity Secures $35 Billion Valuation as It Pivots to Enterprise Work Agents",
+   "display_title": "Perplexity於12月14日宣布完成估值350億美元的新一輪募資，營收年增4.5倍",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/perplexity-secures-35-billion-dollar-valuation-pivots-enterprise-work-agents/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/perplexity-secures-35-billion-dollar-valuation-pivots-enterprise-work-agents/",
+     "status": "ok",
+     "chars": 3720
+    }
+   ],
+   "date_evidence": "Mon, 14 Dec 2026 22:53:32 +0000",
+   "summary": "Perplexity估值350億美元，營收年增4.5倍，轉型企業工作代理。",
+   "core_fact": "AI公司Perplexity共同創辦人暨執行長Aravind Srinivas於12月14日在社群平台X公布，最新一輪募資估值達350億美元，並獲輝達大力支持，較2025年9月的200億美元估值明顯躍升。他同時揭露營收年增4.5倍、資金消耗率下降47%、毛利率提升19個百分點，且逾一半營收已改為依用量計費；企業客戶貢獻48%營收，涵蓋52家《財星》百大企業。",
+   "deep_facts": [
+    "資金消耗率下降47%、毛利率提升19個百分點、逾一半營收依用量計費",
+    "企業占營收48%，涵蓋52家財星百大",
+    "今年處理逾1千兆Token，74%為Computer與Teammates代理任務",
+    "將後訓練企業工作代理並回饋輝達Nemotron開放模型"
+   ]
+  },
+  {
+   "theme": "ai",
+   "title": "Google's new Gemini agent takes on Muse and Instinct",
+   "display_title": "谷歌（Google）於12月14日推出消費版Gemini代理，可透過通用商務協定（UCP）代用戶下單並首波上線四個市場",
+   "source": "TechCrunch",
+   "source_tier": "T2",
+   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+     "status": "ok",
+     "chars": 3749
+    }
+   ],
+   "date_evidence": "Mon, 14 Dec 2026 17:00:00 +0000",
+   "summary": "谷歌推出消費版Gemini代理，可代下單與代打電話。",
+   "core_fact": "谷歌於12月14日推出消費者版「Gemini代理」，設於新的「Agent」分頁並以單一對話串延續先前情境，可連結Calendar、Gmail與Drive等應用。代理能研究與追蹤商品、透過通用商務協定（UCP）下單、代用戶打電話詢問門市庫存與服務價格並預約；首波在美國、加拿大、澳洲與南韓的Android、iOS、網頁、macOS與Windows上線，Gemini Live同步在逾70種語言新增影像辨識等功能。",
+   "deep_facts": [
+    "代理可透過UCP下單，並以新語音模型代打電話詢問庫存、價格與預約",
+    "首波在美國、加拿大、澳洲與南韓多平台上線",
+    "手機鎖定後代理仍持續執行並通知進度",
+    "Gemini Live在逾70種語言新增影像辨識功能"
+   ]
+  },
+  {
+   "theme": "ai",
+   "title": "OpenAI Launches Skydive to Let Users Direct ChatGPT by Voice in Real Time",
+   "display_title": "OpenAI於12月14日推出語音操控電腦功能Skydive，執行速度較既有電腦操作能力快逾10倍",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-launches-skydive-let-users-direct-chatgpt-voice-real-time/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-launches-skydive-let-users-direct-chatgpt-voice-real-time/",
+     "status": "ok",
+     "chars": 2642
+    }
+   ],
+   "date_evidence": "Mon, 14 Dec 2026 22:29:54 +0000",
+   "summary": "OpenAI推出Skydive，讓用戶以語音即時操控ChatGPT操作電腦。",
+   "core_fact": "OpenAI於12月14日發布新聞稿，宣布在ChatGPT的macOS桌面版推出Skydive功能，先開放給歐洲經濟區、英國與瑞士以外的Pro用戶，以及全球所有Business Premium用戶，並計畫擴及上述地區與Windows版。用戶可透過語音或打字指揮ChatGPT即時操作電腦，OpenAI表示其執行速度比既有的電腦操作能力快逾10倍，並可在螢幕上疊加圖形說明正在進行的動作。",
+   "deep_facts": []
+  },
+  {
+   "theme": "blockchain",
+   "title": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers",
+   "display_title": "美國通貨監理局（OCC）於12月14日開放支付型穩定幣發行執照與豁免申請窗口，距GENIUS法案2027年1月18日生效僅數週",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
+     "status": "ok",
+     "chars": 3232
+    }
+   ],
+   "date_evidence": "Mon, 14 Dec 2026 20:32:08 +0000",
+   "summary": "OCC開放穩定幣執照與豁免申請窗口，GENIUS法案2027年1月18日生效。",
+   "core_fact": "美國通貨監理局局長Jonathan Gould於12月14日宣布，該局發布穩定幣執照手冊並開放申請與豁免窗口，呼籲支付型穩定幣發行商「盡快提交申請與豁免請求」。GENIUS法案已於2025年簽署，將於2027年1月18日生效，發行商僅剩數週並適逢年底假期準備文件；豁免程序適用於法案生效時申請仍在審查中的業者，申請時須說明是否曾被迫停止發行或對既有客戶造成服務中斷。",
+   "deep_facts": [
+    "OCC同步發布穩定幣執照手冊，豁免程序適用生效時仍在審查中的業者",
+    "豁免申請須說明是否曾被迫停止發行或造成客戶服務中斷",
+    "發行量100億美元以下者可由規範實質相似的州監理",
+    "參議員Lummis與Gillibrand要求財政部為州監理發行商提供安全港"
+   ]
+  },
+  {
+   "theme": "blockchain",
+   "title": "South Korea's Kbank partners with SBI Holdings for stablecoin remittance system: reports",
+   "display_title": "南韓K銀行（Kbank）於12月14日經報導與日本SBI控股（SBI Holdings）簽署合作備忘錄，研究以日圓穩定幣JPYSC建置韓日匯款系統",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
+     "status": "ok",
+     "chars": 2979
+    }
+   ],
+   "date_evidence": "Mon, 14 Dec 2026 07:26:27 +0000",
+   "summary": "Kbank與SBI控股簽署MOU，研究以日圓穩定幣JPYSC建置韓日匯款。",
+   "core_fact": "據南韓媒體於12月14日報導，南韓純網銀Kbank與日本SBI控股簽署合作備忘錄，將研究在Kbank海外匯款模式中使用SBI旗下日圓穩定幣JPYSC，由發行該穩定幣的SBI新生銀行配合執行。Kbank目標是把海外匯款時間從數天縮短至數秒或數分鐘並降低手續費，該行已在匯款、外匯與支付、流動性管理及匯率避險等領域申請專利，今年稍早已與一家海外機構完成第一階段概念驗證。",
+   "deep_facts": [
+    "JPYSC由SBI新生銀行發行並配合執行",
+    "Kbank以Swap Pool技術匯集各國穩定幣成流動性池",
+    "已申請多項專利並完成第一階段PoC，準備納入雙邊法遵的第二階段PoC",
+    "南韓數位資產基本法草案規定韓元穩定幣須由銀行主導聯盟發行"
+   ]
+  },
+  {
+   "theme": "blockchain",
+   "title": "Crypto exchange Kraken launches onchain USDC loans backed by bitcoin",
+   "display_title": "Kraken於12月14日推出以比特幣擔保的鏈上USDC借款服務Onchain Borrow，最高可借擔保品價值84%",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/business/2026-12-14-crypto-exchange-kraken-onchain-borrow-usdc-loans-bitcoin-455241",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/business/2026-12-14-crypto-exchange-kraken-onchain-borrow-usdc-loans-bitcoin-455241",
+     "status": "ok",
+     "chars": 3873
+    }
+   ],
+   "date_evidence": "Mon, 14 Dec 2026 15:16:32 +0000",
+   "summary": "Kraken推出Onchain Borrow，以比特幣擔保借入USDC。",
+   "core_fact": "加密貨幣交易所Kraken於12月14日推出Onchain Borrow，讓符合資格的Kraken Pro用戶以比特幣為擔保借入USDC穩定幣，不必出售持幣。借款資金來自建構於Aave v3的去中心化借貸協定Tydro，而非Kraken自有資產負債表；目前借款利率為6.5%，已含Kraken收取的技術使用費，用戶最多可借擔保品價值的84%，且開立與結清貸款不收費、無固定還款期程。",
+   "deep_facts": []
+  }
+ ],
+ "search_log": {
+  "rss_feeds": 21,
+  "rss_failed": [
+   "CoinDesk",
+   "Finextra",
+   "Fintech Futures",
+   "Fintech Nexus"
+  ],
+  "required_searches": {
+   "A": 10,
+   "B": 5,
+   "C": 4
+  },
+  "region_supplement": 5,
+  "other_searches": 1,
+  "note": "[A][B][C] 全數執行，無審計窗內可採用新條目；Banking Dive 富國／花旗遣散費一文兩次抓取皆失敗，未採用。"
+ }
+}
