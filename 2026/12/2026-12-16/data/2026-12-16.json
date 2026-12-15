@@ -1,0 +1,328 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T07:14:02+08:00",
+ "counts": {
+  "ai": 4,
+  "blockchain": 4,
+  "innovation": 5
+ },
+ "items": [
+  {
+   "theme": "innovation",
+   "title": "Robinhood Makes a Second Bid for a Bank Charter",
+   "display_title": "羅賓漢（Robinhood）於12月14日經報導向美國通貨監理局申請國家信託銀行執照，為2019年撤件後第二度叩關銀行執照",
+   "source": "Finovate",
+   "source_tier": "T2",
+   "url": "https://finovate.com/robinhood-makes-a-second-bid-for-a-bank-charter/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://finovate.com/robinhood-makes-a-second-bid-for-a-bank-charter/",
+     "status": "ok",
+     "chars": 3925
+    }
+   ],
+   "date_evidence": "Tue, 15 Dec 2026 22:38:12 +0000",
+   "summary": "據American Banker於12月14日報導、Finovate於12月15日整理，羅賓漢已向美國通貨監理局（OCC）申請國家信託銀行執照，這是該公司在2019年4月申請傳統國家銀行執照、7個月後自行撤件以來的第二度嘗試。羅賓漢目前的信",
+   "core_fact": "據American Banker於12月14日報導、Finovate於12月15日整理，羅賓漢已向美國通貨監理局（OCC）申請國家信託銀行執照，這是該公司在2019年4月申請傳統國家銀行執照、7個月後自行撤件以來的第二度嘗試。羅賓漢目前的信用卡與銀行業務仍仰賴Sutton Bank與Coastal Community Bank兩家合作銀行支援，並已於2025年6月完成收購加密貨幣交易所Bitstamp；Ramp、MoonPay、Fireblocks與Modern Treasury近期也都向OCC遞件。",
+   "deep_facts": [
+    "Robinhood 2019年4月申請傳統國家銀行執照、7個月後撤件，本次改申請國家信託銀行執照",
+    "目前信用卡與銀行業務仰賴Sutton Bank與Coastal Community Bank兩家合作銀行",
+    "Ramp、MoonPay、Fireblocks、Modern Treasury近期同樣向OCC申請",
+    "2025年6月完成收購Bitstamp，並推出Robinhood Earn穩定幣生息產品"
+   ]
+  },
+  {
+   "theme": "innovation",
+   "title": "Chime Recruits Intuit Executive as CFO Ahead of Planned Stride Bank Acquisition",
+   "display_title": "Chime金融（Chime Financial）於12月15日宣布延攬Intuit財務主管Adam Meister出任財務長，同步推進5.9億美元收購Stride Bank",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/personnel/2026/chime-recruits-intuit-executive-as-cfo-ahead-of-planned-stride-bank-acquisition/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/personnel/2026/chime-recruits-intuit-executive-as-cfo-ahead-of-planned-stride-bank-acquisition/",
+     "status": "ok",
+     "chars": 3281
+    }
+   ],
+   "date_evidence": "Tue, 15 Dec 2026 21:38:53 +0000",
+   "summary": "Chime於12月15日宣布，Intuit消費者事業群財務資深副總裁Adam Meister將於2027年1月20日起出任財務長，原財務長Mark Troughton續任總裁。Meister曾協助Intuit消費者業務擴大至逾80億美元營收",
+   "core_fact": "Chime於12月15日宣布，Intuit消費者事業群財務資深副總裁Adam Meister將於2027年1月20日起出任財務長，原財務長Mark Troughton續任總裁。Meister曾協助Intuit消費者業務擴大至逾80億美元營收；Chime則已於9月8日宣布以5.9億美元現金收購合作逾7年的國家特許銀行Stride Bank，預計2027年上半年完成，交割後更名為Chime Bank, N.A.，公司預估每年可創造逾1億美元稅後淨綜效。",
+   "deep_facts": [
+    "Meister於2027年1月20日上任，曾協助Intuit消費者業務擴大至逾80億美元營收",
+    "Stride Bank收購價5.9億美元現金，交割後更名Chime Bank, N.A.",
+    "Chime預估收購每年帶來逾1億美元稅後淨綜效，最大來源為資金成本",
+    "Troughton於12月9日表示預期2027年第一季或第二季初獲核准"
+   ]
+  },
+  {
+   "theme": "innovation",
+   "title": "Fifth Third adds free tax filing to deepen customer ties",
+   "display_title": "第五三銀行（Fifth Third Bancorp）於12月15日宣布與嵌入式報稅平台April合作，讓客戶免費申報聯邦與州所得稅",
+   "source": "Banking Dive",
+   "source_tier": "T2",
+   "url": "https://www.bankingdive.com/news/fifth-third-adds-free-tax-filing-april/877315/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.bankingdive.com/news/fifth-third-adds-free-tax-filing-april/877315/",
+     "status": "fail",
+     "chars": 0
+    }
+   ],
+   "date_evidence": "Tue, 15 Dec 2026 08:00:00 -0500",
+   "summary": "據Banking Dive於12月15日報導，總部位於辛辛那提的第五三銀行宣布與嵌入式報稅平台April合作，讓客戶可在銀行通路內免費完成聯邦與州兩級所得稅申報，目的在加深既有客戶關係。銀行不另向客戶收取申報費用，等於把傳統上由獨立報稅軟體",
+   "core_fact": "據Banking Dive於12月15日報導，總部位於辛辛那提的第五三銀行宣布與嵌入式報稅平台April合作，讓客戶可在銀行通路內免費完成聯邦與州兩級所得稅申報，目的在加深既有客戶關係。銀行不另向客戶收取申報費用，等於把傳統上由獨立報稅軟體或會計事務所提供的服務，轉為銀行留住主帳戶客戶的附加權益。",
+   "deep_facts": []
+  },
+  {
+   "theme": "innovation",
+   "title": "Caxton Unveils Travel Resilience Solution",
+   "display_title": "Caxton於12月15日推出旅遊韌性方案Travel Resilience Solution，以獨立於主帳戶的多幣別預付卡因應銀行斷線風險",
+   "source": "Finovate",
+   "source_tier": "T2",
+   "url": "https://finovate.com/caxton-unveils-travel-resilience-solution/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://finovate.com/caxton-unveils-travel-resilience-solution/",
+     "status": "ok",
+     "chars": 3975
+    }
+   ],
+   "date_evidence": "Tue, 15 Dec 2026 21:43:46 +0000",
+   "summary": "成立於2003年、總部位於倫敦的支付科技公司Caxton於12月15日推出Travel Resilience Solution，結合多幣別預付卡、與用戶日常銀行帳戶分開保管的資金、英國在地客服，以及可按原購匯匯率買回未用外幣的保證。執行長R",
+   "core_fact": "成立於2003年、總部位於倫敦的支付科技公司Caxton於12月15日推出Travel Resilience Solution，結合多幣別預付卡、與用戶日常銀行帳戶分開保管的資金、英國在地客服，以及可按原購匯匯率買回未用外幣的保證。執行長Rupert Lee-Browne指出，多數人出國會買保險，卻仍讓所有海外消費仰賴單一銀行帳戶，近期銀行服務中斷與網攻事件已讓「有錢」與「拿得到錢」不再等同。",
+   "deep_facts": []
+  },
+  {
+   "theme": "innovation",
+   "title": "Minnesota credit union to buy in-state bank",
+   "display_title": "明尼蘇達電力員工信用合作社（Minnesota Power Employees Credit Union）於12月14日宣布收購First National Bank of Proctor，為2026年第14宗信用合作社併購銀行案",
+   "source": "Banking Dive",
+   "source_tier": "T2",
+   "url": "https://www.bankingdive.com/news/minnesota-credit-union-to-buy-in-state-bank/877237/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "Mon, 14 Dec 2026 11:37:53 -0500",
+   "summary": "據Banking Dive於12月14日報導，明尼蘇達電力員工信用合作社宣布收購同州的First National Bank of Proctor，這是2026年第14宗由信用合作社提出的銀行併購案，且光是近一個月內就有6宗同類交易宣布。此",
+   "core_fact": "據Banking Dive於12月14日報導，明尼蘇達電力員工信用合作社宣布收購同州的First National Bank of Proctor，這是2026年第14宗由信用合作社提出的銀行併購案，且光是近一個月內就有6宗同類交易宣布。此類交易通常由資產規模較大的信用合作社出資買下地方小型銀行，藉此取得分行據點、商業客戶與存款基礎，交易仍需經主管機關與合作社會員程序核准。",
+   "deep_facts": []
+  },
+  {
+   "theme": "ai",
+   "title": "亞馬遜拿到「一年免付」特權！輝達放寬付款條件，助雲端巨頭分攤 AI 晶片成本",
+   "display_title": "輝達（Nvidia）於12月15日經《金融時報》報導給予亞馬遜最長364天付款期限，AI晶片賒銷金額達數百億美元",
+   "source": "TechNews",
+   "source_tier": "T2",
+   "url": "https://technews.tw/2026/12/15/nvidia-tells-amazon-it-can-delay-chip-payments-for-up-to-a-year/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://technews.tw/2026/12/15/nvidia-tells-amazon-it-can-delay-chip-payments-for-up-to-a-year/",
+     "status": "ok",
+     "chars": 1517
+    }
+   ],
+   "date_evidence": "Tue, 15 Dec 2026 08:50:07 +0000",
+   "summary": "英國《金融時報》於12月15日引述知情人士報導，輝達在2026年稍早與亞馬遜簽約，給予其364天期限支付最先進GPU的貨款，金額達數百億美元；Meta在另一份合約中則獲得90天付款期限。輝達財報文件顯示，自2026年7月起已向部分投資等級客",
+   "core_fact": "英國《金融時報》於12月15日引述知情人士報導，輝達在2026年稍早與亞馬遜簽約，給予其364天期限支付最先進GPU的貨款，金額達數百億美元；Meta在另一份合約中則獲得90天付款期限。輝達財報文件顯示，自2026年7月起已向部分投資等級客戶提供90天至一年的付款期限，2026年1月底至10月底間應收帳款增加超過一倍，應收帳款週轉天數由51天升至64天。",
+   "deep_facts": [
+    "輝達與亞馬遜合約給予364天付款期限，Meta另獲90天",
+    "2026年1月底至10月底輝達應收帳款增加逾一倍，週轉天數由51天升至64天",
+    "自2026年7月起輝達已向部分投資等級客戶提供90天至一年付款期限",
+    "五大雲端業者2025至2027年資本支出增幅約5,340億美元，高於營運現金流增幅約3,400億美元"
+   ]
+  },
+  {
+   "theme": "ai",
+   "title": "AI Cyberattacks Threaten Global Banking Infrastructure as Neural Network Pioneer Geoffrey Hinton Warns of Digital Security Crisis",
+   "display_title": "辛頓（Geoffrey Hinton）於12月15日經報導示警大型銀行恐遭AI自主攻擊癱瘓，並坦言已將家庭存款分散至三家銀行",
+   "source": "Crowdfund Insider",
+   "source_tier": "T2",
+   "url": "https://www.crowdfundinsider.com/2026/12/329917-ai-cyberattacks-threaten-global-banking-infrastructure-as-neural-network-pioneer-geoffrey-hinton-warns-of-digital-security-crisis/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.crowdfundinsider.com/2026/12/329917-ai-cyberattacks-threaten-global-banking-infrastructure-as-neural-network-pioneer-geoffrey-hinton-warns-of-digital-security-crisis/",
+     "status": "ok",
+     "chars": 7571
+    }
+   ],
+   "date_evidence": "Tue, 15 Dec 2026 21:16:36 +0000",
+   "summary": "據Crowdfund Insider於12月15日報導，諾貝爾獎得主、類神經網路先驅辛頓在接受未來生命研究所訪談時表示，大型銀行極有可能遭機器設計的入侵手法癱瘓，因為資安團隊雖能攔阻已知攻擊，AI自主系統卻能發展出防守方無法預期的新漏洞利用",
+   "core_fact": "據Crowdfund Insider於12月15日報導，諾貝爾獎得主、類神經網路先驅辛頓在接受未來生命研究所訪談時表示，大型銀行極有可能遭機器設計的入侵手法癱瘓，因為資安團隊雖能攔阻已知攻擊，AI自主系統卻能發展出防守方無法預期的新漏洞利用方式；他透露已把家庭存款分散存放在三家不同銀行。以太坊共同創辦人Buterin也表示，AI主導的網路崩潰可能讓他約九成個人資產蒸發。",
+   "deep_facts": [
+    "辛頓於未來生命研究所訪談中透露已將家庭存款分散至三家銀行",
+    "Buterin表示AI主導的網路崩潰可能讓其約九成個人資產蒸發",
+    "卡巴斯基研究指出攻擊者以生成式模型偽造高階主管語音與財務文件",
+    "報導點出員工把機密資料輸入未核准聊天機器人的影子AI風險"
+   ]
+  },
+  {
+   "theme": "ai",
+   "title": "駭客利用AI代理框架發動供應鏈攻擊，數百家企業受害",
+   "display_title": "微軟（Microsoft）於12月15日經報導揭露駭客疑以AI代理攻擊框架經DEUTZ診斷軟體更新管道散布竊密程式，不到2小時推出7個版本",
+   "source": "iThome",
+   "source_tier": "T1",
+   "url": "https://www.ithome.com.tw/news/181346",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.ithome.com.tw/news/181346",
+     "status": "fail",
+     "chars": 751
+    }
+   ],
+   "date_evidence": "2026-12-15  07:12:50",
+   "summary": "據iThome於12月15日報導，微軟公布一起軟體供應鏈攻擊調查結果，研判駭客利用AI代理攻擊框架，透過德國工業引擎製造商DEUTZ遭入侵的診斷軟體更新管道，在不到2小時內散布7個版本的憑證竊取指令碼，波及數百家企業逾千臺裝置。惡意程式鎖定",
+   "core_fact": "據iThome於12月15日報導，微軟公布一起軟體供應鏈攻擊調查結果，研判駭客利用AI代理攻擊框架，透過德國工業引擎製造商DEUTZ遭入侵的診斷軟體更新管道，在不到2小時內散布7個版本的憑證竊取指令碼，波及數百家企業逾千臺裝置。惡意程式鎖定瀏覽器帳密、雲端與版本控管存取憑證等資料，微軟建議企業隔離受害裝置並更換可能外洩的憑證。",
+   "deep_facts": []
+  },
+  {
+   "theme": "ai",
+   "title": "勞動部發布職場AI應用指引，錄取、考核及解僱等重要人事決策仍宜由人員判斷",
+   "display_title": "勞動部（Ministry of Labor）於12月15日發布雇主運用AI勞動權益保障指引，針對4類風險提出管理建議",
+   "source": "iThome",
+   "source_tier": "T1",
+   "url": "https://www.ithome.com.tw/news/181348",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "2026-12-15  06:12:56；摘要內文：勞動部今天（12/15）發布",
+   "summary": "據iThome於12月15日報導，勞動部當天發布「雇主運用人工智慧之勞動權益保障指引」，針對企業導入AI前後可能涉及的就業歧視、隱私及個人資料保護、職業安全衛生，以及勞動契約成立或終止等4類風險提出管理建議。指引強調，涉及錄取、考核、陞遷或",
+   "core_fact": "據iThome於12月15日報導，勞動部當天發布「雇主運用人工智慧之勞動權益保障指引」，針對企業導入AI前後可能涉及的就業歧視、隱私及個人資料保護、職業安全衛生，以及勞動契約成立或終止等4類風險提出管理建議。指引強調，涉及錄取、考核、陞遷或解僱等重要人事決策時，最終仍宜由人員判斷，並由雇主承擔決策責任。",
+   "deep_facts": []
+  },
+  {
+   "theme": "blockchain",
+   "title": "Bank of England keeps £40 billion cap in final UK stablecoin framework",
+   "display_title": "英格蘭銀行（Bank of England）於12月15日公布系統性英鎊穩定幣最終框架，維持單一穩定幣400億英鎊發行上限",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499",
+     "status": "ok",
+     "chars": 3373
+    }
+   ],
+   "date_evidence": "Tue, 15 Dec 2026 15:10:47 +0000",
+   "summary": "英格蘭銀行於12月15日公布系統性英鎊穩定幣最終監理框架，維持6月提案的每檔產品400億英鎊（約513億美元）暫時性發行上限，涵蓋經數位證券沙盒發行的部分。發行商須將至少30%準備資產存放於不計息的英格蘭銀行存款，其餘至多70%可投資剩餘期",
+   "core_fact": "英格蘭銀行於12月15日公布系統性英鎊穩定幣最終監理框架，維持6月提案的每檔產品400億英鎊（約513億美元）暫時性發行上限，涵蓋經數位證券沙盒發行的部分。發行商須將至少30%準備資產存放於不計息的英格蘭銀行存款，其餘至多70%可投資剩餘期限6個月以內的英國公債；存款比率連續5個營業日低於25%或任何時點低於20%須通報，並須在收到請求後24小時內平價贖回。",
+   "deep_facts": [
+    "存款比率連續5個營業日低於25%或任何時點低於20%須通報央行",
+    "直接以系統性規模起步的發行商初期公債比重可達95%，隨規模降至70%",
+    "贖回可依公平客觀標準處理，不必嚴格先進先出",
+    "業者回饋警告30%不計息存款要求恐推高交易手續費，央行未採納"
+   ]
+  },
+  {
+   "theme": "blockchain",
+   "title": "Banque de France, Euroclear go live with tokenized commercial paper platform",
+   "display_title": "法國央行（Banque de France）於12月15日與Euroclear啟動代幣化商業本票即時發行，首波8家發行人以代幣化央行貨幣交割",
+   "source": "Ledger Insights",
+   "source_tier": "T2",
+   "url": "https://www.ledgerinsights.com/banque-de-france-euroclear-go-live-with-tokenized-commercial-paper-platform/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.ledgerinsights.com/banque-de-france-euroclear-go-live-with-tokenized-commercial-paper-platform/",
+     "status": "ok",
+     "chars": 1747
+    }
+   ],
+   "date_evidence": "Tue, 15 Dec 2026 18:44:05 +0000",
+   "summary": "據Ledger Insights於12月15日報導，法國央行與Euroclear已啟動代幣化商業本票的即時發行，首波8家發行人於本週發售首批數位NEU CP，並透過歐元體系的Pontes以代幣化央行貨幣交割。NEU CP是規模約3,000億",
+   "core_fact": "據Ledger Insights於12月15日報導，法國央行與Euroclear已啟動代幣化商業本票的即時發行，首波8家發行人於本週發售首批數位NEU CP，並透過歐元體系的Pontes以代幣化央行貨幣交割。NEU CP是規模約3,000億歐元、以法國銀行與公部門為主要發行人的短期債市場，為歐元區同類最大；首波由法國農業信貸銀行及其企業投資銀行領軍，Caisse des Dépôts、Bpifrance與SFIL等公部門放款機構參與，Amundi、Ostrum與歐洲投資銀行為首批投資人。",
+   "deep_facts": [
+    "首波由法國農業信貸銀行領軍，Caisse des Dépôts、Bpifrance、SFIL參與，Amundi、Ostrum與歐洲投資銀行為首批投資人",
+    "Pythagore為首個採用Pontes代幣化現金選項的項目，券款原子化交割",
+    "代幣化現金每日終回撥TARGET2才具最終性，日內最終性預計2027年年中補上",
+    "目前尚無企業發行人參與"
+   ]
+  },
+  {
+   "theme": "blockchain",
+   "title": "SEC no-action letter opens the door for WisdomTree's tokenized 500-company ETF",
+   "display_title": "WisdomTree於12月15日取得美國證券交易委員會無異議函，旗下追蹤500家公司的ETF可發行代幣化份額",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
+     "status": "ok",
+     "chars": 2954
+    }
+   ],
+   "date_evidence": "Tue, 15 Dec 2026 17:37:29 +0000",
+   "summary": "據The Block與Cointelegraph於12月15日報導，美國證券交易委員會投資管理部門表示，若WisdomTree依其申請內容發行與交易旗下追蹤500家公司ETF的代幣化份額，將不建議對該基金採取執法行動。WisdomTree稱",
+   "core_fact": "據The Block與Cointelegraph於12月15日報導，美國證券交易委員會投資管理部門表示，若WisdomTree依其申請內容發行與交易旗下追蹤500家公司ETF的代幣化份額，將不建議對該基金採取執法行動。WisdomTree稱這是首例此類無異議函，投資人可透過券商或錢包持有代幣化份額，其表決權、股利與清算權利與傳統份額相同；Cointelegraph指出此舉可能為規模約16兆美元的美國ETF產業開啟新的交易與交割管道。",
+   "deep_facts": []
+  },
+  {
+   "theme": "blockchain",
+   "title": "Circle sets March 2027 target to make USDC, core product keys quantum-safe",
+   "display_title": "Circle網際網路集團（Circle Internet Group）於12月15日設定2027年3月為USDC與核心產品金鑰完成抗量子化的目標",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "Tue, 15 Dec 2026 10:18:41 +0000",
+   "summary": "據The Block於12月15日報導，USDC發行商Circle設定2027年3月為目標期限，要讓USDC與核心產品所使用的金鑰具備抗量子能力，並提出引導其後量子路線圖的三項原則：密碼敏捷性、混合驗證與向下相容。同日瑞士銀行Swissqu",
+   "core_fact": "據The Block於12月15日報導，USDC發行商Circle設定2027年3月為目標期限，要讓USDC與核心產品所使用的金鑰具備抗量子能力，並提出引導其後量子路線圖的三項原則：密碼敏捷性、混合驗證與向下相容。同日瑞士銀行Swissquote與Taurus也在Circle的Arc區塊鏈上，以美國國家標準暨技術研究院的SLH-DSA後量子簽章演算法完成一筆USDC實際轉帳。",
+   "deep_facts": []
+  }
+ ],
+ "search_log": {
+  "fixed_rss_feeds": 17,
+  "rss_failed": [
+   "CoinDesk",
+   "Finextra",
+   "Fintech Futures",
+   "Fintech Nexus"
+  ],
+  "required_searches": {
+   "A": 10,
+   "B": 5,
+   "C": 4
+  },
+  "supplementary_searches": {
+   "regional": 5,
+   "alt_source": 4
+  }
+ },
+ "dropped_attempts": [
+  {
+   "url": "https://money.udn.com/money/story/5613/9817609",
+   "status": "fail",
+   "chars": 737,
+   "reason": "金管會AI調查實為2026-10-15發布，超出審計窗，剔除"
+  },
+  {
+   "url": "https://money.udn.com/money/story/5613/9870393",
+   "status": "fail",
+   "chars": 431,
+   "reason": "內容為2025年金融科技人力統計，非審計窗事件"
+  }
+ ]
+}

@@ -1,0 +1,509 @@
+=== ⚠️ 必做搜尋（腳本不代抓，AI 各執行一次；漏做＝少掉一半來源）===
+[A] 非 RSS 固定來源 10 條：
+  American Banker（T1）：site:americanbanker.com after:2026-12-15
+  工商時報（T1）：site:ctee.com.tw (金融科技 OR AI OR 穩定幣) after:2026-12-15
+  經濟日報（T1）：site:money.udn.com (金融科技 OR 數位金融 OR AI) after:2026-12-15
+  The Financial Brand（T2）：site:thefinancialbrand.com after:2026-12-15
+  Reuters（T1）：site:reuters.com (fintech OR blockchain OR stablecoin OR "AI banking") after:2026-12-15
+  Bloomberg（T1）：site:bloomberg.com ("AI fintech" OR "AI banking" OR stablecoin OR "digital finance") after:2026-12-15
+  Financial Times（T1）：site:ft.com (fintech OR "AI banking" OR "digital finance") after:2026-12-15
+  Wall Street Journal（T1）：site:wsj.com (fintech OR "AI banking" OR stablecoin OR crypto) after:2026-12-15
+  Nikkei（T1）：site:nikkei.com (fintech OR AI OR 金融科技) after:2026-12-15
+  SCMP（T1）：site:scmp.com (fintech OR "digital bank" OR "AI finance") after:2026-12-15
+[B] 專題查詢 5 條（綁主題，確保指定議題不漏）：
+  Open USD 專題（T1）：("Open USD" OR "Open Standard" OR OUSD) (stablecoin OR bank OR payment) after:2026-12-15
+  Open USD｜PYMNTS（T1）：site:pymnts.com ("Open USD" OR "Open Standard") after:2026-12-15
+  量子威脅｜金融（T1）：("post-quantum" OR "quantum-safe" OR PQC) (bank OR payment OR financial) after:2026-12-15
+  量子威脅｜台灣（T1）：(後量子 OR 量子加密 OR 量子威脅) (銀行 OR 金管會 OR 金融) after:2026-12-15
+  量子威脅｜BIS（T1）：site:bis.org (quantum OR "Project Leap") after:2026-12-15
+[C] RSS 失敗、需 site: 替代 4 條：
+  CoinDesk（T1）：HTTPError
+  Finextra（T1）：HTTPError
+  Fintech Futures（T2）：HTTPError
+  Fintech Nexus（T2）：HTTPError
+[A][B][C] 各執行一次；結果走第一關／第二關日期審計後才可採用。
+
+=== 抓取統計 ===
+  The Block：feed 內 20 則，當日合格 15 則
+  PYMNTS：feed 內 10 則，當日合格 10 則
+  iThome：feed 內 30 則，當日合格 15 則
+  TechCrunch Fintech：feed 內 20 則，當日合格 0 則
+  TechCrunch AI：feed 內 20 則，當日合格 15 則
+  Cointelegraph：feed 內 30 則，當日合格 15 則
+  TechNews：feed 內 40 則，當日合格 15 則
+  Payments Dive：feed 內 10 則，當日合格 4 則
+  Banking Dive：feed 內 10 則，當日合格 9 則
+  Finovate：feed 內 12 則，當日合格 6 則
+  Crowdfund Insider：feed 內 10 則，當日合格 10 則
+  Ledger Insights：feed 內 1 則，當日合格 1 則
+  Tearsheet：feed 內 10 則，當日合格 1 則
+
+=== 候選清單（僅 2026-12-16 / 2026-12-15，已剔黑名單與重複；日期由程式驗證。標【低信心日期】者為例外，需人工審計）===
+[T1|AI/台灣科技|iThome|2026-12-15] 【低信心日期：pubDate 無法標準解析，僅 regex 命中，請人工覆核】 國科會揭臺灣智慧國家行動方案，拚十年建置至少2GW主權AI算力基礎設施、帶動千億美元投資
+  URL: https://www.ithome.com.tw/news/181351
+  日期原文: 2026-12-15  07:12:47
+  摘要: 繼政府提出AI新十大建設後，國科會12月13日進一步揭露「臺灣智慧國家行動方案」，規畫未來10年透過公私協力，建置至少2GW規模的先進算力基礎設施、帶動1,000億美元投資。其中，政府規畫投入約一成資金，其餘至少九成將引進民間及國際資金，未來也要建立跨算力中心的資源調度與服務介接機制，並自2027年起優先推動智慧醫療及中小微企業智慧化兩大AI應用領域。
+[T1|AI/台灣科技|iThome|2026-12-15] 【低信心日期：pubDate 無法標準解析，僅 regex 命中，請人工覆核】 駭客利用AI代理框架發動供應鏈攻擊，數百家企業受害
+  URL: https://www.ithome.com.tw/news/181346
+  日期原文: 2026-12-15  07:12:50
+  摘要: 微軟公布一起軟體供應鏈攻擊的調查結果，研判駭客利用AI代理攻擊框架（Agentic Offensive Framework，AOF），透過德國工業引擎製造商DEUTZ遭入侵的診斷軟體更新管道，在不到2小時內散布7個版本的憑證竊取指令碼，波及數百家企業逾千臺裝置。
+[T1|AI/台灣科技|iThome|2026-12-15] 【低信心日期：pubDate 無法標準解析，僅 regex 命中，請人工覆核】 日本電商資安服務商Akuru資料分析系統遭駭，波及帳號冒用及惡意搶購防範服務，客戶個資恐外洩
+  URL: https://www.ithome.com.tw/news/181345
+  日期原文: 2026-12-15  07:12:09
+  摘要: 日本最近傳出電商資安服務供應商遭駭的消息，而受到波及的航空、零售等產業的多家企業也陸續發布資安公告。專精於電商及支付交易安全的業者Akuru（アクル），於12月3日公告客戶個資可能外洩的情況，指出該公司使用的資料分析系統遭第三方未經授權存取，涉及旗下兩項資安服務，分別為ASUKA Account Protection及Chant。 其中，「ASUKA Account Protection」主要用於
+[T1|AI/台灣科技|iThome|2026-12-15] 【低信心日期：pubDate 無法標準解析，僅 regex 命中，請人工覆核】 日本SaaS管理服務applog遭駭波及261家企業，API金鑰及服務串接帳密遭竊，8家企業通報疑似連鎖入侵
+  URL: https://www.ithome.com.tw/news/181350
+  日期原文: 2026-12-15  07:12:02
+  摘要: 企業用來集中管理SaaS應用程式的雲端服務遭駭，恐衍生連鎖入侵事件！日本上市軟體業者Oro（オロ）於12月7日揭露，旗下SaaS管理雲端服務applog遭駭，並於12月9日公布進一步調查結果，指出共有261家企業受到影響，其中109家為目前仍使用該服務的
+[T1|AI/台灣科技|iThome|2026-12-15] 【低信心日期：pubDate 無法標準解析，僅 regex 命中，請人工覆核】 勞動部發布職場AI應用指引，錄取、考核及解僱等重要人事決策仍宜由人員判斷
+  URL: https://www.ithome.com.tw/news/181348
+  日期原文: 2026-12-15  06:12:56
+  摘要: 隨著企業開始利用AI進行人才招募、員工管理及工作流程自動化，勞動部今天（12/15）發布「雇主運用人工智慧之勞動權益保障指引」，針對企業導入AI前後可能涉及的就業歧視、隱私及個人資料保護、職業安全衛生，以及勞動契約成立或終止等4類風險，提出管理建議。其中，涉及錄取、考核、陞遷或解僱等重要人事決策時，最終仍宜由人員判斷，並由雇主承擔決策責任。 指引架構：
+[T1|AI/台灣科技|iThome|2026-12-15] 【低信心日期：pubDate 無法標準解析，僅 regex 命中，請人工覆核】 寶齡富錦資訊系統遭攻擊，部分檔案無法使用
+  URL: https://www.ithome.com.tw/news/181349
+  日期原文: 2026-12-15  06:12:58
+  摘要: 12月14日傍晚生技製藥公司寶齡富錦（1760）於股市公開資訊觀測站發布重大訊息，當天發現部分資訊系統遭受駭客網路攻擊，造成部分系統及檔案無法正常使用，寶齡富錦發現異常後立即啟動資安應變機制，採取網路隔離等防護措施，並委請外部資安專家協助調查及處理，同時保全相關紀錄，以供後續分析。
+[T1|AI/台灣科技|iThome|2026-12-15] 【低信心日期：pubDate 無法標準解析，僅 regex 命中，請人工覆核】 惠民實業資訊系統遭駭，部分主機與電腦受到病毒攻擊
+  URL: https://www.ithome.com.tw/news/181347
+  日期原文: 2026-12-15  06:12:10
+  摘要: 12月14日水處理工程公司惠民實業（6971）於股市公開資訊觀測站發布重大訊息，該公司資訊系統遭到網路攻擊，其中部分主機與電腦受到病毒攻擊。惠民實業已立即啟動資安防禦機制及備援作業，並與外部資訊技術專業人員合作處理，初步檢視尚未發現資料外洩或營運受到重大影響的跡象，後續將持續加強資安監控與管理。
+[T1|AI/台灣科技|iThome|2026-12-15] 【低信心日期：pubDate 無法標準解析，僅 regex 命中，請人工覆核】 宏碁資訊代維運售票系統遭攻擊，駭客利用微軟漏洞試圖入侵
+  URL: https://www.ithome.com.tw/news/181344
+  日期原文: 2026-12-15  05:12:33
+  摘要: 12月14日宏碁資訊（6811）於股市公開資訊觀測站發布重大訊息，該公司替客戶維運的售票系統平臺發生資安事件，駭客利用微軟最新公布的漏洞發動攻擊。
+[T1|AI/台灣科技|iThome|2026-12-15] 【低信心日期：pubDate 無法標準解析，僅 regex 命中，請人工覆核】 法國資料中心利用IT設備廢熱產水，單套設備每日最高可產2,000公升水
+  URL: https://www.ithome.com.tw/news/181341
+  日期原文: 2026-12-15  05:12:58
+  摘要: 法國資料中心業者Data4上周宣布，與美國水資源技術業者AirJoule Technologies及資料中心淨零創新中心（Net Zero Innovation Hub for Data Centers）合作，在巴黎近郊一座營運中的商用資料中心部署廢熱產水系統，利用IT設備運作產生的廢熱，從空氣中取得水分並製成蒸餾水，單套設備每日設計產水量最高可達2,000公升，未來可供資料中心營運使用。
+[T1|AI/台灣科技|iThome|2026-12-15] 【低信心日期：pubDate 無法標準解析，僅 regex 命中，請人工覆核】 醫院遭駭不能只靠IT搶救！衛福部發布3大資安指引，揭全院應變及復原機制
+  URL: https://www.ithome.com.tw/news/181340
+  日期原文: 2026-12-15  04:12:52
+  摘要: 衛福部資訊處12月正式發布3大醫療資安指引，包括《醫院面對重大資安事件應變指南》（CIRP）、《醫療臨床業務持續運作計畫指引規範》（BCP）以及《醫療機構資安災難復原計畫指引規範》（DRP）。
+[T1|AI/台灣科技|iThome|2026-12-15] 【低信心日期：pubDate 無法標準解析，僅 regex 命中，請人工覆核】 因應P-256安全疑慮，FIDO聯盟將加速Passkey後量子密碼學布局，並強調密碼敏捷性
+  URL: https://www.ithome.com.tw/news/181339
+  日期原文: 2026-12-15  04:12:04
+  摘要: 近期AI研究突破引發現行公鑰密碼學的安全疑慮，各界關注焦點集中於256位元橢圓曲線密碼學（ECC），Google及微軟也相繼宣布，Chrome及Edge瀏覽器將自2027年3月起停止信任採用ECDSA P-256金鑰的憑證機構（CA）憑證。
+[T1|AI/台灣科技|iThome|2026-12-15] 【低信心日期：pubDate 無法標準解析，僅 regex 命中，請人工覆核】 盼以密碼學證明取代簡訊OTP，FIDO聯盟著手制定新一代門號驗證標準PNPV
+  URL: https://www.ithome.com.tw/news/181335
+  日期原文: 2026-12-15  04:12:03
+  摘要: 近年全球產業界積極推動通行密鑰（Passkey）取代密碼，以降低使用者登入網路服務時遭受網釣攻擊的風險，但在帳號註冊、復原及雙因素驗證等環節，仍普遍依賴簡訊一次性密碼（OTP）。為了補強這項安全缺口，過去我們就曾關注Google推動的電話號碼驗證（Phone Number Verification，PNV）等技術的發展，今年4月也留意到FIDO聯盟成員開始積極與電信業者合作的趨勢。
+[T1|AI/台灣科技|iThome|2026-12-15] 【低信心日期：pubDate 無法標準解析，僅 regex 命中，請人工覆核】 微軟揭露駭客鎖定IIS伺服器發動攻擊，利用的漏洞包含NemesIIS與上週緊急修補的漏洞
+  URL: https://www.ithome.com.tw/news/181338
+  日期原文: 2026-12-15  04:12:58
+  摘要: 12月10日微軟緊急修補IIS重大漏洞CVE-2026-105519，隔天該公司發布部落格文章指出，攻擊者已將其納為攻擊IIS伺服器的武器，成為入侵這類伺服器的重要管道。
+[T1|AI/台灣科技|iThome|2026-12-15] 【低信心日期：pubDate 無法標準解析，僅 regex 命中，請人工覆核】 GovTech月報第59期：臺灣學研骨幹網路升級至400G，強化網路韌性；數位歐元立法達成協議，商家須在推出後18個月內接受付款
+  URL: https://www.ithome.com.tw/news/181336
+  日期原文: 2026-12-15  04:12:09
+  摘要: 重點新聞(11/14~12/14) 學研網路 數位韌性
+[T1|AI/台灣科技|iThome|2026-12-15] 【低信心日期：pubDate 無法標準解析，僅 regex 命中，請人工覆核】 Vite漏洞被用於散布後門程式，迄今已出現兩波攻擊活動
+  URL: https://www.ithome.com.tw/news/181334
+  日期原文: 2026-12-15  03:12:26
+  摘要: 美國網路安全與基礎設施安全局（CISA）、威脅情報公司VulnCheck於12月11日警告，前端建置工具Vite重大漏洞CVE-2026-140097已被用於實際攻擊，本週另一家資安公司Lupovis公布最新調查結果
+[T1|區塊鏈|The Block|2026-12-16] DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar
+  URL: https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701
+  日期原文: Tue, 15 Dec 2026 21:56:53 +0000
+  摘要: The U.S. also sanctioned Laos Mobile for allegedly providing internet services to crypto scam centers.
+[T1|區塊鏈|The Block|2026-12-16] Senators press OCC over World Liberty Financial bank charter after WLFI token fall
+  URL: https://www.theblock.co/news/regulation/2026-12-15-senators-press-occ-over-world-liberty-financial-bank-charter-after-wlfi-token-fall-455693
+  日期原文: Tue, 15 Dec 2026 20:21:25 +0000
+  摘要: The turbulence of President Donald Trump-backed World Liberty Financial’s token last month resurfaced Tuesday.
+[T1|區塊鏈|The Block|2026-12-16] SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF
+  URL: https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657
+  日期原文: Tue, 15 Dec 2026 17:37:29 +0000
+  摘要: On Tuesday, the SEC's Division of Corporation Finance said it would not recommend charges against WisdomTree for its operation of that ETF.
+[T1|區塊鏈|The Block|2026-12-16] Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it’s ‘all hands on deck’
+  URL: https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628
+  日期原文: Tue, 15 Dec 2026 16:39:55 +0000
+  摘要: Coinbase is accelerating its post-quantum migration after spending 18 months preparing, according to Head of Cryptography Yehuda Lindell.
+[T1|區塊鏈|The Block|2026-12-16] Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October
+  URL: https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632
+  日期原文: Tue, 15 Dec 2026 16:05:02 +0000
+  摘要: K33 said some 60.7% of bitcoin’s circulating supply is now held at a loss, the highest proportion since 2015.
+[T1|區塊鏈|The Block|2026-12-16] Coinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla
+  URL: https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631
+  日期原文: Tue, 15 Dec 2026 16:00:00 +0000
+  摘要: Coinbase has launched perpetual futures tied to 55 stocks and two exchange-traded funds on its regulated U.S. derivatives platform.
+[T1|區塊鏈|The Block|2026-12-15] Bank of England keeps £40 billion cap in final UK stablecoin framework
+  URL: https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499
+  日期原文: Tue, 15 Dec 2026 15:10:47 +0000
+  摘要: The Bank of England retained its £40 billion stablecoin issuance cap, alongside stringent reserve requirements and redemption obligations.
+[T1|區塊鏈|The Block|2026-12-15] Ledger details randomness flaw affecting some Bitcoin Taproot users and multiple wallet apps in postmortem
+  URL: https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465
+  日期原文: Tue, 15 Dec 2026 13:59:32 +0000
+  摘要: Ledger detailed the randomness flaw affecting certain crypto wallet apps that could allow attackers to recover private keys.
+[T1|區塊鏈|The Block|2026-12-15] RedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and other tokenized funds on Ethereum
+  URL: https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426
+  日期原文: Tue, 15 Dec 2026 13:35:02 +0000
+  摘要: RedStone is testing post-quantum signatures for tokenized fund data on Ethereum, including BlackRock's BUIDL.
+[T1|區塊鏈|The Block|2026-12-15] Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains
+  URL: https://www.theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390
+  日期原文: Tue, 15 Dec 2026 13:31:02 +0000
+  摘要: Chainlink's DataLink now delivers real-time NYSE quotes and trade data to 70+ blockchains to help price tokenized stocks and ETFs and value collateral.
+[T1|區塊鏈|The Block|2026-12-15] Swiss bank Swissquote signs USDC transfer with NIST post-quantum algorithm
+  URL: https://www.theblock.co/news/business/2026-12-15-swissquote-taurus-post-quantum-usdc-transaction-circle-arc-455362
+  日期原文: Tue, 15 Dec 2026 13:00:00 +0000
+  摘要: Swissquote and Taurus signed a live USDC transfer on Circle's Arc blockchain with NIST's SLH-DSA post-quantum signature via an ERC-4337 smart account.
+[T1|區塊鏈|The Block|2026-12-15] Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff
+  URL: https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432
+  日期原文: Tue, 15 Dec 2026 12:03:46 +0000
+  摘要: Ethereum's staking exit queue stood at 1.45 million ETH on Tuesday, more than four times the amount waiting to enter staking.
+[T1|區塊鏈|The Block|2026-12-15] Zama expands beyond Ethereum with confidential tokens on BNB Chain, targets 2027 mainnet launch
+  URL: https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300
+  日期原文: Tue, 15 Dec 2026 11:05:02 +0000
+  摘要: Zama launched its confidentiality protocol on BNB Smart Chain testnet ahead of a planned mainnet rollout in 2027.
+[T1|區塊鏈|The Block|2026-12-15] Circle sets March 2027 target to make USDC, core product keys quantum-safe
+  URL: https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418
+  日期原文: Tue, 15 Dec 2026 10:18:41 +0000
+  摘要: Circle outlined three principles guiding its post-quantum roadmap: crypto-agility, hybrid verification, and backwards compatibility.
+[T1|區塊鏈|The Block|2026-12-15] Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting
+  URL: https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411
+  日期原文: Tue, 15 Dec 2026 08:38:32 +0000
+  摘要: Bitcoin dropped its lowest level in nine days, while a broader sell-off swept across US and Asian equities amid macro uncertainty.
+[T1|支付/金融創新|PYMNTS|2026-12-16] ESMA Urges EU Consumers to Pull Funds From Unlicensed Crypto Platforms
+  URL: https://www.pymnts.com/cryptocurrency/2026/esma-urges-european-union-consumers-pull-funds-from-unlicensed-crypto-platforms/
+  日期原文: Tue, 15 Dec 2026 23:00:05 +0000
+  摘要: The European Securities and Markets Authority (ESMA) is urging consumers in the European Union to check whether their cryptocurrency provider is authorized under the Markets in Crypto-Assets (MiCA) re
+[T1|支付/金融創新|PYMNTS|2026-12-16] Why Autonomous Mobility Is Finding Its Footing in the Smokestack Economy
+  URL: https://www.pymnts.com/transportation/2026/why-autonomous-mobility-is-finding-its-footing-in-the-smokestack-economy/
+  日期原文: Tue, 15 Dec 2026 22:01:35 +0000
+  摘要: Self-driving consumer vehicles have been envisioned for over a century by science-fiction writers, and promised for over a decade by tech titans like Elon Musk. But truly autonomous vehicles have yet 
+[T1|支付/金融創新|PYMNTS|2026-12-16] Waystar’s AI Targets $40 Billion in Insurer Takebacks
+  URL: https://www.pymnts.com/news/artificial-intelligence/2026/waystar-ai-targets-40-billion-dollars-insurer-takebacks/
+  日期原文: Tue, 15 Dec 2026 21:47:44 +0000
+  摘要: For healthcare providers, receiving payment from an insurer does not necessarily mean a financial transaction is settled. Insurers can reclaim payments months or even years after reimbursing providers
+[T1|支付/金融創新|PYMNTS|2026-12-16] Chime Recruits Intuit Executive as CFO Ahead of Planned Stride Bank Acquisition
+  URL: https://www.pymnts.com/personnel/2026/chime-recruits-intuit-executive-as-cfo-ahead-of-planned-stride-bank-acquisition/
+  日期原文: Tue, 15 Dec 2026 21:38:53 +0000
+  摘要: Chime has appointed Adam Meister, senior vice president of finance, Consumer Group at Intuit, as chief financial officer, effective Jan. 20, 2027, the company said in a Tuesday (Dec. 15) press release
+[T1|支付/金融創新|PYMNTS|2026-12-16] Exa Raises $500 Million For Agent-Focused Search Engine
+  URL: https://www.pymnts.com/news/investment-tracker/2026/exa-raises-500-million-for-agent-focused-search-engine/
+  日期原文: Tue, 15 Dec 2026 21:11:39 +0000
+  摘要: Artificial intelligence (AI) search startup Exa has raised $500 million in new funding. The Series D financing, announced last week, values the company at $7 billion, more than three times the valuati
+[T1|支付/金融創新|PYMNTS|2026-12-16] Bridgeline Digital Debuts App Store for AI-Powered eCommerce
+  URL: https://www.pymnts.com/news/artificial-intelligence/2026/bridgeline-digital-debuts-app-store-for-ai-powered-ecommerce/
+  日期原文: Tue, 15 Dec 2026 21:06:55 +0000
+  摘要: AI-powered eCommerce solutions company Bridgeline Digital has launched a self-service app store within its HawkSearch offering. HawkApps is designed for “discovering, installing, and using search mana
+[T1|支付/金融創新|PYMNTS|2026-12-16] 24 States Sue CFTC Over Prediction Market Sports Betting
+  URL: https://www.pymnts.com/economy/markets/2026/24-states-sue-cftc-over-prediction-market-sports-betting/
+  日期原文: Tue, 15 Dec 2026 20:40:58 +0000
+  摘要: Twenty-four U.S. states are suing the federal government to challenge a rule permitting sports betting on prediction markets. The lawsuit, filed Monday (Dec. 14), centers around the Commodity Futures 
+[T1|支付/金融創新|PYMNTS|2026-12-16] Freebuff Raises $13.3 Million to Challenge Tech Giants With Ad-Funded AI Apps
+  URL: https://www.pymnts.com/startups/2026/freebuff-raises-13-million-dollars-challenge-tech-giants-with-ad-funded-ai-apps/
+  日期原文: Tue, 15 Dec 2026 20:40:16 +0000
+  摘要: Freebuff raised $13.3 million in a Series A funding round to expand its offering of artificial intelligence apps that are advertising-funded and free to users, the company said in a Tuesday (Dec. 15) 
+[T1|支付/金融創新|PYMNTS|2026-12-16] Visa and GIDX Team to Improve Telehealth Checkout
+  URL: https://www.pymnts.com/partnerships/2026/visa-and-gidx-team-to-improve-telehealth-checkout/
+  日期原文: Tue, 15 Dec 2026 20:26:54 +0000
+  摘要: Visa has teamed with compliance/payments orchestration platform GIDX to offer payment, risk, security, and dispute-management capabilities to providers in emerging telehealth markets. With this partne
+[T1|支付/金融創新|PYMNTS|2026-12-16] Stablecoins Tried to Shrink the Corporate Balance Sheet This Week
+  URL: https://www.pymnts.com/blockchain/2026/stablecoins-tried-to-shrink-the-corporate-balance-sheet-this-week/
+  日期原文: Tue, 15 Dec 2026 19:50:51 +0000
+  摘要: Corporate finance has organized itself around the assumption that money spends a meaningful amount of time being unavailable. Cash sits in foreign subsidiaries awaiting repatriation, collateral remain
+[T2|AI|TechCrunch AI|2026-12-16] Nvidia is latest to challenge Jev with its first open weight decision model
+  URL: https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/
+  日期原文: Tue, 15 Dec 2026 21:34:10 +0000
+  摘要: While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.
+[T2|AI|TechCrunch AI|2026-12-16] A new kind of cyberattack is targeting coding agents
+  URL: https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/
+  日期原文: Tue, 15 Dec 2026 20:49:47 +0000
+  摘要: The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.
+[T2|AI|TechCrunch AI|2026-12-16] Will a cuter robot get physical AI into homes faster?
+  URL: https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/
+  日期原文: Tue, 15 Dec 2026 20:28:45 +0000
+  摘要: Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.
+[T2|AI|TechCrunch AI|2026-12-16] AI agents are running into a busywork problem
+  URL: https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/
+  日期原文: Tue, 15 Dec 2026 19:48:51 +0000
+  摘要: AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.
+[T2|AI|TechCrunch AI|2026-12-15] Nvidia reportedly pauses AI chip shipments to China
+  URL: https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/
+  日期原文: Tue, 15 Dec 2026 15:11:14 +0000
+  摘要: Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.
+[T2|AI|TechCrunch AI|2026-12-15] Freebuff raises $15M as it bets ads can pay for free AI tools
+  URL: https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/
+  日期原文: Tue, 15 Dec 2026 14:00:00 +0000
+  摘要: The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.
+[T2|AI|TechCrunch AI|2026-12-15] UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct
+  URL: https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/
+  日期原文: Tue, 15 Dec 2026 12:41:58 +0000
+  摘要: CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.
+[T2|AI|TechCrunch AI|2026-12-15] Claude now lets you create widgets on iOS and Android
+  URL: https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/
+  日期原文: Tue, 15 Dec 2026 12:24:20 +0000
+  摘要: The company says users can simply describe the widget to Claude, and it'll put one together for you.
+[T2|AI|TechCrunch AI|2026-12-15] Neuralwatt says it can double inference capacity without new power plants — here’s how
+  URL: https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/
+  日期原文: Tue, 15 Dec 2026 12:00:00 +0000
+  摘要: Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.
+[T2|AI|TechCrunch AI|2026-12-15] Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out
+  URL: https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/
+  日期原文: Tue, 15 Dec 2026 00:46:47 +0000
+  摘要: Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.
+[T2|AI|TechCrunch AI|2026-12-15] Perplexity raises at $35B valuation with participation from Nvidia
+  URL: https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/
+  日期原文: Mon, 14 Dec 2026 20:41:52 +0000
+  摘要: Perplexity's pivot to enterprise AI is working.
+[T2|AI|TechCrunch AI|2026-12-15] OpenAI’s Skydive offers high-speed voice-controlled computer use
+  URL: https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/
+  日期原文: Mon, 14 Dec 2026 19:38:11 +0000
+  摘要: Skydive allows you to control your computer by speaking to OpenAI's models directly.
+[T2|AI|TechCrunch AI|2026-12-15] Apple says Siri Recap and Live Rewind won’t ship with its latest software update
+  URL: https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/
+  日期原文: Mon, 14 Dec 2026 19:32:28 +0000
+  摘要: Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.
+[T2|AI|TechCrunch AI|2026-12-15] Kara raises $8.2M to cool AI chips with lab-grown diamonds
+  URL: https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/
+  日期原文: Mon, 14 Dec 2026 17:00:00 +0000
+  摘要: Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.
+[T2|AI|TechCrunch AI|2026-12-15] Google’s new Gemini agent takes on Muse and Instinct
+  URL: https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/
+  日期原文: Mon, 14 Dec 2026 17:00:00 +0000
+  摘要: Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.
+[T2|AI/台灣科技|TechNews|2026-12-16] Healthcare+ Expo Taiwan 2026：次世代醫療 AI 落地與生態系跨域整合
+  URL: https://technews.tw/2026/12/16/healthcare-expo-taiwan-2026/
+  日期原文: Tue, 15 Dec 2026 23:00:58 +0000
+  摘要: 觀察 Healthcare+ Expo Taiwan 2026 展現的成果，未來智慧醫療已不再是演算法精確度的 […]
+[T2|AI/台灣科技|TechNews|2026-12-16] 美國空軍參謀長親自上陣，F-15EX 首度指揮無人僚機試射 AIM-120
+  URL: https://technews.tw/2026/12/16/usafs-f15-ex-command-cca-to-fire-aim-120-for-the-first-time/
+  日期原文: Tue, 15 Dec 2026 23:00:14 +0000
+  摘要: 今年 7 月，美國空軍參謀長威爾斯巴赫（Kenneth Wilsbach）上將在倫敦向媒體透露，Anduril […]
+[T2|AI/台灣科技|TechNews|2026-12-15] 開拓智慧音訊及新世代人機介面市場，美律、致伸股份交換策略結盟
+  URL: https://finance.technews.tw/2026/12/15/merry-electronics-and-primax-electronics-form-strategic-alliance-via-share-swap/
+  日期原文: Tue, 15 Dec 2026 12:15:29 +0000
+  摘要: 美律與致伸科技於15日分別召開董事會，決議透過股份交換建立策略合作夥伴關係，攜手搶攻邊緣AI（Edge AI） […]
+[T2|AI/台灣科技|TechNews|2026-12-15] 密會蘋果、OpenAI 執行長後發聲，英相柏南：數週內恐見危險 AI 事故
+  URL: https://technews.tw/2026/12/15/uk-pm-g20-ai-risk-warning/
+  日期原文: Tue, 15 Dec 2026 09:50:12 +0000
+  摘要: 英國首相柏南（Andy Burnham）在美國邁阿密出席 G20 峰會時對記者表示，他前一晚與 AI 產業的主 […]
+[T2|AI/台灣科技|TechNews|2026-12-15] 產品迭代縮短至 9 個月！SEMI 揭 AI 時代半導體材料業「五大轉變」
+  URL: https://technews.tw/2026/12/15/semi-semicon-japan-2026/
+  日期原文: Tue, 15 Dec 2026 09:40:20 +0000
+  摘要: 隨著晶片迭代加快、先進製程與異質整合日益複雜，SEMI 指出，材料產業正面臨五大結構性轉變，包括產業分工從線性 […]
+[T2|AI/台灣科技|TechNews|2026-12-15] 彭博：阿里巴巴高層旗下公司，曾是 Megaspeed 關聯企業客戶
+  URL: https://technews.tw/2026/12/15/bloomberg-alibaba-executive-company-megaspeed-customer/
+  日期原文: Tue, 15 Dec 2026 09:40:09 +0000
+  摘要: 彭博（Bloomberg News）報導，中國阿里巴巴集團高層蔣江偉掌控的上海公司，曾是 Megaspeed […]
+[T2|AI/台灣科技|TechNews|2026-12-15] Claude 打造專屬小工具，支援 iPhone、iPad 及 Android 手機主畫面
+  URL: https://technews.tw/2026/12/15/make-your-own-home-screen-widgets-with-claude/
+  日期原文: Tue, 15 Dec 2026 09:34:32 +0000
+  摘要: 想在手機上快速查看事物，個人化的小工具（widget）是很適合的功能。現在只要告訴 Claude 你想看到什麼 […]
+[T2|AI/台灣科技|TechNews|2026-12-15] 離岸風電 3-3 選商出爐，沃旭大肚一號獲配 840 MW
+  URL: https://technews.tw/2026/12/15/offshore-wind-phase-3-3-auction-orsted-840mw/
+  日期原文: Tue, 15 Dec 2026 09:02:42 +0000
+  摘要: 經濟部今（15）日公布離岸風電區塊開發 3-3 選商結果，由沃旭能源旗下大肚一號離岸風電計畫取得第一順位，獲配 […]
+[T2|AI/台灣科技|TechNews|2026-12-15] 研調：AI 驅動全球半導體連六季創高，2026 年總營收衝 1.9 兆美元
+  URL: https://finance.technews.tw/2026/12/15/global-semiconductor-market-1-9-trillion-2026/
+  日期原文: Tue, 15 Dec 2026 09:00:52 +0000
+  摘要: 市場研究機構 Omdia 預估，2026 年全球半導體營收將達 1.9 兆美元。2026 年第三季營收再創新高 […]
+[T2|AI/台灣科技|TechNews|2026-12-15] 搶台積電 226 億美元投資建廠案，德州規劃全力解決晶圓廠用水問題
+  URL: https://finance.technews.tw/2026/12/15/vying-for-tsmcs-22-6-billion-investment-and-plant-construction-project/
+  日期原文: Tue, 15 Dec 2026 09:00:18 +0000
+  摘要: 根據美國德州當地媒體報導，針對晶圓代工龍頭台積電規劃在美國德州韋爾伯恩（Wellborn）附近興建晶圓廠，總投 […]
+[T2|AI/台灣科技|TechNews|2026-12-15] 中國出版面臨三座大山，編輯指經濟差民眾更不願買書
+  URL: https://technews.tw/2026/12/15/china-publishing-industry-faces-three-major-challenges/
+  日期原文: Tue, 15 Dec 2026 08:50:13 +0000
+  摘要: 中國出版業銷售業績連年下滑，有編輯表示，經濟差讓大家更不願意買書，生活更重「務實」；而在原本的審查之外，現在還 […]
+[T2|AI/台灣科技|TechNews|2026-12-15] 亞馬遜拿到「一年免付」特權！輝達放寬付款條件，助雲端巨頭分攤 AI 晶片成本
+  URL: https://technews.tw/2026/12/15/nvidia-tells-amazon-it-can-delay-chip-payments-for-up-to-a-year/
+  日期原文: Tue, 15 Dec 2026 08:50:07 +0000
+  摘要: 英國《金融時報》引述多位知情人士報導，輝達（Nvidia）給予亞馬遜（Amazon）最長一年時間，支付價值數百 […]
+[T2|AI/台灣科技|TechNews|2026-12-15] 韓國考慮成立新聯合作戰司令部，韓美討論戰時指揮權移交
+  URL: https://technews.tw/2026/12/15/south-korea-joint-operations-command-wartime-opcon-transfer-us/
+  日期原文: Tue, 15 Dec 2026 08:40:45 +0000
+  摘要: 韓國國防部今天表示，韓國正考慮成立新的聯合作戰司令部；首爾與華盛頓目前正就韓、美「戰時作戰指揮權」（OPCON […]
+[T2|AI/台灣科技|TechNews|2026-12-15] 傳輝達對中銷售策略急轉彎，多款合規 AI 晶片出貨喊卡
+  URL: https://finance.technews.tw/2026/12/15/nvidia-china-sales-strategy-shift-halts-ai-chip-shipments/
+  日期原文: Tue, 15 Dec 2026 08:30:47 +0000
+  摘要: 兩名知情人士表示，晶片大廠輝達（Nvidia）已通知中國客戶，將暫停出貨多款符合美國出口管制規定的 AI 晶片 […]
+[T2|AI/台灣科技|TechNews|2026-12-15] 太陽系外圍另一顆假想行星 PX2，質量約地球 2 倍，可重現部分 TNO 高傾角軌道
+  URL: https://technews.tw/2026/12/15/tno-neptune-planet-x2-px2/
+  日期原文: Tue, 15 Dec 2026 08:26:59 +0000
+  摘要: 為解釋海王星以外某些冰冷天體的異常軌道特徵，日本近畿大學科學家 Patryk Sofia Lykawka 提出 […]
+[T2|區塊鏈|Cointelegraph|2026-12-16] Here’s what happened in crypto today
+  URL: https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  日期原文: Tue, 15 Dec 2026 22:31:49 +0000
+  摘要: Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
+[T2|區塊鏈|Cointelegraph|2026-12-16] Bitcoin dormant for 15 years moves at record pace: Galaxy
+  URL: https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  日期原文: Tue, 15 Dec 2026 22:02:20 +0000
+  摘要: The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.
+[T2|區塊鏈|Cointelegraph|2026-12-16] WisdomTree secures SEC relief for tokenized ETF shares
+  URL: https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  日期原文: Tue, 15 Dec 2026 21:47:40 +0000
+  摘要: The regulatory relief could open new trading and settlement channels for the $16 trillion US ETF industry without requiring issuers to create separate funds.
+[T2|區塊鏈|Cointelegraph|2026-12-16] Aave proposal seeks to scale back token borrowing as risks outweigh revenue
+  URL: https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  日期原文: Tue, 15 Dec 2026 21:10:26 +0000
+  摘要: Risk adviser LlamaRisk wants to halt new borrowing of four tokens, including LINK and GNO, across several Aave markets to limit exposure to bad debt.
+[T2|區塊鏈|Cointelegraph|2026-12-16] Bank of England lays out final terms for sterling stablecoins
+  URL: https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  日期原文: Tue, 15 Dec 2026 20:44:48 +0000
+  摘要: Stablecoin issuers would gain access to central bank liquidity but face a $51.3 billion issuance cap and restrictions on income from reserves.
+[T2|區塊鏈|Cointelegraph|2026-12-16] Ethereum tests faster staking exits as $2B in ETH awaits withdrawal
+  URL: https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  日期原文: Tue, 15 Dec 2026 19:10:43 +0000
+  摘要: The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price.
+[T2|區塊鏈|Cointelegraph|2026-12-16] US stablecoin rules could push Circle and SoFi toward Treasurys
+  URL: https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  日期原文: Tue, 15 Dec 2026 18:19:39 +0000
+  摘要: A new 40% reserve concentration limit could steer Circle toward higher-yielding Treasurys while eroding one of SoFi’s competitive advantages as a bank.
+[T2|區塊鏈|Cointelegraph|2026-12-16] US producer prices fall less than expected as Bitcoin slides to $44K
+  URL: https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  日期原文: Tue, 15 Dec 2026 18:03:32 +0000
+  摘要: Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in focus.
+[T2|區塊鏈|Cointelegraph|2026-12-16] Google Cloud shuts down blockchain node services amid institutional push
+  URL: https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  日期原文: Tue, 15 Dec 2026 17:38:26 +0000
+  摘要: The tech giant is ending two developer-facing services four years after establishing a dedicated digital assets team to attract crypto businesses.
+[T2|區塊鏈|Cointelegraph|2026-12-15] AI listings could suck oxygen from crypto for 6 months: Bybit CEO
+  URL: https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  日期原文: Tue, 15 Dec 2026 13:30:00 +0000
+  摘要: Bybit CEO Ben Zhou says upcoming AI listings could prolong crypto’s slump, but AI agents could also create new demand for cryptocurrency payments.
+[T2|區塊鏈|Cointelegraph|2026-12-15] Hong Kong taps wholesale CBDC for after-hours derivatives trading
+  URL: https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  日期原文: Tue, 15 Dec 2026 13:17:47 +0000
+  摘要: Hong Kong’s new wholesale CBDC payment system supports after-hours derivatives trading ahead of a planned 75-minute session extension in March 2027.
+[T2|區塊鏈|Cointelegraph|2026-12-15] Ledger traces private key vulnerability to operating system bug
+  URL: https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  日期原文: Tue, 15 Dec 2026 12:49:58 +0000
+  摘要: Ledger revealed that a programming error produced predictable values used in digital signatures, allowing attackers to potentially recover private keys.
+[T2|區塊鏈|Cointelegraph|2026-12-15] Euroclear, French central bank launch tokenized debt in $322B market
+  URL: https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  日期原文: Tue, 15 Dec 2026 11:39:06 +0000
+  摘要: France’s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave.
+[T2|區塊鏈|Cointelegraph|2026-12-15] Perpetuals targets perps trading losses with mandatory stop-loss contracts
+  URL: https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  日期原文: Tue, 15 Dec 2026 11:30:00 +0000
+  摘要: The company’s launch of barrier options in Europe comes amid increased regulatory scrutiny of leveraged crypto trading.
+[T2|區塊鏈|Cointelegraph|2026-12-15] EU regulator urges crypto users to avoid unauthorized providers
+  URL: https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  日期原文: Tue, 15 Dec 2026 10:57:55 +0000
+  摘要: The EU’s securities watchdog is advising crypto users to verify their providers’ MiCA authorization or risk losing access to regulatory protections.
+[T2|區塊鏈（機構）|Ledger Insights|2026-12-16] Banque de France, Euroclear go live with tokenized commercial paper platform
+  URL: https://www.ledgerinsights.com/banque-de-france-euroclear-go-live-with-tokenized-commercial-paper-platform/
+  日期原文: Tue, 15 Dec 2026 18:44:05 +0000
+  摘要: The Banque de France and Euroclear have started live issuance of tokenized commercial paper, with eight issuers set to sell the first digital NEU CP this week, settled in tokenized central bank money 
+[T2|支付/金融創新|Payments Dive|2026-12-16] Nacha seeks to battle ACH fraud
+  URL: https://www.paymentsdive.com/news/nacha-seeks-to-battle-ach-fraud/885960/
+  日期原文: Tue, 15 Dec 2026 15:15:00 -0500
+  摘要: First-party ACH payment fraud is “a growing concern,” but also tricky to identify, financial groups said in policy comments to Nacha.
+[T2|支付/金融創新|Payments Dive|2026-12-16] Amex gleans card reset lessons
+  URL: https://www.paymentsdive.com/news/amex-gleans-card-reset-lessons/885919/
+  日期原文: Tue, 15 Dec 2026 11:26:00 -0500
+  摘要: American Express CEO Steve Squeri was surprised at retaining Platinum cardholders despite increased fees associated with a refresh last year.
+[T2|支付/金融創新|Payments Dive|2026-12-16] Why A2A rails will work
+  URL: https://www.paymentsdive.com/news/why-a2a-rails-will-work/877369/
+  日期原文: Tue, 15 Dec 2026 11:02:00 -0500
+  摘要: “Merchants increasingly want the flexibility to support all transaction types without stitching together a different provider for every payment flow,” writes one payments CPO.
+[T2|支付/金融創新|Payments Dive|2026-12-15] Visa, Fiserv react to cyberthreats
+  URL: https://www.paymentsdive.com/news/visa-fiserv-react-to-cyberthreats/877233/
+  日期原文: Mon, 14 Dec 2026 11:01:00 -0500
+  摘要: The card network and processor are each investing in AI threat-resistant and quantum-safe technology to fend off mushrooming cyberattacks.
+[T2|金融創新|Finovate|2026-12-16] Robinhood Makes a Second Bid for a Bank Charter
+  URL: https://finovate.com/robinhood-makes-a-second-bid-for-a-bank-charter/
+  日期原文: Tue, 15 Dec 2026 22:38:12 +0000
+  摘要: American Banker reported yesterday that Robinhood has applied to the Office of the Comptroller of the Currency (OCC) for a national trust bank charter. The application represents Robinhood’s second at
+[T2|金融創新|Finovate|2026-12-16] Caxton Unveils Travel Resilience Solution
+  URL: https://finovate.com/caxton-unveils-travel-resilience-solution/
+  日期原文: Tue, 15 Dec 2026 21:43:46 +0000
+  摘要: Paytech Caxton has introduced a new offering, its Travel Resilience Solution, designed to enable travelers to pay and access funds abroad without having to go through a bank. The new, secure travel mo
+[T2|金融創新|Finovate|2026-12-15] AI, Bank Modernization, and the Doorman Fallacy
+  URL: https://finovate.com/ai-bank-modernization-and-the-doorman-fallacy/
+  日期原文: Tue, 15 Dec 2026 02:21:02 +0000
+  摘要: What is the doorman fallacy? And what are its implications for modernization in banking and financial services? The doorman fallacy is a concept introduced by Rory Sutherland, a UK-based advertising e
+[T2|金融創新|Finovate|2026-12-15] Monzo Raises $500 Million to Fuel European Expansion, Hits $9.4 Billion Valuation
+  URL: https://finovate.com/monzo-raises-500-million-to-fuel-european-expansion-hits-9-4-billion-valuation/
+  日期原文: Mon, 14 Dec 2026 21:52:33 +0000
+  摘要: UK-based digital banking platform Monzo just announced an almost $500 million (£378 million) funding round composed of a primary investment and proposed purchases of existing shares through secondary 
+[T2|金融創新|Finovate|2026-12-15] AAZZUR Teams Up with Odynn to Offer Embedded Travel and Rewards Tech to Banks
+  URL: https://finovate.com/aazzur-teams-up-with-odynn-to-offer-embedded-travel-and-rewards-tech-to-banks/
+  日期原文: Mon, 14 Dec 2026 19:26:59 +0000
+  摘要: Embedded finance orchestration platform AAZZUR has forged a strategic partnership with New York-based Odynn, a company that provides a modular infrastructure platform for embedded travel, rewards, and
+[T2|金融創新|Finovate|2026-12-15] Fintech Rundown: A Rapid Review of Weekly News
+  URL: https://finovate.com/fintech-rundown-a-rapid-review-of-weekly-news-144/
+  日期原文: Mon, 14 Dec 2026 16:37:13 +0000
+  摘要: It’s only Monday, but this week’s biggest story may be Monzo’s $500 million raise that values the company at $9.4 billion. In addition to that, there are plenty of other news pieces to keep you busy t
+[T2|金融創新/募資|Crowdfund Insider|2026-12-16] AI Cyberattacks Threaten Global Banking Infrastructure as Neural Network Pioneer Geoffrey Hinton Warns of Digital Security Crisis
+  URL: https://www.crowdfundinsider.com/2026/12/329917-ai-cyberattacks-threaten-global-banking-infrastructure-as-neural-network-pioneer-geoffrey-hinton-warns-of-digital-security-crisis/
+  日期原文: Tue, 15 Dec 2026 21:16:36 +0000
+  摘要: Global financial institutions face an escalating threat from artificial intelligence-driven cyberattacks, according to stark warnings issued by key figures in technology and cybersecurity. Nobel Prize
+[T2|金融創新/募資|Crowdfund Insider|2026-12-16] Joint Readout of CFTC-SEC Examinations Summit with FINRA and NFA
+  URL: https://www.crowdfundinsider.com/2026/12/330063-joint-readout-of-cftc-sec-examinations-summit-with-finra-and-nfa/
+  日期原文: Tue, 15 Dec 2026 18:52:36 +0000
+  摘要: WASHINGTON — As part of ongoing harmonization efforts, today senior officials from the Commodity Futures Trading Commission and the Securities and Exchange Commission participated in a summit with off
+[T2|金融創新/募資|Crowdfund Insider|2026-12-16] OpenDrives Execs Trevor Morgan, Alex Dunfey Predict Where Data Storage Heads in 2027
+  URL: https://www.crowdfundinsider.com/2026/12/329213-opendrives-execs-trevor-morgan-alex-dunfey-predict-where-data-storage-heads-in-2027/
+  日期原文: Tue, 15 Dec 2026 17:19:58 +0000
+  摘要: OpenDrives CEO Trevor Morgan believes data storage plans in 2027 will come down to what corporations can actually get their hands on in terms of hardware supply. “In 2027, data storage will be charact
+[T2|金融創新/募資|Crowdfund Insider|2026-12-15] European Securities and Markets Authority Cautions Consumers to Verify Status of Crypto Providers
+  URL: https://www.crowdfundinsider.com/2026/12/329990-european-securities-and-markets-authority-cautions-consumers-to-verify-status-of-crypto-providers/
+  日期原文: Tue, 15 Dec 2026 15:23:24 +0000
+  摘要: The European Securities and Markets Authority (ESMA) is cautioning investors to confirm the regulatory status of crypto or digital asset platforms to ensure they are licensed under existing law. MiCA,
+[T2|金融創新/募資|Crowdfund Insider|2026-12-15] Comptroller Jonathan V. Gould Testifies on Agency Priorities
+  URL: https://www.crowdfundinsider.com/2026/12/329991-comptroller-jonathan-v-gould-testifies-on-agency-priorities/
+  日期原文: Tue, 15 Dec 2026 15:15:00 +0000
+  摘要: [embedded content] WASHINGTON—Comptroller Jonathan V. Gould today testified on the Office of the Comptroller of the Currency’s (OCC) priorities and activities before the Committee on Banking, Housing,
+[T2|金融創新/募資|Crowdfund Insider|2026-12-15] The Digital Money Association and Global Digital Finance Merge
+  URL: https://www.crowdfundinsider.com/2026/12/329985-the-digital-money-association-and-global-digital-finance-merge/
+  日期原文: Tue, 15 Dec 2026 15:09:49 +0000
+  摘要: Global Digital Finance and the Digital Money Association have announced a merger of the two advocacy groups. According to an email, the new organization will focus on industry events for the digital a
+[T2|金融創新/募資|Crowdfund Insider|2026-12-15] Medway Credit Union Limited enters administration
+  URL: https://www.crowdfundinsider.com/2026/12/329986-medway-credit-union-limited-enters-administration/
+  日期原文: Tue, 15 Dec 2026 15:01:30 +0000
+  摘要: Medway Credit Union is a financial co-operative owned by its members. It is regulated by the Prudential Regulation Authority (PRA) and the FCA under Firm Reference Number (FRN) 213130. The Financial S
+[T2|金融創新/募資|Crowdfund Insider|2026-12-15] Agentic Offerings Dominate Last Week’s Fintech Product Releases
+  URL: https://www.crowdfundinsider.com/2026/12/329379-agentic-offerings-dominate-last-weeks-fintech-product-releases/
+  日期原文: Tue, 15 Dec 2026 14:33:47 +0000
+  摘要: SmallBusinessLoans launches agentic service SmallBusinessLoans (SBL), a small business financing and services marketplace, launched Alto, a custom-trained agentic navigation tool built on Agentforce. 
+[T2|金融創新/募資|Crowdfund Insider|2026-12-15] Three Startups Account for 91% of $595m Space-Based Solar Funding: Tracxn
+  URL: https://www.crowdfundinsider.com/2026/12/329371-three-startups-account-for-91-of-595m-space-based-solar-funding-tracxn/
+  日期原文: Tue, 15 Dec 2026 13:59:46 +0000
+  摘要: Three companies developing space-based solar power technology raised 91% of the $595 million in equity funding secured by startups in the sector between 2021 and November 2026, according to a report b
+[T2|金融創新/募資|Crowdfund Insider|2026-12-15] Tether CEO Paolo Ardoino Shares Insights on $7.2B in Frozen Illicit Assets and Law Enforcement Partnerships Amid Major Bank Penalties
+  URL: https://www.crowdfundinsider.com/2026/12/329921-tether-ceo-paolo-ardoino-shares-insights-on-7-2b-in-frozen-illicit-assets-and-law-enforcement-partnerships-amid-major-bank-penalties/
+  日期原文: Tue, 15 Dec 2026 13:35:40 +0000
+  摘要: Paolo Ardoino, chief executive of Tether and CTO at Bitfinex, recently highlighted a striking comparison between traditional banking sector penalties and the scale of asset freezes carried out by his 
+[T2|銀行/金融創新|Banking Dive|2026-12-16] Evolve to pay NY AG $1.1M over data breach
+  URL: https://www.bankingdive.com/news/evolve-pay-ny-ag-1-1m-data-breach/885956/
+  日期原文: Tue, 15 Dec 2026 14:42:50 -0500
+  摘要: The West Memphis, Arkansas-based bank reviewed only some of the files it believed to be compromised following a 2023-24 data breach, according to New York’s attorney general.
+[T2|銀行/金融創新|Banking Dive|2026-12-16] Huntington investigates ‘social engineering’ incident
+  URL: https://www.bankingdive.com/news/huntington-investigates-social-engineering-incident/885921/
+  日期原文: Tue, 15 Dec 2026 12:24:53 -0500
+  摘要: Reports of the cyber incident dragged the bank’s stock to its lowest value in 18 months.
+[T2|銀行/金融創新|Banking Dive|2026-12-16] Trump’s JPMorgan suit drops Jamie Dimon as defendant
+  URL: https://www.bankingdive.com/news/trump-jpmorgan-debanking-lawsuit-dimon-dropped-as-defendant/885923/
+  日期原文: Tue, 15 Dec 2026 12:22:36 -0500
+  摘要: An amended complaint lists the bank but not its CEO among defendants. The revised suit cites a recent OCC report as “corroborat[ing]” evidence of debanking.
+[T2|銀行/金融創新|Banking Dive|2026-12-15] Fintech Atlanticus to buy small Orlando bank
+  URL: https://www.bankingdive.com/news/fintech-atlanticus-buy-small-orlando-bank/877356/
+  日期原文: Tue, 15 Dec 2026 10:21:49 -0500
+  摘要: The Atlanta-based company, which provides consumer credit products to banks, retail and healthcare companies, seeks to buy the bank to diversify its product offerings, lower funding costs and expand i
+[T2|銀行/金融創新|Banking Dive|2026-12-15] Fifth Third adds free tax filing to deepen customer ties
+  URL: https://www.bankingdive.com/news/fifth-third-adds-free-tax-filing-april/877315/
+  日期原文: Tue, 15 Dec 2026 08:00:00 -0500
+  摘要: Through a partnership with embedded tax platform April, the Cincinnati-based lender will enable customers to file federal and state returns at no cost.
+[T2|銀行/金融創新|Banking Dive|2026-12-15] Fed bans ex-Bank of Hawaii, Frost Bank employees
+  URL: https://www.bankingdive.com/news/fed-bans-ex-bank-hawaii-frost-bank-employees/877271/
+  日期原文: Tue, 15 Dec 2026 06:13:00 -0500
+  摘要: A former Frost Bank teller embezzled more than $130,000 from the bank, the Fed said.
+[T2|銀行/金融創新|Banking Dive|2026-12-15] Rocket Money to pay $27.5M over unwanted-subscription allegations
+  URL: https://www.bankingdive.com/news/rocket-money-pay-27-million-unwanted-subscription-allegations-ftc/877204/
+  日期原文: Mon, 14 Dec 2026 12:27:00 -0500
+  摘要: The Federal Trade Commission and four state attorneys general allege the personal finance app made canceling subscriptions arduous and made deceptive claims about its product.
+[T2|銀行/金融創新|Banking Dive|2026-12-15] Ohio’s Civista continues acquisitive streak
+  URL: https://www.bankingdive.com/news/civista-ohio-acquire-farmers-bank-milton-kentucky-indiana-33-million/877243/
+  日期原文: Mon, 14 Dec 2026 12:17:47 -0500
+  摘要: The Sandusky-based bank is bolstering its Louisville, Kentucky, area presence with a $33.75 million deal, roughly a year after expanding its footprint in northeast Ohio.
+[T2|銀行/金融創新|Banking Dive|2026-12-15] Minnesota credit union to buy in-state bank
+  URL: https://www.bankingdive.com/news/minnesota-credit-union-to-buy-in-state-bank/877237/
+  日期原文: Mon, 14 Dec 2026 11:37:53 -0500
+  摘要: Minnesota Power Employees Credit Union’s acquisition of First National Bank of Proctor marks the 14th credit union-bank deal proposed in 2026, and sixth announced in one month.
+[T2|銀行/金融創新|Tearsheet|2026-12-15] How Temenos lets banks modernize their core without an all-or-nothing overhaul
+  URL: https://tearsheet.co/awards/how-temenos-lets-banks-modernize-their-core-without-an-all-or-nothing-overhaul/?utm_source=rss&utm_medium=rss&utm_campaign=how-temenos-lets-banks-modernize-their-core-without-an-all-or-nothing-overhaul
+  日期原文: Tue, 15 Dec 2026 12:30:00 +0000
+  摘要: Aging cores have always been a thorn in the side of the innovation-minded banks, but in the age of AI, the burden is heavier than ever. A composable approach to modernization is becoming ever more att
+
+=== 完整輸出已存檔 ===
+  output/data/2026-12-16-candidates.txt
+  （本次輸出約 56KB；若你看到的內容被截斷，請直接讀取上面這個檔案，它含完整候選清單與本次必做的搜尋清單。）

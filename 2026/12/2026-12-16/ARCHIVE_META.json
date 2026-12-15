@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-16",
+  "archived_at": "2026-12-15T23:15:07Z",
+  "source_repo": "si-no-test/financial-daily-report",
+  "source_commit": "5202f4bc2c46e86c1fd089850596f311c08bed38",
+  "archive_repo": "si-no-test/daily-report-archive",
+  "mode": "PROD",
+  "test_mode": false,
+  "file_count": 26,
+  "total_bytes": 1018224,
+  "files": [
+    {
+      "path": "data/2026-12-16-candidates.txt",
+      "bytes": 57648,
+      "sha256": "529e72b4cd47198eca95f72986f18a340a9b86fc3f2238931f68edf2853f8822"
+    },
+    {
+      "path": "data/2026-12-16-glossary.json",
+      "bytes": 2052,
+      "sha256": "aaaee9d7b00a151b6b9b98329fb6b69cf7c6870e8b0914e11dd78c4ab24d311b"
+    },
+    {
+      "path": "data/2026-12-16-manifest.txt",
+      "bytes": 3460,
+      "sha256": "6631f4135f00fac54567098c97349d1289112f642ff8b28f8956388d521bae10"
+    },
+    {
+      "path": "data/2026-12-16-orgs.json",
+      "bytes": 2506,
+      "sha256": "53753d36ee03f6d86f5ae4a28b793d2d92202146235c23b972c8df0fa2f10c15"
+    },
+    {
+      "path": "data/2026-12-16-topic-cases.json",
+      "bytes": 2014,
+      "sha256": "e9ec77f4ea0755d3151568e1b18de5fdff419c94d9976415118abee00c912910"
+    },
+    {
+      "path": "data/2026-12-16-topic-decisions.json",
+      "bytes": 3049,
+      "sha256": "951e69370f2388f01c36aaae7539adad14d61ebbcba78723fdb95d9e2b3bc950"
+    },
+    {
+      "path": "data/2026-12-16.json",
+      "bytes": 22880,
+      "sha256": "1b14095951a7788276a719a0df448be14fd7c87e18eb8f5f8213d45114978334"
+    },
+    {
+      "path": "data/collect_stdout.txt",
+      "bytes": 57878,
+      "sha256": "856bc88779b5c56cdf0f8b12cc9ae15d2a51ecfcd67474f700264b49558a4408"
+    },
+    {
+      "path": "data/recent.txt",
+      "bytes": 24621,
+      "sha256": "3e5f41aaa17268f5163f430cad430efb47707876428d7fbc6023216530017d1f"
+    },
+    {
+      "path": "outbox/2026-12-16-archive.html",
+      "bytes": 108049,
+      "sha256": "4e04c68a5d9d3370219754cf194b6dbe0ba0380e4363577bf73dfe2b8fcac047"
+    },
+    {
+      "path": "outbox/2026-12-16-email.html",
+      "bytes": 11546,
+      "sha256": "e4c955ddfb8300e2db1f8e24d138620155c35bf003d7118c333b1622ed41e114"
+    },
+    {
+      "path": "published/2026-12-16.html",
+      "bytes": 555,
+      "sha256": "6359d4283f397b13f8ae801db6c983b4dfb2880f1121722b698c2fae42bc7275"
+    },
+    {
+      "path": "published/2026-12-16/ai.html",
+      "bytes": 44241,
+      "sha256": "33253e7402f3ad24847ee133ab0976652e17b16477e9998bfec8fc678c0c1b22"
+    },
+    {
+      "path": "published/2026-12-16/blockchain.html",
+      "bytes": 50655,
+      "sha256": "336c2dbb411cb0ce5ec265e9c4a6c2551b9f241a3f541fc79e7969ba1b3f1036"
+    },
+    {
+      "path": "published/2026-12-16/index.html",
+      "bytes": 26345,
+      "sha256": "4d3e5a1470a8c06a0698a49c9fcb37c8a714fc232651110dc01c84dd0d0aaaa2"
+    },
+    {
+      "path": "published/2026-12-16/innovation.html",
+      "bytes": 54872,
+      "sha256": "0cf82359899143f682aa236a0eb69193fef8047a9d955b93782953eaa507a890"
+    },
+    {
+      "path": "published/glossary.html",
+      "bytes": 487451,
+      "sha256": "65457fe820f9b0f52ca59a8199b141e293c7351f999dc75af654acb536c2dee4"
+    },
+    {
+      "path": "published/index.html",
+      "bytes": 792,
+      "sha256": "7dcae7e48df1ab73c4de26325f5497d05dac6638226975d182246085719eb3c1"
+    },
+    {
+      "path": "published/latest.html",
+      "bytes": 555,
+      "sha256": "6359d4283f397b13f8ae801db6c983b4dfb2880f1121722b698c2fae42bc7275"
+    },
+    {
+      "path": "published/topics/ai-datacenter-circular-financing-risk.html",
+      "bytes": 7311,
+      "sha256": "39face45e8b5237b861b19e51ae48667a64f0f0aeb7008c4a050201d28ff2aa3"
+    },
+    {
+      "path": "published/topics/chime-stride-bank-charter.html",
+      "bytes": 2258,
+      "sha256": "820af60a96e337255a29b7a4a6a5f965c3925ea361d51dcad54bace578678c63"
+    },
+    {
+      "path": "published/topics/ecb-pontes-wholesale-settlement.html",
+      "bytes": 3307,
+      "sha256": "ffea9a7cb270e73be28e51460aeb29f1aa85e29b2392691bef39ba8ecf000168"
+    },
+    {
+      "path": "published/topics/robinhood-occ-trust-charter.html",
+      "bytes": 1461,
+      "sha256": "c1cd0254bce114411330305a829aa0e33f728c6f1f8962eb29c7a6346a6d7188"
+    },
+    {
+      "path": "published/topics/uk-systemic-stablecoin-regime.html",
+      "bytes": 1517,
+      "sha256": "d1c7c8d398cd75374a9883b5da62c1130d203ca4e8d8ef304bd1835d3fa6b2e5"
+    },
+    {
+      "path": "source/2026-12-16-report.txt",
+      "bytes": 38301,
+      "sha256": "f312e941686638d5c8ab30f829e23472f5dbf4584316c44d914b6ec1e2a27ede"
+    },
+    {
+      "path": "source/2026-12-16-summary.txt",
+      "bytes": 2900,
+      "sha256": "d258833e395a72fc6f4100c15d2bac00f32156da325ac7bf8a3739861a476aae"
+    }
+  ]
+}
