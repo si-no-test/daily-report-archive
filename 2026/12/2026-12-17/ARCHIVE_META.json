@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-17",
+  "archived_at": "2026-12-16T23:13:59Z",
+  "source_repo": "si-no-test/financial-daily-report",
+  "source_commit": "e56b214077cd143c5d42b2aa78f5432d6b929aa4",
+  "archive_repo": "si-no-test/daily-report-archive",
+  "mode": "PROD",
+  "test_mode": false,
+  "file_count": 24,
+  "total_bytes": 1003831,
+  "files": [
+    {
+      "path": "data/2026-12-17-candidates.txt",
+      "bytes": 53141,
+      "sha256": "528e881c9231a39e148899a5a6851ba793f643a9484a2015fe2b8e4c48c467a8"
+    },
+    {
+      "path": "data/2026-12-17-glossary.json",
+      "bytes": 2100,
+      "sha256": "ded0f40217c0652c84d2baf35bd8218f10607097340fe1fdd593f0d63440816f"
+    },
+    {
+      "path": "data/2026-12-17-manifest.txt",
+      "bytes": 3460,
+      "sha256": "e5f086f32d31ce6fc7d1a701729fdcc5c517f27d7905bc6c6ef6a791f1a7ba1e"
+    },
+    {
+      "path": "data/2026-12-17-orgs.json",
+      "bytes": 1432,
+      "sha256": "4683a361f2253a943bf6b2afa86065f1a5b29940b672faf7bfa9c5e292daab55"
+    },
+    {
+      "path": "data/2026-12-17-topic-cases.json",
+      "bytes": 1902,
+      "sha256": "3d046da5e8534fc4e39e3a4dfcf48674441b43eb45a80b1bf97c957ee9fab124"
+    },
+    {
+      "path": "data/2026-12-17-topic-decisions.json",
+      "bytes": 2123,
+      "sha256": "21735ae620b78868fef7c3f5628fc10a673c561bd6a0f16a1c246ceb50bfd9a5"
+    },
+    {
+      "path": "data/2026-12-17.json",
+      "bytes": 24225,
+      "sha256": "8af7ea919391a959436a5f70dd174d48dff54762c3b4bb9ab7739fa14f023ee0"
+    },
+    {
+      "path": "data/collect_stdout.txt",
+      "bytes": 53371,
+      "sha256": "780e1d2e523af8ac06aa05f9f2bfcb419f970e63977c545006239283ceaa05ef"
+    },
+    {
+      "path": "data/recent.txt",
+      "bytes": 24925,
+      "sha256": "19ad9e5f6baddb3f74894304ea89238032369a0202c708792c9f229573facf18"
+    },
+    {
+      "path": "outbox/2026-12-17-archive.html",
+      "bytes": 106250,
+      "sha256": "57c4d9ff71e3451372c0c86a3b1e847e288444129ba0dd82da01b798e83bc04e"
+    },
+    {
+      "path": "outbox/2026-12-17-email.html",
+      "bytes": 11465,
+      "sha256": "0bcee1db1e7e86d6509c8de89c884fe20635c6b060fa271ce3cbcdc8a535fb5b"
+    },
+    {
+      "path": "published/2026-12-17.html",
+      "bytes": 555,
+      "sha256": "e468ec53d04025d36176faa6628bd7c7d3178a1d2a565ff861ecd52a7d989544"
+    },
+    {
+      "path": "published/2026-12-17/ai.html",
+      "bytes": 36109,
+      "sha256": "bcae0a5c87effd1e48d5bc6ef19bf2d7bd95491dc73a70a87d16b5f84c4c905f"
+    },
+    {
+      "path": "published/2026-12-17/blockchain.html",
+      "bytes": 53100,
+      "sha256": "7b066af94f3ba5ba9e80ecfa75f760168c23e78e7cfff6127e5e36fdebe55e87"
+    },
+    {
+      "path": "published/2026-12-17/index.html",
+      "bytes": 26356,
+      "sha256": "6665402415f4a6a9f439a5c0d7e17f75de1346f4a21f7194e38614c7e294ffbc"
+    },
+    {
+      "path": "published/2026-12-17/innovation.html",
+      "bytes": 56804,
+      "sha256": "d452d113315cae93a3f80d82572082e1b30538b1ced11d11b55471e674624067"
+    },
+    {
+      "path": "published/glossary.html",
+      "bytes": 490970,
+      "sha256": "845d954f519ec8c3b72e76af8200b03fc1610b7e8bdcc61751795d5999f9cc31"
+    },
+    {
+      "path": "published/index.html",
+      "bytes": 792,
+      "sha256": "2b4a1146c6fed60ad91f06c02c3838fea1a66ee9ad4495e2079188ac7a3c14b2"
+    },
+    {
+      "path": "published/latest.html",
+      "bytes": 555,
+      "sha256": "e468ec53d04025d36176faa6628bd7c7d3178a1d2a565ff861ecd52a7d989544"
+    },
+    {
+      "path": "published/topics/esun-genie-agentic-banking.html",
+      "bytes": 2400,
+      "sha256": "ca34930beebd7aaa46291178350270baa34f294b4b3cdffab84a56634f000cf6"
+    },
+    {
+      "path": "published/topics/sec-defi-lending-vault-framework.html",
+      "bytes": 1654,
+      "sha256": "19dcd0870a6da7bb20d7dc77ab4d16480b950a5f88c2ff5faff22cf58d976cb4"
+    },
+    {
+      "path": "published/topics/tokenized-equities-market-growth.html",
+      "bytes": 8834,
+      "sha256": "aa16b8ef2fbe1ad429b1fa4da989f60a0b2656aa9da635f7caed8022ea7a16db"
+    },
+    {
+      "path": "source/2026-12-17-report.txt",
+      "bytes": 38489,
+      "sha256": "1fb3dfa081a933058ad3334395a10283e1d0ee71c8ae1db74ecbdf18e3679f7f"
+    },
+    {
+      "path": "source/2026-12-17-summary.txt",
+      "bytes": 2819,
+      "sha256": "617945eb3694cc93b8f99ad645918d802bf26cae9f107e4eb303f5d276749f53"
+    }
+  ]
+}

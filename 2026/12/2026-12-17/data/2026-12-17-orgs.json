@@ -1,0 +1,12 @@
+[
+ {"name":"Fiserv","url":"https://www.fiserv.com","intro":"美國大型支付與金融科技服務商，旗下Clover為小商家銷售點與商務管理平台。"},
+ {"name":"美國運通","url":"https://www.americanexpress.com","intro":"美國信用卡與支付公司，同時經營發卡與自有封閉式卡片網路。"},
+ {"name":"Ramp","url":"https://ramp.com","intro":"美國企業支出管理金融科技公司，提供企業卡、費用控管與財務自動化工具。"},
+ {"name":"Klarna","url":"https://www.klarna.com","intro":"瑞典先買後付與支付公司，2025年於美國上市。"},
+ {"name":"Nacha","url":"https://www.nacha.org","intro":"管理美國ACH自動清算網路規則的非營利組織。"},
+ {"name":"玉山金控","url":"https://www.esunfhc.com","intro":"台灣金融控股公司，旗下有玉山銀行、玉山證券等子公司。"},
+ {"name":"Coinbase","url":"https://www.coinbase.com","intro":"美國上市的加密資產交易所，並開發以太坊第二層區塊鏈Base。"},
+ {"name":"Securitize","url":"https://securitize.io","intro":"美國資產代幣化平台，協助資產管理公司發行與管理代幣化基金。"},
+ {"name":"Kraken","url":"https://www.kraken.com","intro":"美國加密資產交易所，母公司為Payward。"},
+ {"name":"Allstate","url":"https://www.allstate.com","intro":"美國大型產物與人壽保險公司，透過代理人通路銷售保險。"}
+]

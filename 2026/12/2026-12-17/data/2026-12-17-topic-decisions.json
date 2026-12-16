@@ -1,0 +1,8 @@
+[
+ {"action":"skip"},
+ {"action":"skip"},
+ {"action":"match","topic_id":"esun-genie-agentic-banking","headline":"玉山金控以Project DARE與企業級AI代理框架整合IT與AI","one_line_update":"玉山於12月16日經iThome報導揭露三年路徑圖Project DARE（14大項、約130子項）與AI SDLC專案，GENIE於秋天升級3.0朝跨場景AI代理入口發展，並將打造企業級AI代理框架、把AI模型嵌入10月17日上線的新信用卡發卡核心刷卡流程。","source_title":"【金融業AI轉型】「AI就是IT，IT就是AI」，玉山金控要打造企業級AI基礎架構","source_url":"https://www.ithome.com.tw/news/181404"},
+ {"action":"skip"},
+ {"action":"match","topic_id":"tokenized-equities-market-growth","headline":"Coinbase在Base鏈推出11檔iShares ETF代幣","one_line_update":"Coinbase於12月16日把代幣化股票擴及IBIT、IVV、SOXX、IAU等11檔iShares ETF代幣，限非美國合格投資人於Base鏈24小時交易；其代幣化股票自8月推出累計交易量逾110億美元、逾200檔個股。","source_title":"Coinbase launches tokens tracking BlackRock's IBIT and 10 other iShares ETFs on Base","source_url":"https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714"},
+ {"action":"create","topic_id":"sec-defi-lending-vault-framework","title":"SEC對DeFi借貸池與金庫的證券定性框架","theme":"blockchain","keywords":["SEC","DeFi","借貸池","金庫","vault","豪威測試","非證券"],"headline":"SEC幕僚認定特定無許可鏈上借貸池非證券","one_line_update":"SEC公司財務部於12月16日發布幕僚聲明，認定以非特權智能合約運作、借貸非證券加密資產的無許可借貸池不構成證券、無須註冊；金庫（vault）如何監理仍在業界與SEC間討論，聲明不具法律拘束力。","source_title":"SEC clarifies certain lending pools fall outside securities registration requirements","source_url":"https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866"}
+]

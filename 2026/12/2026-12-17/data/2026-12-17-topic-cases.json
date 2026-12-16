@@ -1,0 +1,8 @@
+[
+ {"title":"- **Fiserv**於12月16日宣布選定美國運通網路推出Clover小企業信用卡，預定2027年上市","summary":"Fiserv與美國運通擴大合作，Clover品牌小企業信用卡改走美國運通網路，並研議把卡片存檔代碼化整合進Clover收單端。","theme":"innovation"},
+ {"title":"- **Ramp**於12月16日宣布以780億美元估值募資30億美元，為今年第三度增資","summary":"企業支出管理平台Ramp募資30億美元、估值780億美元，年化營收預估年底達25億美元，資金投向AI工具。","theme":"innovation"},
+ {"title":"- **玉山金控（E.SUN Financial）**於12月16日經iThome報導揭露以三年路徑圖Project DARE推進IT與AI整合，規劃14大項、約130個子項","summary":"玉山金控提出AI就是IT，啟動Project DARE與AI SDLC，打造企業級AI代理框架，並將AI模型嵌入新信用卡核心刷卡流程。","theme":"ai"},
+ {"title":"- **好事達保險（Allstate）**於12月15日向美國證券交易委員會申報坦承11月起系統大當機肇因於AI驅動的網路攻擊","summary":"Allstate申報自11月18日起遭AI驅動網攻，被迫下線應用系統，並對代理人提供每人500至15,000美元補助。","theme":"ai"},
+ {"title":"- **Coinbase**於12月16日在Base鏈推出追蹤貝萊德（BlackRock）IBIT等11檔iShares ETF的代幣，代幣化股票累計交易量逾110億美元","summary":"Coinbase把代幣化股票擴大到11檔iShares ETF代幣，限非美國合格投資人24小時於Base鏈DeFi交易。","theme":"blockchain"},
+ {"title":"- **美國證券交易委員會（SEC）**於12月16日由公司財務部發布聲明，認定特定無許可鏈上借貸池不涉及證券、無須註冊","summary":"SEC公司財務部幕僚聲明，以非特權智能合約運作、借貸非證券加密資產的借貸池不構成投資契約。","theme":"blockchain"}
+]

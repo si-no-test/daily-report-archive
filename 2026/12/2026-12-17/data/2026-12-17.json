@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T07:13:24+08:00",
+  "counts": {
+    "ai": 3,
+    "blockchain": 4,
+    "innovation": 5
+  },
+  "items": [
+    {
+      "theme": "innovation",
+      "title": "Fiserv Picks American Express for Small Business Clover Card",
+      "display_title": "Fiserv於12月16日宣布選定美國運通網路推出Clover小企業信用卡，預定2027年上市",
+      "source": "PYMNTS",
+      "source_tier": "T1",
+      "url": "https://www.pymnts.com/partnerships/2026/fiserv-picks-american-express-for-small-business-clover-card/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.pymnts.com/partnerships/2026/fiserv-picks-american-express-for-small-business-clover-card/",
+          "status": "ok",
+          "chars": 3060
+        }
+      ],
+      "date_evidence": "Wed, 16 Dec 2026 20:58:24 +0000",
+      "summary": "美國支付科技商Fiserv於12月16日宣布，其以小企業為對象、掛Clover品牌的新信用卡將採用美國運通（American Express）網路，預定2027年推出，使用Clover商務管理平台的小企業可取得美國運通網路的會員權益。雙方同步擴大既有合作，包括簡化商家全通路收單，並研議把美國運通的強化版卡片存檔代碼化（",
+      "core_fact": "美國支付科技商Fiserv於12月16日宣布，其以小企業為對象、掛Clover品牌的新信用卡將採用美國運通（American Express）網路，預定2027年推出，使用Clover商務管理平台的小企業可取得美國運通網路的會員權益。雙方同步擴大既有合作，包括簡化商家全通路收單，並研議把美國運通的強化版卡片存檔代碼化（Card-on-file Tokenization）整合進Clover銷售點系統。PYMNTS Intelligence研究指出，年營收至少100萬美元的中小企業有84%使用企業專用信用卡，年營收15萬美元以下者僅37%。",
+      "deep_facts": [
+        "新卡將整合美國運通強化版卡片存檔代碼化至Clover銷售點系統",
+        "PYMNTS Intelligence：年營收至少100萬美元中小企業84%使用企業專用信用卡、15萬美元以下僅37%",
+        "美國運通首席合作官Glenda McNeal與Fiserv全球策略合作主管Katie Whalen具名說明合作範圍"
+      ]
+    },
+    {
+      "theme": "innovation",
+      "title": "Ramp's valuation nearly doubles in 6 months with $3B raise",
+      "display_title": "Ramp於12月16日宣布以780億美元估值募資30億美元，為今年第三度增資",
+      "source": "TechCrunch",
+      "source_tier": "T2",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+          "status": "ok",
+          "chars": 3935
+        }
+      ],
+      "date_evidence": "Wed, 16 Dec 2026 15:54:58 +0000",
+      "summary": "美國企業支出管理公司Ramp於12月16日宣布進行30億美元的新股發行募資，估值780億美元，由Coatue Management領投，Thrive Capital、Founders Fund與TPG跟投，並準備於本月辦理員工持股標售。這是Ramp今年第三次募資，兩個月前才以600億美元估值募得18.5億美元，6月則以",
+      "core_fact": "美國企業支出管理公司Ramp於12月16日宣布進行30億美元的新股發行募資，估值780億美元，由Coatue Management領投，Thrive Capital、Founders Fund與TPG跟投，並準備於本月辦理員工持股標售。這是Ramp今年第三次募資，兩個月前才以600億美元估值募得18.5億美元，6月則以440億美元估值募得7.5億美元。Ramp預期2026年底年化營收達25億美元並維持正現金流，平台年化總支付量逾3,500億美元、年增170%，服務約10萬家企業。",
+      "deep_facts": [
+        "Coatue領投，Thrive、Founders Fund、TPG跟投，並將辦理員工持股標售",
+        "年化總支付量逾3,500億美元、年增170%，服務約10萬家企業",
+        "程式代理Inspect上月撰寫公司74%內部程式合併請求；中位數客戶節省7.5%支出"
+      ]
+    },
+    {
+      "theme": "innovation",
+      "title": "Cognizant Acquires Ohpen, Launches AI-Powered Mortgage Utility with Rabobank",
+      "display_title": "高知特（Cognizant）於12月15日完成收購核心銀行平台Ohpen，並與荷蘭合作銀行（Rabobank）簽訂10年房貸營運現代化合約",
+      "source": "Finovate",
+      "source_tier": "T2",
+      "url": "https://finovate.com/cognizant-acquires-ohpen-launches-ai-powered-mortgage-utility-with-rabobank/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [],
+      "date_evidence": "Wed, 16 Dec 2026 14:20:42 +0000",
+      "summary": "科技服務商高知特（Cognizant）於12月15日完成收購荷蘭雲原生核心銀行平台Ohpen，交易金額未揭露，並以此為基礎推出以AI輔助的房貸公用事業服務Mortgage Utility，結合Ohpen的房貸承作與服務平台（Ohpen Lending Platform）與高知特的AI及營運能力。荷蘭合作銀行（Rabob",
+      "core_fact": "科技服務商高知特（Cognizant）於12月15日完成收購荷蘭雲原生核心銀行平台Ohpen，交易金額未揭露，並以此為基礎推出以AI輔助的房貸公用事業服務Mortgage Utility，結合Ohpen的房貸承作與服務平台（Ohpen Lending Platform）與高知特的AI及營運能力。荷蘭合作銀行（Rabobank）已與高知特簽訂為期10年的房貸現代化合約，並計畫取得Mortgage Utility的少數股權；Ohpen成立於2009年，支援房貸、儲蓄、投資與放款等產品。",
+      "deep_facts": []
+    },
+    {
+      "theme": "innovation",
+      "title": "Klarna pays $16M in FTC case",
+      "display_title": "Klarna於12月16日同意支付1,600萬美元與美國聯邦貿易委員會（FTC）和解買方保障不實宣傳指控",
+      "source": "Payments Dive",
+      "source_tier": "T2",
+      "url": "https://www.paymentsdive.com/news/klarna-pays-16m-in-ftc-case/885989/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [],
+      "date_evidence": "Wed, 16 Dec 2026 08:20:00 -0500",
+      "summary": "先買後付業者Klarna於12月16日同意支付1,600萬美元，以永久禁制令的協議判決方式在紐約聯邦法院與美國聯邦貿易委員會（FTC）和解。FTC指控Klarna宣稱每筆購買都有買方保障、商家未出貨或描述不實時可全額退款，但實際排除演唱會門票、機票與住宿等服務類消費，以及以App內單次虛擬Visa卡支付的交易，且把排除",
+      "core_fact": "先買後付業者Klarna於12月16日同意支付1,600萬美元，以永久禁制令的協議判決方式在紐約聯邦法院與美國聯邦貿易委員會（FTC）和解。FTC指控Klarna宣稱每筆購買都有買方保障、商家未出貨或描述不實時可全額退款，但實際排除演唱會門票、機票與住宿等服務類消費，以及以App內單次虛擬Visa卡支付的交易，且把排除條款藏在超連結與多層選單中，導致數千名消費者無法取得退款。Klarna須在未來十年提交遵循報告，未承認也未否認指控。",
+      "deep_facts": []
+    },
+    {
+      "theme": "innovation",
+      "title": "Nacha seeks to battle ACH fraud",
+      "display_title": "美國自動清算所協會（Nacha）於12月15日經報導收到131份回應，研議對抗第一方ACH詐欺並擬於2027年6月18日統一重新入帳時限",
+      "source": "Payments Dive",
+      "source_tier": "T2",
+      "url": "https://www.paymentsdive.com/news/nacha-seeks-to-battle-ach-fraud/885960/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [],
+      "date_evidence": "Tue, 15 Dec 2026 15:15:00 -0500",
+      "summary": "美國ACH網路規則制定機構Nacha於10月就第一方ACH詐欺（客戶把自己授權的扣款謊報為未經授權）徵詢業界資訊，並同步就重新入帳時限的規則修正案徵求意見，共收到131份回應，報導於12月15日刊出。修正案擬讓金融機構適用與電子資金移轉法Regulation E相同的重新入帳時限，預定2027年6月18日生效。銀行政策",
+      "core_fact": "美國ACH網路規則制定機構Nacha於10月就第一方ACH詐欺（客戶把自己授權的扣款謊報為未經授權）徵詢業界資訊，並同步就重新入帳時限的規則修正案徵求意見，共收到131份回應，報導於12月15日刊出。修正案擬讓金融機構適用與電子資金移轉法Regulation E相同的重新入帳時限，預定2027年6月18日生效。銀行政策研究所（BPI）與清算所（The Clearing House）聯名表示第一方詐欺是日益嚴重的問題，但難以辨識與量化。",
+      "deep_facts": []
+    },
+    {
+      "theme": "ai",
+      "title": "【金融業AI轉型】「AI就是IT，IT就是AI」，玉山金控要打造企業級AI基礎架構",
+      "display_title": "玉山金控（E.SUN Financial）於12月16日經iThome報導揭露以三年路徑圖Project DARE推進IT與AI整合，規劃14大項、約130個子項",
+      "source": "iThome",
+      "source_tier": "T1",
+      "url": "https://www.ithome.com.tw/news/181404",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.ithome.com.tw/news/181404",
+          "status": "ok",
+          "chars": 2988
+        }
+      ],
+      "date_evidence": "2026-12-16  08:12:44",
+      "summary": "iThome於12月16日報導，玉山金控董事長黃男州以「AI就是IT，IT就是AI」形容集團新策略。玉山於2026年初啟動Project DARE（Digital and AI Roadmap of Execution），規劃未來三年共14個大項、約130個子項，其中10項與業務、4項與基礎建設相關，並成立兩個敏捷實驗",
+      "core_fact": "iThome於12月16日報導，玉山金控董事長黃男州以「AI就是IT，IT就是AI」形容集團新策略。玉山於2026年初啟動Project DARE（Digital and AI Roadmap of Execution），規劃未來三年共14個大項、約130個子項，其中10項與業務、4項與基礎建設相關，並成立兩個敏捷實驗室；下半年再啟動AI SDLC專案，把AI導入軟體開發全生命週期。玉山信用卡發卡核心系統於10月17日上線，今年雙11凌晨0時至1時交易量約為去年同期3.6倍，且已將AI模型嵌入刷卡流程即時攔阻可疑交易。",
+      "deep_facts": [
+        "Project DARE規劃14大項、約130子項，10項業務、4項基礎建設，並成立兩個敏捷實驗室",
+        "信用卡發卡核心系統10月17日上線，雙11凌晨0至1時交易量約為去年同期3.6倍，AI模型已嵌入刷卡流程",
+        "玉山投入15、16位RM專家調校法金AI智能徵信，目標縮短原需5至7年的RM培育時間",
+        "科技聯隊近千人中約800人從事IT，GENIE今年秋天升級3.0版"
+      ]
+    },
+    {
+      "theme": "ai",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "display_title": "好事達保險（Allstate）於12月15日向美國證券交易委員會申報坦承11月起系統大當機肇因於AI驅動的網路攻擊",
+      "source": "TechCrunch",
+      "source_tier": "T2",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+          "status": "ok",
+          "chars": 4407
+        }
+      ],
+      "date_evidence": "Tue, 15 Dec 2026 23:48:41 +0000",
+      "summary": "美國保險公司好事達保險（Allstate）於12月15日向美國證券交易委員會提交文件，坦承自2026年11月18日起在技術環境中發現可疑活動，並研判為AI驅動的網路攻擊，被迫將應用系統下線並暫停其他系統存取，事件在感恩節前曝光、官網一度無法服務客戶。Allstate仍在調查事件全貌，但表示預期不會對財務造成重大影響；內",
+      "core_fact": "美國保險公司好事達保險（Allstate）於12月15日向美國證券交易委員會提交文件，坦承自2026年11月18日起在技術環境中發現可疑活動，並研判為AI驅動的網路攻擊，被迫將應用系統下線並暫停其他系統存取，事件在感恩節前曝光、官網一度無法服務客戶。Allstate仍在調查事件全貌，但表示預期不會對財務造成重大影響；內部會議中管理層同意補助代理人營運損失，每位代理人最低500美元、最高15,000美元，平均約2,000美元。",
+      "deep_facts": [
+        "可疑活動自2026年11月18日起被發現",
+        "代理人補助每人最低500美元、最高15,000美元，平均約2,000美元",
+        "同期Athene、MetLife、Principal Financial亦傳出遭網攻"
+      ]
+    },
+    {
+      "theme": "ai",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "display_title": "谷歌（Google）於12月16日推出首款專用前沿資安模型Titanium，合作研究者48小時內找出逾100個零時差漏洞",
+      "source": "TechCrunch",
+      "source_tier": "T2",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [],
+      "date_evidence": "Wed, 16 Dec 2026 22:01:11 +0000",
+      "summary": "谷歌（Google）於12月16日宣布推出首款專用前沿資安模型Titanium，先開放給少數合作組織使用，涵蓋漏洞發現、漏洞利用、滲透測試、漏洞修補、惡意程式逆向工程、資安維運協助與AI紅隊演練七大領域。谷歌表示，五個資安研究者與團隊使用該模型後，在48小時內於網際網路關鍵系統中找出逾100個零時差漏洞，並在WebEx",
+      "core_fact": "谷歌（Google）於12月16日宣布推出首款專用前沿資安模型Titanium，先開放給少數合作組織使用，涵蓋漏洞發現、漏洞利用、滲透測試、漏洞修補、惡意程式逆向工程、資安維運協助與AI紅隊演練七大領域。谷歌表示，五個資安研究者與團隊使用該模型後，在48小時內於網際網路關鍵系統中找出逾100個零時差漏洞，並在WebExploitBench、SRE Bench與SEC-bench Pro等基準上勝過其他業者的資安模型；谷歌同步擴大可信合作夥伴計畫Fairwind，新增聚焦關鍵基礎設施防禦的Fairwind Beacon層級。",
+      "deep_facts": []
+    },
+    {
+      "theme": "blockchain",
+      "title": "Coinbase launches tokens tracking BlackRock's IBIT and 10 other iShares ETFs on Base",
+      "display_title": "Coinbase於12月16日在Base鏈推出追蹤貝萊德（BlackRock）IBIT等11檔iShares ETF的代幣，代幣化股票累計交易量逾110億美元",
+      "source": "The Block",
+      "source_tier": "T1",
+      "url": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
+          "status": "ok",
+          "chars": 3038
+        }
+      ],
+      "date_evidence": "Wed, 16 Dec 2026 13:00:00 +0000",
+      "summary": "加密貨幣交易所Coinbase於12月16日在其Base鏈擴大代幣化股票產品線，推出11檔追蹤貝萊德（BlackRock）iShares ETF的代幣，包括全球最大現貨比特幣ETF IBIT，以及IVV、SOXX與IAU等，涵蓋國際股票、美國公債與產業型策略。每個代幣由受監管託管的ETF份額支持，但屬Coinbase發",
+      "core_fact": "加密貨幣交易所Coinbase於12月16日在其Base鏈擴大代幣化股票產品線，推出11檔追蹤貝萊德（BlackRock）iShares ETF的代幣，包括全球最大現貨比特幣ETF IBIT，以及IVV、SOXX與IAU等，涵蓋國際股票、美國公債與產業型策略。每個代幣由受監管託管的ETF份額支持，但屬Coinbase發行的獨立產品、不是ETF份額本身，僅開放合格司法管轄區投資人並排除美國人士。Coinbase表示，自8月推出以來其代幣化股票在Base鏈去中心化交易所累計交易量已逾110億美元，提供逾200檔個股。",
+      "deep_facts": [
+        "代幣屬Coinbase發行的獨立產品、由受監管託管ETF份額支持，非ETF份額本身",
+        "可於Aerodrome、0x、LiFi、KyberSwap等Base鏈DeFi應用24小時交易，排除美國人士",
+        "Coinbase自2022年起為貝萊德Aladdin合作夥伴並擔任其加密ETF託管機構"
+      ]
+    },
+    {
+      "theme": "blockchain",
+      "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
+      "display_title": "美國證券交易委員會（SEC）於12月16日由公司財務部發布聲明，認定特定無許可鏈上借貸池不涉及證券、無須註冊",
+      "source": "The Block",
+      "source_tier": "T1",
+      "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+          "status": "ok",
+          "chars": 3046
+        }
+      ],
+      "date_evidence": "Wed, 16 Dec 2026 22:35:09 +0000",
+      "summary": "美國證券交易委員會（SEC）公司財務部於12月16日發布幕僚聲明，針對「以智能合約在無許可基礎上匯集並出借非證券加密資產」的借貸池，認定其相關活動不涉及證券、無須向SEC註冊。聲明指出，在使用非特權智能合約的受涵蓋借貸池中，借貸池提供者或任何人都未提供關鍵管理努力，因此不符合1946年最高法院豪威測試（Howey Te",
+      "core_fact": "美國證券交易委員會（SEC）公司財務部於12月16日發布幕僚聲明，針對「以智能合約在無許可基礎上匯集並出借非證券加密資產」的借貸池，認定其相關活動不涉及證券、無須向SEC註冊。聲明指出，在使用非特權智能合約的受涵蓋借貸池中，借貸池提供者或任何人都未提供關鍵管理努力，因此不符合1946年最高法院豪威測試（Howey Test）中「仰賴他人努力」的要件。Bitwise法務長Johanna Collins-Wood指出，涵蓋範圍包括借貸池提供者、管理者、供應者、借款人、預言機與清算人。",
+      "deep_facts": [
+        "聲明以非特權智能合約下無人提供關鍵管理努力為由，排除豪威測試要件",
+        "涵蓋借貸池提供者、管理者、供應者、借款人、預言機與清算人",
+        "上月加密創新委員會與Bitwise向SEC提交200頁金庫監理報告，Aave相關團體持不同意見"
+      ]
+    },
+    {
+      "theme": "blockchain",
+      "title": "Kraken's xStocks expands to Hong Kong, Korea next",
+      "display_title": "Payward（Kraken母公司）於12月16日將88檔香港上市公司納入代幣化股票xStocks，下一步擴及南韓",
+      "source": "Ledger Insights",
+      "source_tier": "T2",
+      "url": "https://www.ledgerinsights.com/krakens-xstocks-expands-to-hong-kong-korea-next/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [],
+      "date_evidence": "Wed, 16 Dec 2026 15:19:28 +0000",
+      "summary": "加密貨幣交易所Kraken的母公司Payward於12月16日將88檔香港上市公司納入其代幣化股票產品xStocks，包括騰訊、小米與比亞迪，每個代幣追蹤由xStocks託管機構持有的真實股票，但不代表直接持有股權；公司計畫未來幾週再增加港股，之後擴及南韓。這是xStocks五週內第二度擴展美股以外市場，11月已新增2",
+      "core_fact": "加密貨幣交易所Kraken的母公司Payward於12月16日將88檔香港上市公司納入其代幣化股票產品xStocks，包括騰訊、小米與比亞迪，每個代幣追蹤由xStocks託管機構持有的真實股票，但不代表直接持有股權；公司計畫未來幾週再增加港股，之後擴及南韓。這是xStocks五週內第二度擴展美股以外市場，11月已新增200檔英國與歐洲公司。DefiLlama統計xStocks流通規模為12.7億美元，幣安的bStocks則為9.32億美元。",
+      "deep_facts": []
+    },
+    {
+      "theme": "blockchain",
+      "title": "Securitize's tokenized funds can now be used as DeFi collateral on Injective",
+      "display_title": "Securitize於12月16日宣布將三檔代幣化基金整合至Injective，可作為鏈上借貸擔保品",
+      "source": "The Block",
+      "source_tier": "T1",
+      "url": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [],
+      "date_evidence": "Wed, 16 Dec 2026 14:00:00 +0000",
+      "summary": "代幣化業者Securitize於12月16日宣布與Injective整合，把Neuberger Securitize高收益代幣化基金（HINC）、Securitize代幣化AAA級CLO基金（STAC）與Hamilton Lane SCOPE代幣化連結基金（SCOPE）三檔基金帶上Injective，是其首度透過單一整",
+      "core_fact": "代幣化業者Securitize於12月16日宣布與Injective整合，把Neuberger Securitize高收益代幣化基金（HINC）、Securitize代幣化AAA級CLO基金（STAC）與Hamilton Lane SCOPE代幣化連結基金（SCOPE）三檔基金帶上Injective，是其首度透過單一整合把三檔基金帶入新區塊鏈生態系，且可在Injective生態系的鏈上交易與借貸應用中作為擔保品。Securitize最新財報顯示，截至9月30日平台代幣化資產達48億美元，第三季平均代幣化資產50億美元、年增39%。",
+      "deep_facts": []
+    }
+  ],
+  "search_log": {
+    "rss_feeds": 17,
+    "rss_failed_site_search": 5,
+    "fixed_site_searches": 10,
+    "topic_queries": 5,
+    "regional_supplementary_searches": 6,
+    "supplementary_keyword_searches": 0,
+    "note": "[A]10/[B]5/[C]5 皆執行，無審計窗內合格新增條目；第三節地區補搜6條（台灣、香港、日本、韓國、新加坡、中國）皆無審計窗內結果"
+  },
+  "extra_fetch_log_noncore": [
+    {
+      "url": "https://finovate.com/cognizant-acquires-ohpen-launches-ai-powered-mortgage-utility-with-rabobank/",
+      "status": "ok",
+      "chars": 4232
+    },
+    {
+      "url": "https://www.paymentsdive.com/news/klarna-pays-16m-in-ftc-case/885989/",
+      "status": "fail",
+      "chars": 0
+    },
+    {
+      "url": "https://www.paymentsdive.com/news/nacha-seeks-to-battle-ach-fraud/885960/",
+      "status": "fail",
+      "chars": 0
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "status": "ok",
+      "chars": 3734
+    },
+    {
+      "url": "https://www.ledgerinsights.com/krakens-xstocks-expands-to-hong-kong-korea-next/",
+      "status": "ok",
+      "chars": 1543
+    },
+    {
+      "url": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
+      "status": "ok",
+      "chars": 2605
+    },
+    {
+      "url": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax",
+      "status": "fail",
+      "chars": 54
+    },
+    {
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704",
+      "status": "ok",
+      "chars": 6254
+    }
+  ]
+}
