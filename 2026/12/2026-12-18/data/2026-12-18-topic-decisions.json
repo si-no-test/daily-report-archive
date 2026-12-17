@@ -1,0 +1,8 @@
+[
+ {"action":"skip"},
+ {"action":"skip"},
+ {"action":"skip"},
+ {"action":"match","topic_id":"ai-automated-cyberattack-wave-asia","headline":"Group-IB統計8月至12月初AI驅動入侵波及54家金融機構","one_line_update":"Group-IB報告指出AI驅動入侵已擴散至金融業，8月至12月初共54家金融機構受害（上半年僅1家），單次攻擊算力成本僅700至1,500美元。","source_title":"Cyberattacks Hit Financial Services as AI-Driven Intrusions Climb","source_url":"https://www.pymnts.com/news/artificial-intelligence/2026/cyberattacks-hit-financial-services-as-ai-driven-intrusions-climb/"},
+ {"action":"match","topic_id":"payward-xstocks-tokenized-equity-expansion","headline":"Payward推出私人公司股權代幣化平台xPO","one_line_update":"Payward把xStocks發行框架延伸至私人市場，推出xPO以1:1股份支撐的代幣發行未上市股權，首波三檔預計2027年1月發行、目標募資逾10億美元。","source_title":"Kraken parent Payward launches xPO to tokenize shares in private companies","source_url":"https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937"},
+ {"action":"match","topic_id":"blockchain-pqc-migration","headline":"幣安公布後量子路線圖並撥1,000萬美元支援57個專案","one_line_update":"幣安設定1月底完成基礎設施升級、第一季底完成冷錢包改用單次性地址，並撥至少1,000萬美元協助57個上架專案進行後量子遷移。","source_title":"Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding","source_url":"https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008"}
+]

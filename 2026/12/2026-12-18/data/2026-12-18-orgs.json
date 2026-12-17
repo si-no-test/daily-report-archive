@@ -1,0 +1,14 @@
+[
+ {"name":"Revolut","url":"https://www.revolut.com","intro":"總部位於倫敦的數位銀行，提供多幣別帳戶、支付、投資與信貸服務，2026年取得英國完整銀行執照。"},
+ {"name":"Intuit","url":"https://www.intuit.com","intro":"美國財務軟體公司，旗下有QuickBooks會計軟體與TurboTax報稅軟體。"},
+ {"name":"Mambu","url":"https://mambu.com","intro":"總部位於阿姆斯特丹的雲端核心銀行系統供應商，以可組裝架構支援存放款產品。"},
+ {"name":"Ribbit Capital","url":"https://ribbitcap.com","intro":"美國帕羅奧圖的金融科技創投，曾投資努班克、羅賓漢與Coinbase。"},
+ {"name":"Alkami","url":"https://www.alkami.com","intro":"美國數位銀行平台供應商，專為信用合作社與社區銀行提供網路與行動銀行系統。"},
+ {"name":"努班克","url":"https://international.nubank.com.br","intro":"巴西數位銀行，在拉丁美洲服務逾1億名客戶，提供信用卡、存款與信貸服務。"},
+ {"name":"Group-IB","url":"https://www.group-ib.com","intro":"國際資安公司，提供威脅情資、詐騙防制與數位鑑識服務。"},
+ {"name":"Ping Identity","url":"https://www.pingidentity.com","intro":"美國身分與存取管理業者，為企業提供客戶與員工身分驗證及授權服務。"},
+ {"name":"聯準會","url":"https://www.federalreserve.gov","intro":"美國中央銀行，負責貨幣政策並監理大型銀行控股公司。"},
+ {"name":"Payward","url":"https://www.payward.com","intro":"加密貨幣交易所Kraken的母公司，旗下並經營代幣化股票平台xStocks。"},
+ {"name":"幣安","url":"https://www.binance.com","intro":"全球交易量最大的加密貨幣交易所之一。"},
+ {"name":"Paystand","url":"https://www.paystand.com","intro":"美國B2B支付與帳單平台，以區塊鏈技術提供企業收付款與營運資金管理。"}
+]

@@ -1,0 +1,335 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T07:13:56+08:00",
+ "counts": {
+  "ai": 4,
+  "blockchain": 4,
+  "innovation": 5
+ },
+ "items": [
+  {
+   "theme": "innovation",
+   "title": "Revolut Launches 5 UK Credit Cards",
+   "display_title": "Revolut（Revolut Ltd）於12月17日宣布在英國推出五款依會員方案分級的信用卡，消費每1英鎊最高可累積1.5點RevPoints",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/credit-cards/2026/revolut-launches-5-united-kingdom-credit-cards/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/credit-cards/2026/revolut-launches-5-united-kingdom-credit-cards/",
+     "status": "ok",
+     "chars": 2668
+    }
+   ],
+   "date_evidence": "Thu, 17 Dec 2026 18:29:58 +0000",
+   "summary": "Revolut於12月17日在英國以邀請制推出對應五種會員方案的信用卡，消費每1英鎊最高累積1.5點RevPoints。",
+   "core_fact": "Revolut於12月17日發布新聞稿，宣布在英國以App內邀請方式分批開放信用卡申請，首波限既有客戶。五款卡分別對應Standard、Plus、Premium、Metal與Ultra五種會員方案，由Visa網路發行，消費每1英鎊最高可累積1.5點RevPoints，點數可兌換航空里程、禮品卡或折抵Revolut行動電信方案，並提供迎新與促銷獎勵；海外消費在方案額度內不另收Revolut外匯手續費。這是Revolut繼10月推出2,000至25,000英鎊、期限1至5年的無擔保個人信貸後，取得英國銀行執照以來的第二項信用產品。",
+   "deep_facts": [
+    "信用卡由Visa發行，海外消費在方案額度內不另收Revolut外匯手續費",
+    "Revolut於10月先推出2,000至25,000英鎊、期限1至5年的無擔保個人信貸，信用卡為取得執照後第二項信用產品",
+    "Revolut今年3月才結束動員期，動員期內存款上限僅5萬英鎊",
+    "英國產品總經理Charles Kightley表示沒有一張卡適合所有人"
+   ]
+  },
+  {
+   "theme": "innovation",
+   "title": "How Intuit is using QuickBooks data to make its Business Credit Card work harder for small businesses",
+   "display_title": "Intuit（Intuit Inc.）於12月17日經Tearsheet專訪揭露旗下小企業信用卡以QuickBooks每家企業約62.5萬項資料屬性核卡，並獲選年度最佳卡片產品",
+   "source": "Tearsheet",
+   "source_tier": "T2",
+   "url": "https://tearsheet.co/awards/how-intuit-is-using-quickbooks-data-to-make-its-business-credit-card-work-harder-for-small-businesses/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://tearsheet.co/awards/how-intuit-is-using-quickbooks-data-to-make-its-business-credit-card-work-harder-for-small-businesses/",
+     "status": "ok",
+     "chars": 11083
+    }
+   ],
+   "date_evidence": "Thu, 17 Dec 2026 12:30:00 +0000",
+   "summary": "Intuit小企業信用卡嵌入QuickBooks並以營運資料核卡，獲Tearsheet年度最佳卡片產品。",
+   "core_fact": "Tearsheet於12月17日刊出專訪，Intuit借貸事業資深副總裁Todd Denbo說明Intuit Business Credit Card的設計：該卡由WebBank發行、採Mastercard World Elite商務卡網路，直接嵌在QuickBooks內，無年費、日常消費2%現金回饋、購買Intuit產品5%回饋。Intuit平台上有1,000萬家企業、年處理2.7兆美元發票與2,290億美元企業資金流，核卡時以營收趨勢、現金流與交易紀錄評估，每家小企業約有62.5萬項資料屬性可用；該卡在Tearsheet 2026 Power of Payments Awards獲選最佳卡片產品。",
+   "deep_facts": [
+    "該卡由WebBank發行、採Mastercard World Elite商務卡網路，無年費、日常消費2%現金回饋",
+    "Intuit平台有1,000萬家企業，年處理2.7兆美元發票與2,290億美元企業資金流",
+    "每家小企業約有62.5萬項資料屬性可供授信評估",
+    "QuickBooks連接器每週處理逾200萬次呼叫，年化支付量逾10億美元"
+   ]
+  },
+  {
+   "theme": "innovation",
+   "title": "Mambu and Trustfull Forge Strategic Partnership to Help Fight Fraud",
+   "display_title": "曼布（Mambu）於12月17日宣布與義大利數位風險情資平台Trustfull結盟，讓其核心系統客戶在傳統KYC與KYB之前先分析數百項數位訊號",
+   "source": "Finovate",
+   "source_tier": "T2",
+   "url": "https://finovate.com/mambu-and-trustfull-forge-strategic-partnership-to-help-fight-fraud/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://finovate.com/mambu-and-trustfull-forge-strategic-partnership-to-help-fight-fraud/",
+     "status": "ok",
+     "chars": 4414
+    }
+   ],
+   "date_evidence": "Thu, 17 Dec 2026 17:28:46 +0000",
+   "summary": "Mambu與Trustfull結盟，讓金融機構在KYC前以數位訊號評估詐騙風險。",
+   "core_fact": "總部位於阿姆斯特丹的雲端核心銀行平台Mambu於12月17日宣布與2020年成立、總部在米蘭的Trustfull簽署策略合作。Mambu生態系內的金融機構可使用Trustfull即時分析電子郵件、電話號碼、IP位址、網域、網站與數位工作階段等數百項訊號，在傳統KYC與KYB檢核之前先評估個人與企業風險，用以偵測詐貸申請、合成身分與人頭帳戶，並持續監控帳戶接管風險；Trustfull也具備偵測機器人與AI代理活動的能力。",
+   "deep_facts": []
+  },
+  {
+   "theme": "innovation",
+   "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+   "display_title": "Ribbit Capital（Ribbit Capital）於12月16日向美國證券交易委員會申報三檔新投資工具，每檔募資上限5億美元、合計最高15億美元",
+   "source": "TechCrunch",
+   "source_tier": "T2",
+   "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+     "status": "ok",
+     "chars": 3376
+    }
+   ],
+   "date_evidence": "Wed, 16 Dec 2026 22:40:04 +0000",
+   "summary": "Ribbit Capital申報三檔新投資工具，合計最高募資15億美元。",
+   "core_fact": "TechCrunch於12月16日報導，總部位於帕羅奧圖的Ribbit Capital在12月16日的美國證券交易委員會文件中揭露Ribbit Capital A、Ribbit Capital B與Ribbit Leap AB三檔新工具，各列5億美元募資額度，合計最高15億美元；申報時三檔均尚未有已募得資金。該公司今年5月才揭露向266名投資人募得約5.62億美元。依Crunchbase資料，Ribbit自2012年成立以來共投資345次、主導127件、出場45件，累計在43檔基金募得71億美元。",
+   "deep_facts": []
+  },
+  {
+   "theme": "innovation",
+   "title": "State of the Union: 3 Stories of Digital Modernization and Service Expansion",
+   "display_title": "坦帕灣聯邦信用合作社（Tampa Bay Federal Credit Union）於12月16日經Finovate報導選用Alkami數位銀行平台，服務逾3.7萬名會員",
+   "source": "Finovate",
+   "source_tier": "T2",
+   "url": "https://finovate.com/state-of-the-union-3-stories-of-digital-modernization-and-service-expansion/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://finovate.com/state-of-the-union-3-stories-of-digital-modernization-and-service-expansion/",
+     "status": "ok",
+     "chars": 8409
+    }
+   ],
+   "date_evidence": "Wed, 16 Dec 2026 23:27:35 +0000",
+   "summary": "坦帕灣聯邦信用合作社選用Alkami數位銀行平台，另兩家信用合作社亦進行數位化。",
+   "core_fact": "Finovate於12月16日彙整三則信用合作社數位化案例，其中資產規模4.939億美元的坦帕灣聯邦信用合作社選用Alkami數位銀行平台，為逾3.7萬名會員翻新網路與行動銀行。新平台提供跨機構資金移轉、自助卡片控管與帳戶偏好設定、SavvyMoney財務健康工具與消費分析。同一篇報導也提到，北卡羅來納州擁有3萬名會員、資產3.61億美元的Summit Credit Union改用Mahalo Banking，而資產24億美元的Dort Financial Credit Union則把與CheckAlt長達19年的合作擴大到鎖箱收款服務。",
+   "deep_facts": []
+  },
+  {
+   "theme": "ai",
+   "title": "Nubank's AI Outscores Debt Collectors on WhatsApp",
+   "display_title": "努班克（Nubank）於12月17日經PYMNTS報導揭露以AI代理在WhatsApp處理逾期協商，淨推薦分數達76分、高於外包催收14分",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/nubanks-ai-outscores-debt-collectors-on-whatsapp/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/nubanks-ai-outscores-debt-collectors-on-whatsapp/",
+     "status": "ok",
+     "chars": 4569
+    }
+   ],
+   "date_evidence": "Thu, 17 Dec 2026 20:40:09 +0000",
+   "summary": "努班克WhatsApp AI催收淨推薦分數高於外包催收14分，信貸與信用卡逾期轉正比例提升。",
+   "core_fact": "PYMNTS於12月17日報導，努班克在12月8日投資人日公布，其WhatsApp AI催收服務的交易型淨推薦分數為76分，比外包催收機構高14分；App內AI服務為45分，比傳統聊天機器人高22分；語音AI為61分，僅比外包催收低1分。整體債務解決策略使個人信貸逾期餘額回到正常繳款的比例年增25%、信用卡年增17%；在巴西大眾客群中，逾期未滿360天者有69%仍持續用努班克交易，達逾期7天的餘額約70%在360天前恢復正常。努班克服務1.43億名客戶，其中近1.2億在巴西。",
+   "deep_facts": [
+    "WhatsApp AI催收交易型淨推薦分數為76分，App內AI為45分，語音AI為61分",
+    "催收決策由規則式改為淨現值模型",
+    "巴西大眾客群逾期未滿360天者有69%仍持續交易，逾期7天餘額約70%於360天前轉正",
+    "今年發還逾500萬張信用卡，半數以上以全額擔保額度重新開始"
+   ]
+  },
+  {
+   "theme": "ai",
+   "title": "Cyberattacks Hit Financial Services as AI-Driven Intrusions Climb",
+   "display_title": "Group-IB（Group-IB）於12月17日經PYMNTS報導指出，8月至12月初遭AI驅動入侵的金融機構達54家，遠高於今年上半年的1家",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/cyberattacks-hit-financial-services-as-ai-driven-intrusions-climb/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/cyberattacks-hit-financial-services-as-ai-driven-intrusions-climb/",
+     "status": "ok",
+     "chars": 5566
+    }
+   ],
+   "date_evidence": "Thu, 17 Dec 2026 18:46:28 +0000",
+   "summary": "金融業遭遇網攻潮，Group-IB統計8月至12月初AI驅動入侵波及54家金融機構。",
+   "core_fact": "PYMNTS於12月17日彙整近月金融業資安事件，引用資安公司Group-IB報告指出，今年8月至12月初遭AI驅動入侵的金融機構有54家，今年上半年僅1家。Group-IB重建的案例中，一名攻擊者在兩週內攻擊10家公司，算力成本僅700至1,500美元；另一案例中，AI代理在一家金融公司內潛伏54小時、撰寫逾2,000個攻擊模板並觸及1,560萬筆紀錄。同期退休金管理商Principal Financial Group系統離線近兩週，影響其管理的逾4.2萬個確定提撥計畫、約1,130萬名參與者。",
+   "deep_facts": [
+    "Group-IB重建案例中，攻擊者兩週攻擊10家公司，算力成本僅700至1,500美元",
+    "另一案例AI代理潛伏54小時、撰寫逾2,000個攻擊模板並觸及1,560萬筆紀錄",
+    "Principal系統離線近兩週，影響逾4.2萬個確定提撥計畫、約1,130萬名參與者",
+    "Athene執行長Grant Kvalheim稱代理式AI正改變每家金融機構的資安情勢"
+   ]
+  },
+  {
+   "theme": "ai",
+   "title": "Ping Identity Extends Identity for AI to Agents",
+   "display_title": "Ping Identity（Ping Identity）於12月16日宣布將Identity for AI擴大支援消費者AI代理，並引述自家調查指出71%消費者擔心AI代理錯誤代表自己",
+   "source": "Finovate",
+   "source_tier": "T2",
+   "url": "https://finovate.com/ping-identity-extends-identity-for-ai-to-agents/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://finovate.com/ping-identity-extends-identity-for-ai-to-agents/",
+     "status": "ok",
+     "chars": 3840
+    }
+   ],
+   "date_evidence": "Wed, 16 Dec 2026 19:07:48 +0000",
+   "summary": "Ping Identity把Identity for AI擴大支援消費者AI代理。",
+   "core_fact": "總部位於丹佛、2002年成立的身分管理業者Ping Identity於12月16日宣布，其Identity for AI方案擴大支援代表消費者行動的AI代理，讓企業在每一次動作當下依據客戶身分、代理脈絡、委託權限、商業政策與風險決定放行、要求額外確認或拒絕，並保留決策紀錄。Ping同時引用其2026年消費者調查，71%受訪者擔心AI代理會錯誤代表自己，且消費者對AI代為花錢與獨立決策的接受度明顯低於代為研究與比價。Ping目前管理逾30億組身分、系統可用率達99.99%。",
+   "deep_facts": []
+  },
+  {
+   "theme": "ai",
+   "title": "AI-enabled attacks top of mind for the Fed: Bowman",
+   "display_title": "聯準會（Federal Reserve）於12月16日由監理副主席鮑曼（Michelle Bowman）在耶魯執行長高峰會表示網路韌性居監理首位，正與情報體系合作即時分享AI攻擊情資",
+   "source": "Banking Dive",
+   "source_tier": "T2",
+   "url": "https://www.bankingdive.com/news/ai-enabled-attacks-top-of-mind-for-the-fed-bowman/886189/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.bankingdive.com/news/ai-enabled-attacks-top-of-mind-for-the-fed-bowman/886189/",
+     "status": "fail",
+     "chars": 0
+    }
+   ],
+   "date_evidence": "Thu, 17 Dec 2026 12:23:51 -0500",
+   "summary": "聯準會監理副主席鮑曼表示網路韌性居監理首位，並與情報體系分享AI攻擊情資。",
+   "core_fact": "Banking Dive於12月17日報導，聯準會監理副主席鮑曼12月16日在耶魯執行長高峰會的台上訪談中表示，網路韌性位居聯準會關注領域的最頂端，聯準會正因潛在的AI驅動攻擊而大幅投入資源；審慎監理機關正與情報體系合作，一取得資訊就分享給銀行，以強化其網路韌性計畫。她在前一天與其他監理首長出席參議院銀行委員會關於保護銀行體系免於網攻的聽證，並表示「這是持續中的事件，未來很可能繼續出現」；對於聯準會本身是否遭攻擊，她回應「就我所知沒有」。",
+   "deep_facts": []
+  },
+  {
+   "theme": "blockchain",
+   "title": "Kraken parent Payward launches xPO to tokenize shares in private companies",
+   "display_title": "Payward（Kraken母公司）於12月17日推出私人公司股權代幣化平台xPO，首波三檔預計2027年1月發行、目標募資逾10億美元",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937",
+     "status": "ok",
+     "chars": 2496
+    }
+   ],
+   "date_evidence": "Thu, 17 Dec 2026 15:09:30 +0000",
+   "summary": "Payward推出xPO代幣化私人公司股權，首波三檔預計2027年1月發行。",
+   "core_fact": "Kraken母公司Payward於12月17日宣布推出xPO，讓符合資格的投資人透過區塊鏈代幣取得私人公司股權的經濟曝險，代幣由獨立法律實體持有的股份1:1支撐。首波三檔預計2027年1月發行，Payward目標透過首批發行募得逾10億美元；代幣數量依募資規模固定，透過Kraken Launch與xStocks Alliance夥伴發行，投資人可在Kraken、合作平台或鏈上全天候交易，但受流動性與地區限制。Payward旗下xStocks自2025年6月上線以來資產規模約11億美元、累計交易量逾510億美元。",
+   "deep_facts": [
+    "首波三檔目標募資逾10億美元",
+    "代幣透過Kraken Launch與xStocks Alliance夥伴發行，可全天候交易",
+    "每家公司須公開承諾資訊揭露範圍，履行狀況公開可查",
+    "xStocks自2025年6月上線以來資產規模約11億美元、累計交易量逾510億美元"
+   ]
+  },
+  {
+   "theme": "blockchain",
+   "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
+   "display_title": "幣安（Binance）於12月17日公布後量子防禦路線圖，預計1月底完成基礎設施升級、第一季底完成冷錢包遷移，並撥至少1,000萬美元支援57個專案",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
+     "status": "ok",
+     "chars": 2492
+    }
+   ],
+   "date_evidence": "Thu, 17 Dec 2026 19:08:48 +0000",
+   "summary": "幣安公布後量子路線圖，設定基礎設施與冷錢包遷移期限並撥款支援專案。",
+   "core_fact": "The Block於12月17日報導，幣安公布後量子防禦路線圖，預計1月底前完成「特定安全連線與內部金鑰管理系統」升級，並在第一季底前把包括比特幣在內的主要加密資產冷錢包作業改為單次性地址，以隱藏公鑰；遷移期間將出現冷錢包間的大額鏈上轉帳，完成後會更新準備金證明。幣安已聯繫所有上架專案，其中57個表態合作，幣安為此撥出至少1,000萬美元，協助其遷移規劃、相容性與營運整備。",
+   "deep_facts": [
+    "冷錢包將改用單次性地址以隱藏公鑰，遷移期間會出現大額鏈上轉帳並更新準備金證明",
+    "57個上架專案表態合作，幣安撥至少1,000萬美元支援",
+    "幣安坦言單次性地址無法消除交易當下風險，仍需協定層升級"
+   ]
+  },
+  {
+   "theme": "blockchain",
+   "title": "Japan's megabanks near stablecoin trading approval: Report",
+   "display_title": "日本三大銀行（MUFG、Mizuho、SMBC）於12月17日經報導可望獲金融廳核准電子支付工具交換業登記，成為日本首批可經營穩定幣交易與保管的銀行",
+   "source": "Cointelegraph",
+   "source_tier": "T2",
+   "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report",
+     "status": "fail",
+     "chars": 77
+    }
+   ],
+   "date_evidence": "Thu, 17 Dec 2026 20:55:43 +0000",
+   "summary": "日本三大銀行據報可望取得電子支付工具交換業登記，經營穩定幣交易與保管。",
+   "core_fact": "Cointelegraph於12月17日引述NADA News報導，三菱日聯銀行、瑞穗銀行與三井住友銀行各自申請「電子支付工具交換業」登記，日本金融廳據報正朝核准方向推進，將開放三行經營穩定幣交易與保管服務。依2023年6月施行的《資金結算法》框架，日本迄今只有SBI VC Trade與Coincheck兩家業者取得此類登記，三行若通過將是首批銀行。由於共同穩定幣由信託銀行發行，三行需另行登記才能向客戶提供，目標是在2027年3月前開始商業交易。",
+   "deep_facts": []
+  },
+  {
+   "theme": "blockchain",
+   "title": "Paystand Looks to Bridge the Gap Between Stablecoins and Agentic Finance",
+   "display_title": "Paystand（Paystand）於12月17日推出以自家美元穩定幣USDb運作的營運帳戶，首波串接1,000家年資金流逾100億美元的企業",
+   "source": "Finovate",
+   "source_tier": "T2",
+   "url": "https://finovate.com/paystand-looks-to-bridge-the-gap-between-stablecoins-and-agentic-finance/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://finovate.com/paystand-looks-to-bridge-the-gap-between-stablecoins-and-agentic-finance/",
+     "status": "ok",
+     "chars": 3884
+    }
+   ],
+   "date_evidence": "Thu, 17 Dec 2026 21:33:43 +0000",
+   "summary": "Paystand推出以穩定幣USDb運作的企業營運帳戶。",
+   "core_fact": "Finovate於12月17日報導，雲端帳單與B2B支付平台Paystand推出Paystand Operating Account，以自家美元穩定幣USDb作為帳戶餘額，串接應收帳款、費用管理、AI代理與企業會計系統。首波讓1,000家年資金流逾100億美元的企業，在Paystand網路內最多提早5天取得營運資金；帳戶整合收款代理、現金流預測代理與發行虛擬企業卡的支出代理，並推出跨帳戶、跨實體與跨幣別管理流動性的Smart Sweep。Paystand網路連結逾100萬家企業、累計處理逾250億美元商業付款。",
+   "deep_facts": []
+  }
+ ],
+ "search_log": {
+  "rss_feeds": 17,
+  "rss_failed": [
+   "CoinDesk",
+   "Finextra",
+   "Fintech Futures",
+   "Fintech Nexus",
+   "Crowdfund Insider"
+  ],
+  "A_site_searches": 10,
+  "B_topic_queries": 5,
+  "C_rss_substitutes": 5,
+  "regional_supplementary": [
+   "台灣",
+   "香港",
+   "韓國",
+   "新加坡",
+   "中國"
+  ],
+  "supplementary_alt_searches": 2,
+  "note": "[A][B][C]共20條搜尋皆已執行，未取得審計窗內可驗證之新條目"
+ }
+}
