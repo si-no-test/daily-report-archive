@@ -1,0 +1,32 @@
+[
+ {
+  "title": "- **Stripe（Stripe Inc.）**於12月18日經報導測試讓AI購物代理向商家收取最高50%成交佣金的推薦費功能",
+  "summary": "Stripe測試讓AI購物代理以共享付款權杖向商家收取最高50%成交佣金，按月另行請款。",
+  "theme": "innovation"
+ },
+ {
+  "title": "- **Bunq（bunq B.V.）**於12月18日宣布取得加拿大貨幣服務業者與支付服務提供者雙資格，首度進軍加拿大市場",
+  "summary": "荷蘭數位銀行Bunq取得加拿大MSB與PSP資格，以免外匯加價卡片服務跨境族群。",
+  "theme": "innovation"
+ },
+ {
+  "title": "- **華納兄弟探索（Warner Bros. Discovery）**於12月17日經AWS案例揭露部署7個AI代理處理發票例外，上線以來員工採納95%建議",
+  "summary": "華納兄弟探索部署7個AI代理處理發票例外，上線以來處理563張發票、員工採納95%建議。",
+  "theme": "ai"
+ },
+ {
+  "title": "- **Anthropic（Anthropic PBC）**於12月18日經報導獲摩根大通與富國銀行首評加碼，兩家投行預估其2031年年營收可逾1兆美元",
+  "summary": "摩根大通與富國銀行首評Anthropic加碼，預估2031年營收逾1兆美元，論述依賴AI加速研發飛輪。",
+  "theme": "ai"
+ },
+ {
+  "title": "- **美國證券交易委員會（SEC）**於12月18日發出無異議函，允許Equiniti與Bullish在傳統與代幣化股份間轉換而無須重新註冊",
+  "summary": "SEC公司財務部發無異議函，允許Equiniti與Bullish在傳統與代幣化股份間轉換而免註冊。",
+  "theme": "blockchain"
+ },
+ {
+  "title": "- **世界信用合作社理事會（World Council of Credit Unions）**於12月17日發布白皮書提出《合作社數位貨幣法》範本，42%受訪信合社主管視代幣化存款為潛在應用",
+  "summary": "WOCCU提出合作社數位貨幣法範本，信合社研議以共用基礎設施分攤代幣化存款成本。",
+  "theme": "blockchain"
+ }
+]

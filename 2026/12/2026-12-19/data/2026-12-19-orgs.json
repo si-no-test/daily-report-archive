@@ -1,0 +1,16 @@
+[
+ {"name":"Stripe","url":"https://stripe.com","intro":"美國線上支付處理商，提供商家收款、發卡與支付基礎設施服務。"},
+ {"name":"Bunq","url":"https://www.bunq.com","intro":"荷蘭數位銀行，主打跨國生活族群的多幣別帳戶與卡片服務。"},
+ {"name":"臺灣票據交換所","url":"https://www.twnch.org.tw","intro":"台灣負責票據交換與結算的金融基礎設施機構。"},
+ {"name":"Block","url":"https://block.xyz","intro":"美國金融科技公司，旗下有Cash App、Square等支付與收單服務。"},
+ {"name":"Kalshi","url":"https://kalshi.com","intro":"受美國商品期貨交易委員會監理的事件合約交易所，經營預測市場。"},
+ {"name":"華納兄弟探索","url":"https://www.wbd.com","intro":"美國大型媒體娛樂集團，旗下有華納兄弟、HBO與Discovery等品牌。"},
+ {"name":"Anthropic","url":"https://www.anthropic.com","intro":"美國AI公司，開發Claude系列大型語言模型。"},
+ {"name":"中央銀行","url":"https://www.cbc.gov.tw","intro":"中華民國中央銀行，負責貨幣政策、金融穩定與支付系統監管。"},
+ {"name":"美國銀行","url":"https://www.bankofamerica.com","intro":"美國資產規模前幾大的商業銀行。"},
+ {"name":"美國證券交易委員會","url":"https://www.sec.gov","intro":"美國證券市場主管機關，負責證券發行、交易與投資人保護監理。"},
+ {"name":"Equiniti","url":"https://equiniti.com","intro":"英國股務與過戶代理服務商，替上市公司管理股東名冊。"},
+ {"name":"Bullish","url":"https://bullish.com","intro":"受監理的機構級數位資產交易平台。"},
+ {"name":"世界信用合作社理事會","url":"https://www.woccu.org","intro":"代表全球信用合作社的國際產業組織。"},
+ {"name":"美國合眾銀行","url":"https://www.usbank.com","intro":"美國大型商業銀行U.S. Bank，提供基金服務與保管業務。"}
+]

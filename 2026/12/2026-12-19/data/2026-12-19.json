@@ -1,0 +1,305 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T07:12:52+08:00",
+ "counts": {
+  "ai": 4,
+  "blockchain": 3,
+  "innovation": 5
+ },
+ "items": [
+  {
+   "theme": "innovation",
+   "title": "Stripe Lets AI Shopping Agents Take a Cut of Sales",
+   "display_title": "Stripe（Stripe Inc.）於12月18日經報導測試讓AI購物代理向商家收取最高50%成交佣金的推薦費功能",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/stripe-lets-ai-shopping-agents-take-a-cut-of-sales/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/stripe-lets-ai-shopping-agents-take-a-cut-of-sales/",
+     "status": "ok",
+     "chars": 5291
+    }
+   ],
+   "date_evidence": "Fri, 18 Dec 2026 19:53:01 +0000",
+   "summary": "據The Information於12月18日報導，Stripe正以私人預覽方式測試一項新功能，讓AI購物代理在完成購物後向零售商收取推薦費，費率由AI開發商與商家直接議定，上限為成交金額的50%。功能建立在Stripe的共享付款權杖上，代",
+   "core_fact": "據The Information於12月18日報導，Stripe正以私人預覽方式測試一項新功能，讓AI購物代理在完成購物後向零售商收取推薦費，費率由AI開發商與商家直接議定，上限為成交金額的50%。功能建立在Stripe的共享付款權杖上，代理無須接觸購物者卡號即可付款；Stripe按每筆完成交易計算費用，並每月另行向商家請款，不動用購物者的付款金額。商家須事先選擇加入並同意付費，預覽期間退款與爭議不會沖回該筆費用。",
+   "deep_facts": [
+    "推薦費建立在Stripe共享付款權杖上，代理無須接觸購物者卡號，Stripe按筆計算並每月另行向商家請款",
+    "預覽期間商家須事先選擇加入，退款與爭議不會沖回推薦費",
+    "黑色星期五至網路星期一期間，代理經Stripe Link錢包下單約2,000萬美元；Meta的Muse在美加已有逾1,000萬名用戶並經Link結帳",
+    "OpenAI年初對Shopify商家收取4%結帳費，3月已停辦"
+   ]
+  },
+  {
+   "theme": "innovation",
+   "title": "European Neobank Bunq Secures Canadian Licenses to Target Cross-Border Users",
+   "display_title": "Bunq（bunq B.V.）於12月18日宣布取得加拿大貨幣服務業者與支付服務提供者雙資格，首度進軍加拿大市場",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/news/banking/2026/european-neobank-bunq-secures-canadian-licenses-to-target-cross-border-users/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/news/banking/2026/european-neobank-bunq-secures-canadian-licenses-to-target-cross-border-users/",
+     "status": "ok",
+     "chars": 2640
+    }
+   ],
+   "date_evidence": "Fri, 18 Dec 2026 20:58:45 +0000",
+   "summary": "荷蘭數位銀行Bunq於12月18日發布新聞稿，宣布在加拿大取得貨幣服務業者（MSB）與支付服務提供者（PSP）資格，將以Bunq自發卡片提供加拿大境內與跨境付款，且不收額外外匯費用，並在單一App內提供全球資金管理工具。目標客群為僑民、海外",
+   "core_fact": "荷蘭數位銀行Bunq於12月18日發布新聞稿，宣布在加拿大取得貨幣服務業者（MSB）與支付服務提供者（PSP）資格，將以Bunq自發卡片提供加拿大境內與跨境付款，且不收額外外匯費用，並在單一App內提供全球資金管理工具。目標客群為僑民、海外居住者、跨境通勤者與數位遊牧族。執行長Ali Niknam表示，許多加拿大人與歐洲往來密切。Bunq今年8月申請美國銀行執照遭美國通貨監理局（OCC）退件，5月已申請墨西哥銀行執照。",
+   "deep_facts": [
+    "Bunq將以自發卡片提供加拿大境內與跨境付款且不收額外外匯費用",
+    "Bunq今年8月申請美國銀行執照遭OCC退件，5月已申請墨西哥銀行執照",
+    "Bunq於2025年10月取得美國券商執照"
+   ]
+  },
+  {
+   "theme": "innovation",
+   "title": "臺灣電子支票明年7月試營運、10月正式上線，加速企業票據作業無紙化",
+   "display_title": "臺灣票據交換所（Taiwan Clearing House）於12月18日公布電子支票平臺時程，2027年7月試營運、10月正式上線",
+   "source": "iThome",
+   "source_tier": "T1",
+   "url": "https://www.ithome.com.tw/news/181484",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.ithome.com.tw/news/181484",
+     "status": "fail",
+     "chars": 1353
+    }
+   ],
+   "date_evidence": "2026-12-18  06:12:44",
+   "summary": "台北金融科技展於12月18日登場，臺灣票據交換所在現場公布電子支票平臺時程，預計2027年7月試營運、10月正式上線。企業與民眾可透過既有企業網銀、個人網銀或行動銀行線上簽發、背書轉讓與管理電子支票，收票人可透過自動存入與提示取得票款。票交",
+   "core_fact": "台北金融科技展於12月18日登場，臺灣票據交換所在現場公布電子支票平臺時程，預計2027年7月試營運、10月正式上線。企業與民眾可透過既有企業網銀、個人網銀或行動銀行線上簽發、背書轉讓與管理電子支票，收票人可透過自動存入與提示取得票款。票交所2025年1月函詢40家金融機構，其中39家表達參與意願；電子支票仍受《票據法》規範，退票紀錄與紙本合併計算。",
+   "deep_facts": []
+  },
+  {
+   "theme": "innovation",
+   "title": "Jack Dorsey's Block to pay $964 million to settle DOJ anti-money laundering charges",
+   "display_title": "Block（Block, Inc.）於12月17日同意支付9.64億美元與美國司法部達成三年暫緩起訴協議，了結Cash App反洗錢缺失指控",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
+     "status": "ok",
+     "chars": 2970
+    }
+   ],
+   "date_evidence": "Fri, 18 Dec 2026 06:12:39 +0000",
+   "summary": "美國司法部於12月17日表示，Cash App營運商Block被控故意未建立與維持有效的反洗錢方案，違反《銀行保密法》。依三年暫緩起訴協議，Block須支付9.64億美元罰款並整改反洗錢機制，同時持續接受紐約州金融服務署監督。司法部指出，2",
+   "core_fact": "美國司法部於12月17日表示，Cash App營運商Block被控故意未建立與維持有效的反洗錢方案，違反《銀行保密法》。依三年暫緩起訴協議，Block須支付9.64億美元罰款並整改反洗錢機制，同時持續接受紐約州金融服務署監督。司法部指出，2019年11月至2023年3月間，Cash App允許用戶開立不限數量帳戶，國際詐騙集團藉此洗錢逾5億美元；2022年1月至2023年2月約47%的比特幣點對點交易量、近4.24億美元，與遭停權或關閉帳戶的用戶有關。",
+   "deep_facts": []
+  },
+  {
+   "theme": "innovation",
+   "title": "Kalshi and five Native American tribes launch prediction-markets consortium",
+   "display_title": "Kalshi（KalshiEX LLC）於12月18日宣布與5個美國原住民部落成立預測市場聯盟，由部落掌管前台、Kalshi提供交易所底層",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
+     "status": "ok",
+     "chars": 3698
+    }
+   ],
+   "date_evidence": "Fri, 18 Dec 2026 20:48:09 +0000",
+   "summary": "預測市場平台Kalshi於12月18日宣布與5個原住民部落成立預測市場聯盟，成員包括南達科他州的Flandreau Santee Sioux部落、加州的Fort Bidwell印第安社區等。成員部落將共同擁有並管理品牌、行銷、App與用戶關",
+   "core_fact": "預測市場平台Kalshi於12月18日宣布與5個原住民部落成立預測市場聯盟，成員包括南達科他州的Flandreau Santee Sioux部落、加州的Fort Bidwell印第安社區等。成員部落將共同擁有並管理品牌、行銷、App與用戶關係，Kalshi則部分持股並負責交易所底層，提供清算、保管與市場監視，平台營收將用於部落的住宅、教育與基礎建設。聯盟開放其他聯邦認可部落加入，但部分部落已控告Kalshi的運動賽事合約侵害部落博弈權。",
+   "deep_facts": []
+  },
+  {
+   "theme": "ai",
+   "title": "Warner Bros. Discovery Hands Invoice Errors to Seven AI Agents",
+   "display_title": "華納兄弟探索（Warner Bros. Discovery）於12月17日經AWS案例揭露部署7個AI代理處理發票例外，上線以來員工採納95%建議",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/warner-bros-discovery-hands-invoice-errors-seven-ai-agents/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/warner-bros-discovery-hands-invoice-errors-seven-ai-agents/",
+     "status": "ok",
+     "chars": 4921
+    }
+   ],
+   "date_evidence": "Fri, 18 Dec 2026 22:03:52 +0000",
+   "summary": "AWS於12月17日發布案例，華納兄弟探索（已併入Skydance）部署7個專職AI代理調查發票例外、提出修正建議，並在人員核准後執行。該公司每年處理約8.8萬張發票，其中1.76萬張、約20%過去需進入人工例外佇列，供應商主檔問題約占4,",
+   "core_fact": "AWS於12月17日發布案例，華納兄弟探索（已併入Skydance）部署7個專職AI代理調查發票例外、提出修正建議，並在人員核准後執行。該公司每年處理約8.8萬張發票，其中1.76萬張、約20%過去需進入人工例外佇列，供應商主檔問題約占4,400件。系統自7月31日上線以來已處理563張發票，員工核准其95%的建議；另有6個代理負責月結時調查四套舊ERP之間的入帳失敗。",
+   "deep_facts": [
+    "該公司每年約8.8萬張發票中有1.76萬張、約20%需進入人工例外佇列，供應商主檔問題約4,400件",
+    "發票流經Relish、SAP Ariba與SAP S/4HANA三套系統，7個代理分別負責監控、分類、調查、建議、執行、驗證與保存案例",
+    "另有6個代理處理來自四套舊ERP的月結入帳失敗，所有變更須人員核准並留存稽核紀錄"
+   ]
+  },
+  {
+   "theme": "ai",
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "display_title": "Anthropic（Anthropic PBC）於12月18日經報導獲摩根大通與富國銀行首評加碼，兩家投行預估其2031年年營收可逾1兆美元",
+   "source": "TechCrunch",
+   "source_tier": "T2",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+     "status": "ok",
+     "chars": 8028
+    }
+   ],
+   "date_evidence": "Fri, 18 Dec 2026 20:48:26 +0000",
+   "summary": "TechCrunch於12月18日報導，參與Anthropic首次公開發行的摩根大通與富國銀行本週首度給予加碼評等，預估其2031年年營收可逾1兆美元。富國銀行目標價150美元，預估Anthropic到2031年每年在訓練與研發算力支出4,",
+   "core_fact": "TechCrunch於12月18日報導，參與Anthropic首次公開發行的摩根大通與富國銀行本週首度給予加碼評等，預估其2031年年營收可逾1兆美元。富國銀行目標價150美元，預估Anthropic到2031年每年在訓練與研發算力支出4,000億美元，約占算力配置75%，並於2029年轉為正自由現金流；摩根大通目標價175美元，估計其今年約80%算力投入訓練。同週，4名州檢察長提告要求暫停新AI系統訓練與發布。",
+   "deep_facts": [
+    "富國銀行目標價150美元，預估2031年每年訓練與研發算力支出4,000億美元並於2029年轉為正自由現金流",
+    "摩根大通目標價175美元，估計Anthropic今年約80%算力投入訓練",
+    "METR報告指Anthropic 9月逾90%程式碼貢獻由Claude撰寫",
+    "Anthropic已延後下一代前沿模型預訓練至少六週，並試行14天等待期"
+   ]
+  },
+  {
+   "theme": "ai",
+   "title": "央行：美資料中心建置趨緩但不致停擺，AI 風險三管道牽動股市",
+   "display_title": "中央銀行（Central Bank of the Republic of China）於12月18日經報導在第四季理監事會資料剖析AI風險，指出將經獲利、資金、風險三管道壓抑股價",
+   "source": "TechNews",
+   "source_tier": "T2",
+   "url": "https://finance.technews.tw/2026/12/18/central-bank-us-datacenter-slowdown-ai-risks-stock-market/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://finance.technews.tw/2026/12/18/central-bank-us-datacenter-slowdown-ai-risks-stock-market/",
+     "status": "fail",
+     "chars": 1201
+    }
+   ],
+   "date_evidence": "Fri, 18 Dec 2026 09:20:37 +0000",
+   "summary": "TechNews於12月18日報導，中央銀行第四季理監事會參考資料以專文探討AI議題，認為美國資料中心建置將「趨緩、更貴，但不致停擺」。央行分析美國期中選舉後，規劃中建案面臨審核時程延長、成本上升與施工延誤風險，2027年資料中心新增用電容",
+   "core_fact": "TechNews於12月18日報導，中央銀行第四季理監事會參考資料以專文探討AI議題，認為美國資料中心建置將「趨緩、更貴，但不致停擺」。央行分析美國期中選舉後，規劃中建案面臨審核時程延長、成本上升與施工延誤風險，2027年資料中心新增用電容量多已底定，2028年可能下修並遞延至2029年，但2026至2030年累計新增容量維持不變。央行並預測明年台灣出口續維持雙位數成長。",
+   "deep_facts": []
+  },
+  {
+   "theme": "ai",
+   "title": "BofA's Moynihan: AI delivers, but defending against it costs",
+   "display_title": "美國銀行（Bank of America）於12月18日經報導由執行長莫尼漢（Brian Moynihan）坦言每投入3美元中約有1美元用於防禦自身",
+   "source": "Banking Dive",
+   "source_tier": "T2",
+   "url": "https://www.bankingdive.com/news/bank-of-america-moynihan-ai-spending-cybersecurity-jobs/886279/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.bankingdive.com/news/bank-of-america-moynihan-ai-spending-cybersecurity-jobs/886279/",
+     "status": "fail",
+     "chars": 0
+    }
+   ],
+   "date_evidence": "Fri, 18 Dec 2026 08:38:33 -0500",
+   "summary": "Banking Dive於12月18日報導，美國銀行執行長莫尼漢本週表示，AI確實帶來成效，但抵禦相關威脅的成本很高，美國銀行目前「每三美元就約有一美元花在防禦自己」，並直言這「不是最好的商業模式」。此一說法出現在美國大型銀行接連表態加碼資",
+   "core_fact": "Banking Dive於12月18日報導，美國銀行執行長莫尼漢本週表示，AI確實帶來成效，但抵禦相關威脅的成本很高，美國銀行目前「每三美元就約有一美元花在防禦自己」，並直言這「不是最好的商業模式」。此一說法出現在美國大型銀行接連表態加碼資安預算之際，與同週聯準會監理副主席鮑曼將AI驅動攻擊列為監理重點的訊號相互呼應。",
+   "deep_facts": []
+  },
+  {
+   "theme": "blockchain",
+   "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+   "display_title": "美國證券交易委員會（SEC）於12月18日發出無異議函，允許Equiniti與Bullish在傳統與代幣化股份間轉換而無須重新註冊",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+     "status": "ok",
+     "chars": 3372
+    }
+   ],
+   "date_evidence": "Fri, 18 Dec 2026 22:09:09 +0000",
+   "summary": "美國證券交易委員會公司財務部於12月18日發出無異議函，表示若發行人依Equiniti與加密平台Bullish提出的計畫，把合格證券在傳統與代幣化格式間轉換，將不建議對其採取執法行動，且無須依《證券法》辦理註冊。兩家公司在12月15日致函S",
+   "core_fact": "美國證券交易委員會公司財務部於12月18日發出無異議函，表示若發行人依Equiniti與加密平台Bullish提出的計畫，把合格證券在傳統與代幣化格式間轉換，將不建議對其採取執法行動，且無須依《證券法》辦理註冊。兩家公司在12月15日致函SEC，主張即使轉換過程須先將證券交付至發行人受益帳戶再返還持有人，股東權利並無任何改變，「實質上是同一證券」。同週SEC投資管理部已對WisdomTree代幣化ETF發出類似函。",
+   "deep_facts": [
+    "Equiniti與Bullish於12月15日致函SEC，主張轉換過程即使須先交付至發行人受益帳戶再返還，仍屬同一證券",
+    "無異議函不構成規則或正式政策，僅適用申請所述事實",
+    "同週SEC投資管理部已對WisdomTree追蹤500家公司ETF的代幣化發出類似函"
+   ]
+  },
+  {
+   "theme": "blockchain",
+   "title": "Credit Unions Look to Share the Cost of Tokenized Deposits",
+   "display_title": "世界信用合作社理事會（World Council of Credit Unions）於12月17日發布白皮書提出《合作社數位貨幣法》範本，42%受訪信合社主管視代幣化存款為潛在應用",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/credit-unions/2026/credit-unions-examine-sharing-cost-tokenized-deposits/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/credit-unions/2026/credit-unions-examine-sharing-cost-tokenized-deposits/",
+     "status": "ok",
+     "chars": 4942
+    }
+   ],
+   "date_evidence": "Fri, 18 Dec 2026 17:56:54 +0000",
+   "summary": "全球信用合作社產業組織世界信用合作社理事會於12月17日發布白皮書，提出《合作社數位貨幣法》範本，明確授權信用合作社直接或透過受監理關係企業參與數位貨幣體系，執照與監理要求依規模、複雜度與風險分級。PYMNTS調查顯示，42%受訪信合社主管",
+   "core_fact": "全球信用合作社產業組織世界信用合作社理事會於12月17日發布白皮書，提出《合作社數位貨幣法》範本，明確授權信用合作社直接或透過受監理關係企業參與數位貨幣體系，執照與監理要求依規模、複雜度與風險分級。PYMNTS調查顯示，42%受訪信合社主管視代幣化或可程式化存款為潛在應用；資產不到5億美元的信合社中，46%最近一次創新是透過網路或共用服務推動，僅12%自行開發。",
+   "deep_facts": [
+    "資產不到5億美元的信合社中46%最近一次創新透過網路或共用服務推動，僅12%自行開發",
+    "清算所計劃於2027年上半年推出處理代幣化存款的共用網路，參與者須自備發行、錢包與保管能力",
+    "信合社聯合投資機構Curql今年2月投資數位資產基礎設施商Stablecore"
+   ]
+  },
+  {
+   "theme": "blockchain",
+   "title": "US Bank enables stablecoin subscription for VALTS tokenized fund",
+   "display_title": "美國合眾銀行（U.S. Bank）於12月18日經報導完成首筆以USDC穩定幣認購代幣化私募信貸基金VALTS的交易",
+   "source": "Ledger Insights",
+   "source_tier": "T2",
+   "url": "https://www.ledgerinsights.com/us-bank-enables-stablecoin-subscription-for-valts-tokenized-fund/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.ledgerinsights.com/us-bank-enables-stablecoin-subscription-for-valts-tokenized-fund/",
+     "status": "ok",
+     "chars": 1619
+    }
+   ],
+   "date_evidence": "Fri, 18 Dec 2026 12:57:44 +0000",
+   "summary": "Ledger Insights於12月18日報導，美國合眾銀行完成首筆以穩定幣認購代幣化基金的交易。客戶為Janus Henderson旗下專注另類與資產擔保融資的Victory Park Capital，該公司於10月與Tradable合",
+   "core_fact": "Ledger Insights於12月18日報導，美國合眾銀行完成首筆以穩定幣認購代幣化基金的交易。客戶為Janus Henderson旗下專注另類與資產擔保融資的Victory Park Capital，該公司於10月與Tradable合作推出代幣化聯接基金VALTS，投資其私募信貸基金AltsABF。投資人以USDC認購VALTS，美國合眾銀行擔任該基金的行政管理人、過戶代理與保管機構，負責收取USDC、轉換為美元並處理申購。",
+   "deep_facts": []
+  }
+ ],
+ "search_log": {
+  "feeds_script": "collect_feeds.py 17 RSS（5 失敗改 site: 替代）",
+  "required_searches": {
+   "A": 10,
+   "B": 5,
+   "C": 5
+  },
+  "region_supplementary": [
+   "台灣",
+   "香港",
+   "韓國",
+   "新加坡",
+   "中國"
+  ],
+  "notes": "[A][B][C] 搜尋結果均無審計窗內可採用條目"
+ }
+}
