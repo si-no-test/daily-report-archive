@@ -1,0 +1,291 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T07:14:04+08:00",
+ "counts": {
+  "ai": 4,
+  "blockchain": 4,
+  "innovation": 5
+ },
+ "search_log": {
+  "feeds_script": "collect_feeds.py 17 RSS（4 失敗：CoinDesk、Finextra、Fintech Futures、Fintech Nexus，改 site: 替代）",
+  "required_searches": {
+   "A": 10,
+   "B": 5,
+   "C": 4
+  },
+  "region_supplementary": [
+   "台灣",
+   "香港",
+   "日本",
+   "韓國",
+   "新加坡",
+   "中國",
+   "歐洲"
+  ],
+  "supplementary_keyword_searches": 0,
+  "notes": "[A][B][C] 與地區補搜結果均無審計窗內可採用條目；USD1、法國預算、幣安限制KuCoin已於12-19日報各地監管動態刊出，依跨日去重不再採用"
+ },
+ "items": [
+  {
+   "theme": "innovation",
+   "title": "Fiserv Forms Security Unit to Help Banks Combat Cybersecurity Threats",
+   "display_title": "Fiserv（Fiserv, Inc.）於12月18日宣布成立後量子安全事業單位，先服務自家銀行與信用合作社客戶",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/news/banking/2026/fiserv-forms-security-unit-to-help-banks-combat-cybersecurity-threats/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/news/banking/2026/fiserv-forms-security-unit-to-help-banks-combat-cybersecurity-threats/",
+     "status": "ok",
+     "chars": 2968
+    }
+   ],
+   "date_evidence": "Fri, 18 Dec 2026 23:41:06 +0000",
+   "summary": "美國金融科技與核心系統業者Fiserv於12月18日發布新聞稿，宣布成立「後量子安全實務部門」（Post-Quantum Security Practice），整合自身與科技夥伴的專業，協助銀行與信用合作社找出密碼弱點、排定升級優先順序並加",
+   "core_fact": "美國金融科技與核心系統業者Fiserv於12月18日發布新聞稿，宣布成立「後量子安全實務部門」（Post-Quantum Security Practice），整合自身與科技夥伴的專業，協助銀行與信用合作社找出密碼弱點、排定升級優先順序並加速導入後量子密碼。Fiserv正組建資安、雲端與科技夥伴網絡，並部署AI工具支援盤點作業；服務初期只提供給Fiserv客戶，之後再擴大開放。執行長Takis Georgakopoulos表示，後量子遷移是金融業最重大的資安挑戰之一，不分規模每家金融機構都須做好準備。",
+   "deep_facts": [
+    "新設部門名為Post-Quantum Security Practice，初期只服務Fiserv既有客戶，之後再擴大開放",
+    "Fiserv正組建資安、雲端與科技夥伴網絡並部署AI工具支援盤點",
+    "資安長Jason Dewez指出跨行互連的銀行與支付系統使後量子遷移格外複雜，Fiserv將在升級共享平台的同時處理個別客戶需求",
+    "背景為12月2日NSA、ONCD、CISA聯合聲明與12月3日紐約州金融服務署後量子轉換建議"
+   ]
+  },
+  {
+   "theme": "innovation",
+   "title": "State Bank of Pakistan (SBP) Opens Raast Instant Payments Network to Fintech Platforms, Enabling Freelance and Digital Economy Growth",
+   "display_title": "巴基斯坦國家銀行（State Bank of Pakistan）於12月19日經報導核准14家金融科技業者進入Raast即時支付網路介接階段",
+   "source": "Crowdfund Insider",
+   "source_tier": "T2",
+   "url": "https://www.crowdfundinsider.com/2026/12/330201-state-bank-of-pakistan-sbp-opens-raast-instant-payments-network-to-fintech-platforms-enabling-freelance-and-digital-economy-growth/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.crowdfundinsider.com/2026/12/330201-state-bank-of-pakistan-sbp-opens-raast-instant-payments-network-to-fintech-platforms-enabling-freelance-and-digital-economy-growth/",
+     "status": "ok",
+     "chars": 8513
+    }
+   ],
+   "date_evidence": "Sat, 19 Dec 2026 12:13:45 +0000",
+   "summary": "巴基斯坦國家銀行從近月收到的30件申請中，選出14家金融科技業者進入Raast即時支付網路的介接階段，完成技術要求與最終監理核准後即可直接連上國家支付清算軌道，不再依賴傳統銀行作為即時轉帳中介。依央行2025至2026會計年度資料，數位通路",
+   "core_fact": "巴基斯坦國家銀行從近月收到的30件申請中，選出14家金融科技業者進入Raast即時支付網路的介接階段，完成技術要求與最終監理核准後即可直接連上國家支付清算軌道，不再依賴傳統銀行作為即時轉帳中介。依央行2025至2026會計年度資料，數位通路約占零售交易筆數的92%，商家QR碼付款由約400萬筆暴增至約1.8億筆、成長45倍，Raast個人識別碼登記數接近4,920萬個，無分行銀行App用戶達9,910萬人。",
+   "deep_facts": [
+    "14家業者係從30件申請中選出，可依直接非清算參與者或支付發起服務提供者等分級接入",
+    "商家QR付款由約400萬筆增至約1.8億筆、成長45倍，2026年年中每日商家QR交易突破100萬筆",
+    "政府以35億盧比補貼回饋交易金額0.5%、每筆上限100盧比",
+    "逾32.6萬名自由工作者以電子貨幣帳戶管理收入，該族群年度創匯17.6億美元、年增78%"
+   ]
+  },
+  {
+   "theme": "innovation",
+   "title": "Chicago's Byline Bank set to vault over $10B mark with 2 deals",
+   "display_title": "Byline Bank（Byline Bancorp）於12月18日經報導宣布以6,650萬美元收購FNBC Bank & Trust，資產規模將跨越100億美元",
+   "source": "Banking Dive",
+   "source_tier": "T2",
+   "url": "https://www.bankingdive.com/news/byline-fnbc-66-million-acquisition-10-billion-assets-paracchini-chicago-illinois-wealth/886317/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "Fri, 18 Dec 2026 11:36:01 -0500",
+   "summary": "據Banking Dive於12月18日報導，芝加哥的Byline Bank將以6,650萬美元收購位於芝加哥西郊的FNBC Bank & Trust。此案是Byline繼10月宣布一宗8,790萬美元併購案後的第二宗交易，兩案合計約1.5",
+   "core_fact": "據Banking Dive於12月18日報導，芝加哥的Byline Bank將以6,650萬美元收購位於芝加哥西郊的FNBC Bank & Trust。此案是Byline繼10月宣布一宗8,790萬美元併購案後的第二宗交易，兩案合計約1.54億美元；完成後Byline的資產規模將跨越100億美元門檻。這兩宗交易顯示美國區域銀行在今年併購環境轉暖後，持續以收購社區銀行的方式擴大在大芝加哥地區的分行與存款基礎。",
+   "deep_facts": []
+  },
+  {
+   "theme": "innovation",
+   "title": "Uber and Illumia to Enable Students to Spend Campus Funds on Meals and Rides",
+   "display_title": "Uber（Uber Technologies）於12月18日宣布與校園支付業者Illumia合作，讓學生以校園儲值金支付Uber叫車與外送，2027年起陸續上線",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/partnerships/2026/uber-and-illumia-to-enable-students-to-spend-campus-funds-on-meals-and-rides/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "Sat, 19 Dec 2026 01:26:30 +0000",
+   "summary": "Illumia於12月18日發布新聞稿，宣布與Uber合作，讓參與計畫的大學學生可用合格的校園儲值金，透過Uber Eats向校內餐廳或校外商家訂餐取餐，並搭乘Uber。校方可在Illumia Cloud POS系統中管理Uber Eats",
+   "core_fact": "Illumia於12月18日發布新聞稿，宣布與Uber合作，讓參與計畫的大學學生可用合格的校園儲值金，透過Uber Eats向校內餐廳或校外商家訂餐取餐，並搭乘Uber。校方可在Illumia Cloud POS系統中管理Uber Eats上的店面、菜單與訂單，並透過Uber外送員或自動駕駛合作夥伴提供配送。Illumia的系統已有逾1,100所高等教育機構採用、觸及逾600萬名學生，雙方計畫於2027年在各校陸續推出。",
+   "deep_facts": []
+  },
+  {
+   "theme": "innovation",
+   "title": "Finovate Global Netherlands: Raising Capital and Modernizing the Mortgage Process",
+   "display_title": "GoDutch（GoDutch B.V.）於12月18日經報導完成逾1,200萬歐元A輪募資，並另以群眾募資籌得逾500萬歐元",
+   "source": "Finovate",
+   "source_tier": "T2",
+   "url": "https://finovate.com/finovate-global-netherlands-raising-capital-and-modernizing-the-mortgage-process/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "Fri, 18 Dec 2026 22:52:51 +0000",
+   "summary": "據Finovate於12月18日報導，阿姆斯特丹金融科技公司GoDutch完成逾1,200萬歐元A輪募資，新投資人為FJ Labs與Swan Capital，既有投資人Luxembourg Finance House與Quantum Lea",
+   "core_fact": "據Finovate於12月18日報導，阿姆斯特丹金融科技公司GoDutch完成逾1,200萬歐元A輪募資，新投資人為FJ Labs與Swan Capital，既有投資人Luxembourg Finance House與Quantum Leap Capital續投；另透過Dutch Dragons平台向約1,700名投資人群募逾500萬歐元。GoDutch成立於2024年，2025年已分兩輪募得480萬歐元，目前用戶數達3萬，年支付金額逾35億歐元，服務對象涵蓋企業、自由工作者、住戶管理委員會與基金會。",
+   "deep_facts": []
+  },
+  {
+   "theme": "ai",
+   "title": "Microsoft Copilot Paid Seat Growth Hits Record Low",
+   "display_title": "微軟（Microsoft）於12月17日經報導揭露Microsoft 365 Copilot第三季付費席次僅增加500萬、創揭露以來最慢增速",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-copilot-paid-seat-growth-hits-record-low/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-copilot-paid-seat-growth-hits-record-low/",
+     "status": "ok",
+     "chars": 2684
+    }
+   ],
+   "date_evidence": "Fri, 18 Dec 2026 21:24:35 +0000",
+   "summary": "據The Information於12月17日引述知情人士報導，Microsoft 365 Copilot在9月季度新增500萬個付費席次，低於6月季度的1,300萬個，是微軟自今年1月開始揭露此數字以來最慢的增速；截至9月底付費席次累計3",
+   "core_fact": "據The Information於12月17日引述知情人士報導，Microsoft 365 Copilot在9月季度新增500萬個付費席次，低於6月季度的1,300萬個，是微軟自今年1月開始揭露此數字以來最慢的增速；截至9月底付費席次累計3,800萬個。微軟因增速放緩，未在最新季報中揭露此數字。財務長Amy Hood在10月法說會表示，公司改以產品營收與使用量成長為重點。彭博12月15日則報導，Copilot每週商業用戶逾8,000萬人，為一年前的兩倍以上，但該數字含免費用戶。",
+   "deep_facts": [
+    "9月季度新增500萬付費席次，低於6月季度的1,300萬，累計3,800萬",
+    "微軟因增速放緩未在最新季報揭露席次數，財務長改強調營收與使用量",
+    "該季透過用量計費消耗額度的Copilot客戶增加逾75%",
+    "擁有逾5萬席次的客戶年增逾8倍，每日用戶季增近50%"
+   ]
+  },
+  {
+   "theme": "ai",
+   "title": "安碁資訊分析AI如何改變資安檢測能力",
+   "display_title": "安碁資訊（Acer Cyber Security）於12月19日經iThome報導推出AI紅隊安全評估服務，實測AI找出每個漏洞的成本最低僅0.1美元",
+   "source": "iThome",
+   "source_tier": "T1",
+   "url": "https://www.ithome.com.tw/news/181489",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.ithome.com.tw/news/181489",
+     "status": "ok",
+     "chars": 8082
+    }
+   ],
+   "date_evidence": "2026-12-19  02:12:38（低信心日期，人工審計：落於審計窗內）",
+   "summary": "安碁資訊推出進階紅隊演練暨AI紅隊安全評估服務，針對企業的AI模型、AI服務、資料與工具進行攻擊測試。安碁引述雲端安全聯盟今年4月的調查指出，65%的全球組織過去12個月曾發生與AI代理相關的資安事件，82%的企業至少有1個AI代理或自主工",
+   "core_fact": "安碁資訊推出進階紅隊演練暨AI紅隊安全評估服務，針對企業的AI模型、AI服務、資料與工具進行攻擊測試。安碁引述雲端安全聯盟今年4月的調查指出，65%的全球組織過去12個月曾發生與AI代理相關的資安事件，82%的企業至少有1個AI代理或自主工作流程是在資安或治理團隊不知情下建立。安碁內部測試顯示，搭配市面主流AI模型，1至2.4小時內每個漏洞的平均發現成本最低為0.1美元，資深滲透測試工程師則需25小時、每個漏洞約5美元。",
+   "deep_facts": [
+    "CSA調查：65%組織過去12個月發生AI代理相關資安事件，82%企業有資安團隊不知情的AI代理",
+    "安碁內測：AI每個漏洞平均發現成本最低0.1美元、1至2.4小時；資深工程師需25小時、約5美元",
+    "2026年1月至11月18日公開漏洞達10萬個，逼近2025年全年兩倍",
+    "AI輔助檢測找出前幾年檢測皆未發現的2013年Apache Struts漏洞"
+   ]
+  },
+  {
+   "theme": "ai",
+   "title": "Anthropic 市值突破 2 兆美元！納入那斯達克 100 指數再添成長動能",
+   "display_title": "Anthropic（Anthropic PBC）於12月18日收盤市值達2.07兆美元，首度突破2兆美元並預計下週納入那斯達克100指數",
+   "source": "TechNews",
+   "source_tier": "T2",
+   "url": "https://finance.technews.tw/2026/12/19/anthropics-market-cap-surpasses-2-trillion/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "Sat, 19 Dec 2026 03:45:47 +0000",
+   "summary": "據TechNews報導，Anthropic於美東時間12月18日股價大漲12%，市值達2.07兆美元，首度突破2兆美元，躋身美國市值第七大企業，僅次於Apple、Alphabet、Nvidia、Microsoft、Amazon及SpaceX",
+   "core_fact": "據TechNews報導，Anthropic於美東時間12月18日股價大漲12%，市值達2.07兆美元，首度突破2兆美元，躋身美國市值第七大企業，僅次於Apple、Alphabet、Nvidia、Microsoft、Amazon及SpaceX，超越Broadcom、台積電與Meta。Anthropic於今年11月完成首次公開募股，自11月25日以來僅兩個交易日收黑；公司預計下週一正式納入那斯達克100指數，投資銀行Piper Sandler首度給予「買進」評等、目標價170美元。",
+   "deep_facts": []
+  },
+  {
+   "theme": "ai",
+   "title": "AI 比價成購物新常態，零售商面臨顧客跳槽危機",
+   "display_title": "Mirakl（Mirakl）於12月19日經報導公布委託哈里斯民調結果，近半消費者表示若AI找到更便宜替代品會降低對原零售商的忠誠度",
+   "source": "TechNews",
+   "source_tier": "T2",
+   "url": "https://technews.tw/2026/12/19/ai-shopping-threatens-retail-loyalty-as-customers-hunt-deals/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "Sat, 19 Dec 2026 08:30:31 +0000",
+   "summary": "據TechNews於12月19日報導，電商軟體公司Mirakl委託哈里斯民調進行的調查顯示，接近一半的受訪者表示若AI替他們找到更便宜的替代商品，對原零售商的忠誠度會降低；黑色星期五期間，有一半的線上購物者曾使用AI助理尋找優惠。另一項SA",
+   "core_fact": "據TechNews於12月19日報導，電商軟體公司Mirakl委託哈里斯民調進行的調查顯示，接近一半的受訪者表示若AI替他們找到更便宜的替代商品，對原零售商的忠誠度會降低；黑色星期五期間，有一半的線上購物者曾使用AI助理尋找優惠。另一項SAP針對1萬名消費者的研究指出，香港有40%的消費者定期依賴AI工具決定買什麼、45%曾購買AI推薦的商品，39%的Z世代與42%的千禧世代曾因品牌使用AI而轉換品牌。",
+   "deep_facts": []
+  },
+  {
+   "theme": "blockchain",
+   "title": "Canton's post quantum upgrade covers signatures. Encryption waits until 2027",
+   "display_title": "Canton Network於12月19日啟用後量子簽章，成為首批在生產環境上線抗量子簽章的機構級分散式帳本",
+   "source": "Ledger Insights",
+   "source_tier": "T2",
+   "url": "https://www.ledgerinsights.com/cantons-post-quantum-upgrade-covers-signatures-encryption-waits-until-2027/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.ledgerinsights.com/cantons-post-quantum-upgrade-covers-signatures-encryption-waits-until-2027/",
+     "status": "ok",
+     "chars": 2918
+    }
+   ],
+   "date_evidence": "Fri, 18 Dec 2026 20:06:42 +0000",
+   "summary": "據Ledger Insights報導，Canton Network於12月19日（週六）啟用後量子簽章支援，參與者可選擇以後量子金鑰簽署交易，既有節點可在準備就緒時自行轉換金鑰，是首批在持有機構資產的分散式帳本上把抗量子簽章投入生產的案例。",
+   "core_fact": "據Ledger Insights報導，Canton Network於12月19日（週六）啟用後量子簽章支援，參與者可選擇以後量子金鑰簽署交易，既有節點可在準備就緒時自行轉換金鑰，是首批在持有機構資產的分散式帳本上把抗量子簽章投入生產的案例。Canton基金會於12月8日在美國國家安全局示警後同意加速推出；但負責隱藏交易內容的加密層仍沿用現行演算法，要到2027年才升級。網路上每筆交易都會經過由9個組織營運的13個超級驗證節點，其中包括交易商DRW旗下的Cumberland。",
+   "deep_facts": [
+    "Canton基金會於12月8日在美國國安局示警後同意加速推出後量子簽章",
+    "Canton把每個參與方的簽章公鑰公開在網路上，故簽章升級較比特幣更急迫",
+    "交易經9個組織營運的13個超級驗證節點，加密封包保留30天、備份更久",
+    "預設加密為P-256，清華大學張凱翼研究可能削弱P-256與P-384，Digital Asset資安長稱未實質改變攻擊路徑"
+   ]
+  },
+  {
+   "theme": "blockchain",
+   "title": "Stablecoin Expansion Creates New Business for Financial Crime Specialists",
+   "display_title": "Infinite（Infinite）於12月15日宣布將Socure的RiskOS整合進穩定幣合規基礎設施，穩定幣業者在GENIUS法案生效前加速採購銀行級合規服務",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/cryptocurrency/2026/stablecoin-expansion-creates-new-business-financial-crime-specialists/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/cryptocurrency/2026/stablecoin-expansion-creates-new-business-financial-crime-specialists/",
+     "status": "ok",
+     "chars": 4974
+    }
+   ],
+   "date_evidence": "Fri, 18 Dec 2026 22:32:45 +0000",
+   "summary": "據PYMNTS於12月18日報導，支付與合規科技公司Infinite於12月15日宣布，將身分驗證業者Socure的RiskOS平台整合進其穩定幣合規基礎設施，涵蓋個人與企業的身分驗證、詐欺偵測與制裁篩查。另一宗於12月9日公布的協議中，顧",
+   "core_fact": "據PYMNTS於12月18日報導，支付與合規科技公司Infinite於12月15日宣布，將身分驗證業者Socure的RiskOS平台整合進其穩定幣合規基礎設施，涵蓋個人與企業的身分驗證、詐欺偵測與制裁篩查。另一宗於12月9日公布的協議中，顧問與科技服務商Capgemini擴大承接穩定幣基礎設施業者Bastion的合規作業，範圍延伸至合規測試、消費者保護與第三方風險管理；Bastion的客戶包括Sony Bank與三星。GENIUS法案將於2027年1月18日生效。",
+   "deep_facts": [
+    "Infinite於12月15日整合Socure的RiskOS，涵蓋身分驗證、詐欺偵測與制裁篩查",
+    "Capgemini於12月9日擴大承接Bastion合規作業，Bastion客戶包括Sony Bank與三星",
+    "財政部4月反洗錢提案擬要求發行商遵循銀行保密法，聯合提案要求建立書面客戶身分確認計畫",
+    "PYMNTS Intelligence：40%財務長看重監理明確、43%視系統整合為障礙、實際使用率僅13%"
+   ]
+  },
+  {
+   "theme": "blockchain",
+   "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
+   "display_title": "以太坊核心開發者（Ethereum core developers）於12月17日會議決定刪除20項Hegotá升級提案，聚焦帳戶後量子遷移",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "Fri, 18 Dec 2026 16:53:55 +0000",
+   "summary": "據The Block於12月18日報導，以太坊核心開發者在週四的全體核心開發者會議上，決定從即將到來的Hegotá升級中刪除20項與後量子安全無關的提案，並納入EIP-7851與EIP-8151，讓既有帳戶可遷離易受量子攻擊的簽章金鑰、並改",
+   "core_fact": "據The Block於12月18日報導，以太坊核心開發者在週四的全體核心開發者會議上，決定從即將到來的Hegotá升級中刪除20項與後量子安全無關的提案，並納入EIP-7851與EIP-8151，讓既有帳戶可遷離易受量子攻擊的簽章金鑰、並改變簽章驗證方式。開發者目標於12月21日推出Hegotá開發測試網，暫定12月29日定案技術規格，主網上線日期尚未公布；另一次升級Glamsterdam仍維持2027年1月26日上線。",
+   "deep_facts": []
+  },
+  {
+   "theme": "blockchain",
+   "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+   "display_title": "幣安（Binance）於12月18日宣布推出4檔以USDC結算的黃金、白銀與晶片股永續合約，傳統資產已占其永續合約交易量35%",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [],
+   "date_evidence": "Fri, 18 Dec 2026 21:16:29 +0000",
+   "summary": "據The Block於12月18日報導，幣安宣布推出4檔以Circle的USDC結算的傳統資產永續合約，標的為黃金、白銀、SanDisk股票與3倍槓桿半導體ETF（SOXL），將於下週一上線，可全天候交易；貴金屬合約最高100倍槓桿、San",
+   "core_fact": "據The Block於12月18日報導，幣安宣布推出4檔以Circle的USDC結算的傳統資產永續合約，標的為黃金、白銀、SanDisk股票與3倍槓桿半導體ETF（SOXL），將於下週一上線，可全天候交易；貴金屬合約最高100倍槓桿、SanDisk最高75倍、SOXL最高50倍。執行長Richard Teng表示，傳統資產已占幣安永續合約交易量的35%。依The Block資料推算，幣安今年每月永續合約交易量約1.8兆至2兆美元，傳統資產合約每月約7,000億至8,000億美元。",
+   "deep_facts": []
+  }
+ ]
+}

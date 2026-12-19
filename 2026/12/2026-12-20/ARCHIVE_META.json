@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-20",
+  "archived_at": "2026-12-19T23:14:14Z",
+  "source_repo": "si-no-test/financial-daily-report",
+  "source_commit": "74976522db69a4dece8ad4ef011fc53c33151396",
+  "archive_repo": "si-no-test/daily-report-archive",
+  "mode": "PROD",
+  "test_mode": false,
+  "file_count": 22,
+  "total_bytes": 931958,
+  "files": [
+    {
+      "path": "data/2026-12-20-candidates.txt",
+      "bytes": 31096,
+      "sha256": "a6c5cb4a68abceeb021154897dd0dd8b856317d8a4e99a2d6d285f44893d8cf5"
+    },
+    {
+      "path": "data/2026-12-20-glossary.json",
+      "bytes": 2583,
+      "sha256": "3e3262a5adb71964305f91515e6bab6ffb427bcd537d0ce7579decfa40a416f6"
+    },
+    {
+      "path": "data/2026-12-20-manifest.txt",
+      "bytes": 3460,
+      "sha256": "fc135704307e1d2d585f256346c44af1b81b4baca4939ac9cfe98a9abd51b183"
+    },
+    {
+      "path": "data/2026-12-20-orgs.json",
+      "bytes": 1618,
+      "sha256": "81557688dadba89209608f717e459d40bdd74fe85c014c99b216604e72a8ff3c"
+    },
+    {
+      "path": "data/2026-12-20-topic-cases.json",
+      "bytes": 1896,
+      "sha256": "077aab51c77d3baf57c04051d7c289a47238252a54b1c125939aa8b70590348e"
+    },
+    {
+      "path": "data/2026-12-20-topic-decisions.json",
+      "bytes": 2094,
+      "sha256": "4e3574e5211c5b36a2b3709a810f439890ab311724417512544c1f8bd715fc47"
+    },
+    {
+      "path": "data/2026-12-20.json",
+      "bytes": 23211,
+      "sha256": "e4cb38dcd08bcae3e8f40e3b7405b0150add8f10b828d977932a811fa7cc4c33"
+    },
+    {
+      "path": "outbox/2026-12-20-archive.html",
+      "bytes": 110357,
+      "sha256": "9c08e07513dc4b97b7d71277bbbe6c9b618e0da1df3982e0aa32f4137633d544"
+    },
+    {
+      "path": "outbox/2026-12-20-email.html",
+      "bytes": 12212,
+      "sha256": "23f586c743d6f6f4cab445ec3a246ebbea270054573a143579f7cf6491785c59"
+    },
+    {
+      "path": "published/2026-12-20.html",
+      "bytes": 555,
+      "sha256": "9794f0edab32d2ba118133c24500bbf75580f5a9c30a6b1d4c4984076d25ec7e"
+    },
+    {
+      "path": "published/2026-12-20/ai.html",
+      "bytes": 43136,
+      "sha256": "9b7b3ae6be3c2c698c19f28f5586d79f2b0517d4bf18bb5dc78adb757ca141bc"
+    },
+    {
+      "path": "published/2026-12-20/blockchain.html",
+      "bytes": 50266,
+      "sha256": "a774f65e4c7dba8214160b99fda4be713e3aa64252aefbd19048998ecd2b4437"
+    },
+    {
+      "path": "published/2026-12-20/index.html",
+      "bytes": 24247,
+      "sha256": "3700933bdeff9dfd324cc2255e4c606c89ed2d54dbc77272956a8e247b4d0d04"
+    },
+    {
+      "path": "published/2026-12-20/innovation.html",
+      "bytes": 54572,
+      "sha256": "698d0afab81958a9946bdc489179b3668145c9f41d0eafdb12d509cb7a6eb7d8"
+    },
+    {
+      "path": "published/glossary.html",
+      "bytes": 502158,
+      "sha256": "ca316f8a38772bffd310ed0da5b256b09fffe7a050e185e4de07293461ee70b3"
+    },
+    {
+      "path": "published/index.html",
+      "bytes": 792,
+      "sha256": "70816dca41cc9bdf6118f142a39c5d643dda244034d08949c429e928a654ec2c"
+    },
+    {
+      "path": "published/latest.html",
+      "bytes": 555,
+      "sha256": "9794f0edab32d2ba118133c24500bbf75580f5a9c30a6b1d4c4984076d25ec7e"
+    },
+    {
+      "path": "published/topics/blockchain-pqc-migration.html",
+      "bytes": 6291,
+      "sha256": "e9131f3d41c8fe19ab47e5d4e99ece06b99117c826c222d52abc211a874ee8b2"
+    },
+    {
+      "path": "published/topics/us-genius-act-stablecoin-rules.html",
+      "bytes": 13995,
+      "sha256": "1d0c341e54557a0b4456d6e3c3b5d8e59bf14200922575b727dc1338c34b44cc"
+    },
+    {
+      "path": "published/topics/us-post-quantum-crypto-readiness.html",
+      "bytes": 2444,
+      "sha256": "a412586864e2f030e4459ea4cd379f843b6fc4ebef311f852329f221ed6082db"
+    },
+    {
+      "path": "source/2026-12-20-report.txt",
+      "bytes": 40999,
+      "sha256": "236d59285f9c2889eebe95a5bf1ab90223df0b5b523d6d9b4911a9f6bff67efd"
+    },
+    {
+      "path": "source/2026-12-20-summary.txt",
+      "bytes": 3421,
+      "sha256": "ce88d6dddfac40bff6dbfecc297e71c98667644976f685b98f29e75d5654a1fa"
+    }
+  ]
+}

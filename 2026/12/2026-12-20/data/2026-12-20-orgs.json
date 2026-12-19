@@ -1,0 +1,52 @@
+[
+ {
+  "name": "Fiserv",
+  "url": "https://www.fiserv.com",
+  "intro": "美國大型金融科技與核心系統供應商，提供銀行帳務、支付處理與收單服務。"
+ },
+ {
+  "name": "巴基斯坦國家銀行",
+  "url": "https://www.sbp.org.pk",
+  "intro": "巴基斯坦的中央銀行，負責貨幣政策、金融監理與營運Raast即時支付系統。"
+ },
+ {
+  "name": "Uber",
+  "url": "https://www.uber.com",
+  "intro": "全球叫車與外送平台，旗下Uber Eats提供餐點與商品配送。"
+ },
+ {
+  "name": "微軟",
+  "url": "https://www.microsoft.com",
+  "intro": "全球大型軟體與雲端公司，推出Microsoft 365 Copilot等企業生成式AI服務。"
+ },
+ {
+  "name": "Anthropic",
+  "url": "https://www.anthropic.com",
+  "intro": "美國AI模型公司，開發Claude系列大型語言模型。"
+ },
+ {
+  "name": "Digital Asset",
+  "url": "https://www.digitalasset.com",
+  "intro": "美國區塊鏈軟體公司，為機構級帳本Canton Network的主要開發商。"
+ },
+ {
+  "name": "Socure",
+  "url": "https://www.socure.com",
+  "intro": "美國身分驗證與詐欺偵測業者，服務銀行與金融科技公司。"
+ },
+ {
+  "name": "Capgemini",
+  "url": "https://www.capgemini.com",
+  "intro": "法國大型顧問與科技服務公司，提供金融業系統整合與合規營運服務。"
+ },
+ {
+  "name": "幣安",
+  "url": "https://www.binance.com",
+  "intro": "全球交易量最大的加密貨幣交易所之一，近年擴展傳統資產衍生性商品。"
+ },
+ {
+  "name": "Circle",
+  "url": "https://www.circle.com",
+  "intro": "美元穩定幣USDC的發行商。"
+ }
+]

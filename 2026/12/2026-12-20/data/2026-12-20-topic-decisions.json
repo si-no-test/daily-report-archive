@@ -1,0 +1,35 @@
+[
+ {
+  "action": "match",
+  "topic_id": "us-post-quantum-crypto-readiness",
+  "headline": "Fiserv成立後量子安全實務部門，代管銀行與信用合作社的抗量子遷移",
+  "one_line_update": "核心系統業者Fiserv於12月18日成立後量子安全實務部門，結合夥伴網絡與AI工具替銀行盤點密碼弱點、排定升級，初期只服務自家客戶，呼應12月2日聯邦機關聯合聲明與12月3日紐約州金融服務署建議。",
+  "source_title": "Fiserv Forms Security Unit to Help Banks Combat Cybersecurity Threats",
+  "source_url": "https://www.pymnts.com/news/banking/2026/fiserv-forms-security-unit-to-help-banks-combat-cybersecurity-threats/"
+ },
+ {
+  "action": "skip"
+ },
+ {
+  "action": "skip"
+ },
+ {
+  "action": "skip"
+ },
+ {
+  "action": "match",
+  "topic_id": "blockchain-pqc-migration",
+  "headline": "Canton Network啟用後量子簽章，加密層升級延至2027年",
+  "one_line_update": "機構級帳本Canton Network於12月19日在生產環境啟用後量子簽章，節點可自行轉換金鑰；但預設P-256加密要到2027年才升級，主要開發商Digital Asset表示清華大學張凱翼的研究未實質改變攻擊路徑。",
+  "source_title": "Canton's post quantum upgrade covers signatures. Encryption waits until 2027",
+  "source_url": "https://www.ledgerinsights.com/cantons-post-quantum-upgrade-covers-signatures-encryption-waits-until-2027/"
+ },
+ {
+  "action": "match",
+  "topic_id": "us-genius-act-stablecoin-rules",
+  "headline": "GENIUS法案生效前，穩定幣業者加速採購銀行級身分驗證與制裁篩查服務",
+  "one_line_update": "距GENIUS法案2027年1月18日生效前，Infinite於12月15日整合Socure的RiskOS、Capgemini於12月9日擴大承接Bastion合規作業，呼應財政部反洗錢提案與聯合客戶身分確認提案對發行商的要求。",
+  "source_title": "Stablecoin Expansion Creates New Business for Financial Crime Specialists",
+  "source_url": "https://www.pymnts.com/cryptocurrency/2026/stablecoin-expansion-creates-new-business-financial-crime-specialists/"
+ }
+]

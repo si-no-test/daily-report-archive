@@ -1,0 +1,32 @@
+[
+ {
+  "title": "- **Fiserv（Fiserv, Inc.）**於12月18日宣布成立後量子安全事業單位，先服務自家銀行與信用合作社客戶",
+  "summary": "Fiserv成立後量子安全實務部門，協助銀行與信用合作社盤點密碼弱點並加速導入後量子密碼。",
+  "theme": "innovation"
+ },
+ {
+  "title": "- **巴基斯坦國家銀行（State Bank of Pakistan）**於12月19日經報導核准14家金融科技業者進入Raast即時支付網路介接階段",
+  "summary": "巴基斯坦央行從30件申請中核准14家金融科技業者進入Raast即時支付網路介接階段。",
+  "theme": "innovation"
+ },
+ {
+  "title": "- **微軟（Microsoft）**於12月17日經報導揭露Microsoft 365 Copilot第三季付費席次僅增加500萬、創揭露以來最慢增速",
+  "summary": "Microsoft 365 Copilot九月季度付費席次僅增500萬、累計3,800萬，增速創揭露以來最低。",
+  "theme": "ai"
+ },
+ {
+  "title": "- **安碁資訊（Acer Cyber Security）**於12月19日經iThome報導推出AI紅隊安全評估服務，實測AI找出每個漏洞的成本最低僅0.1美元",
+  "summary": "安碁資訊推出AI紅隊安全評估服務，實測AI找出每個漏洞成本最低0.1美元。",
+  "theme": "ai"
+ },
+ {
+  "title": "- **Canton Network**於12月19日啟用後量子簽章，成為首批在生產環境上線抗量子簽章的機構級分散式帳本",
+  "summary": "Canton Network於12月19日啟用後量子簽章，加密層升級延至2027年。",
+  "theme": "blockchain"
+ },
+ {
+  "title": "- **Infinite（Infinite）**於12月15日宣布將Socure的RiskOS整合進穩定幣合規基礎設施，穩定幣業者在GENIUS法案生效前加速採購銀行級合規服務",
+  "summary": "GENIUS法案生效前，穩定幣基礎設施商整合Socure、Capgemini等銀行級身分驗證與制裁篩查合規服務。",
+  "theme": "blockchain"
+ }
+]
