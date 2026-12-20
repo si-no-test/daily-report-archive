@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T07:12:57.522826+08:00",
+  "counts": {
+    "ai": 3,
+    "blockchain": 3,
+    "innovation": 5
+  },
+  "items": [
+    {
+      "theme": "innovation",
+      "title": "Senate Approves Trump’s Pick to Head CFPB",
+      "display_title": "美國消費者金融保護局（CFPB）於12月20日經參議院以50比47票確認由第一資本（Capital One）高層Brian Johnson出任局長",
+      "source": "PYMNTS",
+      "source_tier": "T1",
+      "url": "https://www.pymnts.com/legal/2026/senate-approves-trumps-pick-to-head-cfpb/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.pymnts.com/legal/2026/senate-approves-trumps-pick-to-head-cfpb/",
+          "status": "ok",
+          "chars": 2764
+        }
+      ],
+      "date_evidence": "Sun, 20 Dec 2026 22:56:01 +0000",
+      "summary": "參議院以50比47票確認第一資本高層Brian Johnson出任CFPB局長，該局正重審開放銀行規則。",
+      "core_fact": "美國參議院於12月20日（週日）以50票贊成、47票反對，確認川普總統提名的第一資本（Capital One）卡業法遵主管Brian Johnson出任CFPB局長。Johnson自2024年11月起任職第一資本，川普第一任期曾在CFPB擔任四個職位、最高至副局長。川普第二任期初白宮一度規劃裁減該局約九成人力，引發兩年法律攻防，目前裁員範圍已縮減為66%；Johnson在7月聽證會僅承諾以開放態度檢視員額。",
+      "deep_facts": [
+        "CFPB裁員規模已由約九成縮減為66%，經兩年法律攻防",
+        "Johnson自2024年11月任第一資本卡業法遵主管，川普第一任期曾任CFPB副局長",
+        "CFPB重審開放銀行規則中銀行可否就客戶授權資料存取收費",
+        "華倫即將接任參議院銀行委員會主席"
+      ]
+    },
+    {
+      "theme": "innovation",
+      "title": "Saudi Fintech Moneymoon Secures $6m to Expand P2P Lending Business",
+      "display_title": "Moneymoon於12月20日宣布完成2,300萬沙烏地里亞爾（約610萬美元）A輪募資，擴大P2P個人信貸平台",
+      "source": "Crowdfund Insider",
+      "source_tier": "T2",
+      "url": "https://www.crowdfundinsider.com/2026/12/331275-saudi-fintech-moneymoon-secures-6m-to-expand-p2p-lending-business/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.crowdfundinsider.com/2026/12/331275-saudi-fintech-moneymoon-secures-6m-to-expand-p2p-lending-business/",
+          "status": "ok",
+          "chars": 6260
+        }
+      ],
+      "date_evidence": "Sun, 20 Dec 2026 18:28:07 +0000",
+      "summary": "Moneymoon完成約610萬美元A輪募資，擴大P2P借貸並強化AI信用評估。",
+      "core_fact": "沙烏地金融科技業者Moneymoon於12月20日宣布完成2,300萬沙烏地里亞爾（約610萬美元）A輪募資，由SIB Capital旗下S60 Ventures基金領投，Aljazira Capital與多家創投、家族辦公室跟投。平台提供500至5,000里亞爾、還款期1至4個月的個人融資，採伊斯蘭法合規的murabaha架構；資金將用於強化技術基礎設施，並以AI與機器學習改善信用風險評估。",
+      "deep_facts": [
+        "貸款額度500至5,000里亞爾、期間1至4個月，採murabaha伊斯蘭合規架構",
+        "單一投資人對單筆貸款出資上限10%，全額認購後才撥款",
+        "2023年2月成立並取得SAMA監理沙盒授權，2024年上線"
+      ]
+    },
+    {
+      "theme": "innovation",
+      "title": "網銀出現異常登入，國泰世華啟動資安應變阻擋攻擊",
+      "display_title": "國泰世華銀行於12月20日偵測網路銀行與智能助理「阿發」遭外部異常嘗試，暫停部分身分驗證功能並阻擋攻擊來源",
+      "source": "TechNews",
+      "source_tier": "T2",
+      "url": "https://infosecu.technews.tw/2026/12/20/cathay-bank-abnormal-login-cybersecurity-attack-blocked/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://infosecu.technews.tw/2026/12/20/cathay-bank-abnormal-login-cybersecurity-attack-blocked/",
+          "status": "fail",
+          "chars": 653
+        }
+      ],
+      "date_evidence": "Sun, 20 Dec 2026 06:26:04 +0000",
+      "summary": "國泰世華網銀與智能助理阿發遭外部異常嘗試，暫停部分身分驗證功能並阻擋攻擊。",
+      "core_fact": "國泰世華銀行12月20日上午傳出資安異常，多名用戶在Threads與PTT反映收到非本人操作的智能助理身分驗證簡訊，部分存戶查詢CUBE App登入紀錄，發現來自日本、泰國、中國、美國等地的異常登入失敗紀錄。國泰世華證實偵測到網路銀行及智能助理「阿發」出現外部異常嘗試，導致部分客戶的網銀代號或密碼遭鎖定，已啟動應變機制、暫時關閉部分身分驗證功能並加派客服專線人力。",
+      "deep_facts": []
+    },
+    {
+      "theme": "innovation",
+      "title": "Hong Kong Credit Cards in Circulation Jump 42% in Q3",
+      "display_title": "香港金融管理局（HKMA）於12月20日經報導公布第三季信用卡流通量年增42.4%至3,572萬張",
+      "source": "Crowdfund Insider",
+      "source_tier": "T2",
+      "url": "https://www.crowdfundinsider.com/2026/12/330768-hong-kong-credit-cards-in-circulation-jump-42-in-q3/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.crowdfundinsider.com/2026/12/330768-hong-kong-credit-cards-in-circulation-jump-42-in-q3/",
+          "status": "ok",
+          "chars": 5679
+        }
+      ],
+      "date_evidence": "Sun, 20 Dec 2026 22:44:27 +0000",
+      "summary": "HKMA數據顯示第三季香港信用卡流通量年增42.4%，交易金額年增2.1%。",
+      "core_fact": "根據香港金融管理局公布的數據，截至2026年9月底香港流通信用卡達3,572萬張，季增15.1%、年增42.4%。第三季信用卡交易筆數為4.1209億筆、年增7.7%，交易金額2,915億港元、年增僅2.1%；其中本地零售簽帳1,862億港元占63.9%，海外零售簽帳969億港元占33.2%，預借現金84億港元占2.9%。扣帳卡零售與繳費交易5,761萬筆，季增4%。",
+      "deep_facts": []
+    },
+    {
+      "theme": "innovation",
+      "title": "DOJ blasts JPMorgan, other banks in debanking report",
+      "display_title": "美國司法部（DOJ）於12月16日由華府聯邦檢察官皮羅（Jeanine Pirro）發布去銀行化調查報告，點名摩根大通等5家大型銀行",
+      "source": "Banking Dive",
+      "source_tier": "T2",
+      "url": "https://www.bankingdive.com/news/doj-debanking-report-trump-pirro-jpmorgan-capital-one-bofa-wells-td-occ/886188/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.bankingdive.com/news/doj-debanking-report-trump-pirro-jpmorgan-capital-one-bofa-wells-td-occ/886188/",
+          "status": "fail",
+          "chars": 0
+        }
+      ],
+      "date_evidence": "Thu, 17 Dec 2026 12:21:36 -0500",
+      "summary": "司法部去銀行化報告指摩根大通在川普卸任隔天關閉相關帳戶，但未違法。",
+      "core_fact": "華府聯邦檢察官皮羅（Jeanine Pirro）辦公室於12月16日發布去銀行化調查報告，指稱摩根大通、第一資本、美國銀行、富國銀行與道明銀行等5家在美國有大型據點的銀行，曾因政治或宗教立場拒絕提供服務；報告指出摩根大通在川普卸任隔天即決定關閉相關帳戶，並於2017年設立專案管理相關風險。皮羅表示上述行為未違反聯邦法律，已將調查結果送交國會。",
+      "deep_facts": []
+    },
+    {
+      "theme": "ai",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "display_title": "Anthropic於12月18日宣布下一代Claude Opus將封鎖預訓練研究用途，社群統計374則回應中291則反對",
+      "source": "TechCrunch",
+      "source_tier": "T2",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+          "status": "ok",
+          "chars": 7121
+        }
+      ],
+      "date_evidence": "Sat, 19 Dec 2026 20:05:57 +0000",
+      "summary": "Anthropic宣布下一代Opus封鎖預訓練研究用途，引發反競爭批評。",
+      "core_fact": "Anthropic共同創辦人McCandlish於12月18日（週五）宣布，下一代Claude Opus將封鎖「預訓練」相關研究用途，搭配先前對Claude Fable訓練的限制，目標是讓模型在AI研究能力上不大幅超越Claude Opus 5.5；遭封鎖的使用者會收到通知並可改用舊版模型。AI工程師Tejas Kumar統計X、Hacker News與Reddit共374則回應，其中291則反對、僅8則支持。McCandlish並表示，金融建模與詐欺防制等工作不在封鎖範圍。",
+      "deep_facts": [
+        "社群374則回應中291則反對、僅8則支持",
+        "目標讓模型AI研究能力不大幅超越Claude Opus 5.5，遭封鎖者可改用舊版模型",
+        "McCandlish呼籲立法對前沿開發者設60至90天等待期並賦予政府阻止訓練權",
+        "金融建模與詐欺防制工作不在封鎖範圍"
+      ]
+    },
+    {
+      "theme": "ai",
+      "title": "US Senate passes new chip export controls",
+      "display_title": "美國參議院（U.S. Senate）於12月20日一致通過新一輪AI晶片出口管制法案，要求企業追蹤先進晶片所在位置",
+      "source": "TechCrunch",
+      "source_tier": "T2",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "status": "ok",
+          "chars": 1809
+        }
+      ],
+      "date_evidence": "Sun, 20 Dec 2026 21:05:06 +0000",
+      "summary": "參議院一致通過新一輪AI晶片出口管制，眾議院最快週一審議。",
+      "core_fact": "在輝達執行長黃仁勳相關爭議使中國取得先進AI晶片問題受到檢視之際，美國參議院於12月20日一致通過新的出口管制法案。法案整合AI Overwatch Act、Chip Security Act與Match Act三項先前納入國防支出法案但未過關的條文，內容包括禁止最先進AI晶片出口至中國、伊朗等對手國、禁止向這些國家企業銷售晶片製造設備，並要求企業追蹤先進晶片的所在位置；眾議院最快12月21日審議。",
+      "deep_facts": [
+        "法案整合AI Overwatch Act、Chip Security Act與Match Act三項先前未過關條文",
+        "要求企業追蹤先進晶片所在位置，並禁止向對手國企業銷售製程設備",
+        "華倫以即將接任銀行委員會主席身分公開支持"
+      ]
+    },
+    {
+      "theme": "ai",
+      "title": "TeamT5解析2026亞太資安威脅，AI加快攻擊，IT與電信供應鏈成跳板",
+      "display_title": "TeamT5杜浦數位安全於12月18日經iThome報導指出2026年追蹤474起網攻行動，其中台灣遭193起APT攻擊",
+      "source": "iThome",
+      "source_tier": "T1",
+      "url": "https://www.ithome.com.tw/news/181485",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.ithome.com.tw/news/181485",
+          "status": "ok",
+          "chars": 3687
+        }
+      ],
+      "date_evidence": "2026-12-18  06:12:06",
+      "summary": "TeamT5指出AI加快攻擊，IT服務商與電信業者成為供應鏈跳板。",
+      "core_fact": "TeamT5杜浦數位安全技術長兼首席分析師李庭閣在臺北舉行的2026威脅分析師高峰會指出，TeamT5在2026年觀察到474起網路攻擊行動，遍及88個國家，追蹤65個已知攻擊團體與199種惡意程式或駭客工具；其中台灣遭193起進階持續性威脅（APT）攻擊，泰國48起、南韓46起。他另列出315個容易被利用的漏洞，其中66個已遭實際利用，且有14個在統計當時未列入美國CISA的已知遭利用漏洞清單。",
+      "deep_facts": []
+    },
+    {
+      "theme": "blockchain",
+      "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+      "display_title": "美國證券交易委員會（SEC）與商品期貨交易委員會（CFTC）於12月20日經參議院確認新增4名委員，兩會加密與預測市場監理轉為跨黨派合議",
+      "source": "The Block",
+      "source_tier": "T1",
+      "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+          "status": "ok",
+          "chars": 4245
+        }
+      ],
+      "date_evidence": "Sun, 20 Dec 2026 14:53:50 +0000",
+      "summary": "參議院確認SEC與CFTC各2名新委員，兩會加密與預測市場監理進入新階段。",
+      "core_fact": "美國參議院於12月20日（週日）上午確認川普總統提名的4名委員：CFTC方面為民主黨籍Matthew Rowland與共和黨籍Nathan Anonick，SEC方面為民主黨籍Kristin Johnson與共和黨籍Steven Levine。兩會依法各設5名委員、同黨不得逾3席，此前CFTC僅由共和黨籍主席Michael Selig一人領導，SEC則由主席Paul Atkins與委員Mark Uyeda兩名共和黨籍成員主導。SEC新委員將聚焦代幣化證券的五年期創新豁免。",
+      "deep_facts": [
+        "此前CFTC僅主席Selig一人、SEC僅Atkins與Uyeda兩名共和黨籍成員",
+        "新委員聚焦SEC代幣化證券五年期創新豁免，Johnson支持公告與意見徵詢程序",
+        "CFTC本月完成規則制定把體育預測合約納入管轄，引發州與部落挑戰"
+      ]
+    },
+    {
+      "theme": "blockchain",
+      "title": "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
+      "display_title": "Ondo Finance於12月18日遭德拉瓦州衡平法院裁定已故創辦人之母Kathleen Allman有效自任執行長，ONDO代幣24小時跌近14%",
+      "source": "The Block",
+      "source_tier": "T1",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+          "status": "ok",
+          "chars": 4164
+        }
+      ],
+      "date_evidence": "Sun, 20 Dec 2026 21:48:21 +0000",
+      "summary": "德拉瓦州法院裁定已故Ondo創辦人之母有效自任執行長，ONDO跌近14%。",
+      "core_fact": "據《華爾街日報》報導，德拉瓦州衡平法院於12月18日（週五）裁定，Ondo Finance已故創辦人Nathan Allman之母Kathleen Allman有效自任執行長並組成董事會，並確認原總裁Ian De Bode已遭解除所有職務。Ondo自稱為最大的代幣化實體資產平台，管理約40億美元資產、持有人逾50萬名；裁決公布後ONDO代幣24小時內下跌近14%至約0.1919美元。雙方互控違反受託義務的訴訟將於1月下旬開審。",
+      "deep_facts": [
+        "Ondo管理約40億美元代幣化資產、持有人逾50萬名",
+        "創辦人5月以32歲過世未留遺囑，遺產約11億美元、2月可能面臨數億美元遺產稅",
+        "受託義務訴訟將於1月下旬開審"
+      ]
+    },
+    {
+      "theme": "blockchain",
+      "title": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin",
+      "display_title": "World Liberty Financial於12月18日與孫宇晨（Justin Sun）持續隔空交火，旗下穩定幣USD1流通量兩個月減少約51%至約20億美元",
+      "source": "The Block",
+      "source_tier": "T1",
+      "url": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
+          "status": "ok",
+          "chars": 3356
+        }
+      ],
+      "date_evidence": "Fri, 18 Dec 2026 18:06:12 +0000",
+      "summary": "孫宇晨稱USD1不安全，Witkoff反擊，USD1兩個月流通量減少約51%。",
+      "core_fact": "波場創辦人孫宇晨於12月18日在X發文稱持有USD1「不安全」，指發行方可推送惡意軟體凍結或沒收資產；World Liberty Financial執行長Zach Witkoff則回擊稱其為「慣性說謊者」，強調USD1符合GENIUS法案並以美國公債與約當現金一比一支持。DefiLlama資料顯示USD1流通量兩個月內減少約51%至約20億美元。另據法院文件，World Liberty同意支付孫宇晨等原告36,523美元的仲裁出庭相關費用。",
+      "deep_facts": []
+    }
+  ],
+  "search_log": {
+    "A_executed": 10,
+    "B_executed": 5,
+    "C_executed": 4,
+    "regional_supplement": [
+      "台灣",
+      "香港",
+      "日本",
+      "新加坡",
+      "中國"
+    ],
+    "failed_feeds": [
+      "CoinDesk",
+      "Finextra",
+      "Fintech Futures",
+      "Fintech Nexus"
+    ],
+    "note": "[A][C] site: 搜尋與 [B] 專題查詢均無落在審計窗內可採用條目；補搜地區皆無審計窗內結果"
+  }
+}
