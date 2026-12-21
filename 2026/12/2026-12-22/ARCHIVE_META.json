@@ -1,13 +1,13 @@
 {
   "date": "2026-12-22",
-  "archived_at": "2026-12-21T23:12:13Z",
+  "archived_at": "2026-12-21T23:12:31Z",
   "source_repo": "si-no-test/financial-daily-report",
   "source_commit": "61a7ddef4eff1c90ff510401aef4837dec410079",
   "archive_repo": "si-no-test/daily-report-archive",
   "mode": "PROD",
   "test_mode": false,
   "file_count": 22,
-  "total_bytes": 958890,
+  "total_bytes": 957781,
   "files": [
     {
       "path": "data/2026-12-22-candidates.txt",
@@ -22,7 +22,7 @@
     {
       "path": "data/2026-12-22-manifest.txt",
       "bytes": 3460,
-      "sha256": "3cf92fa3348c194776e6bb43a68fd32c4c0294348f65dd6b33bf57c8bc5b80e1"
+      "sha256": "9df0d030484ba32956dab6951837dd859e0f8f27dd1007d9cc0682883601c960"
     },
     {
       "path": "data/2026-12-22-orgs.json",
@@ -31,8 +31,8 @@
     },
     {
       "path": "data/2026-12-22-topic-cases.json",
-      "bytes": 3126,
-      "sha256": "f2b2e8600a9ee8f0e6783c104de1bbfedcb7ac446437e81ae68e703490e37a6f"
+      "bytes": 3134,
+      "sha256": "b8c1a8d4d8e0c11a1558fe00a9c5cc8e3f2aa471b23ea6e3aaf2e411e297c501"
     },
     {
       "path": "data/2026-12-22-topic-decisions.json",
@@ -41,18 +41,18 @@
     },
     {
       "path": "data/2026-12-22.json",
-      "bytes": 21448,
-      "sha256": "10355745af37b01e16b589912bf4de162494ed2e4758f53987fbc8c38291ffdd"
+      "bytes": 21465,
+      "sha256": "2e89347ef8174a115688e5f153172d09120f97b40c17a9fdda219855e90a121d"
     },
     {
       "path": "outbox/2026-12-22-archive.html",
-      "bytes": 114701,
-      "sha256": "9cedb159d3de941473ca3011913c1e04fa88bea3646a663c3d8181c24f7b71f8"
+      "bytes": 114730,
+      "sha256": "cbb679f87bd163aad4649d52a900915895513ef0e45e22eea33e592549d12b06"
     },
     {
       "path": "outbox/2026-12-22-email.html",
-      "bytes": 11684,
-      "sha256": "fe30fe0ce163c7bc0acd36c6fa1de3a2c3fba215288caca431d0be77964783e7"
+      "bytes": 11687,
+      "sha256": "ae277ffc82737cdf69ea001c00d6a45a4b520e6f6dbd0512c6ab9168798b19ef"
     },
     {
       "path": "published/2026-12-22.html",
@@ -61,23 +61,23 @@
     },
     {
       "path": "published/2026-12-22/ai.html",
-      "bytes": 46394,
-      "sha256": "d3fc3a64c376b0ffe40844f08ac322dabb7e01729e80c23f432351ff9c6b0d61"
+      "bytes": 46063,
+      "sha256": "9d8a82aaa74d75f1a95510ad6e56a87e6ef047c14744db9706ab1b8c5ff1b799"
     },
     {
       "path": "published/2026-12-22/blockchain.html",
-      "bytes": 49791,
-      "sha256": "59993749ff4b7c73d44be8ef089e6f55bc2654f35d5a1ce2609433e99ebe5b53"
+      "bytes": 49120,
+      "sha256": "c081c145dabdf7ec66590e5d3cd7627963ec6c1227e947edf2b5e98e04b6ed0b"
     },
     {
       "path": "published/2026-12-22/index.html",
-      "bytes": 25163,
-      "sha256": "e0b93446656ad19f6a64c5c430fa49895643c031dd83455c854b89027abfb2fc"
+      "bytes": 24967,
+      "sha256": "b3102396bf748da042dfefe3b8caeee420132e99baad6f7fc13f574f806e7e4f"
     },
     {
       "path": "published/2026-12-22/innovation.html",
       "bytes": 56918,
-      "sha256": "605d89409cfe849eb0715a9e3ffc98c048f4d4cfa73ee356ff117317f1ae7b8e"
+      "sha256": "c8fdda9709f61366a7694379e84553d49b3bc9d6d3f454995f8c250d91a3952d"
     },
     {
       "path": "published/glossary.html",
@@ -111,13 +111,13 @@
     },
     {
       "path": "source/2026-12-22-report.txt",
-      "bytes": 42492,
-      "sha256": "5cdadb07e9bb6af414275716e46ff52aa36292e8dbeae6141b26cf3d283f6c68"
+      "bytes": 42521,
+      "sha256": "72317e37d3e1e5338b71526c5e67ccdfefc3f51d4605a47d8962d81ba482910b"
     },
     {
       "path": "source/2026-12-22-summary.txt",
-      "bytes": 2897,
-      "sha256": "e8c96afc9d22bb5a312afb5ecb51faf33ac01ca4de2a617b04e71d80ed082e2c"
+      "bytes": 2900,
+      "sha256": "64176f46c3c3289d1fac7c36bc1f076d7625872ace3a35a5f2962bf2873ec372"
     }
   ]
 }

@@ -1,12 +1,12 @@
 金融趨勢洞察日報　產出清單與檢核（v5）
-產出時間：2026-12-22 07:12:07
+產出時間：2026-12-22 07:12:28
 輸出根目錄：output
 
 == 本次產出檔案 ==
   [存在] published/2026-12-22.html　0.5 KB
   [存在] published/latest.html　0.5 KB
   [存在] outbox/2026-12-22-email.html　11.4 KB
-  [存在] data/2026-12-22.json　20.9 KB
+  [存在] data/2026-12-22.json　21.0 KB
   [存在] source/2026-12-22-report.txt　41.5 KB
   [存在] source/2026-12-22-summary.txt　2.8 KB
 

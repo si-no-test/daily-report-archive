@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-22T07:11:59.409759+08:00",
+ "generated_at": "2026-12-22T07:12:28.810039+08:00",
  "counts": {
   "ai": 4,
   "blockchain": 4,
@@ -206,7 +206,7 @@
    ],
    "date_evidence": "Mon, 21 Dec 2026 21:35:40 +0000",
    "summary": "OpenAI釋出GPT-6.2 Cyber給審核通過的防禦團隊，並放寬資安人員使用限制。",
-   "core_fact": "OpenAI於12月21日向Daybreak Red計畫的部分審核通過團隊釋出GPT-6.2 Cyber，並宣布放寬既有模型對資安人員的限制。據OpenAI自行評測，該模型在ExploitBench Plus的得分高於GPT-6.3 Astra、Google的Gemini Titanium與Anthropic的Claude Mythos 5.2，但完成評測耗用的Token是GPT-6.3 Astra的兩倍。公司未說明定價，僅重申9月承諾提供10億美元補助給資源不足的防禦方，也未透露已使用多少。",
+   "core_fact": "OpenAI於12月21日向Daybreak Red計畫的部分審核通過團隊釋出GPT-6.2 Cyber，並宣布放寬既有模型對資安人員的限制。據OpenAI自行評測，該模型在ExploitBench Plus的得分高於GPT-6.3 Astra、Google的資安模型Titanium與Anthropic的Claude Mythos 5.2，但完成評測耗用的Token是GPT-6.3 Astra的兩倍。公司未說明定價，僅重申9月承諾提供10億美元補助給資源不足的防禦方，也未透露已使用多少。",
    "deep_facts": [
     "完成ExploitBench Plus耗用的Token為GPT-6.3 Astra的兩倍",
     "9月承諾的10億美元防禦補助未揭露使用進度",
@@ -313,7 +313,7 @@
   {
    "theme": "blockchain",
    "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
-   "display_title": "香港證券及期貨事務監察委員會（SFC）於12月21日發出通函，要求持牌加密券商強化提幣安控，否則應停止提供提幣服務",
+   "display_title": "香港證券及期貨事務監察委員會（SFC）於12月21日發出通函，要求持牌加密券商強化提幣防護，否則應停止提供提幣服務",
    "source": "The Block",
    "source_tier": "T1",
    "url": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
@@ -332,14 +332,14 @@
     }
    ],
    "date_evidence": "Mon, 21 Dec 2026 16:30:54 +0000",
-   "summary": "香港SFC通函要求持牌加密券商強化提幣安控，否則停止提幣服務。",
+   "summary": "香港SFC通函要求持牌加密券商強化提幣防護，否則停止提幣服務。",
    "core_fact": "香港證券及期貨事務監察委員會（SFC）於12月21日發出通函，說明過去一年多起涉及持牌券商的未授權提幣事件，要求業者強化資安控管，否則停止提供提幣服務。通函所附案例中，一名攻擊者潛伏約一個月未被發現，取得多個系統存取權並竊取憑證，還刪除事件紀錄，使調查人員無法掌握完整範圍。SFC列出的防護措施包括新增或變更提幣地址須緩衝24小時，但未公布涉事業者名稱與損失金額。",
    "deep_facts": []
   },
   {
    "theme": "blockchain",
    "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
-   "display_title": "摩根大通（JPMorgan Chase）於12月21日經報導將區塊鏈存款平台Kinexys開放給日本銀行，支援8種貨幣",
+   "display_title": "摩根大通（JPMorgan Chase）於12月21日經報導將區塊鏈存款平台Kinexys開放給日本的銀行，支援8種貨幣",
    "source": "Cointelegraph",
    "source_tier": "T2",
    "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders",
@@ -358,8 +358,8 @@
     }
    ],
    "date_evidence": "Mon, 21 Dec 2026 20:38:35 +0000",
-   "summary": "摩根大通計畫把Kinexys區塊鏈存款帳戶開放給日本銀行。",
-   "core_fact": "據Cointelegraph等媒體於12月21日報導，摩根大通計畫將區塊鏈存款平台Kinexys開放給日本大型銀行與其他當地金融機構，消息源自日經新聞；報導稱已有首家日本銀行簽約，但名稱與啟用時間未公布。使用日本銀行的跨國企業可在海外子公司之間全天候、近即時調度資金。Kinexys於2019年11月開始提供區塊鏈存款帳戶，近期新增日圓、人民幣、港幣、澳幣與新加坡幣，支援貨幣增至8種。",
+   "summary": "摩根大通計畫把Kinexys區塊鏈存款帳戶開放給日本的銀行。",
+   "core_fact": "據Cointelegraph等媒體於12月21日報導，摩根大通計畫將區塊鏈存款平台Kinexys開放給日本大型銀行與其他當地金融機構，消息源自日經新聞；報導稱已有首家日本的銀行簽約，但名稱與啟用時間未公布。使用日本的銀行的跨國企業可在海外子公司之間全天候、近即時調度資金。Kinexys於2019年11月開始提供區塊鏈存款帳戶，近期新增日圓、人民幣、港幣、澳幣與新加坡幣，支援貨幣增至8種。",
    "deep_facts": []
   }
  ]
