@@ -1,0 +1,54 @@
+[
+ {
+  "action": "skip"
+ },
+ {
+  "action": "skip"
+ },
+ {
+  "action": "create",
+  "topic_id": "tw-ai-token-factory-sovereign-ai",
+  "title": "臺灣AI Token Factory與主權AI算力服務推進",
+  "theme": "ai",
+  "keywords": [
+   "Token Factory",
+   "主權AI",
+   "WiMaaS",
+   "緯謙",
+   "數發部",
+   "FinLLM"
+  ],
+  "headline": "緯謙WiMaaS上線，成為臺灣AI Token Factory首個實例",
+  "one_line_update": "12月21日緯謙科技推出WiMaaS，於國網中心以自有GPU提供境內模型服務並發展金融Token Factory；數發部表示已有3個大型科技集團表達高度興趣。",
+  "source_title": "緯謙主權AI平臺WiMaaS上線，以Token儲值制提供境內AI模型服務",
+  "source_url": "https://www.ithome.com.tw/news/181521"
+ },
+ {
+  "action": "skip"
+ },
+ {
+  "action": "match",
+  "topic_id": "open-usd-consortium-stablecoin",
+  "headline": "OUSD發行機構Bridge獲OCC准予以國家信託銀行開業",
+  "one_line_update": "12月21日Stripe旗下Bridge國家信託銀行宣布獲OCC准予開業，數週內將既有與新增穩定幣發行業務移入銀行；Bridge為OUSD發行機構，發行主體監理等級隨之提升。",
+  "source_title": "Stripe-Owned Bridge Gets OCC Clearance to Launch Bank",
+  "source_url": "https://www.pymnts.com/news/banking/2026/stripe-owned-bridge-gets-occ-clearance-launch-bank/"
+ },
+ {
+  "action": "create",
+  "topic_id": "korea-won-stablecoin-rollout",
+  "title": "南韓韓元穩定幣立法與業者布局進程",
+  "theme": "blockchain",
+  "keywords": [
+   "韓元穩定幣",
+   "Kakao Pay",
+   "Kakao",
+   "數位資產基本法",
+   "KRW"
+  ],
+  "headline": "Kakao Pay與Coinbase合作探索韓元穩定幣",
+  "one_line_update": "12月21日Kakao Pay宣布與Coinbase合作探索韓元穩定幣與海外流通；金融委員會11月草案規劃由持牌銀行合計持有發行聯盟多數股權。",
+  "source_title": "South Korea's Kakao Pay partners with Coinbase on won stablecoin push",
+  "source_url": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255"
+ }
+]

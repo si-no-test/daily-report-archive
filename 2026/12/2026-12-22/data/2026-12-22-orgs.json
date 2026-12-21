@@ -1,0 +1,52 @@
+[
+ {
+  "name": "CaixaBank",
+  "url": "https://www.caixabank.com",
+  "intro": "西班牙大型銀行集團，在葡萄牙透過子公司BPI經營銀行業務。"
+ },
+ {
+  "name": "法國巴黎銀行",
+  "url": "https://group.bnpparibas",
+  "intro": "總部位於巴黎的歐洲大型銀行集團，業務涵蓋零售、企業金融與消費金融。"
+ },
+ {
+  "name": "Cars.com",
+  "url": "https://www.cars.com",
+  "intro": "美國汽車交易平台，提供車輛刊登市集與車商數位行銷、估價工具。"
+ },
+ {
+  "name": "第一資本",
+  "url": "https://www.capitalone.com",
+  "intro": "美國大型銀行控股公司，以信用卡、車貸與消費金融業務為主力。"
+ },
+ {
+  "name": "FinCEN",
+  "url": "https://www.fincen.gov",
+  "intro": "美國財政部所屬金融犯罪執法局，負責蒐集與分析可疑交易申報資料。"
+ },
+ {
+  "name": "OpenAI",
+  "url": "https://openai.com",
+  "intro": "美國AI公司，開發GPT系列模型與ChatGPT。"
+ },
+ {
+  "name": "Grubhub",
+  "url": "https://www.grubhub.com",
+  "intro": "美國線上餐飲外送平台，媒合消費者、餐廳與外送服務。"
+ },
+ {
+  "name": "Kakao Pay",
+  "url": "https://www.kakaopay.com",
+  "intro": "南韓Kakao集團旗下行動支付與金融服務平台。"
+ },
+ {
+  "name": "Coinbase",
+  "url": "https://www.coinbase.com",
+  "intro": "美國上市加密資產交易所，並推出Base區塊鏈。"
+ },
+ {
+  "name": "Stripe",
+  "url": "https://stripe.com",
+  "intro": "全球線上支付基礎設施公司，旗下Bridge提供穩定幣發行與託管服務。"
+ }
+]

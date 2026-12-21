@@ -1,0 +1,32 @@
+[
+ {
+  "title": "- **CaixaBank**於12月21日宣布以6.2億歐元現金收購法國巴黎銀行葡萄牙消費金融業務Cetelem Portugal",
+  "summary": "西班牙CaixaBank於12月21日宣布，與法國巴黎銀行旗下BNP Paribas Personal Finance達成獨家協議，以6.2億歐元現金收購其葡萄牙消費金融業務Cetelem Portugal，交易採資產收購架構。該業務在葡萄牙經營逾35年，有逾57萬名活躍客戶與27億歐元放款。交易完",
+  "theme": "innovation"
+ },
+ {
+  "title": "- **美國金融犯罪執法局（FinCEN）**於12月21日經報導公布2025年身分相關可疑活動金額達3,190億美元",
+  "summary": "美國財政部金融犯罪執法局（FinCEN）於12月18日發布新聞稿、PYMNTS於12月21日報導，2025年金融機構通報的身分相關可疑活動金額達3,190億美元，其中2,430億美元涉及疑似詐欺。該局全年收到230萬份涉及身分問題的《銀行保密法》申報，其中200萬份與疑似詐欺有關。2019至2025",
+  "theme": "innovation"
+ },
+ {
+  "title": "- **緯謙科技**於12月21日宣布主權AI算力平臺WiMaaS上線，以Token儲值制鎖定政府、金融與醫療",
+  "summary": "緯創旗下緯謙科技於12月21日宣布WiMaaS正式上線，在國網中心臺南機房部署自有Nvidia H200與B300運算叢集，以模型即服務提供境內AI模型。目前已有TAIDE、Gemma 4 31B與GPT-OSS-120B三款模型納入政府共同供應契約，以1億個Token為採購單位、點數效期一年，年度",
+  "theme": "ai"
+ },
+ {
+  "title": "- **OpenAI**於12月21日向審核通過的防禦團隊釋出資安模型GPT-6.2 Cyber，並放寬資安專業人員使用限制",
+  "summary": "OpenAI於12月21日向Daybreak Red計畫的部分審核通過團隊釋出GPT-6.2 Cyber，並宣布放寬既有模型對資安人員的限制。據OpenAI自行評測，該模型在ExploitBench Plus的得分高於GPT-6.3 Astra、Google的Gemini Titanium與Anth",
+  "theme": "ai"
+ },
+ {
+  "title": "- **Bridge國家信託銀行（Bridge National Trust Bank）**於12月21日宣布獲美國通貨監理局准予開業，數週內將穩定幣發行業務移入銀行",
+  "summary": "Stripe旗下Bridge國家信託銀行於12月21日宣布取得開業許可，成為受美國通貨監理局（OCC）監理的聯邦特許國家信託銀行。Bridge於今年2月取得有條件核准，歷時約10個月完成開業程序。該銀行將提供美元穩定幣發行與穩定幣託管錢包，並讓符合資格的開發商及其客戶買賣、兌換法幣與受支援的穩定幣；",
+  "theme": "blockchain"
+ },
+ {
+  "title": "- **Kakao Pay**於12月21日宣布與Coinbase合作探索韓元穩定幣業務，共同研擬海外市場流通途徑",
+  "summary": "南韓Kakao Pay於12月21日宣布與Coinbase合作，探索韓元計價穩定幣業務，並研究擴大該穩定幣的全球市場觸及，借重Coinbase的海外應用經驗與底層基礎設施能力。Kakao集團先前已於7月與Circle、Toss Bank合作研究區塊鏈支付基礎設施，本月初又與遊戲公司Netmarble",
+  "theme": "blockchain"
+ }
+]
