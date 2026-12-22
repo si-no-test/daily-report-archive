@@ -1,0 +1,32 @@
+[
+  {
+    "title": "- **美國自動清算所協會（Nacha）**於12月22日發布量子支付問答指南，提出加速後量子密碼準備的五項步驟",
+    "summary": "Nacha支付創新聯盟發布量子支付問答指南，列出五項加速PQC準備的步驟，並引述NSA 12月2日的加速遷移要求。",
+    "theme": "innovation"
+  },
+  {
+    "title": "- **美國商品期貨交易委員會（CFTC）**於12月21日對加州及其檢察長提起訴訟，主張預測市場專屬管轄權，加州成為第13個被告州",
+    "summary": "CFTC控告加州及檢察長Bonta，阻止其對Kalshi執法，為第13個被告州。",
+    "theme": "innovation"
+  },
+  {
+    "title": "- **亞馬遜（Amazon）**於12月21日宣布首度與第三方AI購物代理Instinct合作，開放美國用戶以簡訊取得商品推薦",
+    "summary": "亞馬遜首度與第三方AI購物代理Instinct合作，代理負責推薦、亞馬遜保留結帳。",
+    "theme": "ai"
+  },
+  {
+    "title": "- **美國銀行（Bank of America）**於12月22日經Tearsheet專訪揭露科技創新高峰會成果，逾20%曾向該行提案的公司成為供應商",
+    "summary": "美國銀行技術長受訪揭露科技創新高峰會選商漏斗，逾20%提案公司成為供應商。",
+    "theme": "ai"
+  },
+  {
+    "title": "- **Circle網際網路集團（Circle Internet Group）**於12月22日宣布投入3億美元與衍生品平台Variational結盟，含1億美元B輪投資",
+    "summary": "Circle承諾3億美元與Variational結盟，含1億美元B輪投資，Omni平台將遷往Arc。",
+    "theme": "blockchain"
+  },
+  {
+    "title": "- **范達（VanEck）**於12月21日取得代幣化貨幣市場基金VLTXX註冊生效，鎖定穩定幣準備金管理，年管理費0.20%",
+    "summary": "VanEck代幣化政府貨幣市場基金VLTXX註冊生效，鎖定GENIUS法案下的穩定幣準備金需求。",
+    "theme": "blockchain"
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "action": "match",
+    "topic_id": "us-post-quantum-crypto-readiness",
+    "headline": "Nacha發布量子支付問答指南，列出五項加速PQC準備步驟",
+    "one_line_update": "Nacha支付創新聯盟於12月22日發布量子支付問答指南，列出五項應立即採取的步驟，並引述美國國家安全局12月2日的加速遷移要求，把準備範圍從單一機構擴大到整個支付鏈。",
+    "source_title": "Nacha Intros Resources for Quantum-Related Cyberthreats",
+    "source_url": "https://www.pymnts.com/cybersecurity/2026/nacha-intros-resources-for-quantum-related-cyberthreats/"
+  },
+  {
+    "action": "match",
+    "topic_id": "cftc-event-contracts-swap-rulemaking",
+    "headline": "CFTC控告加州及其檢察長，為第13個被告州",
+    "one_line_update": "CFTC於12月21日在加州東區聯邦地方法院控告加州、檢察長Bonta與博弈管制委員會，主張專屬管轄權並尋求阻止州政府對Kalshi執法，加州成為第13個被告州。",
+    "source_title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could 'spark a liquidity crisis'",
+    "source_url": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593"
+  },
+  {
+    "action": "create",
+    "topic_id": "amazon-third-party-ai-shopping-agent-access",
+    "headline": "亞馬遜首度與第三方AI購物代理Instinct合作",
+    "one_line_update": "亞馬遜於12月21日開放美國Instinct用戶取得商品推薦但保留結帳，執行長Jassy稱正與每一家通用型代理洽談，三個月前遭封鎖的Meta代理Muse仍在協商。",
+    "source_title": "Amazon Gives Instinct the Access It Denied Meta’s Muse",
+    "source_url": "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-gives-instinct-the-access-it-denied-metas-muse/",
+    "title": "亞馬遜開放第三方AI購物代理存取的合作與封鎖進程",
+    "theme": "ai",
+    "keywords": [
+      "亞馬遜",
+      "Amazon",
+      "Instinct",
+      "Muse",
+      "AI購物代理",
+      "代理式購物"
+    ]
+  },
+  {
+    "action": "skip"
+  },
+  {
+    "action": "create",
+    "topic_id": "circle-arc-network-buildout",
+    "headline": "Circle投入3億美元與Variational結盟，Omni平台將遷往Arc鏈",
+    "one_line_update": "Circle於12月22日承諾投入3億美元與Variational合作，含1億美元B輪投資，逾2億美元USDC流動性將移往Arc，雙方並將開發機構交易平台、細節2027年公布。",
+    "source_title": "Circle backs Variational with $300 million as Omni moves to Arc",
+    "source_url": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
+    "title": "Circle自建區塊鏈Arc的應用與機構布局進程",
+    "theme": "blockchain",
+    "keywords": [
+      "Circle",
+      "Arc",
+      "USDC",
+      "Variational"
+    ]
+  },
+  {
+    "action": "skip"
+  },
+  {
+    "action": "match",
+    "topic_id": "corpay-tpg-bill-take-private",
+    "headline": "委託書揭露Corpay曾以每股65美元單獨出價後放棄",
+    "one_line_update": "Bill初步委託書揭露，Corpay今年1月曾以每股65美元單獨出價、兩個月後放棄，10月底與TPG聯合出價60美元，最終以63.25美元成交，目前待反壟斷審查與股東表決。",
+    "source_title": "Corpay dropped higher Bill bid",
+    "source_url": "https://www.paymentsdive.com/news/corpay-dropped-higher-bill-bid/886526/"
+  }
+]

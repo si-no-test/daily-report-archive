@@ -1,0 +1,337 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T07:12:51.414443+08:00",
+  "counts": {
+    "innovation": 5,
+    "ai": 4,
+    "blockchain": 4
+  },
+  "items": [
+    {
+      "theme": "innovation",
+      "title": "Nacha Intros Resources for Quantum-Related Cyberthreats",
+      "display_title": "美國自動清算所協會（Nacha）於12月22日發布量子支付問答指南，提出加速後量子密碼準備的五項步驟",
+      "source": "PYMNTS",
+      "source_tier": "T1",
+      "url": "https://www.pymnts.com/cybersecurity/2026/nacha-intros-resources-for-quantum-related-cyberthreats/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.pymnts.com/cybersecurity/2026/nacha-intros-resources-for-quantum-related-cyberthreats/",
+          "status": "ok",
+          "chars": 3276
+        },
+        {
+          "url": "https://www.financialcontent.com/article/bizwire-2026-12-22-nachas-payments-innovation-alliance-releases-new-resource-urging-payments-industry-to-accelerate-post-quantum-cryptography-readiness",
+          "status": "ok",
+          "chars": 3853
+        }
+      ],
+      "date_evidence": "Tue, 22 Dec 2026 19:51:28 +0000",
+      "summary": "Nacha支付創新聯盟發布量子支付問答指南，列出五項加速PQC準備的步驟，並引述NSA 12月2日的加速遷移要求。",
+      "core_fact": "美國自動清算所協會（Nacha）旗下支付創新聯盟的量子支付專案小組，於12月22日發布「Quantum Payments: Frequently Asked Questions」問答指南，說明新興資安威脅對支付業者的影響，並列出五項應立即採取的步驟，協助業者加快後量子密碼（PQC）準備。發布背景是美國國家安全局（NSA）於12月2日要求國家安全系統的擁有者、營運者與供應商立即加速遷移，原因是AI研究揭露了密碼學弱點。Nacha管理的ACH網路2025年處理352億筆付款、金額達93兆美元，指南並註明內容屬專案小組觀點，不必然代表Nacha的官方立場。",
+      "deep_facts": [
+        "NSA於12月2日要求國家安全系統擁有者、營運者與供應商立即加速PQC遷移，起因為AI研究揭露密碼學弱點",
+        "ACH網路2025年處理352億筆付款、金額93兆美元",
+        "指南註明屬專案小組觀點，不必然代表Nacha作為ACH管理者的官方立場",
+        "RSA總裁Jim Taylor指出企業原編列預算在時程提前後已不足"
+      ]
+    },
+    {
+      "theme": "innovation",
+      "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could 'spark a liquidity crisis'",
+      "display_title": "美國商品期貨交易委員會（CFTC）於12月21日對加州及其檢察長提起訴訟，主張預測市場專屬管轄權，加州成為第13個被告州",
+      "source": "The Block",
+      "source_tier": "T1",
+      "url": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
+          "status": "ok",
+          "chars": 3031
+        }
+      ],
+      "date_evidence": "Tue, 22 Dec 2026 16:23:32 +0000",
+      "summary": "CFTC控告加州及檢察長Bonta，阻止其對Kalshi執法，為第13個被告州。",
+      "core_fact": "美國商品期貨交易委員會（CFTC）於12月21日向加州東區聯邦地方法院提起訴訟，被告包括加州、州檢察長Rob Bonta，以及加州博弈管制委員會與其全部4名委員，這是CFTC為捍衛預測市場管轄權控告的第13個州。約三週前，Bonta指控預測市場平台Kalshi經營非法運動博弈，要求禁止其在州內提供運動事件合約、交出獲利，並按每次違規處2,500美元罰款；CFTC估計罰款總額可能達數億美元，並警告恐引發流動性危機。",
+      "deep_facts": [
+        "訴狀於12月21日遞交加州東區聯邦地方法院，被告含加州博弈管制委員會及全部4名委員",
+        "加州要求每次違規2,500美元民事罰款並交出獲利，CFTC估計可達數億美元",
+        "CFTC主張事件合約屬《商品交易法》交換定義"
+      ]
+    },
+    {
+      "theme": "innovation",
+      "title": "Corpay dropped higher Bill bid",
+      "display_title": "Corpay於12月22日經報導今年1月曾以每股65美元單獨出價收購Bill，後來放棄並改與TPG以每股63.25美元聯手",
+      "source": "Payments Dive",
+      "source_tier": "T2",
+      "url": "https://www.paymentsdive.com/news/corpay-dropped-higher-bill-bid/886526/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.paymentsdive.com/news/corpay-dropped-higher-bill-bid/886526/",
+          "status": "fail",
+          "chars": 0
+        },
+        {
+          "url": "https://mlq.ai/news/bill-proxy-shows-corpay-bid-65-a-share-in-january-then-walked-away/",
+          "status": "ok",
+          "chars": 5036
+        }
+      ],
+      "date_evidence": "Tue, 22 Dec 2026 09:35:00 -0500",
+      "summary": "Bill初步委託書揭露Corpay今年1月曾以每股65美元單獨出價後放棄，最終與TPG以63.25美元聯手收購。",
+      "core_fact": "Payments Dive於12月22日報導，Bill Holdings在12月18日遞交的初步委託書揭露，企業支付業者Corpay曾於2026年1月提議以每股65美元現金單獨收購Bill，兩個月後以市況及其對Bill業務的看法為由不再推進。其後私募基金TPG提出每股55至58美元的初步意向，並與Corpay在10月底聯合出價60美元，最終以每股63.25美元、約60億美元成交。交易仍待反壟斷審查與股東表決，目標2027年上半年完成。",
+      "deep_facts": []
+    },
+    {
+      "theme": "innovation",
+      "title": "為確保銀行有足夠資金因應資安風險，波蘭監理機關建議保留稅後淨利10%以上，作為資安支出準備",
+      "display_title": "波蘭金融監督委員會（KNF）於12月22日經iThome報導建議銀行保留至少2026年稅後淨利10%，作為資安支出準備",
+      "source": "iThome",
+      "source_tier": "T1",
+      "url": "https://www.ithome.com.tw/news/181572",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.ithome.com.tw/news/181572",
+          "status": "fail",
+          "chars": 1331
+        },
+        {
+          "url": "https://biznes.pap.pl/wiadomosci/gospodarka/cybersecurity-spending-requirement-may-become-permanent-part-dividend-policy",
+          "status": "fail",
+          "chars": 0
+        }
+      ],
+      "date_evidence": "2026-12-22 04:12:05",
+      "summary": "KNF的2027年股利政策指引建議銀行保留至少2026年稅後淨利10%作資安支出準備。",
+      "core_fact": "波蘭金融監督委員會（KNF）於12月16日公布2027年金融業股利分配政策指引，適用商業銀行、合作銀行、保險與再保險、基金與退休基金管理公司及證券經紀商。指引建議銀行保留至少相當於2026年度稅後淨利10%的資金作為資安支出準備，符合資本適足性等條件的商業銀行，2027年最高可將2026年獲利的90%用於發放股利。保險與基金等業者也被要求保留足夠資金，但未訂最低比率。",
+      "deep_facts": []
+    },
+    {
+      "theme": "innovation",
+      "title": "印度國營銀行Bank of India揭露兩起行動銀行App未經授權存取嘗試，肯亞分行核心銀行系統也預防性暫停運作",
+      "display_title": "印度銀行（Bank of India）於12月19日與21日先後揭露肯亞分行與烏干達子公司行動銀行App遭未經授權存取嘗試",
+      "source": "iThome",
+      "source_tier": "T1",
+      "url": "https://www.ithome.com.tw/news/181574",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.ithome.com.tw/news/181574",
+          "status": "fail",
+          "chars": 644
+        }
+      ],
+      "date_evidence": "2026-12-22 05:12:03",
+      "summary": "Bank of India揭露肯亞與烏干達行動銀行App遭未授權存取嘗試，肯亞核心系統預防性停運。",
+      "core_fact": "印度國營銀行Bank of India於12月19日向印度兩大證券交易所發布重大訊息，表示偵測到肯亞地區行動銀行App出現未經授權的存取嘗試，已暫停該App，並預防性暫停肯亞的核心銀行系統。12月21日該行再揭露烏干達子公司的行動銀行App也發生同類情況，已暫停當地行動銀行的網路隔離區並分析日誌。銀行表示印度境內業務未受重大影響，但尚未公布攻擊是否成功、是否涉及個資外洩或資金遭移轉。",
+      "deep_facts": []
+    },
+    {
+      "theme": "ai",
+      "title": "Amazon Gives Instinct the Access It Denied Meta’s Muse",
+      "display_title": "亞馬遜（Amazon）於12月21日宣布首度與第三方AI購物代理Instinct合作，開放美國用戶以簡訊取得商品推薦",
+      "source": "PYMNTS",
+      "source_tier": "T1",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-gives-instinct-the-access-it-denied-metas-muse/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-gives-instinct-the-access-it-denied-metas-muse/",
+          "status": "ok",
+          "chars": 4482
+        }
+      ],
+      "date_evidence": "Tue, 22 Dec 2026 21:38:56 +0000",
+      "summary": "亞馬遜首度與第三方AI購物代理Instinct合作，代理負責推薦、亞馬遜保留結帳。",
+      "core_fact": "亞馬遜於12月21日宣布，美國的Instinct用戶可在簡訊對話中取得由Alexa for Shopping提供的商品推薦，準備購買時再透過連結回到亞馬遜完成結帳，用戶不必綁定亞馬遜帳戶，代理也不能代為付款。Instinct成立約一年，9月以100億美元估值募得10億美元，執行長Noah Shinn稱其年交易額接近10億美元，約半數來自旅遊。三個月前，亞馬遜才封鎖Meta的購物代理Muse，理由是該代理未表明身分，且疑似儲存客戶憑證；Meta則表示Muse看不到密碼與付款方式。",
+      "deep_facts": [
+        "Instinct 9月以100億美元估值募得10億美元，年交易額接近10億美元、約半數來自旅遊",
+        "Shinn稱商業夥伴可能支付每筆20%至30%，亞馬遜聯盟行銷佣金為1%至10%",
+        "亞馬遜執行長Andy Jassy於12月17日受訪稱正與每一家通用型代理洽談，合作須有合適的價值交換",
+        "近58%以AI購物的消費者通常仍在亞馬遜下單"
+      ]
+    },
+    {
+      "theme": "ai",
+      "title": "Bank of America’s Craig Froelich on what separates startups that become vendors",
+      "display_title": "美國銀行（Bank of America）於12月22日經Tearsheet專訪揭露科技創新高峰會成果，逾20%曾向該行提案的公司成為供應商",
+      "source": "Tearsheet",
+      "source_tier": "T2",
+      "url": "https://tearsheet.co/banking/bank-of-americas-craig-froelich-on-what-separates-startups-that-become-vendors/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://tearsheet.co/banking/bank-of-americas-craig-froelich-on-what-separates-startups-that-become-vendors/",
+          "status": "ok",
+          "chars": 14063
+        }
+      ],
+      "date_evidence": "Tue, 22 Dec 2026 12:30:00 +0000",
+      "summary": "美國銀行技術長受訪揭露科技創新高峰會選商漏斗，逾20%提案公司成為供應商。",
+      "core_fact": "美國銀行技術長Craig Froelich於12月22日刊出的Tearsheet專訪中，說明該行第15屆年度科技創新高峰會的成果：今年參加人數創新高達700人，包括逾300位執行長與創辦人、150位創投投資人，31家公司參與提案日，至少7家獲得立即後續洽談。高峰會創辦以來累計逾7,000家公司參加，其中545家直接向銀行提案，逾30%進入評估或概念驗證，逾20%最後成為供應商。",
+      "deep_facts": [
+        "第15屆高峰會700人參加，含逾300位執行長與創辦人、150位創投投資人",
+        "31家公司參與提案日，至少7家獲立即後續洽談",
+        "累計逾7,000家公司參加、545家直接提案，逾30%進入評估或概念驗證"
+      ]
+    },
+    {
+      "theme": "ai",
+      "title": "Fraud and Insurance Costs Raise the Price of Innovation for CFOs",
+      "display_title": "標普全球評級（S&P Global Ratings）於12月22日經PYMNTS報導將無外部攻擊的AI自主行為列為新興承保不確定領域，並預估2028年全球網路保險保費成長5%至10%",
+      "source": "PYMNTS",
+      "source_tier": "T1",
+      "url": "https://www.pymnts.com/cybersecurity/risk-management/2026/fraud-and-insurance-costs-raise-the-price-of-innovation-for-cfos/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.pymnts.com/cybersecurity/risk-management/2026/fraud-and-insurance-costs-raise-the-price-of-innovation-for-cfos/",
+          "status": "ok",
+          "chars": 7343
+        }
+      ],
+      "date_evidence": "Tue, 22 Dec 2026 22:25:52 +0000",
+      "summary": "標普將無外部攻擊的AI自主行為列為承保不確定領域，網路保險費率與保費看升。",
+      "core_fact": "PYMNTS於12月22日報導，標普全球評級認為美國網路保險費率有機會在2027年下半年上揚，並預估全球網路保險保費2027年最多成長5%、2028年成長5%至10%。標普另將「沒有明確外部攻擊的AI自主行為」列為新興的承保不確定領域。同篇報導指出，保險經紀商Marsh在12月某一週收到141件美國網路保險理賠，遠高於2025年每週平均13件；另一份PYMNTS與Plaid調查則顯示，21%受訪企業因支付詐欺而延後推出新支付功能。",
+      "deep_facts": []
+    },
+    {
+      "theme": "ai",
+      "title": "現行數位身分驗證機制難以因應AI代理人，英學者建議建立專屬代理授權機制",
+      "display_title": "英國華威大學（University of Warwick）於12月21日經報導由學者Christo Panchev建議數位公共基礎設施為AI代理建立專屬授權機制，點出3項落差",
+      "source": "iThome",
+      "source_tier": "T1",
+      "url": "https://www.ithome.com.tw/news/181576",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.ithome.com.tw/news/181576",
+          "status": "ok",
+          "chars": 1558
+        }
+      ],
+      "date_evidence": "2026-12-22 05:12:56",
+      "summary": "華威大學學者指出現行數位身分機制與AI代理有3項落差，建議建立專屬代理授權機制。",
+      "core_fact": "iThome於12月22日引述Biometric Update在12月21日的報導，英國華威大學資安助理教授Christo Panchev在Alan Turing Institute舉辦的研討會中指出，數位身分、數位支付等數位公共基礎設施的安全設計，都假設由人類親自操作，與AI代理的運作存在身分驗證、使用者同意、稽核機制3項落差。他建議保留既有的生物辨識，另外建立代理授權機制，明確限制代理的任務、操作範圍與有效期限。目前尚無營運者誤擋合法個人代理的案例報告。",
+      "deep_facts": []
+    },
+    {
+      "theme": "blockchain",
+      "title": "Circle backs Variational with $300 million as Omni moves to Arc",
+      "display_title": "Circle網際網路集團（Circle Internet Group）於12月22日宣布投入3億美元與衍生品平台Variational結盟，含1億美元B輪投資",
+      "source": "The Block",
+      "source_tier": "T1",
+      "url": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
+          "status": "ok",
+          "chars": 3370
+        }
+      ],
+      "date_evidence": "Tue, 22 Dec 2026 15:07:29 +0000",
+      "summary": "Circle承諾3億美元與Variational結盟，含1億美元B輪投資，Omni平台將遷往Arc。",
+      "core_fact": "USDC發行商Circle於12月22日宣布，承諾投入3億美元與衍生品平台Variational建立策略合作，其中1億美元參與其B輪募資。Variational的Omni交易平台將遷往Circle自建的第一層區塊鏈Arc，成為該網路的旗艦零售交易場所，逾2億美元的USDC存款與流動性將隨之移轉。Omni自2025年初推出以來累計交易量逾5,500億美元，截至12月19日雙邊未平倉部位逾10億美元、累計帳戶逾14萬個。兩家公司也將共同開發機構交易平台，細節預計2027年公布。",
+      "deep_facts": [
+        "逾2億美元USDC存款與流動性將移往Arc，既有用戶日後另行遷移",
+        "截至12月19日雙邊未平倉部位逾10億美元、累計帳戶逾14萬個，涵蓋600多個市場",
+        "過半交易量來自股票、商品與外匯",
+        "Circle第三季營收與準備金收入8.65億美元、年增17%，平均USDC流通量733億美元"
+      ]
+    },
+    {
+      "theme": "blockchain",
+      "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
+      "display_title": "范達（VanEck）於12月21日取得代幣化貨幣市場基金VLTXX註冊生效，鎖定穩定幣準備金管理，年管理費0.20%",
+      "source": "Cointelegraph",
+      "source_tier": "T2",
+      "url": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act",
+          "status": "fail",
+          "chars": 65
+        },
+        {
+          "url": "https://financefeeds.com/vaneck-targets-stablecoin-reserves-with-tokenized-money-market-fund-on-ethereum/",
+          "status": "ok",
+          "chars": 6381
+        }
+      ],
+      "date_evidence": "Tue, 22 Dec 2026 19:09:44 +0000",
+      "summary": "VanEck代幣化政府貨幣市場基金VLTXX註冊生效，鎖定GENIUS法案下的穩定幣準備金需求。",
+      "core_fact": "資產管理公司VanEck與代幣化業者Superstate合作推出代幣化政府貨幣市場基金VLTXX，註冊於12月21日生效，以VAULT代幣代表基金份額並先在以太坊發行，年管理費0.20%、最低投資1,000美元。基金只持有現金、剩餘期限不超過93天的美國公債，以及以公債擔保的隔夜附買回協議，由道富銀行（State Street Bank）擔任傳統保管機構。VanEck截至9月30日管理約2,440億美元資產，尚未揭露基金規模或穩定幣發行商的投資承諾。",
+      "deep_facts": [
+        "基金僅持有現金、剩餘期限不超過93天的美國公債與公債擔保隔夜附買回",
+        "VAULT代幣為直接登記的基金份額，只能在Superstate核准錢包間轉讓並至少每日核對名冊",
+        "美東時間下午4時後的贖回申請通常於次一營業日處理",
+        "摩根士丹利4月、道富與富達6月已推出同類穩定幣準備金產品"
+      ]
+    },
+    {
+      "theme": "blockchain",
+      "title": "Hazel Network for tokenized deposits goes into production",
+      "display_title": "Hazel Network於12月22日經Ledger Insights報導結束試點、正式上線，開放全美銀行申請加入代幣化存款網路",
+      "source": "Ledger Insights",
+      "source_tier": "T2",
+      "url": "https://www.ledgerinsights.com/hazel-network-for-tokenized-deposits-goes-into-production/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.ledgerinsights.com/hazel-network-for-tokenized-deposits-goes-into-production/",
+          "status": "fail",
+          "chars": 1381
+        },
+        {
+          "url": "https://ffnews.com/news/hazel-network-is-now-open-pilot-banks-proved-it-now-any-domestic-bank-can-use-to-0e80f59e",
+          "status": "fail",
+          "chars": 0
+        }
+      ],
+      "date_evidence": "Tue, 22 Dec 2026 17:54:32 +0000",
+      "summary": "Vantage與Custodia共同創立的Hazel Network代幣化存款網路正式營運，開放全美銀行加入。",
+      "core_fact": "Ledger Insights於12月22日報導，由Vantage Bank與Custodia Bank共同創立的區塊鏈支付網路Hazel Network完成試點並進入正式營運，開放任何美國銀行加入，主要對象是社區銀行與信用合作社。代幣化存款在以太坊主網上於會員銀行間移轉，網路外付款則規劃轉換為穩定幣，但穩定幣功能尚未上線。10月與11月的試點交易涉及Rio Bank、Amarillo National Bank等4家銀行，報導指出這些銀行是否已成為正式會員仍未獲證實。",
+      "deep_facts": []
+    },
+    {
+      "theme": "blockchain",
+      "title": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
+      "display_title": "BitGo於12月21日獲德拉瓦州衡平法院判決勝訴，Galaxy Digital須為2022年終止併購賠償1億美元及利息",
+      "source": "The Block",
+      "source_tier": "T1",
+      "url": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
+          "status": "ok",
+          "chars": 3299
+        }
+      ],
+      "date_evidence": "Tue, 22 Dec 2026 07:43:19 +0000",
+      "summary": "德拉瓦州衡平法院判Galaxy須就2022年終止併購賠償BitGo 1億美元及利息。",
+      "core_fact": "德拉瓦州衡平法院首席法官Kathaleen McCormick於12月21日裁定，Galaxy Digital不當終止與加密資產保管業者BitGo的12億美元併購協議，須支付1億美元賠償及利息，金額等同合約所訂的終止費。Galaxy在2021年5月宣布收購，2022年8月以BitGo未提供合規經查核財報為由終止。爭點在於美國證券交易委員會的SAB 121指引，法官認定合約並未要求BitGo把該指引納入2021年度財報，但駁回其依預期綜效求償的主張。",
+      "deep_facts": []
+    }
+  ]
+}

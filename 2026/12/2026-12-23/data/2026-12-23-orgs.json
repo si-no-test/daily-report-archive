@@ -1,0 +1,87 @@
+[
+  {
+    "name": "美國自動清算所協會（Nacha）",
+    "url": "https://www.nacha.org",
+    "intro": "管理美國ACH支付網路規則的非營利組織。"
+  },
+  {
+    "name": "美國商品期貨交易委員會（CFTC）",
+    "url": "https://www.cftc.gov",
+    "intro": "美國期貨、選擇權與交換等衍生品市場的聯邦主管機關。"
+  },
+  {
+    "name": "Kalshi",
+    "url": "https://kalshi.com",
+    "intro": "受CFTC監管的美國預測市場交易所。"
+  },
+  {
+    "name": "Corpay",
+    "url": "https://www.corpay.com",
+    "intro": "美國企業支付公司，提供企業卡、應付帳款與跨境付款服務。"
+  },
+  {
+    "name": "TPG",
+    "url": "https://www.tpg.com",
+    "intro": "美國另類資產管理公司，旗下管理私募股權等基金。"
+  },
+  {
+    "name": "波蘭金融監督委員會（KNF）",
+    "url": "https://www.knf.gov.pl",
+    "intro": "波蘭銀行、保險與資本市場的金融監理機關。"
+  },
+  {
+    "name": "印度銀行（Bank of India）",
+    "url": "https://bankofindia.co.in",
+    "intro": "印度國營商業銀行，在海外設有分行與子公司。"
+  },
+  {
+    "name": "亞馬遜（Amazon）",
+    "url": "https://www.amazon.com",
+    "intro": "美國電商與雲端服務公司，旗下有AI購物助理Alexa for Shopping。"
+  },
+  {
+    "name": "美國銀行（Bank of America）",
+    "url": "https://www.bankofamerica.com",
+    "intro": "美國大型商業銀行，業務涵蓋零售、企業金融與財富管理。"
+  },
+  {
+    "name": "標普全球評級",
+    "url": "https://www.spglobal.com/ratings",
+    "intro": "全球主要信用評等機構之一，隸屬標普全球。"
+  },
+  {
+    "name": "英國華威大學（University of Warwick）",
+    "url": "https://warwick.ac.uk",
+    "intro": "英國研究型大學，設有資安相關研究與課程。"
+  },
+  {
+    "name": "Circle網際網路集團（Circle Internet Group）",
+    "url": "https://www.circle.com",
+    "intro": "美元穩定幣USDC發行商，並營運自建區塊鏈Arc。"
+  },
+  {
+    "name": "VanEck",
+    "url": "https://www.vaneck.com",
+    "intro": "美國資產管理公司，發行ETF與數位資產相關基金。"
+  },
+  {
+    "name": "Superstate",
+    "url": "https://superstate.com",
+    "intro": "提供基金與證券代幣化及股東名冊服務的金融科技公司。"
+  },
+  {
+    "name": "Custodia Bank",
+    "url": "https://custodiabank.com",
+    "intro": "美國懷俄明州特許銀行，提供數位資產相關銀行服務。"
+  },
+  {
+    "name": "BitGo",
+    "url": "https://www.bitgo.com",
+    "intro": "數位資產保管與安全服務業者，2026年於紐約證券交易所上市。"
+  },
+  {
+    "name": "Galaxy Digital",
+    "url": "https://www.galaxy.com",
+    "intro": "數位資產與資料中心業者，在那斯達克上市。"
+  }
+]
