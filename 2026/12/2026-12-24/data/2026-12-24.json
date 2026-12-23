@@ -1,0 +1,315 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T07:11:44.098649+08:00",
+ "counts": {
+  "ai": 4,
+  "blockchain": 4,
+  "innovation": 5
+ },
+ "items": [
+  {
+   "theme": "innovation",
+   "title": "Hong Kong, Guangdong, Shenzhen, and Macao Link Cross-Border Data Platforms",
+   "display_title": "香港金融管理局（HKMA）於12月23日宣布深港與粵澳兩大跨境數據驗證平台互通，涵蓋大灣區11個城市的銀行",
+   "source": "Crowdfund Insider",
+   "source_tier": "T2",
+   "url": "https://www.crowdfundinsider.com/2026/12/331955-hong-kong-guangdong-shenzhen-and-macao-link-cross-border-data-platforms/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.crowdfundinsider.com/2026/12/331955-hong-kong-guangdong-shenzhen-and-macao-link-cross-border-data-platforms/",
+     "status": "ok",
+     "chars": 6390
+    }
+   ],
+   "date_evidence": "Wed, 23 Dec 2026 12:34:18 +0000",
+   "summary": "香港金管局把深港、粵澳數據驗證平台接通，銀行單一入口即可核驗客戶資料，跨境開戶與授信查核成本下降",
+   "core_fact": "香港金融管理局（HKMA）12月23日公布，深港跨境數據驗證平台與粵澳跨境數據驗證平台完成互通，大灣區11個城市的銀行可沿用既有管道、以單一入口使用任一平台，核驗個人與企業資料。首批跨平台應用包含信用卡與貸款申請，將逐步推出。深港平台上線以來累計使用逾6萬次，支援開戶、匯款與貸款查核，並協助銀行核出26億港元（約3.33億美元）的個人與企業貸款。",
+   "deep_facts": [
+    "深港平台上線以來使用逾6萬次，協助核出26億港元個人與企業貸款",
+    "深港平台2024年試行、2025年接上金管局商業數據通",
+    "粵澳平台2022年上線，服務廣東8個城市（不含深圳）與澳門"
+   ]
+  },
+  {
+   "theme": "innovation",
+   "title": "'No-fail mission': US lawmakers press financial and crypto firms on quantum readiness",
+   "display_title": "美國眾議院金融服務委員會與情報委員會於12月22日致函48個金融與加密產業團體，要求立即轉向後量子密碼",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
+     "status": "ok",
+     "chars": 3568
+    },
+    {
+     "url": "https://www.pymnts.com/news/banking/2026/congress-urges-banks-to-update-encryption-technology/",
+     "status": "ok",
+     "chars": 3360
+    }
+   ],
+   "date_evidence": "Wed, 23 Dec 2026 07:31:47 +0000",
+   "summary": "美國眾院兩委員會跨黨派致函金融業，催促立刻汰換舊加密技術，銀行資安預算與供應商合約面臨重排",
+   "core_fact": "美國眾議院金融服務委員會與情報委員會的兩黨領袖希爾（French Hill）、華特斯（Maxine Waters）、克勞福（Rick Crawford）與海姆斯（Jim Himes），12月22日聯名致函48個產業團體，要求金融機構立即開始轉換至後量子密碼。收件者包括美國銀行家協會、銀行政策研究所與區塊鏈協會。信中稱此為經濟與國安上「不容失敗的任務」，並表示金融業的網攻風險高於多數產業。",
+   "deep_facts": [
+    "信函寄給48個產業團體，包括美國銀行家協會、銀行政策研究所與區塊鏈協會",
+    "Robinhood表示將於2027年第一季底前把客戶資產移往未曝露公鑰的地址",
+    "通貨監理局長Gould在參議院表示銀行正修補部分長達半世紀的軟體缺陷"
+   ]
+  },
+  {
+   "theme": "innovation",
+   "title": "Hong Kong Sets Up Expert Group to Explore Quantum Computing in Finance",
+   "display_title": "量子金融專家小組（Quantum Finance Expert Group）於12月23日經報導由香港金管局成立，分後量子密碼、量子金鑰分發與量子運算應用3條工作線",
+   "source": "Crowdfund Insider",
+   "source_tier": "T2",
+   "url": "https://www.crowdfundinsider.com/2026/12/331971-hong-kong-sets-up-expert-group-to-explore-quantum-computing-in-finance/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.crowdfundinsider.com/2026/12/331971-hong-kong-sets-up-expert-group-to-explore-quantum-computing-in-finance/",
+     "status": "ok",
+     "chars": 6126
+    }
+   ],
+   "date_evidence": "Wed, 23 Dec 2026 20:17:55 +0000",
+   "summary": "香港組成量子金融專家小組，並免費開放遷移工具包給保險與券商，中小機構準備門檻降低",
+   "core_fact": "香港金融管理局成立量子金融專家小組，成員來自金融機構、學界、科技業與公共部門，12月23日經報導揭露初期聚焦3個領域：後量子密碼、量子金鑰分發與量子運算應用。金管局同時宣布，與香港科技大學共同開發的後量子密碼工具包改採開放授權，保險公司、券商與其他非銀行機構及其服務商可免費使用、修改與散布。該局先前已推出量子準備指數，評估銀行的就緒程度。",
+   "deep_facts": []
+  },
+  {
+   "theme": "innovation",
+   "title": "FinCEN Opens Whistleblower Awards to Compliance Staff",
+   "display_title": "美國金融犯罪執法局（FinCEN）於12月21日發布吹哨者獎勵最終規則，稽核與法遵人員通報銀行不法最高可分得30%罰款",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/legal/2026/fincen-opens-whistleblower-awards-to-compliance-staff/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/legal/2026/fincen-opens-whistleblower-awards-to-compliance-staff/",
+     "status": "ok",
+     "chars": 3626
+    }
+   ],
+   "date_evidence": "Wed, 23 Dec 2026 19:10:03 +0000",
+   "summary": "FinCEN讓銀行內部法遵人員也能領檢舉獎金，內部調查拖過120天的機構將面臨員工直接通報政府",
+   "core_fact": "美國財政部金融犯罪執法局（FinCEN）12月21日發布最終規則，建立洗錢、違反制裁與其他金融犯罪檢舉的獎勵程序。合格吹哨者一般可取得政府實收罰款的10%至30%，但執法案件的金錢制裁須超過100萬美元，部分案件可合併計算。主要職責為稽核或法遵的員工、特定主管及受聘的外部人員，取得資訊後須等待最長120個日曆天，再向FinCEN提交才符合領獎資格。",
+   "deep_facts": []
+  },
+  {
+   "theme": "innovation",
+   "title": "MoneyGram fined $5M over cyberattack",
+   "display_title": "速匯金（MoneyGram）於12月23日遭紐約州金融服務署罰款500萬美元，起因為2024年9月客服重設密碼流程遭冒用",
+   "source": "Banking Dive",
+   "source_tier": "T2",
+   "url": "https://www.bankingdive.com/news/moneygram-5-million-penalty-nydfs-cyberattack/886754/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.bankingdive.com/news/moneygram-5-million-penalty-nydfs-cyberattack/886754/",
+     "status": "fail",
+     "chars": 0
+    }
+   ],
+   "date_evidence": "Wed, 23 Dec 2026 11:25:46 -0500",
+   "summary": "速匯金因委外客服被假冒員工騙走登入權限而受罰，金融業的委外服務台成為監理查核重點",
+   "core_fact": "紐約州金融服務署12月23日宣布對匯款業者速匯金（MoneyGram）處以500萬美元罰款，原因是2024年9月的資安事件外洩非公開用戶資料。調查指出，攻擊者冒充員工聯繫資訊服務台，重設多名員工的密碼與登入憑證，再進入用戶帳戶取得包含社會安全號碼在內的資訊。速匯金發言人表示樂見此一歷史事件落幕，並稱已完成改善。",
+   "deep_facts": []
+  },
+  {
+   "theme": "ai",
+   "title": "臺灣保險大語言模型專案正式啟動，30多家保險業者聯手，明年底釋出第一版InsurLLM",
+   "display_title": "國泰人壽於12月23日領軍30多家保險業者啟動保險大語言模型InsurLLM，預計2027年第4季交付初版",
+   "source": "iThome",
+   "source_tier": "T1",
+   "url": "https://www.ithome.com.tw/news/181629",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.ithome.com.tw/news/181629",
+     "status": "ok",
+     "chars": 1866
+    }
+   ],
+   "date_evidence": "2026-12-23  08:12:47",
+   "summary": "國泰人壽召集逾30家同業共訓保險專用模型，把AI基礎建設費用攤平，中小型保險公司也能導入",
+   "core_fact": "金融科技產業聯盟第二個台灣金融大語言模型專案「保險大語言模型（InsurLLM）」12月23日啟動，由國泰人壽召集30多家保險業者，並集結壽險公會、產險公會、保險事業發展中心、金融消費評議中心與政大金融科技研究中心，共同蒐集公開資料。專案為期一年，2027年第3季進入微調訓練與共同驗收，第4季交付初版。以銀行知識為基礎的首個專案則有20家金融機構參與，預計2027年第一季提出成果。",
+   "deep_facts": [
+    "專案分四階段，2027年上半年盤點資料授權、第3季微調與共同驗收、第4季交付初版",
+    "首個以銀行知識為基礎的專案由20家金融機構參與，2027年第一季提出成果",
+    "完成的模型規劃部署於境內AI資料中心，以每百萬個Token計價",
+    "模型納入金融消費評議中心的評議決定書資料"
+   ]
+  },
+  {
+   "theme": "ai",
+   "title": "Cross River Bank Teams With Preql to Advance AI Initiatives",
+   "display_title": "跨河銀行（Cross River Bank）於12月23日宣布與代理式AI公司Preql合作，強化已有約85%至90%行員使用AI助理的內部智慧平台",
+   "source": "PYMNTS",
+   "source_tier": "T1",
+   "url": "https://www.pymnts.com/news/banking/2026/cross-river-bank-teams-with-preql-to-advance-ai-initiatives/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.pymnts.com/news/banking/2026/cross-river-bank-teams-with-preql-to-advance-ai-initiatives/",
+     "status": "ok",
+     "chars": 2988
+    }
+   ],
+   "date_evidence": "Wed, 23 Dec 2026 20:00:25 +0000",
+   "summary": "跨河銀行替AI代理建立統一指標定義層，讓風險與財務數字口徑一致，銀行AI從聊天走向可稽核",
+   "core_fact": "美國跨河銀行（Cross River Bank）12月23日宣布與代理式AI公司Preql合作，支援內部智慧平台CRBi。CRBi以共用語意層定義財務、風險、法遵與營運指標，並連回原始資料；Preql負責補強這層定義，記錄指標算法與跨系統關聯。該行先前以Amazon Bedrock打造的內部助理Claudia，約有85%至90%的行員採用，之後再推出低程式碼平台AI HQ，讓員工自行建立工具。",
+   "deep_facts": [
+    "內部助理Claudia以Amazon Bedrock打造，約85%至90%行員採用",
+    "後續推出低程式碼平台AI HQ，並以Amazon Bedrock AgentCore建立職能型代理",
+    "Preql的代理提出定義更新建議，須經業務人員審核並保留稽核紀錄"
+   ]
+  },
+  {
+   "theme": "ai",
+   "title": "OpenRouter新增零資料留存驗證機制，持續檢測1,436個AI推論端點",
+   "display_title": "OpenRouter於12月21日推出零資料留存驗證機制Verified ZDR，首日支援127款AI模型",
+   "source": "iThome",
+   "source_tier": "T1",
+   "url": "https://www.ithome.com.tw/news/181623",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.ithome.com.tw/news/181623",
+     "status": "fail",
+     "chars": 919
+    }
+   ],
+   "date_evidence": "2026-12-23  05:12:30",
+   "summary": "OpenRouter請第三方逐季查核AI供應商是否真的不留資料，金融業委外使用模型有了可驗證依據",
+   "core_fact": "AI模型路由平台OpenRouter 12月21日推出Verified ZDR，讓使用者指定只把推論請求送往通過驗證的供應商，首日支援127款模型。該公司並定期檢測88家供應商的1,436個推論服務端點，追查提示詞外洩或挪用跡象。起因之一是今年11月資安業者Dragos揭露提示詞外洩事件，攻擊者取得研究人員放在測試提示詞中的AWS金鑰，OpenRouter隨後停用3家供應商，並取消125個端點的零資料留存資格。",
+   "deep_facts": []
+  },
+  {
+   "theme": "ai",
+   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+   "display_title": "Cloudflare於12月23日經報導揭露12月以來資安事件應變求援量增加3,000%，駭客大量採用自主AI工具",
+   "source": "TechCrunch",
+   "source_tier": "T2",
+   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+     "status": "ok",
+     "chars": 3955
+    }
+   ],
+   "date_evidence": "Wed, 23 Dec 2026 16:43:29 +0000",
+   "summary": "Cloudflare應變團隊求援暴增，AI攻擊先挑測試環境下手，銀行非正式系統不能再放寬管控",
+   "core_fact": "網路基礎設施業者Cloudflare揭露，旗下事件應變團隊REACT自12月1日以來接獲的求援量增加3,000%，原因是駭客越來越常以自主AI工具發動攻擊，行為者包含國家級團體。REACT於2025年10月成立，協助企業處理攻擊與資料外洩。公司並未公布求援的實際件數，也未即時回應媒體索取更詳細資料，因此這個增幅反映的是趨勢，無法直接換算成攻擊總量。",
+   "deep_facts": []
+  },
+  {
+   "theme": "blockchain",
+   "title": "ECB paper argues tokenized deposits are deposits, but some EU supervisors are not so sure",
+   "display_title": "歐洲中央銀行（ECB）於12月23日經報導由幕僚報告主張代幣化存款就是存款，反對部分歐盟監理機關將其歸為穩定幣",
+   "source": "Ledger Insights",
+   "source_tier": "T2",
+   "url": "https://www.ledgerinsights.com/ecb-paper-argues-tokenized-deposits-are-deposits-but-some-eu-supervisors-are-not-so-sure/",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.ledgerinsights.com/ecb-paper-argues-tokenized-deposits-are-deposits-but-some-eu-supervisors-are-not-so-sure/",
+     "status": "ok",
+     "chars": 2081
+    }
+   ],
+   "date_evidence": "Wed, 23 Dec 2026 15:39:42 +0000",
+   "summary": "歐洲央行幕僚認為存款換上區塊鏈外衣仍是存款，若獲監理採納，銀行可保住存保與計息優勢",
+   "core_fact": "產業媒體Ledger Insights於12月23日報導，歐洲中央銀行（ECB）發布的代幣化存款幕僚報告指出，部分歐盟監理機關傾向把代幣化存款歸類為穩定幣，也就是電子貨幣代幣，尤其是付款對象不限於該銀行客戶時。作者反對這種看法，認為兩者的分界在法律契約，帳本技術並未改變契約性質。報導以Banking Circle的EURI與Oddo的EUROD兩檔穩定幣為例，說明同一張資產負債表上的不同負債如何適用不同待遇。",
+   "deep_facts": [
+    "歐盟允許銀行發行穩定幣而不必隔離準備資產，界線較美英模糊",
+    "Banking Circle的EURI與Oddo的EUROD未隔離準備資產，且不受存保、不計息",
+    "SoFi在行內視為存款，對外付款時轉換為自家穩定幣"
+   ]
+  },
+  {
+   "theme": "blockchain",
+   "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
+   "display_title": "TRM Labs於12月23日發布報告指出，2026年流入受制裁對象的加密資金減少32%至599億美元",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+   "deep_dived": true,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+     "status": "ok",
+     "chars": 3141
+    }
+   ],
+   "date_evidence": "Wed, 23 Dec 2026 21:12:47 +0000",
+   "summary": "TRM Labs統計美英歐今年祭出73項加密制裁創新高，穩定幣占流入近九成，銀行制裁篩查範圍擴大",
+   "core_fact": "區塊鏈分析公司TRM Labs 12月23日發布報告，美國、英國與歐盟2026年對加密相關對象祭出73項制裁，創歷史新高，較前一年的43項增加70%。流入受制裁對象的加密資金下降32%至599億美元，主因是俄羅斯盧布穩定幣A7A5的交易減少；若扣除A7A5，流入金額反而增加3%至427億美元。穩定幣占流入金額近90%，仍是受制裁對象最常用的移轉工具。",
+   "deep_facts": [
+    "扣除A7A5後，流入受制裁對象的資金反增3%至427億美元",
+    "A7與伊朗革命衛隊、哈瑪斯及Nobitex之間往來超過1.76億美元",
+    "HTX遭英國制裁後數小時內開始輪換錢包",
+    "穩定幣占流入金額近90%"
+   ]
+  },
+  {
+   "theme": "blockchain",
+   "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+   "display_title": "美國通貨監理局（OCC）於12月23日經報導考慮逐案放寬穩定幣發行商須備妥12個月總支出的流動資產要求",
+   "source": "Cointelegraph",
+   "source_tier": "T2",
+   "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout",
+     "status": "fail",
+     "chars": 70
+    }
+   ],
+   "date_evidence": "Wed, 23 Dec 2026 17:14:51 +0000",
+   "summary": "美國OCC研議逐案鬆綁穩定幣發行商的營運緩衝規定，新進業者資本負擔有望減輕，但退場風險升高",
+   "core_fact": "美國通貨監理局（OCC）12月23日經報導，正考慮逐案調整支付型穩定幣發行商的財務緩衝規定。依10月發布的最終規則，發行商須在準備資產之外，另外持有足以支應12個月總支出的流動資產，以因應營運中斷或有序退場。想申請調整的業者，必須說明規定如何影響其商業模式與營運。GENIUS法案將於2027年1月18日生效，OCC已自12月14日起受理發行商申請。",
+   "deep_facts": []
+  },
+  {
+   "theme": "blockchain",
+   "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
+   "display_title": "美國證券交易委員會（SEC）於12月23日經報導與CFTC在2027年面臨民主黨國會反制，加密新規恐遭60個立法日審查機制推翻",
+   "source": "The Block",
+   "source_tier": "T1",
+   "url": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+   "deep_dived": false,
+   "degraded": false,
+   "fetch_log": [
+    {
+     "url": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+     "status": "ok",
+     "chars": 8294
+    }
+   ],
+   "date_evidence": "Wed, 23 Dec 2026 19:31:02 +0000",
+   "summary": "美國國會將易主，SEC與CFTC靠行政規則推動的加密開放可能被翻案，跨境代幣化業務須備妥退路",
+   "core_fact": "The Block 12月23日報導，美國證券交易委員會（SEC）與商品期貨交易委員會（CFTC）推動的加密與預測市場規則，2027年將面臨民主黨掌握參眾兩院的反制。《國會審查法》一般提供60個立法日的審查窗口，可推翻機關規則，但仍需總統簽署或推翻否決。今年11月已有議員致函SEC，要求撤回創新豁免與相關規則；眾議員提圖斯（Dina Titus）也已提出決議案，要推翻CFTC的事件合約規則。",
+   "deep_facts": []
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+[
+ {
+  "action": "create",
+  "topic_id": "gba-cross-boundary-data-validation",
+  "headline": "香港金融管理局（HKMA）於12月23日宣布深港與粵澳兩大跨境數據驗證平台互通，涵蓋大灣區11個城市的銀行",
+  "one_line_update": "深港與粵澳跨境數據驗證平台互通，大灣區11城銀行可單一入口使用，首批信用卡與貸款申請應用將逐步推出。",
+  "source_title": "Hong Kong, Guangdong, Shenzhen, and Macao Link Cross-Border Data Platforms",
+  "source_url": "https://www.crowdfundinsider.com/2026/12/331955-hong-kong-guangdong-shenzhen-and-macao-link-cross-border-data-platforms/",
+  "title": "大灣區跨境數據驗證平台互通與應用擴展進程",
+  "theme": "innovation",
+  "keywords": [
+   "跨境數據驗證",
+   "大灣區",
+   "香港金融管理局",
+   "HKMA"
+  ]
+ },
+ {
+  "action": "match",
+  "topic_id": "us-post-quantum-crypto-readiness",
+  "headline": "美國眾議院金融服務委員會與情報委員會於12月22日致函48個金融與加密產業團體，要求立即轉向後量子密碼",
+  "one_line_update": "眾院金融服務與情報兩委員會跨黨派致函48個產業團體，要求立即轉向後量子密碼，稱其為不容失敗的任務。",
+  "source_title": "'No-fail mission': US lawmakers press financial and crypto firms on quantum readiness",
+  "source_url": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632"
+ },
+ {
+  "action": "create",
+  "topic_id": "tw-financial-llm-joint-training",
+  "headline": "國泰人壽於12月23日領軍30多家保險業者啟動保險大語言模型InsurLLM，預計2027年第4季交付初版",
+  "one_line_update": "保險大語言模型InsurLLM啟動，30多家業者共訓，2027年第4季交付初版；銀行版預計2027年第一季提出成果，證券版籌畫中。",
+  "source_title": "臺灣保險大語言模型專案正式啟動，30多家保險業者聯手，明年底釋出第一版InsurLLM",
+  "source_url": "https://www.ithome.com.tw/news/181629",
+  "title": "台灣金融大語言模型同業共訓進程",
+  "theme": "ai",
+  "keywords": [
+   "InsurLLM",
+   "金融大語言模型",
+   "金融科技產業聯盟",
+   "同業共訓"
+  ]
+ },
+ {
+  "action": "skip"
+ },
+ {
+  "action": "match",
+  "topic_id": "tokenized-deposits-vs-stablecoins-debate",
+  "headline": "歐洲中央銀行（ECB）於12月23日經報導由幕僚報告主張代幣化存款就是存款，反對部分歐盟監理機關將其歸為穩定幣",
+  "one_line_update": "歐洲央行幕僚報告主張代幣化存款依契約仍屬存款，反對部分歐盟監理機關將其歸為電子貨幣代幣。",
+  "source_title": "ECB paper argues tokenized deposits are deposits, but some EU supervisors are not so sure",
+  "source_url": "https://www.ledgerinsights.com/ecb-paper-argues-tokenized-deposits-are-deposits-but-some-eu-supervisors-are-not-so-sure/"
+ },
+ {
+  "action": "match",
+  "topic_id": "a7-network-stablecoin-sanctions-evasion",
+  "headline": "TRM Labs於12月23日發布報告指出，2026年流入受制裁對象的加密資金減少32%至599億美元",
+  "one_line_update": "TRM Labs報告指A7A5交易減少帶動受制裁對象流入額下降32%，並發現A7與伊朗相關網絡往來逾1.76億美元。",
+  "source_title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
+  "source_url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655"
+ }
+]

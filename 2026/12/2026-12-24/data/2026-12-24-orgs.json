@@ -1,0 +1,57 @@
+[
+ {
+  "name": "香港金融管理局",
+  "url": "https://www.hkma.gov.hk",
+  "intro": "香港的中央銀行機構與銀行業監理機關，負責貨幣穩定與金融基礎建設。"
+ },
+ {
+  "name": "國泰人壽",
+  "url": "https://www.cathaylife.com.tw",
+  "intro": "國泰金控旗下的台灣大型壽險公司。"
+ },
+ {
+  "name": "Cloudflare",
+  "url": "https://www.cloudflare.com",
+  "intro": "提供網站加速、網路防護與資安服務的美國基礎設施業者。"
+ },
+ {
+  "name": "OpenRouter",
+  "url": "https://openrouter.ai",
+  "intro": "讓開發者以單一介面使用多家AI模型的路由平台。"
+ },
+ {
+  "name": "歐洲中央銀行",
+  "url": "https://www.ecb.europa.eu",
+  "intro": "歐元區的中央銀行，負責貨幣政策並監理大型銀行。"
+ },
+ {
+  "name": "TRM Labs",
+  "url": "https://www.trmlabs.com",
+  "intro": "提供區塊鏈金流追蹤與加密犯罪分析的美國公司。"
+ },
+ {
+  "name": "美國通貨監理局",
+  "url": "https://www.occ.gov",
+  "intro": "負責核發聯邦銀行執照並監理全國性銀行的美國財政部轄下機關。"
+ },
+ {
+  "name": "美國證券交易委員會",
+  "url": "https://www.sec.gov",
+  "intro": "監理美國證券市場與保護投資人的聯邦機關。"
+ },
+ {
+  "name": "速匯金",
+  "url": "https://www.moneygram.com",
+  "intro": "提供跨境匯款與支付服務的美國業者。"
+ },
+ {
+  "name": "跨河銀行",
+  "url": "https://www.crossriver.com",
+  "intro": "為金融科技公司提供底層銀行服務的美國銀行。"
+ },
+ {
+  "name": "美國金融犯罪執法局",
+  "url": "https://www.fincen.gov",
+  "intro": "美國財政部轄下的反洗錢與金融犯罪情報機關。"
+ }
+]
