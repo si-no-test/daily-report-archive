@@ -1,0 +1,15 @@
+[
+ {"name":"香港金融管理局","url":"https://www.hkma.gov.hk","intro":"香港的中央銀行機構，負責維持貨幣與銀行體系穩定，並監理銀行與穩定幣發行人。"},
+ {"name":"美國通貨監理局","url":"https://www.occ.treas.gov","intro":"隸屬美國財政部的聯邦銀行監理機關，負責核發與監理全國性銀行及聯邦儲貸機構執照。"},
+ {"name":"歐洲證券及市場管理局","url":"https://www.esma.europa.eu","intro":"歐盟的證券市場監理機關，負責制定技術標準並促進各會員國監理一致。"},
+ {"name":"美國財政部","url":"https://home.treasury.gov","intro":"美國聯邦政府的財政主管機關，負責GENIUS法案等穩定幣法規的配套規則制定。"},
+ {"name":"美國證券交易委員會","url":"https://www.sec.gov","intro":"美國聯邦證券市場主管機關，負責證券發行、交易與投資人保護的監理。"},
+ {"name":"中國信託商業銀行","url":"https://www.ctbcbank.com","intro":"中國信託金融控股公司旗下銀行，為台灣主要民營銀行與信用卡發卡機構之一。"},
+ {"name":"臺北市政府","url":"https://www.gov.taipei","intro":"臺北市的地方自治行政機關，近年積極訂定公務使用人工智慧的作業指引。"},
+ {"name":"Anthropic","url":"https://www.anthropic.com","intro":"美國人工智慧公司，開發Claude系列大型語言模型。"},
+ {"name":"PayPal","url":"https://www.paypal.com","intro":"美國數位支付公司，提供線上付款、商家收款與先買後付等服務。"},
+ {"name":"Ondo Finance","url":"https://ondo.finance","intro":"專注現實資產代幣化的業者，提供代幣化美國公債、股票與ETF產品。"},
+ {"name":"Asset Management One","url":"https://www.am-one.co.jp","intro":"瑞穗金融集團與第一生命集團合資的日本大型資產管理公司。"},
+ {"name":"Tether","url":"https://tether.to","intro":"全球流通量最大的美元穩定幣USDT的發行商。"},
+ {"name":"台灣網路資訊中心","url":"https://www.twnic.tw","intro":"負責台灣.tw網域名稱與IP位址註冊管理的財團法人，簡稱TWNIC。"}
+]

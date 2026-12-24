@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T07:14:09+08:00",
+  "counts": {
+    "ai": 4,
+    "blockchain": 3,
+    "innovation": 5
+  },
+  "items": [
+    {
+      "theme": "innovation",
+      "title": "Cyber Threats Force Asian Banks to Cancel IT Workers’ Holiday Breaks",
+      "display_title": "香港金融管理局（HKMA）於12月23日經彭博報導要求銀行在假期維持足夠資訊、資安與客服人力，亞太多家銀行取消資安人員休假",
+      "source": "PYMNTS",
+      "source_tier": "T1",
+      "url": "https://www.pymnts.com/cybersecurity/2026/cyber-threats-force-asian-banks-cancel-security-workers-holiday-breaks/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.pymnts.com/cybersecurity/2026/cyber-threats-force-asian-banks-cancel-security-workers-holiday-breaks/",
+          "status": "ok",
+          "chars": 2953
+        }
+      ],
+      "date_evidence": "Thu, 24 Dec 2026 21:48:31 +0000",
+      "summary": "彭博三篇報導指亞太銀行為假期網攻備戰，部分銀行要求資安人員照常上班；香港金管局要求銀行保留足夠資訊、資安與客服人力，並防範針對委外廠商的攻擊。",
+      "core_fact": "彭博於12月23日刊出、24日更新共3篇報導，指出亞太區銀行正為耶誕與新年假期的網路攻擊潮備戰。其中一篇調查區內銀行與監理機關，發現部分銀行要求資安人員假期照常上班、增撥資源並提醒客戶購物時提高警覺；部分監理機關則警告銀行可能須為客戶損失負責。香港金融管理局要求銀行在假期保留足夠的資訊、資安與客服人力，並須防範以委外廠商為目標的攻擊、留意可能利用近期外洩客戶資料進行的可疑交易，且人工智慧的運用須由高階管理層監督。另一篇報導指出，部分印度銀行與金融業者正與保險公司及顧問洽談提高資安險保額。",
+      "deep_facts": [
+        "香港金管局要求銀行留意可能利用近期外洩客戶資料的可疑交易，並要求AI運用由高階管理層監督",
+        "部分監理機關警告銀行可能須為客戶損失負責",
+        "部分印度銀行與金融業者正與保險公司及顧問洽談提高資安險保障",
+        "南韓10月有7家金融機構用戶資料外洩，攻擊者鎖定第三方較弱系統且至少一案使用生成式AI；日本兩家大型產險11月稱資安險理賠增加逾一倍"
+      ]
+    },
+    {
+      "theme": "innovation",
+      "title": "刑事局打詐封鎖AWS CloudFront共用網域，繼去年Azure事件再波及合法網路服務",
+      "display_title": "LINE Pay於12月23日傍晚因刑事局封鎖AWS CloudFront共用網域而服務異常，網域停止解析歷時1小時34分鐘",
+      "source": "iThome",
+      "source_tier": "T1",
+      "url": "https://www.ithome.com.tw/news/181659",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.ithome.com.tw/news/181659",
+          "status": "ok",
+          "chars": 2163
+        }
+      ],
+      "date_evidence": "2026-12-24  05:12:07（低信心日期經人工覆核：內文載「今天(12/24)」）",
+      "summary": "刑事局依詐防條例第42條的行政處分把cloudfront.net列入停止解析清單，TWNIC於12月23日下午執行，LINE Pay、SHOPLINE等服務異常，1小時34分鐘後恢復。",
+      "core_fact": "台灣網路資訊中心（TWNIC）12月24日證實，12月23日收到刑事局依《詐欺犯罪危害防制條例》第42條作成的行政處分，停止解析清單中包含AWS內容傳遞網路服務CloudFront的共用網域cloudfront.net，TWNIC於下午4時51分執行、6時25分完成恢復，前後1小時34分鐘。期間LINE Pay、電商平臺SHOPLINE、公視新聞網與多款網路遊戲陸續傳出異常；民間實測顯示中華電信HiNet的DNS伺服器直到晚間7時27分左右才恢復正常。TWNIC強調自身只負責技術執行，對處分對象與範圍沒有裁量權。",
+      "deep_facts": [
+        "TWNIC於下午4時51分執行停止解析、6時25分完成恢復，但中華電信HiNet的DNS直到晚間7時27分左右才恢復正常",
+        "TWNIC表示僅負責DNS RPZ技術執行，對處分對象與範圍無裁量權",
+        "去年7月Azure共用網域azurewebsites.net遭誤封近2小時，刑事局當時曾研議重要網域白名單除錯機制",
+        "詐防條例第42條允許目的事業主管機關或司法警察機關要求停止解析，不必然經法院裁定"
+      ]
+    },
+    {
+      "theme": "innovation",
+      "title": "Robinhood, Kraken parent inch toward charters as boom enters new year",
+      "display_title": "美國通貨監理局（OCC）於12月23日經Banking Dive報導自2025年1月以來累計收到59件銀行執照申請並已核准30件，羅賓漢與Kraken母公司的申請持續推進",
+      "source": "Banking Dive",
+      "source_tier": "T2",
+      "url": "https://www.bankingdive.com/news/robinhood-payward-kraken-occ-charter-application-conditional-approval-boom/886752/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.bankingdive.com/news/robinhood-payward-kraken-occ-charter-application-conditional-approval-boom/886752/",
+          "status": "fail",
+          "chars": 0
+        }
+      ],
+      "date_evidence": "Wed, 23 Dec 2026 12:43:54 -0500",
+      "summary": "美國通貨監理局自2025年1月以來收到59件銀行執照申請並核准30件，羅賓漢與Kraken母公司Payward的申請持續推進，搶照熱潮延續到新年度。",
+      "core_fact": "Banking Dive於12月23日報導，美國通貨監理局自2025年1月以來已收到59件銀行執照申請，其中30件獲得核准，核准數超過申請數的一半。報導指出零售券商羅賓漢（Robinhood）與加密交易所Kraken的母公司Payward的申請案都往取得執照更進一步，並形容這場搶照熱潮在進入新年度後仍未結束。本報於12月22日曾報導Stripe旗下Bridge國家信託銀行獲准開業，屬於同一波核照潮中的個案。",
+      "deep_facts": []
+    },
+    {
+      "theme": "innovation",
+      "title": "121 Million Consumers Would Tell AI Shopping Agents to Switch Stores or Skip a Purchase Over BNPL",
+      "display_title": "PYMNTS Intelligence於12月24日發布與PayPal合作的調查報告，估計約1.21億名美國消費者會因缺少偏好的先買後付選項而要AI購物代理換店或放棄購買",
+      "source": "PYMNTS",
+      "source_tier": "T1",
+      "url": "https://www.pymnts.com/consumer-insights/2026/121-million-consumers-would-tell-ai-shopping-agents-to-switch-stores-or-skip-a-purchase-over-bnpl/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.pymnts.com/consumer-insights/2026/121-million-consumers-would-tell-ai-shopping-agents-to-switch-stores-or-skip-a-purchase-over-bnpl/",
+          "status": "ok",
+          "chars": 3468
+        }
+      ],
+      "date_evidence": "Thu, 24 Dec 2026 15:00:25 +0000",
+      "summary": "PYMNTS Intelligence與PayPal合作的報告指出，近半美國消費者若無法使用偏好的先買後付選項，會要AI購物助理換店或放棄購買，推估約1.21億人。",
+      "core_fact": "PYMNTS Intelligence於12月24日刊出與PayPal合作的報告〈BNPL in Agentic Shopping〉，依據7月對2,634名美國消費者的調查，31%受訪者表示若商家不提供其偏好的先買後付選項，會指示AI助理改找其他商家，另有17%會直接放棄購買，兩者合計近半、推估約1.21億人。在最近三個月用過先買後付的消費者中，這個比例升到63%；另有15%、約3,800萬名成人會要求AI優先選擇提供該選項的商家但不設為必要條件，只有37%表示不論有無都會照常購買。",
+      "deep_facts": []
+    },
+    {
+      "theme": "innovation",
+      "title": "Europe: ESMA Crowdfunding Report Shows Little Growth",
+      "display_title": "歐洲證券及市場管理局（ESMA）於12月24日經Crowdfund Insider報導發布第三份年度群眾募資市場報告，2025年歐盟189個平台共募得43.8億歐元、年增僅3.1%",
+      "source": "Crowdfund Insider",
+      "source_tier": "T2",
+      "url": "https://www.crowdfundinsider.com/2026/12/332179-europe-esma-crowdfunding-report-shows-little-growth/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.crowdfundinsider.com/2026/12/332179-europe-esma-crowdfunding-report-shows-little-growth/",
+          "status": "ok",
+          "chars": 5829
+        }
+      ],
+      "date_evidence": "Thu, 24 Dec 2026 21:51:52 +0000",
+      "summary": "ESMA第三份年度群眾募資報告顯示，2025年歐盟189個平台募得43.8億歐元，年增僅3.1%，各國制度分歧與500萬歐元上限限制市場成長。",
+      "core_fact": "歐洲證券及市場管理局本月發布依法每年提出的第三份群眾募資市場報告，Crowdfund Insider於12月24日報導其內容：2025年歐盟共有189個平台募得43.8億歐元，較前一年度的42.5億歐元僅成長3.1%，參與投資人670萬名，27個會員國中有21國至少設有一個平台。荷蘭以12.3億歐元居首，法國平台數最多達47個，西班牙27個、義大利24個；募資金額中68%來自貸款型、20%來自債務型、10%來自股權型，投資人有91%為散戶。",
+      "deep_facts": []
+    },
+    {
+      "theme": "ai",
+      "title": "AI趨勢周報第297期：中信銀派8支AI代理解讀老COBOL程式",
+      "display_title": "中國信託商業銀行（中信銀）於12月24日經iThome報導以8支AI代理分工解讀數千支COBOL老程式，概念驗證將單一報表開發人力由8人天降至2人天",
+      "source": "iThome",
+      "source_tier": "T1",
+      "url": "https://www.ithome.com.tw/news/181669",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.ithome.com.tw/news/181669",
+          "status": "ok",
+          "chars": 4575
+        }
+      ],
+      "date_evidence": "2026-12-24  07:12:20（低信心日期經人工覆核：周報期間1218～1224）",
+      "summary": "AWS揭露中信銀以Amazon Bedrock AgentCore組成1支主代理加7支子代理的團隊解讀數千支COBOL程式，8週概念驗證把單一報表開發由8人天降到2人天。",
+      "core_fact": "iThome於12月24日的AI趨勢周報引述AWS揭露的案例指出，中國信託商業銀行改造核心系統時，須釐清數千支運作逾20年、負責產出監理申報資料與內部報表的COBOL程式。該行最初以單一AI代理搭配近千行提示詞，4個月產出上千份分析文件，但面對上百種報表時表現不穩，於是改用Amazon Bedrock AgentCore組成由1支主代理指揮7支子代理的團隊，分別負責掃描程式相依性、追蹤資料來源與業務邏輯、比對新舊系統資料、撰寫規格文件、產生SQL與ETL程式及單元測試。在8週概念驗證中以3項報表測試，單一報表開發由8人天降為2人天，節省75%人力。",
+      "deep_facts": [
+        "最初僅用單一AI代理搭配近千行提示詞，4個月產出上千份分析文件，但面對上百種報表表現不穩",
+        "設5道自動檢查關卡，資料血緣追蹤覆蓋率與資料映射完整度門檻80%，未達標重做最多兩次",
+        "團隊發現模型會替有問題的產出打滿分，因此不讓LLM自評、改由程式計分",
+        "單一代理僅降到6人天，多代理才降到2人天；且僅為3項報表的概念驗證成績"
+      ]
+    },
+    {
+      "theme": "ai",
+      "title": "北市府修正AI作業指引，納管AI代理人並推動AI-Ready Data",
+      "display_title": "臺北市政府於12月24日公布新版《臺北市政府使用人工智慧作業指引》，新增代理式AI規範，要求AI代理人使用專屬帳號並依最小權限運作",
+      "source": "iThome",
+      "source_tier": "T1",
+      "url": "https://www.ithome.com.tw/news/181657",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.ithome.com.tw/news/181657",
+          "status": "ok",
+          "chars": 2024
+        }
+      ],
+      "date_evidence": "2026-12-24  04:12:28（低信心日期經人工覆核：內文載「今天（12/24）」）",
+      "summary": "臺北市政府公布新版AI作業指引，新增代理式AI規範，涵蓋專屬帳號、最小權限、人工確認、操作紀錄與緊急停止，並推動AI-Ready Data。",
+      "core_fact": "臺北市政府於12月23日完成《臺北市政府使用人工智慧作業指引》第二次修正並於12月24日公布，這份指引訂於2024年、今年8月曾第一次修正。新版把AI代理人的工具調用、系統存取、資料異動與對外操作納入管理，要求各機關使用前評估其自主規畫與執行能力，明定任務範圍、操作權限、人工監督與停止條件；AI代理人原則上應使用可識別的專屬帳號，建立權限分級、有效期限與撤銷機制。對外發布、寄送訊息、不可回復的資料刪修及涉及民眾權益的操作須先經人工確認，並納入提示注入攻擊的防護與緊急停止要求。",
+      "deep_facts": [
+        "既有系統無API或存取權杖時可採替代控管，以帳號密碼或模擬操作存取須經系統管理單位同意並用唯讀或最小權限帳號",
+        "市民問答、預約協助、進度通知等常態服務經事前核准且不涉權利義務變動者，可免逐次人工確認，改採自動檢核與定期抽查",
+        "指引納入提示注入攻擊防護與異常阻斷要求",
+        "指引尚未明訂新建系統須提供標準化API或MCP介面；指引2024年訂定、今年8月首次修正、12月23日再修正"
+      ]
+    },
+    {
+      "theme": "ai",
+      "title": "Claude新模型不再保證JSON輸出符合指定格式，規格不符仍計費",
+      "display_title": "Anthropic於12月21日發布Claude Opus 5.6與Sonnet 5.6並採用新版結構化輸出機制，不再保證JSON輸出符合指定格式，格式不符時仍回傳HTTP狀態碼200並計費",
+      "source": "iThome",
+      "source_tier": "T1",
+      "url": "https://www.ithome.com.tw/news/181643",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.ithome.com.tw/news/181643",
+          "status": "fail",
+          "chars": 903
+        }
+      ],
+      "date_evidence": "2026-12-24  01:12:50（低信心日期經人工覆核：摘要載12月21日發布、刊於12月24日）",
+      "summary": "Anthropic於12月21日發布Claude Opus 5.6與Sonnet 5.6，新版結構化輸出不再保證JSON符合指定格式，即使失敗API仍回傳HTTP 200並計費。",
+      "core_fact": "iThome於12月24日報導，Anthropic在12月21日發布Claude Opus 5.6與Sonnet 5.6兩款模型，改採新版結構化輸出機制（Structured Outputs v2），不再保證模型回傳的JSON符合開發者以JSON Schema指定的欄位與型別。即使模型未能產生符合規格的資料，Claude API仍會回傳代表請求成功的HTTP狀態碼200並收取費用，僅在回應中註明因輸出不符規格而停止生成。Anthropic把這項調整列為與舊版不相容的變更，企業原本用來從發票擷取號碼、日期與金額並直接交給後端處理的流程都在影響範圍內。",
+      "deep_facts": []
+    },
+    {
+      "theme": "ai",
+      "title": "AI Tools Power Surge in Fake eCommerce Sites",
+      "display_title": "Gen Digital於12月23日經華爾街日報引述數據指出10月共攔截2,500萬次造訪假購物網站的嘗試，AI工具讓竊取信用卡資料的假電商數量激增",
+      "source": "PYMNTS",
+      "source_tier": "T1",
+      "url": "https://www.pymnts.com/commerce/ecommerce/2026/ai-tools-power-surge-fake-ecommerce-sites/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.pymnts.com/commerce/ecommerce/2026/ai-tools-power-surge-fake-ecommerce-sites/",
+          "status": "ok",
+          "chars": 2837
+        }
+      ],
+      "date_evidence": "Thu, 24 Dec 2026 21:10:21 +0000",
+      "summary": "華爾街日報報導AI工具助長竊取信用卡資料的假購物網站，Gen Digital在10月攔截2,500萬次造訪嘗試，AI聊天機器人也會推薦假站。",
+      "core_fact": "PYMNTS於12月24日轉述華爾街日報12月23日的報導指出，AI工具助長了用來竊取信用卡號與個資的假購物網站。資安業者Gen Digital在10月攔截2,500萬次造訪假購物網站的嘗試；Check Point統計10月至11月初新註冊的逾4,000個銷售相關網域中，近五分之一具有風險；美國聯邦貿易委員會資料顯示，2025年消費者因網購詐欺損失1.177億美元。報導並引述Podqi的發現，主流AI聊天機器人回答購物問題時有5%的答案推薦了假站或已停運的網站。",
+      "deep_facts": []
+    },
+    {
+      "theme": "blockchain",
+      "title": "Treasury Establishes Principles for State Stablecoin Rules Under GENIUS Act",
+      "display_title": "美國財政部（U.S. Department of the Treasury）於12月23日發布GENIUS法案州級穩定幣監理最終規則，流通量100億美元以下的發行商可選擇州級監理，既有州照業者獲最長12個月過渡期",
+      "source": "PYMNTS",
+      "source_tier": "T1",
+      "url": "https://www.pymnts.com/cryptocurrency/2026/treasury-establishes-principles-state-stablecoin-rules-under-genius-act/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.pymnts.com/cryptocurrency/2026/treasury-establishes-principles-state-stablecoin-rules-under-genius-act/",
+          "status": "ok",
+          "chars": 3666
+        }
+      ],
+      "date_evidence": "Thu, 24 Dec 2026 19:17:58 +0000",
+      "summary": "美國財政部12月23日發布GENIUS法案州級監理最終規則，訂出判定州制度「實質相似」的原則，既有州照發行商可在認證期間繼續營運最長12個月。",
+      "core_fact": "美國財政部於12月23日發布新聞稿，公告GENIUS法案下關於州級監理制度的最終規則，訂出判定州級制度是否與聯邦架構「實質相似」的原則。依該法，合併流通量在100億美元以下的支付型穩定幣發行商可選擇接受州級監理，前提是該州制度經認證為實質相似；各州須依財政部原則自我檢視後，向穩定幣認證審查委員會提交認證。最終規則同時允許既有持州照的發行商在認證程序進行期間繼續營運最長12個月。財政部表示將另行公告審查委員會開始收件的時間，並請各州先依9月30日公布的暫行最終規則準備。",
+      "deep_facts": [
+        "流通量100億美元以下的支付型穩定幣發行商可選擇經認證為實質相似的州級監理",
+        "各州須向穩定幣認證審查委員會提交認證，財政部將另行公告收件時間，並請各州先依9月30日暫行最終規則準備",
+        "草案於8月17日公告，財政部長貝森特當時表示正快速落實該架構",
+        "Crypto Council for Innovation於12月24日在X發文肯定並稱將仔細檢視最終規則"
+      ]
+    },
+    {
+      "theme": "blockchain",
+      "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
+      "display_title": "Ondo Finance於12月24日與瑞穗金融集團及第一生命集團合資的Asset Management One簽署合作備忘錄，研議將日本ETF代幣化，後者管理資產約5,000億美元",
+      "source": "The Block",
+      "source_tier": "T1",
+      "url": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
+          "status": "ok",
+          "chars": 3311
+        }
+      ],
+      "date_evidence": "Thu, 24 Dec 2026 08:25:11 +0000",
+      "summary": "Ondo Finance與瑞穗及第一生命合資的Asset Management One簽署備忘錄，研議在公有鏈上代幣化日本ETF，供美日以外合格投資人投資。",
+      "core_fact": "代幣化業者Ondo Finance於12月24日宣布與Asset Management One簽署合作備忘錄，研議在公有區塊鏈上把後者的指數股票型基金與其他投資商品代幣化，銷售對象限於美國與日本以外的合格投資人。Asset Management One是瑞穗金融集團與第一生命集團的合資公司，截至2026年3月管理資產約5,000億美元、旗下基金逾500檔。雙方表示目標是建立日本ETF的鏈上投資管道，但尚未揭露具體商品、採用的區塊鏈與上線時程。Ondo旗下Ondo Stocks目前提供逾460檔代幣化股票與ETF，鎖定總價值今年稍早已突破10億美元。",
+      "deep_facts": [
+        "Asset Management One截至2026年3月管理資產約5,000億美元、旗下基金逾500檔",
+        "雙方尚未揭露具體商品、區塊鏈與上線時程，銷售對象限美國與日本以外的合格投資人",
+        "Ondo 7月與SBI控股合作並以日圓穩定幣JPYSC結算，本月稍早與韓華資產管理簽約，另與Cboe簽署備忘錄",
+        "Ondo Stocks提供逾460檔代幣化股票與ETF，鎖定總價值已突破10億美元"
+      ]
+    },
+    {
+      "theme": "blockchain",
+      "title": "SEC repeals trade through rule, admits tokenized stock may not match the Nasdaq or NYSE price",
+      "display_title": "美國證券交易委員會（SEC）於12月18日廢止全國市場系統規則611（穿價交易規則），預定6月生效，並在規則文件中承認代幣化股票價格可能與交易所報價不同",
+      "source": "Ledger Insights",
+      "source_tier": "T2",
+      "url": "https://www.ledgerinsights.com/sec-repeals-trade-through-rule-admits-tokenized-stock-may-not-match-the-nasdaq-or-nyse-price/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.ledgerinsights.com/sec-repeals-trade-through-rule-admits-tokenized-stock-may-not-match-the-nasdaq-or-nyse-price/",
+          "status": "ok",
+          "chars": 2080
+        }
+      ],
+      "date_evidence": "Thu, 24 Dec 2026 14:07:08 +0000",
+      "summary": "美國證券交易委員會12月18日廢止NMS規則611（穿價交易規則），預定6月生效，並承認代幣化股票可能與傳統形式出現不同價格。",
+      "core_fact": "Ledger Insights於12月24日報導，美國證券交易委員會在12月18日廢止全國市場系統規則611，也就是禁止掛牌股票交易繞過交易所更佳報價的穿價交易規則，新制預定6月生效。該規則施行21年，現任主席艾金斯（Paul Atkins）當年擔任委員時即表示反對。委員會表示，部分意見認為此舉有利代幣化證券，但這只是附帶效果而非修法主因；不過規則文件明確寫到，結算速度、預先撥款要求與網路成本的差異，可能使同一檔股票的代幣化形式與傳統形式出現不同價格，即使兩者的法律與經濟權利相同。",
+      "deep_facts": []
+    }
+  ],
+  "search_log": {
+    "rss_feeds_ok": 13,
+    "rss_feeds_failed": [
+      "CoinDesk",
+      "Finextra",
+      "Fintech Futures",
+      "Fintech Nexus"
+    ],
+    "mandatory_A": 10,
+    "mandatory_B": 5,
+    "mandatory_C": 4,
+    "regional_supplement": 2,
+    "note": "[A][B][C]共19條搜尋皆已各執行一次，結果均無法確認落在審計窗內，未採用；地區補搜台灣、香港各1次，無合格條目。"
+  }
+}

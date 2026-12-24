@@ -1,0 +1,35 @@
+[
+  {
+    "action": "match",
+    "topic_id": "ai-automated-cyberattack-wave-asia",
+    "headline": "香港金融管理局（HKMA）於12月23日經彭博報導要求銀行在假期維持足夠資訊、資安與客服人力，亞太多家銀行取消資安人員休假",
+    "one_line_update": "彭博12月23日報導亞太銀行為假期網攻潮備戰，香港金管局要求銀行假期保留足夠資訊、資安與客服人力並防範委外廠商遭攻擊，部分監理機關警告銀行可能須為客戶損失負責。",
+    "source_title": "Cyber Threats Force Asian Banks to Cancel IT Workers’ Holiday Breaks",
+    "source_url": "https://www.pymnts.com/cybersecurity/2026/cyber-threats-force-asian-banks-cancel-security-workers-holiday-breaks/"
+  },
+  {
+    "action": "skip"
+  },
+  {
+    "action": "skip"
+  },
+  {
+    "action": "skip"
+  },
+  {
+    "action": "match",
+    "topic_id": "us-genius-act-stablecoin-rules",
+    "headline": "美國財政部（U.S. Department of the Treasury）於12月23日發布GENIUS法案州級穩定幣監理最終規則，流通量100億美元以下的發行商可選擇州級監理，既有州照業者獲最長12個月過渡期",
+    "one_line_update": "財政部12月23日發布州級穩定幣監理最終規則，訂出「實質相似」判定原則，流通量100億美元以下發行商可選州級監理，既有州照業者在認證期間可繼續營運最長12個月。",
+    "source_title": "Treasury Establishes Principles for State Stablecoin Rules Under GENIUS Act",
+    "source_url": "https://www.pymnts.com/cryptocurrency/2026/treasury-establishes-principles-state-stablecoin-rules-under-genius-act/"
+  },
+  {
+    "action": "match",
+    "topic_id": "tokenized-equities-market-growth",
+    "headline": "Ondo Finance於12月24日與瑞穗金融集團及第一生命集團合資的Asset Management One簽署合作備忘錄，研議將日本ETF代幣化，後者管理資產約5,000億美元",
+    "one_line_update": "Ondo Finance於12月24日與管理約5,000億美元資產的Asset Management One簽署備忘錄，研議把日本ETF代幣化供美日以外合格投資人投資，具體商品與時程未定。",
+    "source_title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
+    "source_url": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681"
+  }
+]

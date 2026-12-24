@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-25",
+  "archived_at": "2026-12-24T23:15:06Z",
+  "source_repo": "si-no-test/financial-daily-report",
+  "source_commit": "7a309c460e33d646e897215ef33d658e196963e1",
+  "archive_repo": "si-no-test/daily-report-archive",
+  "mode": "PROD",
+  "test_mode": false,
+  "file_count": 22,
+  "total_bytes": 987581,
+  "files": [
+    {
+      "path": "data/2026-12-25-candidates.txt",
+      "bytes": 46880,
+      "sha256": "f166d1d6aaf9edb3ee81c84e46a9889097d41973fbd2f4112414ba65482c1929"
+    },
+    {
+      "path": "data/2026-12-25-glossary.json",
+      "bytes": 2671,
+      "sha256": "9d135fd658c60648bf13df6ecc957dbee39489dfc04416143decf16d9dbe6e6f"
+    },
+    {
+      "path": "data/2026-12-25-manifest.txt",
+      "bytes": 3460,
+      "sha256": "7ecc38c09918c71b8e47b290dca9f33741d4ba57a9b38ce99f0c48ea225a01a5"
+    },
+    {
+      "path": "data/2026-12-25-orgs.json",
+      "bytes": 2157,
+      "sha256": "17feab29fcd14cac2902a3d25aa9597d57db534d5a82a768cfb1bc387d6febb1"
+    },
+    {
+      "path": "data/2026-12-25-topic-cases.json",
+      "bytes": 2626,
+      "sha256": "cca68cffde3d482b238d4da2b0ad44cb72a150d6ccc9f419bd615de7f0675416"
+    },
+    {
+      "path": "data/2026-12-25-topic-decisions.json",
+      "bytes": 2372,
+      "sha256": "8bb31fba369a37b23e807aa44979c66ef693db2faef18b8b97b5a3d3fba8c7fb"
+    },
+    {
+      "path": "data/2026-12-25.json",
+      "bytes": 24020,
+      "sha256": "429b07b9a346c3cda72f1069b33e82bcdf2059ccc34f9f62613adea31f41f116"
+    },
+    {
+      "path": "outbox/2026-12-25-archive.html",
+      "bytes": 110661,
+      "sha256": "03b883d29906e4398e173425e1af4dccc6cb15bc8ac37b35e21fe77e0ae8c809"
+    },
+    {
+      "path": "outbox/2026-12-25-email.html",
+      "bytes": 12117,
+      "sha256": "f7a846b0d8a89d858e27d5448a67a92d38417338d3026cbe59ba50aed0fff331"
+    },
+    {
+      "path": "published/2026-12-25.html",
+      "bytes": 555,
+      "sha256": "ef45c1dba3a893b329e77801fa6cd999311b8095d365780444e132af3ca47cd2"
+    },
+    {
+      "path": "published/2026-12-25/ai.html",
+      "bytes": 45723,
+      "sha256": "a200c81645a5e8f251139f6a9fbe152db4494c47d0e2b4f518dc07bcb089622c"
+    },
+    {
+      "path": "published/2026-12-25/blockchain.html",
+      "bytes": 46569,
+      "sha256": "5a4b9905fd29acb0c161d84d6220ed013bf27a52e4aa574cacec64be16ec8267"
+    },
+    {
+      "path": "published/2026-12-25/index.html",
+      "bytes": 23622,
+      "sha256": "8211086a243eb6e80a6c98875fb569ff200656590d9e16a1ec1660f725fb4e42"
+    },
+    {
+      "path": "published/2026-12-25/innovation.html",
+      "bytes": 57643,
+      "sha256": "6e08daf02bc0e5cd8bcaf081786e24374d18b1343de3b8dc097ca25517b7a34e"
+    },
+    {
+      "path": "published/glossary.html",
+      "bytes": 526554,
+      "sha256": "2ac9d9a448b5d9e130399a9e1bebb0f68c06a307b4026fa7fda141c0fc013e85"
+    },
+    {
+      "path": "published/index.html",
+      "bytes": 792,
+      "sha256": "ca403c443d4b68181ec04729f546b84fab82e0d95822b202a9d43b215db5f2e1"
+    },
+    {
+      "path": "published/latest.html",
+      "bytes": 555,
+      "sha256": "ef45c1dba3a893b329e77801fa6cd999311b8095d365780444e132af3ca47cd2"
+    },
+    {
+      "path": "published/topics/ai-automated-cyberattack-wave-asia.html",
+      "bytes": 5967,
+      "sha256": "a59b2b20b3523fdb295df890abe4904c65db7a746decb8ab2dfc5d7feaa54b90"
+    },
+    {
+      "path": "published/topics/tokenized-equities-market-growth.html",
+      "bytes": 9794,
+      "sha256": "2ac8ff57509ef452f17afe79371813f0f8d6481b5873303ce86afd958b723c43"
+    },
+    {
+      "path": "published/topics/us-genius-act-stablecoin-rules.html",
+      "bytes": 15060,
+      "sha256": "38d1f0c15da005e6610c321525ce82d79e5e83850d207fd483bb05ef165de1d2"
+    },
+    {
+      "path": "source/2026-12-25-report.txt",
+      "bytes": 44312,
+      "sha256": "c951563aa13875faa33f3e27a118c762487ade48c35b2afc962e3426f2ac0988"
+    },
+    {
+      "path": "source/2026-12-25-summary.txt",
+      "bytes": 3471,
+      "sha256": "7a7a4049878cdd504a7be125c583f085d6b0211857b57d384726e355adb8ab44"
+    }
+  ]
+}
