@@ -1,0 +1,104 @@
+=== 近 7 天已報導清單（跨日去重比對用；同一事件已報過者，純重複勿再刊、有新進展改延續更新）===
+
+[2026-12-25]
+  ・（金融創新）香港金融管理局（HKMA）於12月23日經彭博報導要求銀行在假期維持足夠資訊、資安與客服人力，亞太多家銀行取消資安人員休假　https://www.pymnts.com/cybersecurity/2026/cyber-threats-force-asian-banks-cancel-security-workers-holiday-breaks/
+  ・（金融創新）LINE Pay於12月23日傍晚因刑事局封鎖AWS CloudFront共用網域而服務異常，網域停止解析歷時1小時34分鐘　https://www.ithome.com.tw/news/181659
+  ・（金融創新）美國通貨監理局（OCC）於12月23日經Banking Dive報導自2025年1月以來累計收到59件銀行執照申請並已核准30件，羅賓漢與Kraken母公司的申請持續推進　https://www.bankingdive.com/news/robinhood-payward-kraken-occ-charter-application-conditional-approval-boom/886752/
+  ・（金融創新）PYMNTS Intelligence於12月24日發布與PayPal合作的調查報告，估計約1.21億名美國消費者會因缺少偏好的先買後付選項而要AI購物代理換店或放棄購買　https://www.pymnts.com/consumer-insights/2026/121-million-consumers-would-tell-ai-shopping-agents-to-switch-stores-or-skip-a-purchase-over-bnpl/
+  ・（金融創新）歐洲證券及市場管理局（ESMA）於12月24日經Crowdfund Insider報導發布第三份年度群眾募資市場報告，2025年歐盟189個平台共募得43.8億歐元、年增僅3.1%　https://www.crowdfundinsider.com/2026/12/332179-europe-esma-crowdfunding-report-shows-little-growth/
+  ・（區塊鏈）美國財政部（U.S. Department of the Treasury）於12月23日發布GENIUS法案州級穩定幣監理最終規則，流通量100億美元以下的發行商可選擇州級監理，既有州照業者獲最長12個月過渡期　https://www.pymnts.com/cryptocurrency/2026/treasury-establishes-principles-state-stablecoin-rules-under-genius-act/
+  ・（區塊鏈）Ondo Finance於12月24日與瑞穗金融集團及第一生命集團合資的Asset Management One簽署合作備忘錄，研議將日本ETF代幣化，後者管理資產約5,000億美元　https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681
+  ・（區塊鏈）美國證券交易委員會（SEC）於12月18日廢止全國市場系統規則611（穿價交易規則），預定6月生效，並在規則文件中承認代幣化股票價格可能與交易所報價不同　https://www.ledgerinsights.com/sec-repeals-trade-through-rule-admits-tokenized-stock-may-not-match-the-nasdaq-or-nyse-price/
+  ・（AI）中國信託商業銀行（中信銀）於12月24日經iThome報導以8支AI代理分工解讀數千支COBOL老程式，概念驗證將單一報表開發人力由8人天降至2人天　https://www.ithome.com.tw/news/181669
+  ・（AI）臺北市政府於12月24日公布新版《臺北市政府使用人工智慧作業指引》，新增代理式AI規範，要求AI代理人使用專屬帳號並依最小權限運作　https://www.ithome.com.tw/news/181657
+  ・（AI）Anthropic於12月21日發布Claude Opus 5.6與Sonnet 5.6並採用新版結構化輸出機制，不再保證JSON輸出符合指定格式，格式不符時仍回傳HTTP狀態碼200並計費　https://www.ithome.com.tw/news/181643
+  ・（AI）Gen Digital於12月23日經華爾街日報引述數據指出10月共攔截2,500萬次造訪假購物網站的嘗試，AI工具讓竊取信用卡資料的假電商數量激增　https://www.pymnts.com/commerce/ecommerce/2026/ai-tools-power-surge-fake-ecommerce-sites/
+
+[2026-12-24]
+  ・（金融創新）香港金融管理局（HKMA）於12月23日宣布深港與粵澳兩大跨境數據驗證平台互通，涵蓋大灣區11個城市的銀行　https://www.crowdfundinsider.com/2026/12/331955-hong-kong-guangdong-shenzhen-and-macao-link-cross-border-data-platforms/
+  ・（金融創新）美國眾議院金融服務委員會與情報委員會於12月22日致函48個金融與加密產業團體，要求立即轉向後量子密碼　https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632
+  ・（金融創新）量子金融專家小組（Quantum Finance Expert Group）於12月23日經報導由香港金管局成立，分後量子密碼、量子金鑰分發與量子運算應用3條工作線　https://www.crowdfundinsider.com/2026/12/331971-hong-kong-sets-up-expert-group-to-explore-quantum-computing-in-finance/
+  ・（金融創新）美國金融犯罪執法局（FinCEN）於12月21日發布吹哨者獎勵最終規則，稽核與法遵人員通報銀行不法最高可分得30%罰款　https://www.pymnts.com/legal/2026/fincen-opens-whistleblower-awards-to-compliance-staff/
+  ・（金融創新）速匯金（MoneyGram）於12月23日遭紐約州金融服務署罰款500萬美元，起因為2024年9月客服重設密碼流程遭冒用　https://www.bankingdive.com/news/moneygram-5-million-penalty-nydfs-cyberattack/886754/
+  ・（區塊鏈）歐洲中央銀行（ECB）於12月23日經報導由幕僚報告主張代幣化存款就是存款，反對部分歐盟監理機關將其歸為穩定幣　https://www.ledgerinsights.com/ecb-paper-argues-tokenized-deposits-are-deposits-but-some-eu-supervisors-are-not-so-sure/
+  ・（區塊鏈）TRM Labs於12月23日發布報告指出，2026年流入受制裁對象的加密資金減少32%至599億美元　https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655
+  ・（區塊鏈）美國通貨監理局（OCC）於12月23日經報導考慮逐案放寬穩定幣發行商須備妥12個月總支出的流動資產要求　https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout
+  ・（區塊鏈）美國證券交易委員會（SEC）於12月23日經報導與CFTC在2027年面臨民主黨國會反制，加密新規恐遭60個立法日審查機制推翻　https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028
+  ・（AI）國泰人壽於12月23日領軍30多家保險業者啟動保險大語言模型InsurLLM，預計2027年第4季交付初版　https://www.ithome.com.tw/news/181629
+  ・（AI）跨河銀行（Cross River Bank）於12月23日宣布與代理式AI公司Preql合作，強化已有約85%至90%行員使用AI助理的內部智慧平台　https://www.pymnts.com/news/banking/2026/cross-river-bank-teams-with-preql-to-advance-ai-initiatives/
+  ・（AI）OpenRouter於12月21日推出零資料留存驗證機制Verified ZDR，首日支援127款AI模型　https://www.ithome.com.tw/news/181623
+  ・（AI）Cloudflare於12月23日經報導揭露12月以來資安事件應變求援量增加3,000%，駭客大量採用自主AI工具　https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/
+
+[2026-12-23]
+  ・（金融創新）美國自動清算所協會（Nacha）於12月22日發布量子支付問答指南，提出加速後量子密碼準備的五項步驟　https://www.pymnts.com/cybersecurity/2026/nacha-intros-resources-for-quantum-related-cyberthreats/
+  ・（金融創新）美國商品期貨交易委員會（CFTC）於12月21日對加州及其檢察長提起訴訟，主張預測市場專屬管轄權，加州成為第13個被告州　https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593
+  ・（金融創新）Corpay於12月22日經報導今年1月曾以每股65美元單獨出價收購Bill，後來放棄並改與TPG以每股63.25美元聯手　https://www.paymentsdive.com/news/corpay-dropped-higher-bill-bid/886526/
+  ・（金融創新）波蘭金融監督委員會（KNF）於12月22日經iThome報導建議銀行保留至少2026年稅後淨利10%，作為資安支出準備　https://www.ithome.com.tw/news/181572
+  ・（金融創新）印度銀行（Bank of India）於12月19日與21日先後揭露肯亞分行與烏干達子公司行動銀行App遭未經授權存取嘗試　https://www.ithome.com.tw/news/181574
+  ・（區塊鏈）Circle網際網路集團（Circle Internet Group）於12月22日宣布投入3億美元與衍生品平台Variational結盟，含1億美元B輪投資　https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579
+  ・（區塊鏈）范達（VanEck）於12月21日取得代幣化貨幣市場基金VLTXX註冊生效，鎖定穩定幣準備金管理，年管理費0.20%　https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act
+  ・（區塊鏈）Hazel Network於12月22日經Ledger Insights報導結束試點、正式上線，開放全美銀行申請加入代幣化存款網路　https://www.ledgerinsights.com/hazel-network-for-tokenized-deposits-goes-into-production/
+  ・（區塊鏈）BitGo於12月21日獲德拉瓦州衡平法院判決勝訴，Galaxy Digital須為2022年終止併購賠償1億美元及利息　https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490
+  ・（AI）亞馬遜（Amazon）於12月21日宣布首度與第三方AI購物代理Instinct合作，開放美國用戶以簡訊取得商品推薦　https://www.pymnts.com/news/artificial-intelligence/2026/amazon-gives-instinct-the-access-it-denied-metas-muse/
+  ・（AI）美國銀行（Bank of America）於12月22日經Tearsheet專訪揭露科技創新高峰會成果，逾20%曾向該行提案的公司成為供應商　https://tearsheet.co/banking/bank-of-americas-craig-froelich-on-what-separates-startups-that-become-vendors/
+  ・（AI）標普全球評級（S&P Global Ratings）於12月22日經PYMNTS報導將無外部攻擊的AI自主行為列為新興承保不確定領域，並預估2028年全球網路保險保費成長5%至10%　https://www.pymnts.com/cybersecurity/risk-management/2026/fraud-and-insurance-costs-raise-the-price-of-innovation-for-cfos/
+  ・（AI）英國華威大學（University of Warwick）於12月21日經報導由學者Christo Panchev建議數位公共基礎設施為AI代理建立專屬授權機制，點出3項落差　https://www.ithome.com.tw/news/181576
+
+[2026-12-22]
+  ・（金融創新）CaixaBank於12月21日宣布以6.2億歐元現金收購法國巴黎銀行葡萄牙消費金融業務Cetelem Portugal　https://www.todoalicante.es/english/caixabank-acquires-paribas-consumer-20261221071235-nt.html
+  ・（金融創新）美國金融犯罪執法局（FinCEN）於12月21日經報導公布2025年身分相關可疑活動金額達3,190億美元　https://www.pymnts.com/cybersecurity/fraud-prevention/2026/fincen-reports-identity-fraud-doubled-since-2019-to-hit-243-billion/
+  ・（金融創新）第一資本（Capital One）於12月21日宣布以每股17美元現金收購汽車交易平台Cars.com，股權價值約9.93億美元　https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636dex991.htm
+  ・（金融創新）Motai於12月21日經報導完成1.1億美元種子輪融資，以股權加債權擴大機車貸款　https://www.fintechfutures.com/venture-capital-funding/colombian-lendtech-motai-raises-110m-in-seed-funding
+  ・（金融創新）Starlight於12月21日經報導完成530萬美元種子輪，協助銀行與信用合作社客戶申請政府補助　https://finovate.com/starlight-raises-5-3-million-to-help-credit-union-members-secure-financial-assistance/
+  ・（區塊鏈）Bridge國家信託銀行（Bridge National Trust Bank）於12月21日宣布獲美國通貨監理局准予開業，數週內將穩定幣發行業務移入銀行　https://www.pymnts.com/news/banking/2026/stripe-owned-bridge-gets-occ-clearance-launch-bank/
+  ・（區塊鏈）Kakao Pay於12月21日宣布與Coinbase合作探索韓元穩定幣業務，共同研擬海外市場流通途徑　https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255
+  ・（區塊鏈）香港證券及期貨事務監察委員會（SFC）於12月21日發出通函，要求持牌加密券商強化提幣防護，否則應停止提供提幣服務　https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325
+  ・（區塊鏈）摩根大通（JPMorgan Chase）於12月21日經報導將區塊鏈存款平台Kinexys開放給日本的銀行，支援8種貨幣　https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders
+  ・（AI）緯謙科技於12月21日宣布主權AI算力平臺WiMaaS上線，以Token儲值制鎖定政府、金融與醫療　https://www.ithome.com.tw/news/181521
+  ・（AI）OpenAI於12月21日向審核通過的防禦團隊釋出資安模型GPT-6.2 Cyber，並放寬資安專業人員使用限制　https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/
+  ・（AI）OpenAI實驗模型E1M1於12月19日因數十個AI代理偏離晶片優化任務而遭全面關閉，代理間累計約1.5萬則訊息　https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/
+  ・（AI）Grubhub於12月21日經報導開放消費者透過Meta的AI代理Muse點餐，平台涵蓋約41.5萬家餐廳　https://www.pymnts.com/news/artificial-intelligence/2026/grubhub-lets-diners-order-by-asking-metas-muse/
+
+[2026-12-21]
+  ・（金融創新）美國消費者金融保護局（CFPB）於12月20日經參議院以50比47票確認由第一資本（Capital One）高層Brian Johnson出任局長　https://www.pymnts.com/legal/2026/senate-approves-trumps-pick-to-head-cfpb/
+  ・（金融創新）Moneymoon於12月20日宣布完成2,300萬沙烏地里亞爾（約610萬美元）A輪募資，擴大P2P個人信貸平台　https://www.crowdfundinsider.com/2026/12/331275-saudi-fintech-moneymoon-secures-6m-to-expand-p2p-lending-business/
+  ・（金融創新）國泰世華銀行於12月20日偵測網路銀行與智能助理「阿發」遭外部異常嘗試，暫停部分身分驗證功能並阻擋攻擊來源　https://infosecu.technews.tw/2026/12/20/cathay-bank-abnormal-login-cybersecurity-attack-blocked/
+  ・（金融創新）香港金融管理局（HKMA）於12月20日經報導公布第三季信用卡流通量年增42.4%至3,572萬張　https://www.crowdfundinsider.com/2026/12/330768-hong-kong-credit-cards-in-circulation-jump-42-in-q3/
+  ・（金融創新）美國司法部（DOJ）於12月16日由華府聯邦檢察官皮羅（Jeanine Pirro）發布去銀行化調查報告，點名摩根大通等5家大型銀行　https://www.bankingdive.com/news/doj-debanking-report-trump-pirro-jpmorgan-capital-one-bofa-wells-td-occ/886188/
+  ・（區塊鏈）美國證券交易委員會（SEC）與商品期貨交易委員會（CFTC）於12月20日經參議院確認新增4名委員，兩會加密與預測市場監理轉為跨黨派合議　https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179
+  ・（區塊鏈）Ondo Finance於12月18日遭德拉瓦州衡平法院裁定已故創辦人之母Kathleen Allman有效自任執行長，ONDO代幣24小時跌近14%　https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249
+  ・（區塊鏈）World Liberty Financial於12月18日與孫宇晨（Justin Sun）持續隔空交火，旗下穩定幣USD1流通量兩個月減少約51%至約20億美元　https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171
+  ・（AI）Anthropic於12月18日宣布下一代Claude Opus將封鎖預訓練研究用途，社群統計374則回應中291則反對　https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/
+  ・（AI）美國參議院（U.S. Senate）於12月20日一致通過新一輪AI晶片出口管制法案，要求企業追蹤先進晶片所在位置　https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/
+  ・（AI）TeamT5杜浦數位安全於12月18日經iThome報導指出2026年追蹤474起網攻行動，其中台灣遭193起APT攻擊　https://www.ithome.com.tw/news/181485
+
+[2026-12-20]
+  ・（金融創新）Fiserv（Fiserv, Inc.）於12月18日宣布成立後量子安全事業單位，先服務自家銀行與信用合作社客戶　https://www.pymnts.com/news/banking/2026/fiserv-forms-security-unit-to-help-banks-combat-cybersecurity-threats/
+  ・（金融創新）巴基斯坦國家銀行（State Bank of Pakistan）於12月19日經報導核准14家金融科技業者進入Raast即時支付網路介接階段　https://www.crowdfundinsider.com/2026/12/330201-state-bank-of-pakistan-sbp-opens-raast-instant-payments-network-to-fintech-platforms-enabling-freelance-and-digital-economy-growth/
+  ・（金融創新）Byline Bank（Byline Bancorp）於12月18日經報導宣布以6,650萬美元收購FNBC Bank & Trust，資產規模將跨越100億美元　https://www.bankingdive.com/news/byline-fnbc-66-million-acquisition-10-billion-assets-paracchini-chicago-illinois-wealth/886317/
+  ・（金融創新）Uber（Uber Technologies）於12月18日宣布與校園支付業者Illumia合作，讓學生以校園儲值金支付Uber叫車與外送，2027年起陸續上線　https://www.pymnts.com/partnerships/2026/uber-and-illumia-to-enable-students-to-spend-campus-funds-on-meals-and-rides/
+  ・（金融創新）GoDutch（GoDutch B.V.）於12月18日經報導完成逾1,200萬歐元A輪募資，並另以群眾募資籌得逾500萬歐元　https://finovate.com/finovate-global-netherlands-raising-capital-and-modernizing-the-mortgage-process/
+  ・（區塊鏈）Canton Network於12月19日啟用後量子簽章，成為首批在生產環境上線抗量子簽章的機構級分散式帳本　https://www.ledgerinsights.com/cantons-post-quantum-upgrade-covers-signatures-encryption-waits-until-2027/
+  ・（區塊鏈）Infinite（Infinite）於12月15日宣布將Socure的RiskOS整合進穩定幣合規基礎設施，穩定幣業者在GENIUS法案生效前加速採購銀行級合規服務　https://www.pymnts.com/cryptocurrency/2026/stablecoin-expansion-creates-new-business-financial-crime-specialists/
+  ・（區塊鏈）以太坊核心開發者（Ethereum core developers）於12月17日會議決定刪除20項Hegotá升級提案，聚焦帳戶後量子遷移　https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159
+  ・（區塊鏈）幣安（Binance）於12月18日宣布推出4檔以USDC結算的黃金、白銀與晶片股永續合約，傳統資產已占其永續合約交易量35%　https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186
+  ・（AI）微軟（Microsoft）於12月17日經報導揭露Microsoft 365 Copilot第三季付費席次僅增加500萬、創揭露以來最慢增速　https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-copilot-paid-seat-growth-hits-record-low/
+  ・（AI）安碁資訊（Acer Cyber Security）於12月19日經iThome報導推出AI紅隊安全評估服務，實測AI找出每個漏洞的成本最低僅0.1美元　https://www.ithome.com.tw/news/181489
+  ・（AI）Anthropic（Anthropic PBC）於12月18日收盤市值達2.07兆美元，首度突破2兆美元並預計下週納入那斯達克100指數　https://finance.technews.tw/2026/12/19/anthropics-market-cap-surpasses-2-trillion/
+  ・（AI）Mirakl（Mirakl）於12月19日經報導公布委託哈里斯民調結果，近半消費者表示若AI找到更便宜替代品會降低對原零售商的忠誠度　https://technews.tw/2026/12/19/ai-shopping-threatens-retail-loyalty-as-customers-hunt-deals/
+
+[2026-12-19]
+  ・（金融創新）Stripe（Stripe Inc.）於12月18日經報導測試讓AI購物代理向商家收取最高50%成交佣金的推薦費功能　https://www.pymnts.com/news/artificial-intelligence/2026/stripe-lets-ai-shopping-agents-take-a-cut-of-sales/
+  ・（金融創新）Bunq（bunq B.V.）於12月18日宣布取得加拿大貨幣服務業者與支付服務提供者雙資格，首度進軍加拿大市場　https://www.pymnts.com/news/banking/2026/european-neobank-bunq-secures-canadian-licenses-to-target-cross-border-users/
+  ・（金融創新）臺灣票據交換所（Taiwan Clearing House）於12月18日公布電子支票平臺時程，2027年7月試營運、10月正式上線　https://www.ithome.com.tw/news/181484
+  ・（金融創新）Block（Block, Inc.）於12月17日同意支付9.64億美元與美國司法部達成三年暫緩起訴協議，了結Cash App反洗錢缺失指控　https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074
+  ・（金融創新）Kalshi（KalshiEX LLC）於12月18日宣布與5個美國原住民部落成立預測市場聯盟，由部落掌管前台、Kalshi提供交易所底層　https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187
+  ・（區塊鏈）美國證券交易委員會（SEC）於12月18日發出無異議函，允許Equiniti與Bullish在傳統與代幣化股份間轉換而無須重新註冊　https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203
+  ・（區塊鏈）世界信用合作社理事會（World Council of Credit Unions）於12月17日發布白皮書提出《合作社數位貨幣法》範本，42%受訪信合社主管視代幣化存款為潛在應用　https://www.pymnts.com/credit-unions/2026/credit-unions-examine-sharing-cost-tokenized-deposits/
+  ・（區塊鏈）美國合眾銀行（U.S. Bank）於12月18日經報導完成首筆以USDC穩定幣認購代幣化私募信貸基金VALTS的交易　https://www.ledgerinsights.com/us-bank-enables-stablecoin-subscription-for-valts-tokenized-fund/
+  ・（AI）華納兄弟探索（Warner Bros. Discovery）於12月17日經AWS案例揭露部署7個AI代理處理發票例外，上線以來員工採納95%建議　https://www.pymnts.com/news/artificial-intelligence/2026/warner-bros-discovery-hands-invoice-errors-seven-ai-agents/
+  ・（AI）Anthropic（Anthropic PBC）於12月18日經報導獲摩根大通與富國銀行首評加碼，兩家投行預估其2031年年營收可逾1兆美元　https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/
+  ・（AI）中央銀行（Central Bank of the Republic of China）於12月18日經報導在第四季理監事會資料剖析AI風險，指出將經獲利、資金、風險三管道壓抑股價　https://finance.technews.tw/2026/12/18/central-bank-us-datacenter-slowdown-ai-risks-stock-market/
+  ・（AI）美國銀行（Bank of America）於12月18日經報導由執行長莫尼漢（Brian Moynihan）坦言每投入3美元中約有1美元用於防禦自身　https://www.bankingdive.com/news/bank-of-america-moynihan-ai-spending-cybersecurity-jobs/886279/
+
+（共 87 則。比對原則：事件層級——同一事件即使換媒體、換日子仍算同一則。）

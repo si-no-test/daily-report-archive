@@ -1,0 +1,30 @@
+[
+  {
+    "action": "skip"
+  },
+  {
+    "action": "match",
+    "topic_id": "ai-datacenter-circular-financing-risk",
+    "headline": "軟銀暫緩SB Energy上市，俄亥俄州5,000億美元資料中心案籌資轉向債券與私募",
+    "one_line_update": "彭博12月25日報導軟銀暫緩SB Energy上市，輝達1,050億美元信用擔保取決於其籌資與完工能力，籌資改走投資等級債與私募市場，Nscale與Firmus Grid也已延後或取消上市。",
+    "source_title": "彭博：軟銀子公司暫緩上市，美 5,000 億美元資料中心遇考驗",
+    "source_url": "https://finance.technews.tw/2026/12/25/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/"
+  },
+  {
+    "action": "skip"
+  },
+  {
+    "action": "skip"
+  },
+  {
+    "action": "skip"
+  },
+  {
+    "action": "match",
+    "topic_id": "korea-won-stablecoin-rollout",
+    "headline": "韓國銀行調查：71%金融機構計畫以合作或入股方式進軍穩定幣",
+    "one_line_update": "韓國銀行12月23日金融穩定報告顯示，受訪31家機構中71%擬進入穩定幣生態系、偏好銀行主導的聯盟模式，約40%擬入股交易所，但僅14.3%把數位資產風險納入應變計畫。",
+    "source_title": "South Korea based Banking Institutions Eye Won Stablecoins as Upbit Operator Dunamu Draws Crypto Equity Investments",
+    "source_url": "https://www.crowdfundinsider.com/2026/12/332090-south-korea-based-banking-institutions-eye-won-stablecoins-as-upbit-operator-dunamu-draws-crypto-equity-investments/"
+  }
+]

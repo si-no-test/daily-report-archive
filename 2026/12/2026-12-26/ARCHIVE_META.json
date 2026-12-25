@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-26",
+  "archived_at": "2026-12-25T23:16:23Z",
+  "source_repo": "si-no-test/financial-daily-report",
+  "source_commit": "f8bf52ee381c019078c27e2381b94526a83058ad",
+  "archive_repo": "si-no-test/daily-report-archive",
+  "mode": "PROD",
+  "test_mode": false,
+  "file_count": 22,
+  "total_bytes": 966181,
+  "files": [
+    {
+      "path": "data/2026-12-26-candidates.txt",
+      "bytes": 33812,
+      "sha256": "eb5e705f0ea67e617199a18aeb1d5847d0749458995e7fb751ff6ef80fb7601b"
+    },
+    {
+      "path": "data/2026-12-26-glossary.json",
+      "bytes": 2782,
+      "sha256": "808c162fa40493e43566039c7f41298fc058b9ee4aeba250baac0729472ab756"
+    },
+    {
+      "path": "data/2026-12-26-manifest.txt",
+      "bytes": 3494,
+      "sha256": "1f1ba713478c47d4a48900a7888700e2c523d2d6076e4788b7f4286aeba67e60"
+    },
+    {
+      "path": "data/2026-12-26-orgs.json",
+      "bytes": 2324,
+      "sha256": "496b9e1056f9cd33d25479f15daa381d9ffe6ae01e372aa27ebd58d2e1e6220d"
+    },
+    {
+      "path": "data/2026-12-26-recent.txt",
+      "bytes": 23647,
+      "sha256": "e251433d9298eb38c91ed6c9f3f36876adf6d64325cbb8261b1df29c196d37f6"
+    },
+    {
+      "path": "data/2026-12-26-topic-cases.json",
+      "bytes": 2562,
+      "sha256": "8a72a1446be3f5939f3f8632de27712288bf9c2934f968131bf010eb35702db5"
+    },
+    {
+      "path": "data/2026-12-26-topic-decisions.json",
+      "bytes": 1552,
+      "sha256": "e8372809d81f10df1cbbed9762844a90117e5361effcaee879fe51649170b87d"
+    },
+    {
+      "path": "data/2026-12-26.json",
+      "bytes": 22751,
+      "sha256": "fff29b27ff3fe8ca022b0929e3c0fa7faf95ff7692072a12c59ac7e8cbd09589"
+    },
+    {
+      "path": "outbox/2026-12-26-archive.html",
+      "bytes": 103872,
+      "sha256": "59b55dd3c0c0229150683ff143a3af6c0afb612ba1c7b7513b4bd205905b6ae9"
+    },
+    {
+      "path": "outbox/2026-12-26-email.html",
+      "bytes": 12130,
+      "sha256": "b35365c246503de113664e7244d888571f74c08d3ef05ad2da526a36c319f3f6"
+    },
+    {
+      "path": "published/2026-12-26.html",
+      "bytes": 555,
+      "sha256": "04cf78dee8972e63cbc1969ba4bb01ca4c4c44d0ad918cd993c50d6f06067471"
+    },
+    {
+      "path": "published/2026-12-26/ai.html",
+      "bytes": 46342,
+      "sha256": "b38bd7af42ef9b9d830861031f978d3912b2709888b540b88e7f7218966306c6"
+    },
+    {
+      "path": "published/2026-12-26/blockchain.html",
+      "bytes": 53031,
+      "sha256": "edc499190164446108b464f6c30b0e6551160922a363b21ecf9cd620dac9801c"
+    },
+    {
+      "path": "published/2026-12-26/index.html",
+      "bytes": 21383,
+      "sha256": "6a7d3e91918bf6ac33de28bd620969e99ae362a4f1fb0f58f8d7e19301eebe3a"
+    },
+    {
+      "path": "published/2026-12-26/innovation.html",
+      "bytes": 43313,
+      "sha256": "2b2540410ab3618ded91ebec2b5cf9e544c3144bab8eb5c113feab0260d83032"
+    },
+    {
+      "path": "published/glossary.html",
+      "bytes": 534183,
+      "sha256": "ad4a244f3b55cd3ee66c115e1210e03fb79482c792b0f6992dc96a1345121658"
+    },
+    {
+      "path": "published/index.html",
+      "bytes": 792,
+      "sha256": "da4499d757bb7fdcffd36b043054a21b78b38fbc33877260cb00696f7184064d"
+    },
+    {
+      "path": "published/latest.html",
+      "bytes": 555,
+      "sha256": "04cf78dee8972e63cbc1969ba4bb01ca4c4c44d0ad918cd993c50d6f06067471"
+    },
+    {
+      "path": "published/topics/ai-datacenter-circular-financing-risk.html",
+      "bytes": 8237,
+      "sha256": "8e498514d92b961be57d8a283b813c270fb16a880692d3047177ddde25bc1793"
+    },
+    {
+      "path": "published/topics/korea-won-stablecoin-rollout.html",
+      "bytes": 2486,
+      "sha256": "3b5b002173cb0b0984fd9ab373023c890f763a0f8f361a035d61deb141ec5298"
+    },
+    {
+      "path": "source/2026-12-26-report.txt",
+      "bytes": 42753,
+      "sha256": "db39e2d53a63292d50458a8899b2bccb5dfd1ef250ad572306744f1130e30546"
+    },
+    {
+      "path": "source/2026-12-26-summary.txt",
+      "bytes": 3625,
+      "sha256": "b520eed9f4de03148673697d6c2dfd40c60ebbb41d83f05db249e89780b9017c"
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T07:15:12+08:00",
+  "counts": {
+    "ai": 4,
+    "blockchain": 4,
+    "innovation": 3
+  },
+  "items": [
+    {
+      "theme": "innovation",
+      "title": "CSG Forte Works to Restore Payments Platform After Weeklong Cyberattack Outage",
+      "source": "PYMNTS",
+      "source_tier": "T1",
+      "url": "https://www.pymnts.com/cybersecurity/2026/csg-forte-works-restore-payments-platform-after-weeklong-cyberattack-outage/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.pymnts.com/cybersecurity/2026/csg-forte-works-restore-payments-platform-after-weeklong-cyberattack-outage/",
+          "status": "ok",
+          "chars": 2853
+        }
+      ],
+      "date_evidence": "Thu, 24 Dec 2026 23:56:01 +0000",
+      "summary": "CSG 旗下支付平台 CSG Forte 自 12 月 17 日起因資安事件服務中斷一週，12 月 24 日更新表示已恢復部分服務並持續於假期週末分批復原；中斷波及全美房租、水電等帳單繳款。",
+      "deep_facts": [
+        "CSG 於 12 月 17 日美東時間下午 5 時 45 分才確認為資安事件並聘請外部資安公司支援",
+        "12 月 24 日上午 9 時 20 分狀態頁稱已找到問題並部署修復，下午 4 時 10 分客戶通知稱復原將延續到假期週末、各客戶恢復時間不一",
+        "《新聞週刊》報導中斷波及全美房租、水電與其他帳單繳款",
+        "PYMNTS 引述 Athene 執行長 Grant Kvalheim 指代理式 AI 讓攻擊以前所未見的速度與規模推進"
+      ],
+      "display_title": "CSG於12月24日更新旗下支付平台CSG Forte資安事件的復原進度，自12月17日起的服務中斷已持續一週",
+      "core_fact": "軟體供應商CSG旗下的CSG Forte平台提供信用卡、ACH與電子支票、數位錢包收款，以及單次與定期扣款服務。該平台自美東時間12月17日清晨出現可用性與效能異常，CSG於當日下午5時45分確認這是一起資安事件，並聘請外部資安公司支援內部團隊。12月24日上午9時20分的狀態頁更新指出，已恢復數項應用程式並找到問題、正在部署修復；同日下午4時10分的客戶通知則表示，復原作業將延續到本週與假期週末，各客戶恢復時間不一，且並非所有客戶都受影響。《新聞週刊》同日報導，這次中斷波及全美各地的房租、水電與其他帳單繳款。"
+    },
+    {
+      "theme": "innovation",
+      "title": "彭博：軟銀子公司暫緩上市，美 5,000 億美元資料中心遇考驗",
+      "source": "TechNews",
+      "source_tier": "T2",
+      "url": "https://finance.technews.tw/2026/12/25/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://finance.technews.tw/2026/12/25/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/",
+          "status": "ok",
+          "chars": 1872
+        }
+      ],
+      "date_evidence": "Fri, 25 Dec 2026 07:45:04 +0000",
+      "summary": "彭博報導軟銀暫緩子公司 SB Energy 上市，該公司主導俄亥俄州 5,000 億美元資料中心案；輝達 1,050 億美元信用擔保取決於其籌資與完工能力，籌資轉向投資等級債與私募市場。",
+      "deep_facts": [
+        "輝達 1,050 億美元信用擔保取決於 SB Energy 能否籌資並完成基礎建設，擔保讓其得以發行投資等級債並於私募市場募資",
+        "OpenAI 已簽下總額 4,300 億美元、租期 20 年的承租合約；園區規劃 17 棟大樓、8 吉瓦",
+        "美國政府提供聯邦土地並協助促成日本 330 億美元電力基礎設施融資",
+        "Nscale 已延後上市並暫停西維吉尼亞州資料中心興建，Firmus Grid 於 10 月取消上市；軟銀 12 月 25 日東京早盤跌 3.7%"
+      ],
+      "display_title": "軟銀集團（SoftBank Group）於12月25日經彭博報導暫緩子公司SB Energy上市計畫，其主導的俄亥俄州資料中心開發案規模達5,000億美元",
+      "core_fact": "彭博引述知情人士指出，軟銀集團正暫緩子公司SB Energy的首次公開發行，該公司主導美國俄亥俄州派克頓PORTS-Pike科技園區開發案，規劃17棟資料中心大樓、總運算容量8吉瓦，總投資5,000億美元。輝達提供的1,050億美元信用擔保，取決於SB Energy能否籌得資金並完成相關基礎建設；在上市之前，這項擔保讓SB Energy得以發行投資等級債券並在私募市場募資。消息傳出後，軟銀股價12月25日在東京早盤下跌3.7%。SB Energy代表表示將分階段籌資與興建，首期工程仍可望於2028年啟用。"
+    },
+    {
+      "theme": "innovation",
+      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+      "source": "Cointelegraph",
+      "source_tier": "T2",
+      "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan",
+          "status": "fail",
+          "chars": 55
+        }
+      ],
+      "date_evidence": "Thu, 24 Dec 2026 18:00:00 +0000",
+      "summary": "Etherealize 共同創辦人 Danny Ryan 受訪指出，AI 進展迫使銀行把抗量子安全升級提前到 2027 年，時程由 3 至 8 年壓縮為 3 至 12 個月。",
+      "deep_facts": [],
+      "display_title": "Etherealize共同創辦人Danny Ryan於12月24日受訪指出銀行正把抗量子安全升級提前到2027年，時程由3至8年壓縮為3至12個月",
+      "core_fact": "曾協調以太坊2022年轉換權益證明機制的Etherealize共同創辦人暨總裁Danny Ryan，在12月24日刊出的Cointelegraph專訪中表示，銀行正在找出最脆弱的系統並重新配置資源，把抗量子安全升級列為2027年的優先工作，各機構的規劃時程由原本的3至8年壓縮到3至12個月。相較之下，七大工業國網路專家小組今年1月的路線圖建議金融機構在2030至2032年間優先處理最關鍵系統；路透社則報導摩根大通目標在2027年7月前於部分業務導入抗量子加密。歐洲銀行管理局11月的報告發現，73%受訪的歐盟與歐洲經濟區銀行對其供應商採用抗量子密碼的計畫沒有書面掌握。"
+    },
+    {
+      "theme": "ai",
+      "title": "Anthropic以AI掃描開源軟體兩個月，協助修補逾4,300個高風險與重大漏洞",
+      "source": "iThome",
+      "source_tier": "T1",
+      "url": "https://www.ithome.com.tw/news/181668",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.ithome.com.tw/news/181668",
+          "status": "fail",
+          "chars": 826
+        },
+        {
+          "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+          "status": "ok",
+          "chars": 17274
+        }
+      ],
+      "date_evidence": "2026-12-25  12:12:43",
+      "summary": "Anthropic 於 12 月 22 日公布 OSS Scanner 初步成果：10 月 15 日至 12 月 15 日送出 85,077 份報告，維護者修補 21,337 個問題；12,253 份高風險與重大報告中已修補 4,378 份。",
+      "deep_facts": [
+        "外部專家 12 月初抽驗 100 個高風險與重大發現，99 個符合協調式漏洞揭露標準（上線前為 97 個樣本中的 88%）",
+        "4 月至 10 月初人工驗證流程僅通報 1,338 個漏洞、維護者修補至少 496 個",
+        "同一批程式碼庫的發現數由 369 個增至 11 月版 584 個、12 月版 734 個",
+        "OpenBSD fork 競爭條件漏洞經模型 48 小時開發出權限提升攻擊程式，每 5 次成功 1 次"
+      ],
+      "display_title": "Anthropic於12月22日公布開源漏洞掃描工具OSS Scanner初步成果，兩個月送出85,077份報告、維護者已修補21,337個問題",
+      "core_fact": "Anthropic於10月推出免費、自願加入的OSS Scanner，10月15日送出首批報告，至12月15日已有594個開源專案加入，累計送出85,077份報告，維護者修補其中25%；被評為高風險或重大等級的12,253份報告中，已修補4,378份，比率36%。該公司委請外部專家抽驗，12月初抽查的100個高風險與重大發現中有99個符合其協調式漏洞揭露標準，高於上線前97個樣本的88%。已修補案例從通報到完成修補的時間中位數為6.6天，高風險與重大漏洞為4.7天。首批報告發出後兩週內，維護者修補的高風險與重大漏洞數量，即相當於先前六個月人工通報的成果。"
+    },
+    {
+      "theme": "ai",
+      "title": "微軟揭露AI代理人網攻手法，5天網攻推論成本僅30美元",
+      "source": "iThome",
+      "source_tier": "T1",
+      "url": "https://www.ithome.com.tw/news/181673",
+      "deep_dived": true,
+      "degraded": true,
+      "fetch_log": [
+        {
+          "url": "https://www.ithome.com.tw/news/181673",
+          "status": "fail",
+          "chars": 741
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+          "status": "fail",
+          "chars": 225
+        }
+      ],
+      "date_evidence": "2026-12-25  12:12:44",
+      "summary": "微軟 12 月 23 日公布資安研究，分析數百臺曝露的駭客伺服器上駭客與 AI 代理人的對話與工作檔案，揭露 AI 網攻的運作方式與極低成本，5 天行動推論成本僅 30 美元。",
+      "deep_facts": [],
+      "display_title": "微軟（Microsoft）於12月23日公布AI代理人網攻研究，分析數百臺曝露的駭客伺服器，5天攻擊行動的AI推論成本僅30美元",
+      "core_fact": "微軟於12月23日公布資安研究，指出該公司發現數百臺因配置不當而曝露在網際網路上的駭客伺服器，並透過分析駭客與AI代理人之間的對話紀錄、配置與工作檔案，還原AI網攻的實際運作方式、自主程度與成本結構。研究顯示，駭客已把大量攻擊任務與決策交給AI代理人執行，人類主要負責設定目標與時程；其中一起鎖定全球金融機構的行動歷時5天，微軟估計其AI推論成本僅30美元。微軟已將相關案件移交執法機關處理。"
+    },
+    {
+      "theme": "ai",
+      "title": "Google公布AI代理人行為的多層次監督架構，攻擊成功率降至原本的四分之一",
+      "source": "iThome",
+      "source_tier": "T1",
+      "url": "https://www.ithome.com.tw/news/181678",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.ithome.com.tw/news/181678",
+          "status": "fail",
+          "chars": 1046
+        },
+        {
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "status": "fail",
+          "chars": 71
+        }
+      ],
+      "date_evidence": "2026-12-25  05:12:55",
+      "summary": "Google DeepMind 公布安全監督代理人研究，以預設政策、環境檢查與 AI 推理的多層架構在代理人行動前檢查，使開源攻擊框架的攻擊成功率降至原本四分之一。",
+      "deep_facts": [],
+      "display_title": "Google DeepMind於12月21日發布安全監督代理人（Security Oversight Agent）研究，使開源攻擊框架的攻擊成功率降至原本的四分之一",
+      "core_fact": "Google DeepMind於12月21日發布安全監督代理人研究，iThome於12月25日報導其內容：這套機制結合預設安全政策、環境檢查與AI推理，組成多層次監督架構，用以取代過去由單一AI監控器完成全部安全判斷的做法，並在AI代理人採取行動之前先行檢查其多步驟工作流程中的實際行為，而不只是檢查提示與最終輸出。在DeepMind的測試中，攻擊者使用開源攻擊框架成功規避這套機制的機率，降至單一AI監控機制的四分之一。Google計畫把這項機制逐步推向旗下的代理式開發工具與Gemini應用程式。"
+    },
+    {
+      "theme": "ai",
+      "title": "韓國海關疑遭 AI 駭客入侵，恐釀約 86 萬人個資外洩",
+      "source": "TechNews",
+      "source_tier": "T2",
+      "url": "https://infosecu.technews.tw/2026/12/25/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://infosecu.technews.tw/2026/12/25/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers/",
+          "status": "fail",
+          "chars": 628
+        }
+      ],
+      "date_evidence": "Fri, 25 Dec 2026 08:10:52 +0000",
+      "summary": "韓國關稅廳表示懷疑駭客利用 AI 入侵海關線上申報系統，可能導致約 86 萬人個資外洩；12 月 22 日偵測到異常存取後已採緊急措施。",
+      "deep_facts": [],
+      "display_title": "韓國關稅廳於12月25日表示線上申報系統疑遭駭客利用AI入侵，約86萬人個資恐外洩",
+      "core_fact": "韓國關稅廳12月25日表示，懷疑駭客利用人工智慧入侵海關線上申報系統，可能導致約86萬人的個人資料外洩。當局於12月22日偵測到異常存取活動後隨即採取緊急資安措施加以阻斷，確切影響範圍與入侵途徑仍在調查。韓國媒體報導，可能外洩的資料包括姓名、出生日期、護照號碼前3碼、部分海關申報紀錄與同行家屬人數；護照號碼共9碼，後6碼已經過遮蔽。關稅廳12月24日召開緊急會議並成立應變小組，計劃通知所有可能受影響的民眾，並與國家情報院及韓國訊息安全局共同檢查系統。"
+    },
+    {
+      "theme": "blockchain",
+      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "source": "Cointelegraph",
+      "source_tier": "T2",
+      "url": "https://www.crowdfundinsider.com/2026/12/332375-coinbase-says-christmas-breach-did-not-result-in-lost-funds/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+          "status": "fail",
+          "chars": 55
+        },
+        {
+          "url": "https://www.crowdfundinsider.com/2026/12/332375-coinbase-says-christmas-breach-did-not-result-in-lost-funds/",
+          "status": "ok",
+          "chars": 2769
+        }
+      ],
+      "date_evidence": "Fri, 25 Dec 2026 13:31:41 +0000",
+      "summary": "Coinbase 證實耶誕節當天存款處理程式錯誤遭利用，約 8,000 萬美元公司資金（以 USDC 為主）被取走；攻擊者未進入系統或客戶帳戶，錯誤已修補。",
+      "deep_facts": [
+        "資安長 Jeff Lunglhofer 說明問題為當天偵測到的「存款處理程式錯誤」，公司正追查行為人並設法追回款項",
+        "12 月 18 日另有一小群用戶資料因 Au10tix 系統遭利用而外洩，未含社會安全號碼、登入憑證或銀行與支付資訊",
+        "Coinbase 聲明事件不影響公司營運，被取走者為公司自有資金"
+      ],
+      "display_title": "Coinbase於12月25日證實存款處理程式錯誤遭利用，約8,000萬美元公司資金被取走，客戶資金未受影響",
+      "core_fact": "Coinbase於12月25日在社群平台X發文證實，有人利用平台的一個程式錯誤取走公司資金，外界估計金額約8,000萬美元，以USDC為主。公司強調攻擊者並未進入Coinbase的系統或帳戶，該錯誤已經修補，事件不影響公司營運與任何客戶資金，目前正在追查行為人並設法追回款項。資安長Jeff Lunglhofer進一步說明，問題出在當天偵測到的「存款處理程式錯誤」。這是該公司一週內的第二起事件：12月18日曾有一小群用戶的部分資料因身分驗證服務商Au10tix的系統遭利用而外洩，當時未影響資金，外洩內容也不含社會安全號碼、登入憑證或銀行與支付資訊。"
+    },
+    {
+      "theme": "blockchain",
+      "title": "South Korea based Banking Institutions Eye Won Stablecoins as Upbit Operator Dunamu Draws Crypto Equity Investments",
+      "source": "Crowdfund Insider",
+      "source_tier": "T2",
+      "url": "https://www.crowdfundinsider.com/2026/12/332090-south-korea-based-banking-institutions-eye-won-stablecoins-as-upbit-operator-dunamu-draws-crypto-equity-investments/",
+      "deep_dived": true,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.crowdfundinsider.com/2026/12/332090-south-korea-based-banking-institutions-eye-won-stablecoins-as-upbit-operator-dunamu-draws-crypto-equity-investments/",
+          "status": "ok",
+          "chars": 7624
+        }
+      ],
+      "date_evidence": "Fri, 25 Dec 2026 02:58:19 +0000",
+      "summary": "韓國銀行 12 月 23 日金融穩定報告顯示，受訪 31 家金融機構中 71% 計畫以合作或入股方式進入穩定幣生態系，約 40% 擬入股國內交易所。",
+      "deep_facts": [
+        "目前已投入穩定幣的機構比率為 16.1%；調查對象為 15 家商業銀行、3 家特殊銀行、13 家證券公司",
+        "規劃中的國內交易所投資總額 2.1 兆韓元，絕大部分流向 Upbit 營運商 Dunamu",
+        "69.6% 機構承認網路攻擊與系統故障為重大威脅，僅 14.3% 把數位資產風險納入應變計畫",
+        "銀行業正遊說放寬銀行法對持有穩定幣發行商股權 15% 的上限"
+      ],
+      "display_title": "韓國銀行（Bank of Korea）於12月23日發布金融穩定報告，受訪31家金融機構中71%計畫以合作或入股方式進軍穩定幣",
+      "core_fact": "韓國銀行12月23日發布的金融穩定報告顯示，受訪金融機構中有71%計畫透過策略合作或股權投資進入穩定幣生態系，是目前已投入比率16.1%的四倍以上。這項調查於11月進行，對象為31家主要機構，包括15家商業銀行、3家特殊銀行與13家證券公司。受訪者在穩定幣發行上偏好聯盟模式，代幣化證券則傾向各自獨立經營。另有約40%的機構計畫買進或擴大對國內加密貨幣交易所的股權投資，規劃中的投資總額達2.1兆韓元，絕大部分流向Upbit營運商Dunamu。韓國銀行同時警告，雖有69.6%的機構承認網路攻擊與系統故障是重大營運威脅，卻只有14.3%把數位資產風險正式納入應變計畫。"
+    },
+    {
+      "theme": "blockchain",
+      "title": "Paris Aims to Become Europe’s Hub for Tokenized Equities and Digital Capital Markets",
+      "source": "Crowdfund Insider",
+      "source_tier": "T2",
+      "url": "https://www.crowdfundinsider.com/2026/12/332294-paris-aims-to-become-europes-hub-for-tokenized-equities-and-digital-capital-markets/",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [
+        {
+          "url": "https://www.crowdfundinsider.com/2026/12/332294-paris-aims-to-become-europes-hub-for-tokenized-equities-and-digital-capital-markets/",
+          "status": "ok",
+          "chars": 5859
+        }
+      ],
+      "date_evidence": "Fri, 25 Dec 2026 16:22:45 +0000",
+      "summary": "法國 AMF、法蘭西銀行與財政部召集的工作小組 12 月 22 日發布 17 項建議，目標 2030 年前讓巴黎成為歐洲代幣化股票中心，並以代幣化附買回為旗艦應用。",
+      "deep_facts": [],
+      "display_title": "法國金融市場管理局（AMF）於12月22日與法蘭西銀行及財政部共同發布17項建議，目標2030年前讓巴黎成為歐洲代幣化股票中心",
+      "core_fact": "由法國金融市場管理局、法蘭西銀行與財政部共同召集的策略工作小組，12月22日發布17項建議，主張巴黎應在2030年前成為歐洲領先的代幣化股票中心。報告估計，在高度採用情境下，美國代幣化股票市場2035年可達21.9兆美元，約為歐洲2.3兆美元的近十倍；工作小組因此把代幣化附買回定為巴黎金融中心的旗艦共同應用，預估歐洲代幣化附買回餘額2035年可達8.1兆歐元，足以與美國的9.2兆美元抗衡。法蘭西銀行並規劃在2028年前把法國3,000億歐元的商業本票市場移轉到Euroclear的分散式帳本上。"
+    },
+    {
+      "theme": "blockchain",
+      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "source": "Cointelegraph",
+      "source_tier": "T2",
+      "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
+      "deep_dived": false,
+      "degraded": false,
+      "fetch_log": [],
+      "date_evidence": "Fri, 25 Dec 2026 21:50:46 +0000",
+      "summary": "Lido 節點營運商 Launchnodes 因資安事件退出全部以太坊驗證節點；鏈上分析估計持有約 2.89 億美元以太幣的驗證節點在 Lido 揭露前兩天即停止運作。",
+      "deep_facts": [],
+      "display_title": "Launchnodes於12月25日因資安事件開始退出其為Lido營運的全部以太坊驗證節點，涉及約2.89億美元的以太幣",
+      "core_fact": "以太坊基礎設施業者Launchnodes是流動性質押協定Lido的獨立節點營運商，Lido於12月25日揭露該業者發生資安事件，並開始退出其代為營運的全部驗證節點，大部分受影響的以太幣將轉由其他營運商接手。鏈上分析業者BlockPinned在Lido治理論壇發表的估算指出，約1,164個驗證節點早在兩天前就已停止履行職責，涉及約185,305枚以太幣、價值約2.89億美元。Lido表示，由於以太坊上驗證節點合併請求積壓，遷移約需20天；目前沒有跡象顯示驗證金鑰遭到存取，罰沒風險並未升高，持有質押憑證的用戶無須採取任何行動。"
+    }
+  ],
+  "search_log": {
+    "fixed_rss_feeds": 17,
+    "rss_failed": [
+      "CoinDesk",
+      "Finextra",
+      "Fintech Futures",
+      "Fintech Nexus"
+    ],
+    "mandatory_search_A": 10,
+    "mandatory_search_B": 5,
+    "mandatory_search_C": 4,
+    "supplementary_search_section1": 4,
+    "regional_supplementary_search": 3,
+    "note": "[A][B][C] 與補搜結果均無落在審計窗（2026-12-25～2026-12-26）內的合格條目；耶誕假期歐美媒體停稿，第一節補搜 4 條後仍僅 3 則。"
+  }
+}

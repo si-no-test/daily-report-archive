@@ -1,0 +1,67 @@
+[
+  {
+    "name": "Coinbase",
+    "url": "https://www.coinbase.com",
+    "intro": "美國最大的上市加密貨幣交易所，也提供機構託管與穩定幣相關服務。"
+  },
+  {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com",
+    "intro": "開發Claude系列大型語言模型的美國AI公司，以AI安全研究為發展重心。"
+  },
+  {
+    "name": "微軟",
+    "url": "https://www.microsoft.com",
+    "intro": "全球主要軟體與雲端服務商，旗下威脅情報團隊長期追蹤全球網路攻擊活動。"
+  },
+  {
+    "name": "Google DeepMind",
+    "url": "https://deepmind.google",
+    "intro": "Google旗下的AI研究機構，負責Gemini模型與AI安全等前沿研究。"
+  },
+  {
+    "name": "軟銀集團",
+    "url": "https://group.softbank",
+    "intro": "日本科技投資集團，由孫正義創辦，近年大舉投資AI基礎建設與OpenAI。"
+  },
+  {
+    "name": "輝達",
+    "url": "https://www.nvidia.com",
+    "intro": "全球主要AI晶片（GPU）供應商，AI運算基礎設施核心廠商。"
+  },
+  {
+    "name": "OpenAI",
+    "url": "https://openai.com",
+    "intro": "開發ChatGPT與GPT系列模型的美國AI公司。"
+  },
+  {
+    "name": "韓國銀行",
+    "url": "https://www.bok.or.kr",
+    "intro": "南韓的中央銀行，負責貨幣政策並定期發布金融穩定報告。"
+  },
+  {
+    "name": "法蘭西銀行",
+    "url": "https://www.banque-france.fr",
+    "intro": "法國的中央銀行，歐元體系成員，積極參與批發型央行數位貨幣與代幣化試驗。"
+  },
+  {
+    "name": "Euroclear",
+    "url": "https://www.euroclear.com",
+    "intro": "總部位於比利時的國際證券集中保管與結算機構，為歐洲主要市場基礎設施。"
+  },
+  {
+    "name": "摩根大通",
+    "url": "https://www.jpmorganchase.com",
+    "intro": "美國資產規模最大的銀行，業務涵蓋消費金融、企業金融與投資銀行。"
+  },
+  {
+    "name": "歐洲銀行管理局",
+    "url": "https://www.eba.europa.eu",
+    "intro": "歐盟的銀行監理機關，負責制定單一規則手冊並執行銀行壓力測試。"
+  },
+  {
+    "name": "Lido",
+    "url": "https://lido.fi",
+    "intro": "以太坊上規模最大的流動性質押協定，委託多家節點營運商代為運行驗證節點。"
+  }
+]
